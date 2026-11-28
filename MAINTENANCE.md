@@ -8240,3 +8240,39 @@ Fireworks 先前引用的模型發布路徑無法讀取，採用實讀的發布�
 ### 資料與發布
 
 保留既有 ID、首次收錄時間、來源 URL 及 3,171 則政策歷史，追加 12 則。計數由基準 JSON、更新後紀錄差異及分類產生。發布驗收包含本機檢查、同提交的 Frontend QA 與 GitHub Pages、公開資產雜湊及桌面與手機批次卡片。 [GitHub Actions](https://github.com/RichardHan/ai-access-intelligence/actions)
+
+
+## 2026-11-29 03:05–2026-11-29 03:09 Asia/Taipei｜N=1,263 · R=12 · A=2 · U=1,251 · attempted=0
+
+基準 `309839d` 與遠端 main 相同，本工作樹乾淨且持有維護鎖。無開啟的 PR。可行動或待定 1,138 筆，複核到期 89 筆，七日內截止 37 筆。高風險聯集 157 筆，包含可行動或待定紀錄中有複核到期、近期截止、現有失敗追查、暫時不限量或明確衝突標記的案例。
+
+優先查 11/30–12/3 期限、付款及名額，另輪替數個較久未核的供應商與公開課。避開前輪已核以及另一工作樹草稿中的案例。三位唯讀子代理沿用會話模型，工具未提供 Gemini 3.8 Flash。主代理重讀入庫的來源。
+
+### 複核與新增證據
+
+- `nutn-national-ai-project-competition-2026`。Quantum AI 組公開表單停收。主辦最新版仍列一般組 12/1 截止，精確時程與 FAQ 皆列 23:59:59。一般組實際收件與報名費待核。 [南大理工學院競賽官網](https://phpweb4.nutn.edu.tw/ilt/wordpress/?page_id=4308) [Quantum AI 組公開表單](https://docs.google.com/forms/d/e/1FAIpQLScFanMBS93NdXIkGX2CfPKDHdu1F97ml0euBTvnCXT2CQz4pQ/viewform?usp=dialog)
+- `utaipei-ai-tools-literacy-workshop-2026`。TMS+ 公開名額快照由前次剩餘 27 人更新為 23 人，12/1 仍是日期級截止。 [臺北市立大學 TMS+｜A115015](https://tms.utaipei.edu.tw/course/1505) [北市大高教深耕計畫公告](https://hesp.utaipei.edu.tw/p/406-1108-135268,r754.php)
+- `kiroween-2026-hackathon-4000-credits`。補上核發批次，美國平日工作時間審查，身分驗證通過後下一批寄碼。正式地域規則、實際入庫與個案資格維持證據缺口。 [Kiroween 主辦資源](https://kiroween.devpost.com/resources) [主辦額度申請表](https://docs.google.com/forms/d/e/1FAIpQLSftsMeJiN3UlSplnFlQ84hHFGEW9v-eQvAs5FdTJU6zfwNrog/viewform)
+- `cyleague-cyber-navi-trial`。重讀公司公告及產品頁的法人資格、日期級截止、30 天免費、40 件兩種口徑及期滿轉約。試用表單 HTTP 403，表單查閱時間、台灣法人資格與試用付款欄位待核。 [CyLeague 正式公告](https://www.cyleague.jp/topics/20260930_1/) [CyLeague 產品頁](https://www.cyleague.jp/service/cyber-navi/)
+- `antigravity-free`。修正 Workspace 或 Cloud Identity 的有限初始額度資格，並補上每週代理額度依工作量及容量消耗的說明。 [Google Antigravity FAQ](https://antigravity.google/docs/faq/) [Antigravity 方案文件](https://antigravity.google/docs/plans) [Antigravity 定價](https://antigravity.google/pricing)
+- `civo-new-user-250-credit-watch`。補列 Civo FAQ 到期後扣卡與帳務文件月底到期抵扣範例的不同口徑，保留綁卡與效期衝突。 [Civo FAQ](https://www.civo.com/docs/faq) [Civo 帳務文件](https://www.civo.com/docs/account/billing) [Civo 現行註冊入口](https://dashboard.civo.com/signup)
+- `openai-academic-researchers-waitlist`。明列遲加入的研究協作者只享剩餘獎助期。公開申請資格和邀請適用條件須由專案審核。 [OpenAI 研究者 FAQ](https://help.openai.com/en/articles/20001406-chatgpt-for-academic-researchers) [OpenAI 擴大研究者計畫公告](https://openai.com/index/expanding-chatgpt-for-academic-researchers/)
+- `coreweave-distillation-private-preview`。產品私測快啟文件示範正式部署，通用 ARENA 條款禁止在正式環境使用。資料保留個別私測契約與計費適用範圍為未知。 [Forge 訓練定價](https://coreweave.com/forge-pricing/post-training) [CoreWeave Model Distillation 產品頁](https://coreweave.com/products/coreweave-forge/model-distillation) [Model Distillation Quick Start](https://docs.coreweave.com/model-distillation/quickstart) [CoreWeave ARENA 通用條款](https://docs.coreweave.com/policies/coreweave-arena-tos)
+- `luma-dream-machine-free-generation-watchlist`。重讀官方 11/19 產品資訊、現行定價與舊付款 FAQ。免費點數實際發放、綁卡、台灣新戶及效期待核。 [Luma 官方產品資訊](https://lumalabs.ai/llm-info) [Luma 現行定價](https://lumalabs.ai/pricing) [Luma Dream Machine 付款與訂閱說明](https://lumalabs.ai/learning-hub/payments-subscriptions)
+- `nthu-taica-intro-ai-public-mooc-2026`。直接讀清華磨課師課號 458 報名與授課日期、免費、課程預覽及 AI 學習履歷。2025 起始日期與課名 2026 的對應、12/31 時刻及個別帳戶待核。 [清華磨課師｜TAICA 人工智慧導論](https://mooc.nthu.edu.tw/course/info/458)
+- `nthu-taica-key-technology-ai-public-mooc-2026`。直接讀清華磨課師課號 459 報名與授課日期、免費、課程預覽及 AI 學習履歷。2025 起始日期與課名 2026 的對應、12/31 時刻及個別帳戶待核。 [清華磨課師｜TAICA 關鍵科技探索：人工智慧](https://mooc.nthu.edu.tw/course/info/459)
+- `ntu-unagentable-future-higher-ed-forum-2026`。核對臺大公告與公開報名表的日期、場地、語言及 12/3 17:00 截止。實際受理、錄取、剩餘名額及費用未核。 [臺大教務處活動公告](https://aiinsight.ntu.edu.tw/zh-TW/events/18) [臺大論壇公開表單](https://form.jotform.com/262839125614460)
+- `tku-startkup-vibe-coding-hackathon-2026`。淡江新創社 12/12 辦免費 AI 輔助開發黑客松，限淡江大學學生，跨科系且無程式先備要求。全日分組實作 8 小時，須自備筆電和充電器。上限 30 人，校內報名至 12/11 12:00。 核對淡江大學公開報名頁的日期、時刻、費用、資格、設備及名額。同頁供餐說法有差異，校內登入後受理與錄取未核。 [淡江大學活動報名｜ASBX1212AI](https://enroll.tku.edu.tw/course.aspx?cid=ASBX1212AI)
+- `hfu-nsp-kaohsiung-ai-data-automation-2026`。華梵大學高雄班 12/8 至 2027/2/3，280 小時，報名至 12/6，額滿可提前截止。計畫補助對象為符合條件的 15 至 29 歲本國籍失待業青年。總訓練費 NT$70,000，符合資格入訓者先自付 NT$10,000，結訓後符合就業等條件可另申請自付額補助。 直接讀勞動部班級明細與同班簡章，核對費用、報名及甄試日期、訓期、資格、25 人招生規模及自付額補助。精確停收時刻、剩餘席次及實際收件待核。 [職訓資訊系統｜產業新尖兵班級明細](https://ttms.etraining.gov.tw/eYVTR/YipClassApply/Detail?UUID=C5AA5663CF314E928359C7A9E4B9AD9C) [華梵大學同班招生簡章](https://elite.taiwanjobs.gov.tw/Files/e13d2d35-0288-4de1-9980-8a1b993df3ce.pdf)
+
+### 下一輪
+
+- 11/29 晚間看臺師大 EMI 收件，11/30 依前輪交接查中央大學、數發部及各場當天截止案件。國立臺南大學一般組仍依 12/1 公告，Quantum AI 特別組追候補或重開。臺北市立大學追校方 12/1 前開課與受理。 [前輪交接](https://github.com/RichardHan/ai-access-intelligence/blob/309839d4230c26d21d7fbe5913bfb50d736633d9/MAINTENANCE.md)
+- 11/30 核對 Antigravity 及 HeyGen 公告是否生效。CyLeague 追活動期限後的公開說明，試用入口 403 時保留表單時間及台灣法人缺口。Kiroween 台北 12/2 04:00 前後看補發或停止收件，正式規則頁若可讀再核地域。 [Antigravity 定價](https://antigravity.google/pricing) [CyLeague 公告](https://www.cyleague.jp/topics/20260930_1/) [Kiroween 資源](https://kiroween.devpost.com/resources)
+- 新竹補助、Foundry、Firebase、Microsoft Data Days、Fireflies 及 GAI 讀書會等案例同時出現在另一工作樹舊草稿，本輪未合併。依上一輪交接和公開來源跨工作樹協調後再查，優先接 12/1 前後的期限。Fabric 量化條款仍待建立可核對的官方證據。 [較早交接](https://github.com/RichardHan/ai-access-intelligence/blob/4d6c81cec09619db6f300abb202a3858fae9a850/MAINTENANCE.md)
+- 淡江案追實際收件、供餐口徑、工具費及名額。華梵案 12/6 前追同班停收時間、資格審查與席次。中教大新尖兵候選同頁仍有「學費零」與 NT$10,000 自付額差異，暫緩收錄，待校方釐清與確認收件。 [淡江報名](https://enroll.tku.edu.tw/course.aspx?cid=ASBX1212AI) [華梵班級明細](https://ttms.etraining.gov.tw/eYVTR/YipClassApply/Detail?UUID=C5AA5663CF314E928359C7A9E4B9AD9C) [中教大班頁](https://dce.ntcu.edu.tw/course_detail.php?sn=8246)
+- 持續追 Civo 月底例外及台灣卡片、CoreWeave 個別計費與 ARENA 適用、OpenAI 台灣合格院校，以及 Luma 試用是否須訂閱或綁卡。依供應商正式更新釐清。
+
+### 資料與發布
+
+依基準 JSON 和實際紀錄差異計數。保留既有 ID、首次收錄時間、引用網址與 3,183 則政策歷史，追加 9 則。局部修正以實際收件提示、公開名額、資格與帳務用語為主。發布驗收包含本機檢查、同一提交的 Frontend QA 及 Pages、公開資產雜湊與桌面和手機的本輪卡片。 [GitHub Actions](https://github.com/RichardHan/ai-access-intelligence/actions)
