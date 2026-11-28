@@ -8200,3 +8200,43 @@ Fireworks 先前引用的模型發布路徑無法讀取，採用實讀的發布�
 ### 資料與發布
 
 依基準與 JSON 實際差異計數。保留所有既有 ID、首次收錄時間、來源 URL 及 3,155 則政策歷史，追加 16 則。品質改善集中於截止、候補、費用與適用範圍。發布驗收以本機檢查、同提交 Frontend QA 和 Pages、公開資產雜湊及手機與桌面批次卡片為準。 [GitHub Actions](https://github.com/RichardHan/ai-access-intelligence/actions)
+
+
+## 2026-11-29 02:05–2026-11-29 02:11 Asia/Taipei｜N=1,261 · R=16 · A=2 · U=1,245 · attempted=0
+
+基準 `4d6c81c` 與遠端 main 相同，本工作樹乾淨且持有維護鎖，開啟的 PR 為零。可行動或待定 1,136 筆，複核逾期 104 筆，七日內有截止 37 筆。高風險聯集 160 筆，篩選條件為可行動或待定且有逾期、近期截止、有效失敗紀錄、暫時不限量、狀態或 ID 衝突標記之一。
+
+優先處理近期截止與到期的供應商條款，避開前一輪紀錄和另一工作樹未提交草稿改過的既有 ID。三位唯讀子代理使用 GPT-6.2 Sol high，環境未提供 Gemini 3.8 Flash。主代理沿用會話模型並實讀採用的來源。
+
+### 證據與變更
+
+- `amazon-polly-free-tier-monthly-characters`。核對 Polly 定價的固定字元公開口徑及 AWS Free Tier 一般／升級／活動點數 FAQ。個別新戶的固定字元與實際點數期限待核。 [來源 1](https://aws.amazon.com/polly/pricing/) [來源 2](https://aws.amazon.com/free/free-tier-faqs/)
+- `aocai-youth-ai-training-2026`。核對清華延教與中華大學公告的文件寄送日期及共用文件段落。清華現列 12/2 前，中華舊公告列 11/6 前；適用梯次、12/2 當日、實際受理與完整郵寄地址待核。 [來源 1](https://exten.site.nthu.edu.tw/p/412-1213-23213.php?Lang=zh-tw) [來源 2](https://tourism.chu.edu.tw/p/406-1068-46964,r1193.php?Lang=zh-tw)
+- `cht-gemini-shorts-contest-2026`。核對主辦辦法的投稿截止、公開觀看數篩選、旗艦大獎評分及獎項互斥。實際收件與審核時程待核。 [來源 1](https://www.cht.com.tw/home/campaign/gemini_youtubeshorts/index.html)
+- `cjcu-google-ai-creative-workshop-2026`。核對長榮大學單場頁及主辦索引均顯示額滿，另確認報名及核准人數、公告日期與活動費。候補與重新開放待核。 [來源 1](https://eweb.cjcu.edu.tw/act/act.aspx?id=20322) [來源 2](https://eweb.cjcu.edu.tw/act/ActiveList.aspx?siteid=B2800)
+- `fgu-three-good-ai-innovation-contest-2026`。核對主辦流程及公開登入的欄位與驗證。報名費、截止時刻及登入後實際收件待核。 [來源 1](https://3goodai.fgu.edu.tw/) [來源 2](https://3goodai.fgu.edu.tw/member/login)
+- `gdg-devfest-changhua-2026`。核對 12/6 時程、官方頁 50 RSVP，以及公開票種仍無剩額和候補。釋出、加開或現場受理待核。 [來源 1](https://gdg.community.dev/events/details/google-gdg-changhua-presents-devfest-changhua-2026/)
+- `google-cloud-tts-monthly-free-characters`。核對產品專屬端點與台灣帳單，並重讀 WaveNet 免費字元雙口徑。台灣專用 TTS 端點、實際共用計量與個案帳單待核。 [來源 1](https://docs.cloud.google.com/text-to-speech/docs/endpoints) [來源 2](https://docs.cloud.google.com/billing/docs/resources/currency) [來源 3](https://cloud.google.com/text-to-speech/pricing) [來源 4](https://cloud.google.com/text-to-speech)
+- `heygen-voice-turbo-free-api-until-2026-11-30`。核對 TTS 文件的日期、免費型號、共用容量與付費切換，以及 11/24 發布頁的限時口徑。精確結束時刻、期滿安排及台灣帳戶待核。 [來源 1](https://developers.heygen.com/docs/voices/heygen-voice-speech) [來源 2](https://www.heygen.com/blog/heygen-voice-turbo)
+- `nccu-high-school-ai-entrepreneurship-camp-2026`。核對校方的免費、在學學生資格、11/30 17:00 截止及各場可分報。原公告表單匿名回 401，實際收件、席次及候補待核。 [來源 1](https://cicii.nccu.edu.tw/news-66.html)
+- `nthu-its-ai-certification-training-2027`。核對校方截止、實體全勤、NT$3,000 保證金、繳款、退還條件及補考費。剩餘名額、實際受理及個別錄取待核。 [來源 1](https://ccd.nthu.edu.tw/event/1317)
+- `ntnu-emi-ai-engineering-math-workshop-2026`。核對校方系列公告、最終場日期和主辦匿名公開表單所列 11/29 截止及 11/30 通知。精確截止、後端收件與席次待核。 [來源 1](https://ctld.ntnu.edu.tw/活動公告與報名/30192) [來源 2](https://docs.google.com/forms/d/e/1FAIpQLSeILqARThIZNy2ry3mY_2tvi5qmT8C_nUkF5uK1ouYZ_stoBg/viewform?usp=send_form) [來源 3](https://pr.ntnu.edu.tw/chirpy/ntnu_event.php?event=10908)
+- `ntu-rtc-local-ai-multimodal-workshop-2026`。重讀臺大單堂公告與主辦表單，核對截止與設備條件並確認通知日期文案不一致。實際收件、錄取與設備存量待核。 [來源 1](https://www.dlc.ntu.edu.tw/2026/11/13/local-ai-workshop-05/) [來源 2](https://docs.google.com/forms/d/e/1FAIpQLSdHt3c5XB1FDaCP7_k80_A2vki1oS7bxcSVjRc7cpehfcErFg/viewform?usp=send_form)
+- `taipei-industry-incentive-ai-rd-batch2-2026`。核對產發局第 2 梯徵件日、補助金額、登記條件與線上入口。登入頁公開可讀，確切截止時刻及實際收件待核。 [來源 1](https://www.industry-incentive.taipei/news_detail/497) [來源 2](https://www.industry-incentive.taipei/application/)
+- `taiwan-multi-store-ai-upgrade-tier3-2026`。核對商發署第 3 梯公告的 11/30 17:00 截止與指定申請平台。剩餘經費、提前截止及登入後收件待核。 [來源 1](https://www.aoc.gov.tw/showPublic/807)
+- `tripo-studio-free-200-monthly`。核對定價與指南的免費圖片生成差異、每月 200 credits，以及使用條款對生成輸出和原始上傳素材的範圍。台灣帳戶、實際圖片額度及商用口徑待核。 [來源 1](https://www.tripo3d.ai/pricing) [來源 2](https://www.tripo3d.ai/product-doc/getting-started/pricing-credits) [來源 3](https://www.tripo3d.ai/terms)
+- `wispr-flow-student-three-month-pro-annual-half`。核對三個月 Pro、年繳續費與分開的特定帳戶免卡方案。台灣學校網域、三個月方案是否須卡、首次實扣及續費優惠期限待核。 [來源 1](https://wisprflow.ai/students) [來源 2](https://docs.wisprflow.ai/articles/1128761434)
+- 新增 `ntnu-smart-rainforest-ai-teaching-workshops-2026`。臺師大健康促進與衛生教育學系團隊辦理智慧雨林免費實體研習，供校內教師及助教報名。12/18 AI 思維線訓練、12/21 AI 專案設計、12/23 AI 教材與數位資源設計，每場 3 小時，各有報名表。表單要求自備可連網筆電與電源。 [來源 1](https://pr.ntnu.edu.tw/chirpy/ntnu_event.php?event=10927) [來源 2](https://forms.gle/ZvdadPfbb4uUEzfe6) [來源 3](https://pr.ntnu.edu.tw/chirpy/ntnu_event.php?event=10928) [來源 4](https://forms.gle/6MZk7isbCxoHaXN87) [來源 5](https://pr.ntnu.edu.tw/chirpy/ntnu_event.php?event=10929) [來源 6](https://forms.gle/4WTPWX8BbZCmYxaH9)
+- 新增 `taoyuan-sme-smart-manufacturing-ai-grant-2026`。桃園市經發局受理企業導入數位工具或 AI 解決方案，須在桃園有稅籍或工廠登記。每家最高 NT$30 萬，資格審查後再書面評選。2027/1/21 17:00 前以電子郵件向工研院送件。期末驗收及提供發票後申請撥款。2026/12/10、12/17 有線上說明會。 [來源 1](https://edb.tycg.gov.tw/News_Content.aspx?n=3749&s=1972566) [來源 2](https://edb.tycg.gov.tw/News_Content.aspx?n=3749&s=1999029)
+
+### 證據缺口及下一輪
+
+- 11/29 晚間回看臺師大 EMI 表單；11/30 先查臺大 12:00、商發署多店及政大 17:00、中華電信 18:00、佛大日期級期限及清大 ITS 23:59。各案仍以原公告及實際公開收件線索判斷。商發署公告的網頁擷取 403 可改直接公開 GET。政大表單匿名回 401，仍可讀主辦公告，保留實際收件缺口。
+- 依上一輪交接優先查新竹補助經費、Foundry 12/1 計價、Firebase 主賽交件及 Fabric 量化條款。另一工作樹的草稿本輪保留，相關 ID 未覆寫。Fireflies 同樣留在待複核清單。 [前輪交接](https://github.com/RichardHan/ai-access-intelligence/blob/4d6c81cec09619db6f300abb202a3858fae9a850/MAINTENANCE.md)
+- 長榮本輪額滿，保留原公告日期，追公開候補、釋出或加開。HeyGen 確認 11/30 後公告、時區及期滿處理。清華延教追 12/2 文件日期適用梯次、當日以及郵寄地址。 [長榮活動頁](https://eweb.cjcu.edu.tw/act/act.aspx?id=20322) [HeyGen TTS 文件](https://developers.heygen.com/docs/voices/heygen-voice-speech) [清華延教](https://exten.site.nthu.edu.tw/p/412-1213-23213.php)
+- 桃園新案追官方更正與 12/10 說明會，臺師大智慧雨林追未公布的各場截止及席次。中央大學機器人研習已收錄，下一輪比較主辦公告與表單的學位期限。中教大產業新尖兵候選保留在交接，政府明細與校方正文均列 NT$10,000 自付額，校方表頭另顯示學費零，收件及名額待核，未另建紀錄。 [中央大學活動頁](https://p2-2.ncu.tools/) [中教大班頁](https://dce.ntcu.edu.tw/course_detail.php?sn=8246) [政府課程明細](https://ttms.etraining.gov.tw/eYVTR/YipClassApply/Detail?UUID=37A18DFE95674611A45A1CD9A693E011)
+- 供應商缺口延續 Tripo 圖片生成免費權限與商用條款、Google TTS WaveNet 實際字元與同 SKU 計量、AWS 點數期限的帳戶差異。公開文件暫無法核對個案費用與實際用量。
+
+### 資料與發布
+
+保留既有 ID、首次收錄時間、來源 URL 及 3,171 則政策歷史，追加 12 則。計數由基準 JSON、更新後紀錄差異及分類產生。發布驗收包含本機檢查、同提交的 Frontend QA 與 GitHub Pages、公開資產雜湊及桌面與手機批次卡片。 [GitHub Actions](https://github.com/RichardHan/ai-access-intelligence/actions)
