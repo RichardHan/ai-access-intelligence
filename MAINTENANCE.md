@@ -8408,3 +8408,34 @@ Fireworks 先前引用的模型發布路徑無法讀取，採用實讀的發布�
 ### 資料與發布
 
 依基準及 JSON 差異計數。保留既有穩定 ID、首次收錄時間、引用網址和 3,216 則政策歷史，追加 15 則。發布驗收包含本機檢查、同提交的 Frontend QA 與 Pages、公開資產雜湊及桌面與手機卡片。 [GitHub Actions](https://github.com/RichardHan/ai-access-intelligence/actions)
+
+
+## 2026-11-29 07:05–2026-11-29 07:09 Asia/Taipei｜N=1,271 · R=6 · A=2 · U=1,265 · attempted=0
+
+基準 `2c39ff1`，獨立工作樹乾淨且與當時遠端主線一致，無開啟中的 PR。程式掃描 1,146 筆仍可行動或待定、43 筆已到複核時點、37 筆七日內截止、0 筆有一個既有結構期限已過。高風險聯集 133 筆，涵蓋上述時間條件、最近追查失敗、暫時不限量及條款衝突。先選逾期案例，再納入清華額滿的新訊號。上一輪冷卻中的短期案例依原交接時點續查。
+
+三個唯讀研究子代理使用 GPT-6.2 Sol high，執行環境未提供 Gemini 3.8 Flash。主代理用當前會話模型重讀採用的官方來源並整合。主工作樹有舊草稿，這次保持原狀。獨立工作樹的 Code With AI 以主辦新刊的 12/2 覆蓋主線的過期敘述，未採用草稿；其餘重疊紀錄留待協調。
+
+### 本輪證據與變更
+
+- `gai-code-with-ai-reading-group-22-2026`。主辦將作品集期限由「11/25 前」更新為「12/2 前」。免費獎學金票期另列至 12/9 21:30。 [來源 1](https://blindegg.kktix.cc/events/dec2026-codewithai) [來源 2](https://docs.google.com/forms/d/1l_u_27yQyqnE2enT8T8CVXjGJLXQWcQ7lwTz4loQMb8/viewform?edit_requested=true&pli=1)
+- `aicollective-taipei-lovable-office-hours-2026`。Luma 一對一諮詢改為 12 席、每人 15 分鐘。ACCUPASS Kickoff 另列 19:00–21:00 與 Pro 福利，Luma 申請人仍待確認。 [來源 1](https://luma.com/aic-ta-12-7_main) [來源 2](https://www.accupass.com/event/2610241141411518111327)
+- `gdg-devfest-taipei-2026`。DevFest Taipei 免費一般票的公開售票資料列 12/13 00:00 台北時間截止，比 12/13 白天開場早。 [來源 1](https://gdg.community.dev/events/details/google-gdg-taipei-presents-devfest-taipei-2026/cohost-gdg-taipei/)
+- `fun-ai-camp-2027-nthu-taica`。清華 Fun AI Camp 主辦頁標示額滿、停用報名入口。原訂 12/18 23:59 留作名義期限。 [來源 1](https://mislab.cs.nthu.edu.tw/funai/)
+- `vocal-separator-free-two-jobs-daily`。Vocal Separator 公開定價正文顯示雲端點數暫不可用。條款仍載 US$9.99／90 分鐘、12 個月效期。免費每日 2 次維持。 [來源 1](https://vocalseparator.com/pricing) [來源 2](https://vocalseparator.com/terms) [來源 3](https://vocalseparator.com/_pay/products)
+- `deepnote-education-basic-unlimited`。Deepnote 驗證頁仍同時提供 App 內驗證與人工審核資訊，個人信箱與無校務信箱例外須按個案處理。AI／排程差異持續。 [來源 1](https://deepnote.com/docs/education-faqs) [來源 2](https://deepnote.com/docs/edu-verification)
+- `pitotech-taichung-llm-digital-twin-2026-12-07`。新增皮托科技 12/7 台中免費 LLM 與數位雙生課，須取得官方 LINE 代碼、填表及通過審核。 [來源 1](https://www.pitotech.com.tw/contents/en/p17086_1207.html) [來源 2](https://docs.google.com/forms/d/e/1FAIpQLScB7upovMANw8Y-rKzxy2KkCoQPZ6V5UV_FwNcDVfmdIugn9Q/viewform?usp=header)
+- `tw-moda-civic-tech-vibe-coding-hsinchu-20270106`。新增數發部 1/6 公民科技體驗營，限各機關公務人員、25 席審核制，12/15 前填表，費用待核。 [來源 1](https://www.guanshan.gov.tw/news/detail/3616) [來源 2](https://docs.google.com/forms/d/e/1FAIpQLSfhp1mIVBrWDIQnbZjgQGLIbLeE-GPi15skZU0ItMPbi0j3Gw/viewform?usp=send_form)
+
+另讀 #BuildHybridAI 官方規則及內連額度表單。額度表單公開標示停止收件，正式比賽截止仍列台北 12/1 06:00。Data Days 官方短網址轉向另一個活動表單，原表單及新網址均回 HTTP 403。兩筆與主工作樹草稿重疊，結果暫留此處，未刷新兩筆卡片查核時間，未計為資料集批次的完成或失敗。清華首頁及報名表等部分擷取器結果未顯示當前內容，採匿名 HTTP 讀正文及公開票券欄位。 [Devpost 規則](https://firebasehybridaihackathon.devpost.com/rules) [額度表單](https://forms.gle/uPcDhaYW3iVo2AYw5) [Data Days 原公告](https://community.fabric.microsoft.com/blog/community_blog/data-days--certification-vouchers/5376271) [Data Days 官方短網址](https://aka.ms/dd/cert100)
+
+### 下一輪
+
+- 11/29 23:59 後優先追 AutoClaw 中英文期限與下一期、AppWorks 最終輪。11/30 12:59 前後查 Cities Deliver。11/30 另追阿里雲個人價、AI CUP 新隊窗口、Antigravity、HeyGen、新竹補助、中央大學與數發部。12/1 台北 16:00 前後查 Fireworks 免卡 SFT。 [上一輪交接](https://github.com/RichardHan/ai-access-intelligence/blob/2c39ff1566a8fb553364ea55f4c3246217188ee6/MAINTENANCE.md)
+- 協調舊草稿時，保留 Code With AI 主辦最新 12/2 前截止，追精確時刻、實際收件及個別取票。#BuildHybridAI 將額度表單與比賽入口分開。Microsoft Foundry 追 12/1 計費切換時區，Data Days 同步追新表單與剩額；新竹與 Fireflies 也比對舊草稿。 [Code With AI](https://blindegg.kktix.cc/events/dec2026-codewithai) [Foundry 公告](https://devblogs.microsoft.com/foundry/microsoft-copilot-harness-in-foundry/) [Data Days](https://aka.ms/dd/cert100)
+- 11/30 續追 Lovable 的審核與 Kickoff 福利、DevFest Taipei 一般票和工作坊分流、皮托科技課程收件及刊載的新課程。Fun AI Camp 改成有候補或加開新訊號再查。 [Luma](https://luma.com/aic-ta-12-7_main) [DevFest RSVP](https://gdg.community.dev/events/details/google-gdg-taipei-presents-devfest-taipei-2026/cohost-gdg-taipei/) [皮托科技](https://www.pitotech.com.tw/contents/en/p17086_1207.html) [Fun AI Camp](https://mislab.cs.nthu.edu.tw/funai/)
+- Deepnote 追人工驗證、GitHub 學生包與 AI 權限差異。Vocal Separator 追付費包可購性及付款商口徑。桃園班 167489 的學員自付金額仍待官方釐清。 [Deepnote](https://deepnote.com/docs/edu-verification) [Vocal Separator](https://vocalseparator.com/pricing) [桃園班級](https://jobmap.tycg.gov.tw/job-course-info.aspx?id=35077&openExternalBrowser=1)
+
+### 資料與發布
+
+以基準和 JSON 差異核算，既有 ID、首次收錄時間及歷史來源均保留。政策歷史保留 3,231 則，追加 8 則。發布以本機測試、同一提交的 Frontend QA 與 Pages，以及公開資產與桌面和手機卡片驗收為準。 [GitHub Actions](https://github.com/RichardHan/ai-access-intelligence/actions)
