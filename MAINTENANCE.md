@@ -8161,3 +8161,42 @@ Fireworks 先前引用的模型發布路徑無法讀取，採用實讀的發布�
 ### 資料與發布
 
 本輪以資料修正為主。計數從基準 JSON 與實際紀錄差異產生，保留既有 ID、首次收錄日、來源 URL 及 3,149 則既有政策歷史，追加 6 則。發布驗收以本機資料及瀏覽器檢查、同提交 Frontend QA 和 Pages、公開資產及桌面和手機的本輪卡片為準。 [GitHub Actions](https://github.com/RichardHan/ai-access-intelligence/actions)
+
+
+## 2026-11-29 01:05–2026-11-29 01:10 Asia/Taipei｜N=1,261 · R=16 · A=0 · U=1,245 · attempted=0
+
+基準 `781324b`，獨立工作樹原為乾淨，遠端 main 同提交，無開啟 PR。本輪持有獨立工作樹維護鎖。另一主線工作樹留有 11/26 未提交草稿及失效持鎖程序，原檔保留。除東華基準驗證已到期需依本輪證據更新外，避開該草稿改過的既有案例，也未搬入草稿新增案例或歷史。本輪開始有 1,144 筆可行動或待定、120 筆到複核時點、36 筆七日內有截止、全庫 40 筆至少一個截止點已過。高風險聯集 171 筆，含可行動或待定項目的複核逾期、七日內截止、最近追查失敗、暫時不限量、狀態或 ID 的衝突標記。
+
+先核對基準驗證列出的已過截止，再處理近日截止與跨供應商用量、付費衝突。三位唯讀子代理使用會話預設模型，工具未提供 Gemini 3.8 Flash。主代理實讀本輪採用的官方來源。班級即時受理、後端席次與個案付款仍以各筆證據範圍為準。
+
+### 證據與變更
+
+- `aocai-working-free-ai-courses-2026`。核對 12/2 MLOps 停收、工研院餐飲 AI Agent 班 12/4 日期截止及 12/14 零售班 12/11 截止。工研院即時收件與班級席次待核。 [來源 1](https://ievents.iii.org.tw/EventS.aspx?t=0&id=3585) [來源 2](https://ievents.iii.org.tw/JoinPNew.aspx?t=0&id=3585) [來源 3](https://college.itri.org.tw/Lesson/LessonData/4665A6CA-82A0-4A6C-B2F7-28B2B11A6B9C) [來源 4](https://ievents.iii.org.tw/EventS.aspx?t=0&id=3588)
+- `kaggle-google-gemma-4-developer-agent-competition`。僅核 Kaggle 公開競賽資料的加入、組隊、終件 UTC 時點及提交上限。待評作品的選取與計分仍未取得主辦回覆正文。 [來源 1](https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition)
+- `ndhu-ai-productivity-workshop-2026`。重讀東華公告的截止日期與錄取通知，及一般生、起飛生的兩份公開表單。仍可見場次，遲交受理與席次待核。 [來源 1](https://icanfly.ndhu.edu.tw/p/404-1162-264042.php) [來源 2](https://docs.google.com/forms/d/e/1FAIpQLSeeR4BpzWl2JAi_xk2F829CvGYLitFIqFZgQr6uTOWl4DmNmw/viewform) [來源 3](https://docs.google.com/forms/d/e/1FAIpQLSfjOPBKD8QDc7PyKzdEMnEL282s2_6NIiSGR7lv4VUhtJq8Yw/viewform)
+- `nycu-mol-semiconductor-ai-pretraining-165782-2026`。核對陽明交大班頁、招生簡章與專案表單的可見狀態。僅確認公告一般窗口已過，未驗證專案受理或個案結果。 [來源 1](https://base.stem.lasercenter.nycu.edu.tw/about/class-pre-training) [來源 2](https://base.stem.lasercenter.nycu.edu.tw/storage/backend/courses/cca4f5a4f126fa9cc697e4d9dc026e1a.pdf) [來源 3](https://forms.gle/E1cLkbK2XyDvECDE8)
+- `taoyuan-unemployed-ai-visual-marketing-web-training-2026`。重讀桃園市開班表的 11/26 日期截止、訓期與一般費用。原班網與職缺地圖網址轉總覽，精確平台狀態、候補及個案通知待核。 [來源 1](https://ws.tycg.gov.tw/Download.ashx?n=MTE15bm056ysMuair%2BasoeWksealreiAheiBt%2Biok%2BmWi%2BePreS4gOimveihqOKYhS5wZGY%3D&u=LzAwMS9VcGxvYWQvMTA0L3JlbGZpbGUvMTI0ODMvMTk1NDMyMS8yODQwMjJiZS1kNjk0LTQwYmMtYmI2MC1hMDZiOWNjMzM5YzcucGRm)
+- `tacc-ntu-advanced-ai-safety-forum-2026`。核對主辦原報名截止、臺大公開表單額滿及 12/6 現場候補。候補受理由現場報到狀況決定，費用及入場待核。 [來源 1](https://www.tacc.tw/news/detail?id=75) [來源 2](https://docs.google.com/forms/d/e/1FAIpQLSewZnMB9M7u026sV95YI_FvGJhjycvneRO73oaBq0E-_SjxlA/viewform)
+- `nchu-ai-chatbot-research-workshop-2026`。核對校方活動頁及主辦表單的停止回覆提示。精確停收時刻、滿額原因、會議連結及個案錄取待核。 [來源 1](https://www2.nchu.edu.tw/news-detail/id/62847) [來源 2](https://docs.google.com/forms/d/e/1FAIpQLSelT4ReAVMLNP7S8y4p7mIoPurXufyGPcdWHNvK5VsxwFaugg/viewform)
+- `itri-innosight-forum-ai-healthcare-2026`。核對工研院主辦詳情所列活動日期、結束時點、免報名費與原現場候補安排。未核實際到場結果或事後資源。 [來源 1](https://iekweb2.iek.org.tw/IEKConf/Client/confinfo.aspx?conf_no=930185935&mode=confinfo)
+- `aipost-open-lab-ai-build-challenge-2026`。重讀主辦規章和競賽頁，核對公告投稿截止、MixRoute 開發額度用罄及與特別獎的區別。未驗證後端收件。 [來源 1](https://openlab-ai-build-challenge.davincwc.workers.dev/rules) [來源 2](https://openlab-ai-build-challenge.davincwc.workers.dev/)
+- `ncu-k12-ai-literacy-conference-2026`。重讀校方公文原截止與公開報名表現列 11/30 23:59，並確認 80 名的表單口徑。收件、剩餘席次、費用與是否獲錄取待核。 [來源 1](https://docs.google.com/forms/d/e/1FAIpQLSeKFT-GCc7lxLlTZid7LDFiMMS5BUxB81xz9KkZv6DY-H_wBA/viewform) [來源 2](https://newboe.chc.edu.tw/download/%E5%A4%A7%E5%AD%B8%E5%85%AC%E6%96%87.pdf/85731)
+- `moda-civil-service-ai-agent-seminar-2026`。核對主辦 PDF 的期限、兩場報到、預定錄取通知與課務窗口，及公開表單選項。混搭模式、席次、各場時數與後端收件待核。 [來源 1](https://www.guanshan.gov.tw/files/Ilpwto7SAEqBQLh8qJDtynsaIeYItUInwxEqrxGT.pdf) [來源 2](https://gov.tw/wqZ)
+- `nknu-youth-ai-edge-computing-2026-01`。核對同班官方明細、本次公開報名人數及班頁所附 PDF。PDF 是不同訓期的舊班簡章，本期精確停收、會員後端收件、剩餘人數及退款尚待核。 [來源 1](https://ttms.etraining.gov.tw/eYVTR/YipClassApply/Detail?UUID=8A6D893F2E594ED7A7DC6329F9A36689) [來源 2](https://ttms.etraining.gov.tw/eYVTR/YipClassApply) [來源 3](https://elite.taiwanjobs.gov.tw/Files/0902c266-72d3-47dd-9453-a25f952dffd3.pdf)
+- `ai21-trial-duration-conflict`。核對官方退場公告的服務範圍及日期，並重讀定價、用量與原註冊轉址。新平台試用、自助存取、個別帳戶及第三方可用性待核。 [來源 1](https://docs.ai21.com/august-deprecation-notice) [來源 2](https://www.ai21.com/pricing/) [來源 3](https://docs.ai21.com/docs/usage-cost) [來源 4](https://studio.ai21.com/sign-up)
+- `gamma-free-credits-taiwan-unverified`。重讀 Gamma 說明中另購點數門檻、結帳價格、取消後效期，以及台灣參數 Google Play 公開列示。台灣實裝、註冊、扣款及發點待核。 [來源 1](https://help.gamma.app/en/articles/7834324-how-do-credits-work-in-gamma) [來源 2](https://help.gamma.app/en/articles/12466653-how-do-i-purchase-more-credits) [來源 3](https://help.gamma.app/en/articles/11016450-does-gamma-have-a-mobile-app) [來源 4](https://play.google.com/store/apps/details?id=app.gamma.mobile&hl=zh-TW&gl=TW)
+- `memobase-free-credit-operation-conflict`。重讀 Memobase 首頁及條款的月額度與重置、誤收款聯絡與退款條件。點數換算、綁卡、超額及台灣資格待核。 [來源 1](https://memobase.ai/) [來源 2](https://memobase.ai/terms)
+- `aocai-youth-ai-training-2026`。核對商發署核定及樹德科大 1/4 起高雄班日期、資格、兩階段獎勵與公開表單同頁費用差異。精確停收、實際繳費、受理與剩餘席次未核。 [來源 1](https://serv.gcis.nat.gov.tw/AOCAI/news/115-youth-ai-review-results-07) [來源 2](https://class-center.com.tw/courses/youth-ai-2027) [來源 3](https://class-center.com.tw/courses/youth-ai-2027/register) [來源 4](https://class-center.com.tw/uploads/2026/11/7cf68a06564d22bddd4dca9a.pdf)
+- Agenthon 報名頁仍寫與賽道規則一起開放，留待正式時程及費用公告。北教大冬令營目前是一般付費課程，未獲補助或折扣依據。樹德科大班併入已收錄的商業發展署母計畫。 [Agenthon 報名](https://agenthon.tw/register/) [國北教大冬令營](https://ai.ntue.edu.tw/p/426-1059-127.php?Lang=zh-tw)
+
+### 下一輪
+
+- 11/29–11/30 先接新竹補助即時經費、Foundry 12/1 計價與 Firebase 12/1 主賽交件，三者有另一工作樹舊草稿，應從主線和最新來源重新核對。Fabric 可改查官方已可讀的量化條款或活動入口，保留舊核實日期至取得正文。 [前輪交接](https://github.com/RichardHan/ai-access-intelligence/blob/781324b667ba938abaee7c47e19eebaacf72ca9a/MAINTENANCE.md)
+- 11/30 08:00 看中央大學表單收件與數發部 15:00 報名截止，再確認高師大有無本期更新簡章及會員入口狀態。桃園班留待平台、辦訓單位或甄試公告新訊號。
+- 12/1 接 AI 郵報決賽名單；12/3 07:59 前後人工看 Gemma 終件與官答。Gemma 保留交件時間，因新申請截止退出自動活躍佇列。
+- 12/4 前接工研院 AI Agent 班收件及時刻，12/6 臺大現場候補按主辦公告。樹德班先釐清免費與繳費相衝的文案，再查 12/20 截止精度。
+- 依到期佇列追回 Fireflies 的摘要與儲存，並追 Gamma 台灣帳戶、Memobase 雙額度及 Agenthon 正式工作坊公告。
+
+### 資料與發布
+
+依基準與 JSON 實際差異計數。保留所有既有 ID、首次收錄時間、來源 URL 及 3,155 則政策歷史，追加 16 則。品質改善集中於截止、候補、費用與適用範圍。發布驗收以本機檢查、同提交 Frontend QA 和 Pages、公開資產雜湊及手機與桌面批次卡片為準。 [GitHub Actions](https://github.com/RichardHan/ai-access-intelligence/actions)
