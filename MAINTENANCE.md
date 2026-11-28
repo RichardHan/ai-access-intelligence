@@ -8276,3 +8276,41 @@ Fireworks 先前引用的模型發布路徑無法讀取，採用實讀的發布�
 ### 資料與發布
 
 依基準 JSON 和實際紀錄差異計數。保留既有 ID、首次收錄時間、引用網址與 3,183 則政策歷史，追加 9 則。局部修正以實際收件提示、公開名額、資格與帳務用語為主。發布驗收包含本機檢查、同一提交的 Frontend QA 及 Pages、公開資產雜湊與桌面和手機的本輪卡片。 [GitHub Actions](https://github.com/RichardHan/ai-access-intelligence/actions)
+
+## 2026-11-29 04:05–2026-11-29 04:10 Asia/Taipei｜N=1,265 · R=13 · A=2 · U=1,252 · attempted=0
+
+基準 `aab0325`，獨立工作樹乾淨，遠端主線一致，無開啟中的 PR。基準有 1,140 筆可行動或待定、77 筆已到複核時點、37 筆七日內有未來截止點、0 筆至少一個截止點已過。高風險聯集 153 筆，含上述複核或截止任一條件、最近追查失敗、暫時不限量及標記衝突。
+
+主工作樹有較早草稿及失效的工作樹鎖。本輪從已發布主線的乾淨分支執行，逐筆排除舊草稿觸及的案例。三個唯讀研究子代理採用 GPT-6.2 Sol high，工具未提供 Gemini 3.8 Flash。整合使用當前會話模型，採用的證據由主代理重讀。
+
+### 證據與變更
+
+- `tw-ntpc-youth-ai-seo-workshop-20261210`。新北市青年局於 12/10 14:30–17:30 在板橋青職基地辦免費 AI SEO 實作課，涵蓋 AI 關鍵字研究及內容生成，18 至 40 歲優先。公開頁列報名至 12/9，自備筆電並預先安裝 ChatGPT 和 Codex。 直接讀青年局課程與公開報名頁，核對日期、地點、公開報名標記、費用、優先年齡與工具。精確停收時刻、實際收件和剩餘名額待核。 [來源 1](https://www.youth.ntpc.gov.tw/youth/ch/app/course/view?id=181&module=course&serno=71c857f8-a330-4870-b220-bf84460fc652)
+- `tw-itri-predictive-operations-ai-2326100087`。經濟部商業發展署主辦、工研院開辦商業 AI 應用整合培訓，12/21、12/22、12/28、12/29 上課，台北實體或 Webex。面向生活服務業營運管理人才及服務業在職者，12/14 截止，政府補助遴選通過者的學費。 讀工研院班網、主辦簡章與公開報名表，核對課號、日期級報名截止、遴選後費用、對象與實體或線上方式。精確時刻、剩餘名額、個案受理待核。 [來源 1](https://college.itri.org.tw/Lesson/LessonData/9054C118-1E42-47D1-A293-96C06BD55B9B) [來源 2](https://college.itri.org.tw/Lesson/DownloadAttachFile?PosterGUID=9054C118-1E42-47D1-A293-96C06BD55B9B&FileName=%e8%aa%b2%e7%a8%8b%e7%b0%a1%e7%ab%a0-%e9%a0%90%e6%b8%ac%e6%80%a7%e9%81%8b%e4%bd%9c%e6%9c%8d%e5%8b%99%ef%bc%9a%e5%95%86%e6%a5%adAI%e6%87%89%e7%94%a8%e6%95%b4%e5%90%88%e5%9f%b9%e8%a8%93%e7%8f%ad.pdf) [來源 3](https://vip.asia-learning.com/ITRIC/course/courseintro/106829/l/1)
+- `openai-api-data-sharing-daily-complimentary-tokens`。補上官方 Usage Dashboard 的免費用量辨識方式，保留超額計費衝突及個別帳戶適用缺口。 [來源 1](https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai)
+- `iii-nvidia-multi-node-agentic-ai-acceleration-2026`。補公司或機構電子郵件要求，學生與教授仍依既有主辦指示使用學校信箱。隱藏的截止模板未作停收依據。 [來源 1](https://event.netmag.tw/2612nv/?source=iiii)
+- `ntpc-digital-academy-bali-ai-agent-2026`。更正八里班課名為主辦詳頁所示的「數位快樂助理」，保留穩定 ID。 [來源 1](https://ezlearn.ntpc.gov.tw/courses/detail/22367)
+- `ai-easy-learn-12-1-agent-intro-2026`。核對活動正文、免費線上講座、Codex 示範與公開下一步。登入後取票、截止及個別出票待核。 [來源 1](https://www.accupass.com/event/2611220448431990581999)
+- `advantech-yuntech-robotics-one-day-workshop-2026`。研華與雲科大工作坊的公開下一步啟用，標示免費、須登入及審核，仍需主辦確認信。 [來源 1](https://www.accupass.com/event/2610160551252898232440)
+- `ntu-google-ai-cross-disciplinary-workshop-2026`。臺大英文公告明示額滿便提早關閉表單，總席次及即時餘額未公布，錄取通知仍有不同口徑。 [來源 1](https://aiinsight.ntu.edu.tw/en/events/14)
+- `appworks-accelerator-aw34`。AppWorks AW#34 公開表單未關閉，補上最終面試預計於 2027 年 1 月中完成。 [來源 1](https://8uwiwslakq0.typeform.com/aw34application)
+- `ntpc-digital-academy-wugu-generative-ai-2026`。新北五股班 11/29 班網顯示報名入口及尚未公布錄取名單。名額 25 人是招生上限。 [來源 1](https://ezlearn.ntpc.gov.tw/courses/detail/22358) [來源 2](https://ezlearn.ntpc.gov.tw/courses?college=5&page=1&perPages=12)
+- `jenni-free-daily-ten-autocomplete-lifetime-workflows`。補入 AI Chat 功能文件的一次性 5 則，保留定價頁與計費文件是否共用額度的口徑差異。 [來源 1](https://docs.jenni.ai/docs/ai-tools/ai-chat/) [來源 2](https://docs.jenni.ai/docs/account/plans-and-billing/)
+- `vizard-free-monthly-sixty-video-credits`。依免費方案專門說明與定價停用標示，明列免費匯出帶浮水印，保留結轉口徑差異。 [來源 1](https://vizard.ai/pricing) [來源 2](https://help.vizard.ai/en/articles/8767572-what-does-the-free-plan-for-vizard-offer)
+- `kapwing-free-ten-ai-credits`。補明 2 GB 工作區及 250 MB 單檔是素材庫政策所列，超額會擋新增素材。與定價數值的差異仍存在。 [來源 1](https://www.kapwing.com/pricing) [來源 2](https://www.kapwing.com/help/cloud-storage-policy/) [來源 3](https://www.kapwing.com/help/how-do-kapwing-credits-work/)
+- `dify-education-200-total`。更正資料歸因。兩頁支持年繳減免及一次性 200 點，月繳全價、無自動續費和期滿回 Sandbox 依訂閱文件。保留離校續用口徑差異。 [來源 1](https://www.dify.ai/education) [來源 2](https://docs.dify.ai/en/cloud/use-dify/workspace/subscription-management#dify-for-education)
+- `viktor-free-hundred-credit-workspace`。更正免卡宣傳來源為 Viktor 產品頁。現行定價及客服均明示部分帳戶須 US$1 暫時驗卡。 [來源 1](https://viktor.com/pricing) [來源 2](https://viktor.com/me) [來源 3](https://viktor.com/help/category/credits/starter-credits-and-card-check)
+
+臺大 AI 資訊網中文活動頁回 HTTP 403，沿用該來源原有查閱時間。英文公告可讀，整筆列局部複核。 [臺大中文活動頁](https://aiinsight.ntu.edu.tw/zh-TW/events/14)
+
+### 下一輪
+
+- 11/29 23:59 後追 AppWorks AW#34 最終輪切換，保留 12/27 23:59 整體截止。11/30 追先前交接的 Antigravity、HeyGen、新竹補助、中央大學及數發部公告。 [AppWorks 表單](https://8uwiwslakq0.typeform.com/aw34application) [前輪交接](https://github.com/RichardHan/ai-access-intelligence/blob/aab0325af852d86b6580a817f6f908f6562df34c/MAINTENANCE.md)
+- 12/1 至 12/4 優先查 AI 簡單學的取票、研華工作坊截止，及臺大 Google AI 工作坊是否滿額與公告通知日。臺大英文公告列 12/7，中英文課頁過往列 12/2 或 12/5。 [AI 簡單學](https://www.accupass.com/event/2611220448431990581999) [研華工作坊](https://www.accupass.com/event/2610160551252898232440) [臺大英文公告](https://aiinsight.ntu.edu.tw/en/events/14)
+- 新北五股及八里班追收件與校方錄取名單。新北青年局 SEO 課在 12/9 前追精確停止收件時間及候補，工研院 2326100087 在 12/14 前追遴選與兩種班別名額。 [五股詳頁](https://ezlearn.ntpc.gov.tw/courses/detail/22358) [八里詳頁](https://ezlearn.ntpc.gov.tw/courses/detail/22367) [青年局 SEO 課](https://www.youth.ntpc.gov.tw/youth/ch/app/course/view?id=181&module=course&serno=71c857f8-a330-4870-b220-bf84460fc652) [工研院班網](https://college.itri.org.tw/Lesson/LessonData/9054C118-1E42-47D1-A293-96C06BD55B9B)
+- 免費方案維持每日追查重大衝突。OpenAI 追超額請求的計費口徑及組織適用，Viktor 追觸發驗卡的情況，Kapwing 追素材庫容量差異，Vizard 追未用點數結轉及免費跨功能點池，Jenni 追共用額度，Dify 追年度重驗和台灣校域。 [OpenAI 說明](https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai) [Viktor 定價](https://viktor.com/pricing) [Kapwing 素材庫政策](https://www.kapwing.com/help/cloud-storage-policy/) [Vizard 定價](https://vizard.ai/pricing) [Jenni 計費](https://docs.jenni.ai/docs/account/plans-and-billing/) [Dify 計費](https://docs.dify.ai/en/cloud/use-dify/workspace/subscription-management#dify-for-education)
+- 主工作樹舊草稿的九筆案例留待工作樹協調。兩個新增案例以班號、官方網址及名稱對照主線資料與舊草稿。工研院同一計畫曾有不同日期及課號的班別。本輪未採用彰師大 B5-2 候選，公用申請端要求登入且尚未核對公開席次或實際收件。
+
+### 資料與發布
+
+計數取自基準與本輪 JSON 紀錄差異。保留既有 ID、首次收錄時間、來源網址及 3,192 則政策歷史，追加 14 則。品質改善集中在會影響報名、付款和方案選擇的欄位。發布以本機資料與瀏覽器檢查、同提交的 Frontend QA 與 Pages、公開資料驗證為準。 [GitHub Actions](https://github.com/RichardHan/ai-access-intelligence/actions)
