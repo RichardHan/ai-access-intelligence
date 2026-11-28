@@ -8314,3 +8314,45 @@ Fireworks 先前引用的模型發布路徑無法讀取，採用實讀的發布�
 ### 資料與發布
 
 計數取自基準與本輪 JSON 紀錄差異。保留既有 ID、首次收錄時間、來源網址及 3,192 則政策歷史，追加 14 則。品質改善集中在會影響報名、付款和方案選擇的欄位。發布以本機資料與瀏覽器檢查、同提交的 Frontend QA 與 Pages、公開資料驗證為準。 [GitHub Actions](https://github.com/RichardHan/ai-access-intelligence/actions)
+
+
+## 2026-11-29 05:05–2026-11-29 05:09 Asia/Taipei｜N=1,267 · R=8 · A=2 · U=1,259 · attempted=0
+
+基準 `be94de4`，本工作樹乾淨，與遠端主線一致，無開啟中的 PR。初始可行動或待定 1,142 筆、已到複核時點 64 筆、七日內有未來截止點 37 筆、已過截止點 0 筆。高風險聯集 134 筆，含上述時間條件、最近追查失敗、暫時不限量及標記衝突。
+
+優先挑選逾期的實體活動、課程及工具帳務案例。另對兩筆青年職訓按班名、期別、UUID 和來源去重。主工作樹有九筆舊草稿涉及的案例，保留並跳過。三個唯讀研究子代理使用 GPT-6.2 Sol high，環境未提供 Gemini 3.8 Flash。主代理使用目前會話模型並重讀採用的官方證據。
+
+### 本輪證據與變更
+
+- `wda-photography-association-ai-brand-workflow-173101`。勞發署班級頁恢復可讀。補每班 40 人、查閱時已有 34 人報名、先繳 NT$8,210、遴選和備取。公開報名數無法推得空位。 [來源 1](https://ojt.wda.gov.tw/ClassSearch/Detail?OCID=173101&plantype=1) [來源 2](https://www.tpqc.com.tw/173101-ai-creative/)
+
+- `tw-jcmit-medical-ai-conference-2026`。補一般聽會截止與作者個別繳費時程的區別，並列作者繳費後的退費規則與議程公布的積分類別。 [來源 1](https://jcmit2026.medinfo.org.tw/) [來源 2](https://forms.gle/xuE47kVz1JTRSHjq9)
+
+- `tairoa-kpmg-ai-robotics-forum-2026`。釐清公開活動頁與個案收件的證據範圍。工研院仍顯示報名連結，12/2 或額滿停收。 [來源 1](https://college.itri.org.tw/edm/D3/010/29/index.html) [來源 2](https://www.tairoa.org.tw/activity/act_detail.aspx?column_id=17749&column_type_id=5) [來源 3](https://www.tairoa.org.tw/activity/act_list.aspx?column_type_id=5)
+
+- `viktor-build-with-viktor-challenge-2026`。補 YouTube Shorts 不符合資格、每人最多得獎一次及同瀏覽數的優先規則。台灣工作區仍未列入。 [來源 1](https://viktor.com/challenge)
+
+- `scholarcy-free-summarizer-quota-conflict-watch`。追到定價 FAQ 所連的免費工具直接導向列每日 3 份的官方頁。三種數字仍並存。 [來源 1](https://www.scholarcy.com/pricing) [來源 2](https://www.scholarcy.com/article-summarizer)
+
+- `stackone-starter-monthly-thousand-credit-terms-conflict`。補共用池的適用前提，區分席次用罄與組織方案達額。定價和消費附表的計量及超額差異仍存在。 [來源 1](https://www.stackone.com/changelog/plan-limit-alerts/) [來源 2](https://www.stackone.com/pricing/) [來源 3](https://www.stackone.com/terms/service-consumption-schedule/)
+
+- `blaxel-starting-credit-payment-bonus`。明確標示 Tier 0 的 10 個屬並行沙箱配額。產品免卡說法與較早付款加碼說法仍並存。 [來源 1](https://blaxel.ai/pricing) [來源 2](https://blaxel.ai/platform/storage) [來源 3](https://blaxel.ai/platform/batch-jobs) [來源 4](https://blaxel.ai/blog/stop-paying-for-idle-how-we-built-per-second-metering-for-blaxel-sandboxes)
+
+- `replit-startup-partner-credits-pro`。補基金決定優惠路徑與公司信箱的公開措辭，並為六個月福利卡附來源。FAQ 仍列自核准起十二個月。 [來源 1](https://replit.com/startups) [來源 2](https://replit-startups.replit.app/api/static/assets/index-DyRKSDLm.js) [來源 3](https://replit.com/pro-agreement)
+
+- `hfu-banqiao-youth-genai-agent-2026-01`。新增華梵大學板橋 400 小時班。12/16 或滿額截止，招 40 人，計畫生先繳 NT$10,000，依出席、結訓與就保等規則申請自付額補助。 [來源 1](https://ttms.etraining.gov.tw/eYVTR/YipClassApply/Detail?UUID=2D28A5A7C3FF450DA67DC63BDDA41D0B) [來源 2](https://spshfu.tw/courses-page/gov-newbie-invest-20260520-002/) [來源 3](https://elite.taiwanjobs.gov.tw/Files/f77013ca-91ca-47b7-a9c0-8c9f185fa74e.pdf) [來源 4](https://elite.taiwanjobs.gov.tw/eNews/Detail?EN_ID=1)
+
+- `tainan-youth-ai-omnichannel-automation-2026-02`。新增臺南永康 304 小時班。12/29 或滿額截止，招 26 人，計畫生先繳 NT$10,000。修訂簡章明列錄取先看交件完整性。 [來源 1](https://ttms.etraining.gov.tw/eYVTR/YipClassApply/Detail?UUID=A9CDC886D11E4219A2B7CFE31FF93D6C) [來源 2](https://elite.taiwanjobs.gov.tw/Files/48eb9837-ade3-4715-9119-92e43f48c432.pdf) [來源 3](https://elite.taiwanjobs.gov.tw/eNews/Detail?EN_ID=1)
+
+班級詳頁及部分簡章在網頁擷取工具無法讀取，直接唯讀 GET 取得官方班級正文，並讀取官方簡章 PDF。SurveyCake 的靜態回應僅有應用外殼，研究子代理使用 Chrome 讀到表單欄位，本輪資料更新以主代理實讀的主辦與工研院公告為準。清大智慧機器人班有開課公告，但沒有確認該梯仍受理，留待新訊號。 [清大公告](https://training.iih.nthu.edu.tw/news_detail.php?news_rkey=89IVCO3E17)
+
+### 下一輪
+
+- `appworks-accelerator-aw34` 在 11/29 23:59 後查輪次切換。11/30 追 Antigravity、HeyGen、新竹補助、中央大學及數發部。新竹案先確認主工作樹草稿狀態。 [AppWorks 公開表單](https://8uwiwslakq0.typeform.com/aw34application) [上一輪交接](https://github.com/RichardHan/ai-access-intelligence/blob/be94de414756303ebe61c4de56bbfc635bef24da/MAINTENANCE.md)
+- `tairoa-kpmg-ai-robotics-forum-2026` 先追 12/2 或額滿停收與即時表單。兩筆新班級和 `wda-photography-association-ai-brand-workflow-173101` 追是否停收、候補與公告。臺南班另核對班網與簡章的甄選順序口徑。 [工研院](https://college.itri.org.tw/edm/D3/010/29/index.html) [勞發署 173101](https://ojt.wda.gov.tw/ClassSearch/Detail?OCID=173101&plantype=1)
+- `tw-jcmit-medical-ai-conference-2026` 追 12/14 一般聽會截止時刻與額滿狀態。西醫師和公共衛生師積分待公告。作者繳費與一般聽會分開查。 [大會官網](https://jcmit2026.medinfo.org.tw/)
+- `scholarcy-free-summarizer-quota-conflict-watch` 追實際配額池。 `stackone-starter-monthly-thousand-credit-terms-conflict` 追 Starter 無卡和已綁卡的超額規則。 `blaxel-starting-credit-payment-bonus` 追免卡實際贈額和新帳戶適用條件。 `replit-startup-partner-credits-pro` 追 6／12 個月及核准後付款條件。均保留每日追查。 [Scholarcy](https://www.scholarcy.com/pricing) [StackOne](https://www.stackone.com/pricing/) [Blaxel](https://blaxel.ai/pricing) [Replit](https://replit.com/startups)
+
+### 資料與發布
+
+依基準及實際紀錄差異計數。保留既有 ID、首次收錄時間、引用網址及 3,206 則政策歷史，追加 10 則。發布驗收包含本機檢查、同一提交的 Frontend QA 與 Pages，以及公開資產與桌面和手機卡片核對。 [GitHub Actions](https://github.com/RichardHan/ai-access-intelligence/actions)
