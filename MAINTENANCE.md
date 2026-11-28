@@ -8356,3 +8356,55 @@ Fireworks 先前引用的模型發布路徑無法讀取，採用實讀的發布�
 ### 資料與發布
 
 依基準及實際紀錄差異計數。保留既有 ID、首次收錄時間、引用網址及 3,206 則政策歷史，追加 10 則。發布驗收包含本機檢查、同一提交的 Frontend QA 與 Pages，以及公開資產與桌面和手機卡片核對。 [GitHub Actions](https://github.com/RichardHan/ai-access-intelligence/actions)
+
+
+## 2026-11-29 06:05–2026-11-29 06:11 Asia/Taipei｜N=1,269 · R=13 · A=2 · U=1,256 · attempted=0
+
+基準 `b933a64`，獨立工作樹乾淨，與遠端主線一致，無開啟中的 PR。基準有 1,144 筆可行動或待定、56 筆已到複核時點、37 筆七天內有未來截止點、0 筆已有一個截止點經過。高風險聯集 131 筆，涵蓋這些時間條件、最近追查失敗、暫時不限量及官方條件衝突。
+
+優先核對 11/29 至 12/1 限時機會與付款條件，再輪替已逾期的學習活動及帳務案例。沿用前輪冷卻，避開主工作樹未提交草稿涉及的九筆紀錄。三個唯讀研究子代理使用 GPT-6.2 Sol high，環境未提供 Gemini 3.8 Flash。整合由當前會話模型完成。採用的官方證據由主代理重讀，兩筆新機會以名稱、網址、課程識別及日期比對主線與舊草稿。
+
+### 本輪證據與變更
+
+- `fju-ai-knowledge-workflow-34208-2026`。輔大班場次 48001 的「已報名／總名額」由 6／50 更新為 19／50。修正對象說明，活動以全校學生為建議對象，場次欄另標示開放教職員。登入後實際受理、錄取與空位待核。 [來源 1](https://www.net.fju.edu.tw/main/04v2/s_news.php?id=aZHrvZ1EcZA&keyword=&part=0&sel=1) [來源 2](https://activity.dsa.fju.edu.tw/Activity.jsp?activityID=34208)
+
+- `nthu-taica-generative-text-image-mooc-2026`。清華磨課師 471 補列報名起日 2026-01-15，與開課欄所列 2025-01-15 分開。兩欄結束日都是 2026-12-31，實際起課日與外部工具費待核。 [來源 1](https://mooc.nthu.edu.tw/course/info/471) [來源 2](https://ctld.site.nthu.edu.tw/p/406-1217-303263,r11492.php?Lang=zh-tw)
+
+- `taiwan-sd-ai-annual-meeting-2026`。SD AI 年會補列回放由講師授權與錄製情形決定。確認公開票面仍標有票，資料列台北 12/19 08:00 停止售票。個別出票與即時餘額待核。 [來源 1](https://aiarttw.com/activity/2026sd)
+
+- `qodo-fourteen-day-unlimited-trial`。Qodo 首頁已用 US$30／60／240 月包及估計 PR 次數呈現。把 11/25 的不同報價移到歷史證據，保留官方文件的每日 100 次和行銷頁不限量之間的衝突。 [來源 1](https://www.qodo.ai/) [來源 2](https://www.qodo.ai/pricing/) [來源 3](https://docs.qodo.ai/pricing-and-usage.md)
+
+- `teema-taiwan-philippines-ai-smart-manufacturing-forum-2026`。臺菲論壇分開呈現電電公會已過的 11/27 回覆日和 iEvents 的 12/4 23:59。補入分論壇 12/8 16:30 的結束時間。 [來源 1](https://www.teema.org.tw/download/doc/2026%E8%87%BA%E8%8F%B2%E7%94%A2%E6%A5%AD%E9%8F%88%E7%B5%90%E9%AB%98%E5%B3%B0%E8%AB%96%E5%A3%87-%E8%B3%87%E8%A8%8A%E9%9B%BB%E5%AD%90%E5%89%B5%E6%96%B0%E6%87%89%E7%94%A8%E5%88%86%E8%AB%96%E5%A3%87_%E9%82%80%E8%AB%8B%E5%87%BD%E6%9A%A8%E8%AD%B0%E7%A8%8B%E8%A1%A8%5B20261118%5D.pdf) [來源 2](https://ievents.iii.org.tw/EventS.aspx?id=3619&t=0) [來源 3](https://ievents.iii.org.tw/JoinPNew.aspx?id=3619&t=0)
+
+- `cities-deliver-rockefeller-openai-2026`。Cities Deliver 補上縣級或同等政府例外及政府夥伴意向書要求。第一輪仍於台北 11/30 12:59 截止，台灣個案資格待核。 [來源 1](https://www.rockefellerfoundation.org/wp-content/uploads/2026/11/Cities-Deliver-AI-Solutions-for-Public-Services-Additional-Updated-FAQs-Final.pdf) [來源 2](https://citiesdeliver.rockefellerfoundation.org/)
+
+- `alibaba-model-studio-token-plan-personal-new-user-discount`。阿里雲更新紀錄補明 Qwen4-Max 預覽在台北 11/25 10:00 退役，舊 ID 依正式費率扣點。個人版新戶折扣另於 11/30 23:59:59 截止。補上提示詞與輸出的跨境傳輸條件。 [來源 1](https://www.alibabacloud.com/help/en/model-studio/token-plan-product-updates) [來源 2](https://www.alibabacloud.com/help/en/model-studio/token-plan-personal-overview)
+
+- `fireworks-glimmer-sft`。Fireworks 模型目錄列免費 SFT，強化 SFT、應用程式評估與部署費用的區隔。DPO／RL 宣傳與教材條件差異仍待確認。 [來源 1](https://docs.fireworks.ai/fine-tuning/models.md) [來源 2](https://docs.fireworks.ai/fine-tuning/training-api/cookbook/muse-glimmer.md) [來源 3](https://fireworks.ai/blog/train-muse-glimmer-for-free)
+
+- `tw-moe-aicup-2026-vlm-solar-inspection`。AI CUP 分列延長公告的新隊報名、既有隊伍預測結果與報告交件日期。報名入口仍須登入，公開時程差異待主辦確認。 [來源 1](https://www.aidea-web.tw/topic/3c8ec48b-0dff-4b14-9b5e-d91bbb98c699?lang=zh)
+
+- `autoclaw-weekly-perk-november-nine-hundred-million-tokens`。AutoClaw 中英文 M11W4 仍分別列 50M 與 100M，兩版領取及使用期限同為 11/29 23:59。台灣適用版本與入帳待核。 [來源 1](https://autoclaw.z.ai/en/blog/news/M11W4/) [來源 2](https://autoclaw.z.ai/cn/blog/news/M11W4/)
+
+- `together-research-invite-grants`。Together 補明一般組織首購前受限的三個操作。維持帳務文件 US$15 首購和客服 FAQ US$5 平台門檻差異，研究帳戶豁免未刊載。 [來源 1](https://www.together.ai/research-credits-program-request) [來源 2](https://docs.together.ai/docs/billing-credits) [來源 3](https://support.together.ai/articles/1862638756-changes-to-free-tier-and-billing-july-2025)
+
+- `ai-collective-taiwan-gemini-build-night-2026`。Gemini Build Night 補入 Luma 的活動結束時間 12/17 22:00。公開入口仍須審核，未公布申請截止和剩餘席次。 [來源 1](https://luma.com/aic-ta-12-17)
+
+- `sinica-csr-chatbot-to-agent-hybrid-talk-2026`。中研院 12/10 混成演講重讀主辦公告。免費和免事先報名的條件仍列明，線上實際存取與回放待核。 [來源 1](https://www.rchss.sinica.edu.tw/main/posts/13750)
+
+- `taoyuan-unemployed-ai-office-erp-2026`。新增桃園中壢 296 小時 AI 文書與 ERP 職訓，12/16 截止。一般失業學員自付 NT$6,785，特定身分經審查可全額補助。 [來源 1](https://jobmap.tycg.gov.tw/job-course-info.aspx?id=35076&openExternalBrowser=1) [來源 2](https://oes.tycg.gov.tw/News_Content.aspx?n=8400&s=1998971) [來源 3](https://ws.tycg.gov.tw/Download.ashx?n=MTE15bm056ysM%2Bair%2BasoeWksealreiAheiBt%2Biok%2BmWi%2BePreS4gOimveihqOKYhS5wZGY%3D&u=LzAwMS9VcGxvYWQvMTA0L3JlbGZpbGUvMTI0ODMvMTk5ODk3MS9hNmRiYjIxYi0wM2Y2LTRmNDEtOWU3Yi0yMTU5OTE1ZjFmOWUucGRm)
+
+- `lccnet-december-ai-workshops-2026`。新增聯成電腦 12 月免費實體講座系列。主辦公布 24 間分校、47 場，涵蓋 AI 與一般數位主題。各場即時席次、基隆兩場日期及實際收件待核。 [來源 1](https://www.lccnet.com.tw/lccnet/article/details/2743)
+
+輔大與清華的網頁擷取器無法讀取課程入口，匿名 HTTP 讀到兩校正式正文。桃園市府公告的匿名 HTTP 探測逾時，網頁擷取與官方 PDF 可讀。AutoClaw 英文付款協議轉向登入，保留其原有查閱資料。桃園 AI 商務班 167489 暫緩收錄，市府列一般自付 NT$6,904，台灣就業通則將 NT$30,816 列於學員自付、NT$6,904 列於政府負擔。 [桃園班詳頁](https://jobmap.tycg.gov.tw/job-course-info.aspx?id=35077&openExternalBrowser=1) [台灣就業通](https://its.taiwanjobs.gov.tw/Course/Detail?ID=167489) [AutoClaw 英文付款協議入口](https://pqw41it9dvs.feishu.cn/wiki/EjGgwwzrpiWxWskmx7mc9OsJnPb?from=from_copylink)
+
+### 下一輪
+
+- 11/29 晚間先看 AutoClaw 中英文有無展延，23:59 後核對期限與下一期；AppWorks AW#34 於 11/29 23:59 後追最終輪。11/30 12:59 前後查 Cities Deliver 首輪截止及延長。 [AutoClaw 英文公告](https://autoclaw.z.ai/en/blog/news/M11W4/) [AppWorks 表單](https://8uwiwslakq0.typeform.com/aw34application) [Cities Deliver 入口](https://citiesdeliver.rockefellerfoundation.org/)
+- 11/30 查阿里雲新戶價和 AI CUP 新隊公告，在截止後依公開證據處理狀態。AI CUP 的既有隊伍 12/4 交件獨立追蹤。12/1 台北 16:00 前後查 Fireworks 免卡 SFT 是否延長，以及 DPO／RL 收費口徑。上一輪交接的 Antigravity、HeyGen、新竹補助、中央大學及數發部仍待對應時點。 [阿里雲總覽](https://www.alibabacloud.com/help/en/model-studio/token-plan-personal-overview) [AI CUP 規程](https://www.aidea-web.tw/topic/3c8ec48b-0dff-4b14-9b5e-d91bbb98c699?lang=zh) [Fireworks 模型目錄](https://docs.fireworks.ai/fine-tuning/models.md)
+- 輔大 12/3 12:00 前對照場次表資格與實際校內收件。臺菲論壇優先查 iEvents 12/4 23:59 公開收件或額滿公告。清華 471 追實際選課及第三方工具條件。 [輔大場次](https://activity.dsa.fju.edu.tw/Activity.jsp?activityID=34208) [iEvents](https://ievents.iii.org.tw/EventS.aspx?id=3619&t=0) [清華磨課師](https://mooc.nthu.edu.tw/course/info/471)
+- 桃園 35076 追 12/16 停收時刻及台灣就業通班號。167489 先請公開資料釐清自付金額。聯成追 12/1 起各場收件、候補、改期及基隆日期。Qodo 追實際試用日限與台灣付款，Together 追研究豁免及 US$15／US$5 差異。 [桃園 35076](https://jobmap.tycg.gov.tw/job-course-info.aspx?id=35076&openExternalBrowser=1) [聯成班表](https://www.lccnet.com.tw/lccnet/article/details/2743) [Qodo 使用文件](https://docs.qodo.ai/pricing-and-usage) [Together 帳務](https://docs.together.ai/docs/billing-credits)
+
+### 資料與發布
+
+依基準及 JSON 差異計數。保留既有穩定 ID、首次收錄時間、引用網址和 3,216 則政策歷史，追加 15 則。發布驗收包含本機檢查、同提交的 Frontend QA 與 Pages、公開資產雜湊及桌面與手機卡片。 [GitHub Actions](https://github.com/RichardHan/ai-access-intelligence/actions)
