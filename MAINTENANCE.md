@@ -8467,3 +8467,34 @@ Fireworks 先前引用的模型發布路徑無法讀取，採用實讀的發布�
 ### 資料與發布
 
 由基準及 JSON 差異計數。穩定 ID、首次收錄時間與歷史來源保留。政策歷史保留 3,239 則，追加 7 則。發布驗收包含本機資料與瀏覽器測試、同提交 Frontend QA 與 Pages 結果，以及公開資產及桌面和手機卡片。 [GitHub Actions](https://github.com/RichardHan/ai-access-intelligence/actions)
+
+
+## 2026-11-29 09:05–2026-11-29 09:11 Asia/Taipei｜N=1,274 · R=9 · A=1 · U=1,265 · attempted=0
+
+基準 `13977ff`，獨立工作樹乾淨，與遠端主線一致，無開啟 PR。基準 1,148 筆可行動或待定、45 筆已到複核時點、38 筆七日內截止（28 筆冷卻中），0 筆可行動紀錄有結構化期限已過。高風險聯集 122 筆，含到期複核、七日內截止、最新追查失敗、暫時不限量或官方條款衝突。優先選接近截止及逾期的台灣活動，再輪替至額度、教育授權與新創付款。
+
+與主工作樹的未提交草稿比對後避開 9 個重疊 ID。三位唯讀子代理使用繼承的會話模型，子代理工具未提供 Gemini 3.8 Flash。主代理重讀採用的來源，使用現行會話模型完成整合。
+
+### 本輪證據與變更
+
+- `techorange-taiwan-robotics-conference-2026`。補登主論壇最後一場演講結束時間 12/9 15:10。主論壇收件截止仍待核。 [來源 1](https://2026-taiwan-robotics-conference.techorange.com/) [來源 2](https://2026-taiwan-robotics-conference.techorange.com/api/forum-program)
+- `gdg-devfest-taoyuan-2026-google-adk-workshop`。補登工作坊帳戶與工具要求、現場提供官方 Cloud Credits 及一般票設定 available=6。 [來源 1](https://gdg.community.dev/events/details/google-gdg-taoyuan-presents-devfest-taoyuan-2026/)
+- `gdg-devfest-tainan-2026`。補登報名須登入及大會 RSVP 和票種已用數分屬不同欄位。 [來源 1](https://gdg.community.dev/events/details/google-gdg-tainan-presents-devfest-tainan-2026-build-what-you-can-see/)
+- `vac-vtc-ai-data-system-design-116-1`。新增班級明細來源，補登可跨區、屆退官兵薦訓證明及公開收件標示。 [來源 1](https://eis.vac.gov.tw/ClassSearch/Result?CLASS_ID=30272051)
+- `voyage-free-tokens-batch-excluded`。新版定價正文與表格已對齊。移除新版未列的 voyage-code-2 免費額度，保留既有來源和舊條件歷史。 [來源 1](https://docs.voyageai.com/docs/pricing) [來源 2](https://docs.voyageai.com/docs/faq)
+- `synthesia-basic-monthly-ten-min-five-hundred-no-download`。更正 Syren 單支 3 分鐘及其與 Basic 每月 10 分鐘額度的區分。首發點說明已統一寫 11/30 23:59 BST，點數指南內問卷 3／10 次仍矛盾。 [來源 1](https://www.synthesia.io/pricing) [來源 2](https://help.synthesia.io/en/articles/17697950-how-do-syren-credits-work) [來源 3](https://help.synthesia.io/en/articles/11972627-what-are-credits-and-how-do-they-work-on-self-serve-plans) [來源 4](https://help.synthesia.io/en/articles/9317524-how-do-i-download-my-synthesia-studio-video)
+- `autodesk-flow-studio-education`。教育用途限制從原歷史快照補入現行教育總覽，額度、席次及續用依官方方案指南。 [來源 1](https://blogs.autodesk.com/media-and-entertainment/2026/09/28/autodesk-flow-studio-pricing-and-subscription-guide/) [來源 2](https://www.autodesk.com/education/edu-software/overview)
+- `akamai-cloud-rise-startup-credits`。Akamai 西文公開一項既有客戶的 US$3,000 上限。英文版排除既有客戶，Linode 西文未列此金額。 [來源 1](https://www.akamai.com/cloud/start-ups/rise) [來源 2](https://www.akamai.com/es/cloud/start-ups/rise) [來源 3](https://www.linode.com/es/start-ups/rise/)
+- `ntcu-nsp-semiconductor-ai-big-data-cohort-4-2026`。新增獨立第四梯。按班名、班頁編號 8246 與政府 UUID 去重。並列費用、學歷與正式停收歧異。 [來源 1](https://dce.ntcu.edu.tw/course_detail.php?sn=8246) [來源 2](https://dce.ntcu.edu.tw/news_detail.php?sn=847) [來源 3](https://ttms.etraining.gov.tw/eYVTR/YipClassApply/Detail?UUID=37A18DFE95674611A45A1CD9A693E011)
+- `nextwave-ai-legaltech-hackathon-2026` 維持 11/30 23:59。簡章可讀，匿名 Google 表單須登入（HTTP 401），個別收件與費用待核。 [主辦簡章](https://aiscuclub.github.io/nextweave2026/NextWave_AI%E6%B3%95%E5%89%B5%E9%BB%91%E5%AE%A2%E6%9D%BE_%E7%B0%A1%E7%AB%A0.pdf)
+
+### 下一輪
+
+- 11/29 深夜前後先查 AutoClaw 與 AppWorks AW#34。11/30 優先查 NextWave 表單、Cities Deliver 12:59、AI CUP、阿里雲個人價、Antigravity、HeyGen、中央大學及數發部。重疊的 Foundry、Data Days、#BuildHybridAI 與新竹等草稿續待協調。 [上一輪交接](https://github.com/RichardHan/ai-access-intelligence/blob/13977ffe348698265a9287ec840867aafaa6b66d/MAINTENANCE.md)
+- 11/30 查中教大第四梯真實停收、學歷及臺北席次，確認以哪份公告招生。GDG 桃園追工作坊登記及抵用額，台南追會眾票實際受理，退輔會追跨區受理及學員應繳款。TechOrange 技術工作坊表單的匿名擷取只取得空殼，續以主辦公告確認。 [中教大](https://dce.ntcu.edu.tw/course_detail.php?sn=8246) [退輔會](https://eis.vac.gov.tw/ClassSearch/Result?CLASS_ID=30272051) [工作坊表單](https://www.surveycake.com/s/YNeO7)
+- 11/30–12/1 追 Synthesia 首發點到期、官方 BST 字樣、月問卷與分鐘口徑。Akamai 每日追既有客戶三種公開條件與台灣適用版本。Voyage、Autodesk 按月輪替，見新條款時提前。12/1 前後續追 Fireworks 免卡 SFT。 [Synthesia](https://help.synthesia.io/en/articles/17697950-how-do-syren-credits-work) [Akamai](https://www.akamai.com/es/cloud/start-ups/rise) [Voyage](https://docs.voyageai.com/docs/pricing) [Autodesk](https://www.autodesk.com/education/edu-software/overview)
+- 新候選淡江校內工作坊場次 3，去重未見相同活動代碼。12/15 17:00 截止，頁面列學生、正文也提教職員，費用及校內實際受理待核。留待下輪核對，未列入批次新增。 [淡江官方活動頁](https://enroll.tku.edu.tw/course.aspx?cid=tk11501aiws18)
+
+### 資料與發布
+
+程式依 Git 基準和 JSON 差異計數。既有穩定 ID、首次收錄時間及來源網址均保留，政策歷史保留 3,246 則並追加 9 則。發布驗收以本機檢查、同一提交的 Frontend QA 與 Pages、公開 JSON 內容及桌面與手機卡片為準。 [GitHub Actions](https://github.com/RichardHan/ai-access-intelligence/actions)
