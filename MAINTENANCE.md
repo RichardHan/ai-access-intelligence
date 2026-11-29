@@ -8887,3 +8887,28 @@ R＝四筆實質局部複核；整筆核實與只改日期均 0。A＝一筆首�
 4. `appworks-accelerator-aw34` 12/7 或見點數細則即查；用 `a@appworks.tw` 問當梯資格、金額、重複領取、SKU、效期；最後一週按日查窗口。穩定方案按月，結案待新訊號。
 
 R 為三筆實質局部複核；整筆核實、只改日期與首次收錄均 0。U=N−R 含 StackOne 只讀；attempted 只計既有 ID 整筆失敗且屬 U，候選失敗不計。未加歷史事件，保留 ID 與 `discovered_at`。omp `task` 的 Risk、Discovery 完成（`litellm/deepseek-flash-gmi:medium`）；Conflicts 超時停止，回收來源線索後由主編重讀裁決。未登入供應商、送件或付款。驗證入口：`make check`、`make check-ui`、瀏覽器本輪三卡、同 SHA Frontend QA／Pages 與公開比對。
+
+## 2026-11-30 07:30–07:35 Asia/Taipei｜N=1,289 · R=3 · A=0 · U=1,286 · attempted=0
+
+起始 07:30:32，`main`、`origin/main` 與遠端 HEAD `dd3d8d5ab906604c78d5111ac5d769098b5c001e` 一致，無開放 PR、主線未保護、Pages 讀 `main:/`。保留未追蹤的 `omp-maintenance-prompt.md`；原無鎖，寫前取鎖並比對受影響檔案雜湊。起始 1,160 筆非結案、3,300 則歷史、925 個首來源主機。複核到期 61、七日內截止 42（交集 17），已過結構化期限但未結案 0；高風險（前兩項加最新整筆失敗 1、暫時不限量 2、狀態含 `conflict` 57 的去重聯集）129，與複核到期交集 61。
+
+### 主問題與裁決
+
+已加入 AWS Activate 或 Google Cloud Startup 的台灣團隊，能否把 Couchbase US$12,750 套件算進新專案預算？舊卡：「定價頁與 /startups/ …403，不能據此說活動結束」；暫定有舊條款、沒有可驗證的現行核發；另一解釋是入口分流或搬遷。要以具名表單與當期核發條款／核准證明區分，不以搜尋快取或通用國別選單判定。
+
+- `couchbase-activate-starter-kit-current-availability-watch`：AWS 原入口實測 301 到定價；reader 對目的頁 403、渲染逾時，曾索引的原入口參數版可渲染同一定價頁，未見原表單。[Google 專頁](https://info.couchbase.com/google-cloud-startup-perks.html) 仍列「free Capella Develop Starter Kit worth $12,750」、含 `mktoForm_9920`、新客／Series A 含以下／完整網站／成立十年內。專屬促銷 PDF 說「while supplies last」「subject to Couchbase’s sole discretion and approval」，限合格合作夥伴、最長 12 月；US$12,750 是 5,000 Enterprise credits、顧問和認證的總標示價值，不是現金。Google 表單不是核發收據；不能據入口分流說全案仍開或已終止。改現況待核、撤免費與開發行動標記；台灣維持 Unknown。
+- Couchbase 反查：[另售產品](https://info.couchbase.com/CouchbaseCapella_StarterKit.html)「Production Ready Starter Kit – Save up to 50%」、25,000 Enterprise credits，[購買條款](https://info.couchbase.com/Capella-StarterKit_Terms.html)要求有效訂單；[AWS Marketplace 購買贈 AWS IaaS 點數](https://info.couchbase.com/AWS_Terms_Conditions.html)是另一案，2025-12-31 到期，不能當替代免費入口。[帳務](https://docs.couchbase.com/cloud/billing/billing.html)免卡限常態 Free；付費叢集無相應餘額會按量，Model Service 依 Enterprise。僅需向量搜尋可評估 1 node／8GB Free；先問開通是否影響新客資格，不計入未核發的贈額。
+- `taipei-industry-incentive-ai-rd-batch2-2026`：[本梯公告](https://www.industry-incentive.taipei/news_detail/497)第 5 點只列 11/30，指定專用 DOCX 與線上送件；未核鐘點與即時受理。[須知第 8 點](https://www.industry-incentive.taipei/upload/2025/08/202508221415218060.pdf)「金額為第一期補助款之百分之三十」「定期存單期間及設質期間均不得少於本計畫執行期間屆滿後三個月」。是請款擔保，不是報名押金；核定 NT$200 萬時算例 NT$30 萬，銀行另須不行使抵銷權回函。先問確切收件時刻並安排擔保。
+- `velork-hobby-free-two-thousand-credits`：[定價](https://velork.com/pricing)「2,000 Velork AI credits to start」、Figma 貼入／Task runs 等不限次，[11/28 帳務](https://velork.com/billing-policy)「AI usage is not included」、Free 每月 15 次 Figma／5 次自主任務，首頁仍寫新戶有點數，[條款](https://velork.com/terms)指向 app 或帳務頁。無證據可按帳號、地區、梯次或先後裁決；定價 Pro 已列 2,500/mo、US$16 年繳等效／US$20 月繳，也不是核發證明。用罄可改自帶 key，不證明自動切換或實際不扣款；模型供應商可收費。先核 Settings → Billing／Usage，不預算贈額。
+- `nthu-its-ai-certification-training-2027`（只讀、U）：[活動](https://ccd.nthu.edu.tw/event/1317)仍為 11/30 23:59，首考免費、NT$3,000 保證金、認證與全勤等退還條件；[入口](https://ccd.nthu.edu.tw/regi/1317)轉登入，未證實名額或受理。與舊卡一致，不刷日期。Foundry、Google PAA、AppWorks、StackOne、WaveNet、Tripo、Cloudflare、HeyGen、臺大 RTC 等近期已查，等對應事件或新證據再讀。
+
+### 探索與下一輪
+
+台灣獨立開發者的部署／GPU 缺口：`google-developer-program-standard-gear` 已涵蓋 GDP 入口，合格 codelab／活動微額度不算一般部署贈額。Google AI Pro 的 Kaggle 每週 45 小時只見社群，官方方案寫 Colab；競賽專屬 GPU 不重刊為常態，`kaggle-free-notebook-compute` 涵蓋普通 notebook。[OCI Arm Accelerator](https://go.oracle.com/armaccelerator-welcome)列「Oracle Cloud Universal Credits」、Ampere A1（Arm CPU 非 GPU）、Country 含 Taiwan，不能證明地域資格或核准。韓國地區站的具名連結導到 Oracle 首頁，臺灣 Free Tier 路徑導到一般合約；當期收件、金額與效期無佐證，故留本交接觀察、不加卡。和 `oracle-cloud-free-tier-300`／新創成長方案不同。[現行技術文件](https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm#compute)列常態 A1 1,500 OCPU-hours／9,000 GB-hours，韓國行銷頁仍列 3,000／18,000；這是既有 Free Tier 的下一個查核點，不是 Arm Accelerator 贈額。
+
+1. `couchbase-activate-starter-kit-current-availability-watch`：若 Google 專頁更新、Activate 優惠目錄列具名活動，或 [Couchbase Sales](https://www.couchbase.com/contact/) 書面確認，核當期台灣新客、是否仍發 5,000 Enterprise credits、可抵 SKU、效期與超額。公開目錄未列不是終止；先不重試原轉址，重大計費風險按日看新訊號。
+2. `velork-hobby-free-two-thousand-credits`：按日看定價／帳務同步或 `billing@velork.com` 書面解釋；最有辨識力的是去識別的新戶 Billing／Usage 及點數入帳紀錄，可判 Hobby／Free 適用與用罄處理。無新證據不刷新。
+3. 臺北研發於 11/30 先向專案辦公室（1999／02-27208889 轉 6625、1429、1428）確認收件，跨日看公告 497 與最新消息有無展延；清大跨日看活動頁與職發組。結案待新訊號，不再日追。沿前輪臺大 RTC 中午、多店 17:00、HeyGen 跨日、Firebase 台北 12/1 06:00、Cloudflare 與 Foundry 12/1 事件回查。
+4. `oracle-cloud-free-tier-300`：按月輪替；若台灣帳戶 console 有 `Always Free-eligible` 規格或官方公告分新舊租戶，提前核 2／4 OCPU 差異、home region 容量與韓國頁是否舊版。Arm Accelerator 只在當期具名條款或收件證據出現時再查。
+
+R 為三筆有實質更新的局部複核；整筆成功、只改日期、A、整筆失敗均 0。U=N−R，含清大只讀；若有 attempted，為去重後整筆失敗計入 U。保留 `discovered_at`；新找到來源、入口差異或配額衝突不等於定位生效日，政策歷史不變。使用 omp `task` 三組唯讀 scout（`litellm/deepseek-flash-gmi:medium`）均完成；主編重開決定性官方來源。未登入供應商、送件或付款。發布驗收：`make check`、`make check-ui`、局部卡片與本輪篩選、同 SHA Frontend QA／Pages、公開 JSON 和卡片。
