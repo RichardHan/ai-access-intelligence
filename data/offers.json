@@ -1,8 +1,75 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-30T01:12:34+08:00",
-  "scope": "2026-11-30 01:05–2026-11-30 01:12 Asia/Taipei 局部複核 4 筆，新增 0 筆，整筆追查失敗 1 筆，其餘 1,283 筆既有紀錄未完成本輪複核。更新新竹核銷餘額與期限、Fireflies Free 點數衝突，以及 AutoClaw／臺師大逾期狀態。",
+  "updated_at": "2026-11-30T02:10:14+08:00",
+  "scope": "2026-11-30 02:05–2026-11-30 02:10 Asia/Taipei 局部複核 4 筆，新增 1 筆，整筆追查失敗 0 筆，其餘 1,283 筆既有紀錄未完成本輪複核。釐清 Polly、LiveKit 與 Hugging Face 的方案邊界、補多店 AI 送件文件，新增 Hanzo 開源及研究資源。",
   "offers": [
+    {
+      "id": "hanzo-open-source-research-credit-grants",
+      "title": "Hanzo 開源與研究補助：申請 API 點數、GPU 與 Team",
+      "summary": "開源貢獻者、學術研究者可透過 Hanzo Grants 提交公開貢獻連結或研究計畫，每週審核；核准福利列 Hanzo Cloud、LLM API、GPU 點數及 Hanzo Team。開源組聚焦維護 SDK／MCP、向 Hanzo 專案貢獻或建置用 Hanzo 的開源工具，不同於要求創投背書的 US$150,000 新創方案。金額、效期、台灣資格及超額收費未公布；先確認核准內容再啟用資源。",
+      "record_type": "opportunity",
+      "status": "application_based_unverified_terms",
+      "verification": "Official",
+      "legal_status": "not_verified",
+      "categories": [
+        "QUALIFICATION"
+      ],
+      "views": [
+        "developer"
+      ],
+      "taiwan": "Unknown",
+      "regions": [],
+      "setup_cost_usd": null,
+      "recurring_cost_usd": null,
+      "benefit_cost_ratio": null,
+      "usable_benefit_usd": null,
+      "savings_usd": null,
+      "effort_minutes_max": null,
+      "usage_type": "審核制 API／GPU 點數及 Team 使用權",
+      "quota_classification": "UNKNOWN",
+      "cost_note": "公開頁稱核准者有免費點數與 Team 權益，未公布申請費、綁卡、各池是否共用或超額是否自動收費。一般條款列按量 API 與付費方案自動續約，不能據此推定 Grant 到期處理。",
+      "eligibility": {
+        "service_availability": "公開 Grant 頁有申請表及官方聯絡信箱，只證實入口可見，未送件或核實回覆。",
+        "account_eligibility": "開源、學術／博士研究額度與研究實習有不同申請軌。開源組可提供 GitHub／Forge 貢獻連結；表單列學校、工作或個人電郵，無一律須 .edu 的明文。",
+        "billing_country": "台灣帳戶、付款方式及補助扣抵未核。",
+        "identity_residency": "一般服務條款要求 18 歲或居住地成年年齡（取較高者）；實習的遠端／舊金山標示不能類推到補助地區資格。",
+        "terms_restrictions": "Grant 頁寫公開交付成果；先向主辦確認授權、公開範圍及自有資料處理，不要在申請表放未公開的資料。",
+        "taiwan_note": "Unknown：公開表單不等於台灣適用或保證取得額度；先查地域、授權與帳務。"
+      },
+      "unknowns": [
+        "台灣個人、實驗室與組織是否可核准，是否必須既有 Hanzo 貢獻",
+        "金額、GPU 型號及時數、各用途可抵的 SKU、週期和到期日",
+        "申請費、是否綁卡、超額及轉付費方式、公開成果的具體授權"
+      ],
+      "verified_at": "2026-11-30T02:08:15+08:00",
+      "discovered_at": "2026-11-30T02:08:02+08:00",
+      "review_cadence": "monthly",
+      "next_review_at": "2026-12-30T02:08:15+08:00",
+      "verification_scope": "2026-11-30 台北時間首次查閱：官方 Grant 申請軌、公開表單、福利、與新創計畫不同；一般條款只核年齡及付費方案，未送件、未核台灣資格或專屬帳務條款。",
+      "sources": [
+        {
+          "url": "https://hanzo.ai/grants",
+          "scope": "官方福利、申請軌、審核及公開成果",
+          "evidence": "「Receive free Hanzo Cloud, LLM API, and GPU compute credits」；「Our engineering and research leads review applications weekly」；「Publish open code, models, and papers under your own name」。公開表單有三軌及「Submit Grant Application」；另列 careers@hanzo.ai，未送件。未載公告日或截止。",
+          "accessed_at": "2026-11-30T02:08:15+08:00"
+        },
+        {
+          "url": "https://hanzo.ai/startups",
+          "scope": "不同入口；US$150,000 與 VC 門檻不是 Grant 條件",
+          "evidence": "新創頁「Up to $150,000 in credits」「tier-1 VC backing is required for the credits program」。",
+          "accessed_at": "2026-11-30T02:08:02+08:00"
+        },
+        {
+          "url": "https://hanzo.ai/terms",
+          "scope": "一般服務最低年齡及付費／按量邊界",
+          "evidence": "Effective 2026-09-30，§2「at least 18, or the age of majority where you live if that is higher」；§9「usage-based API pricing」「Paid plans renew automatically」。未見 Grant 專屬的付款或地區條件。",
+          "accessed_at": "2026-11-30T02:08:02+08:00"
+        }
+      ],
+      "priority_score": 11.1,
+      "priority_tier": "D",
+      "priority_note": "官方來源·申請條款待核·費用未知·台灣未標記·時間未知·有資格門檻"
+    },
     {
       "id": "octoparse-ai-free-new-user-five-credit",
       "title": "Octoparse AI Free：Windows 基本流程免費，新戶一次 US$5 AI 額度",
@@ -41746,7 +41813,7 @@
     {
       "id": "livekit-startup-separate-inference-cloud",
       "title": "LiveKit新創：23K分項，須綁卡與公開團隊",
-      "summary": "$23K＝一年Scale月費$500豁免（標價合計$6,000）＋$10,000 Cloud credits＋$7,000推論（7家夥伴各$1,000：AssemblyAI、Deepgram、Fish Audio、Gemma 4 31B、Gradium、Inworld、Rime）。官方明示兩種credit「not interchangeable」，推論credit只適用獲配的夥伴模型；額度自發放起12個月到期、未用完不結轉。須留付款卡才能入選方案，YC另有livekit.com/yc且不可疊加。不得把頁面示意已用餘額當用戶資料。",
+      "summary": "最高 US$23,000 分為一年 Scale 月費豁免（標價合計 US$6,000）、US$10,000 Cloud credits、US$7,000 指定推論額度（七組各 US$1,000）。推論點數只抵透過 LiveKit Inference 的指定模型；用 Deepgram 自有金鑰直連的插件走另一套帳務，不能抵。兩類點數不可互換，發放起 12 個月內用完、不結轉。須留卡，YC 另案不可併用。",
       "categories": [
         "FREE",
         "QUALIFICATION"
@@ -41771,8 +41838,8 @@
       "valuation_scenario": null,
       "cancellation": "帳戶設定可取消，期末生效；ToS §10.2預設依原期間自動續約，費用不退。",
       "usable_duration": "發放12月，月費豁免12月",
-      "access_risk": "須留卡；Scale標價US$500/月起，超量按當期價格另收並按月後付。促銷期滿實際帳單及台灣個案未核。",
-      "verified_at": "2026-11-09T14:14:17+08:00",
+      "access_risk": "須留卡；Scale 標價 US$500/月起，超量按當期價格另收並按月後付。先確認請求由 LiveKit Inference 出帳、模型列在核准清單，不要因供應商品牌相同就把自行直連當成可抵用。未核期末帳單及台灣個案。",
+      "verified_at": "2026-11-30T02:08:29+08:00",
       "discovered_at": "2026-10-24T08:00:41+08:00",
       "announcement_at": null,
       "previous_limit": null,
@@ -41789,9 +41856,10 @@
       },
       "unknowns": [
         "台灣資格及付款國",
-        "促銷專屬checkout之期滿實際帳單、超量控制及取消實際操作未核"
+        "促銷專屬 checkout 之期滿實際帳單、超量控制及取消實際操作未核",
+        "US$10,000 Cloud credits 的推論適用範圍與兩池扣抵順序未公布：方案示意圖列 Inference，但文字沒有逐項保證"
       ],
-      "verification_scope": "本次核新創方案、定價與一般條款的資格、分項額度、超量、續約及取消；未登入，台灣個案與法律未核。",
+      "verification_scope": "2026-11-30 台北時間局部複核：新創方案兩類額度、指定模型、LiveKit Inference 與 Deepgram 自有金鑰插件帳務邊界；未核扣抵順序、期末出帳或台灣個案。",
       "sources": [
         {
           "url": "https://livekit.com/startups",
@@ -41806,6 +41874,12 @@
           "evidence": "2026-11-09實讀（Last Updated: 11/02/2026）：§6.1「If Customer's usage of the Services exceeds the usage limits in the selected subscription plan, such excess usage will be charged at Consumption Rates and will be billed monthly in arrears」；§10.2「Customer's subscription plan will automatically renew for the same periods of time as the Initial Term… Customer may cancel its subscription plan at any time through Customer's account settings. Cancellation will take effect at the end of the then-current subscription period.」；§2.2 出口/制裁限制、§2.6.1 不得用於 EU AI Act 禁用用途。較早紀錄：2026-10-25查閱：§10.2 Ship/Scale預設自動續約，期末生效；禁止ITAR、受出口制裁，EU AI Act禁用用途不得使用。",
           "accessed_time_range": "2026-10-30T15:06:41+08:00–2026-10-30T15:07:37+08:00",
           "accessed_at": "2026-11-09T14:14:17+08:00"
+        },
+        {
+          "url": "https://docs.livekit.io/agents/models/stt/deepgram/",
+          "scope": "Deepgram 的 LiveKit 託管及插件直連帳務",
+          "evidence": "方案頁復核（2026-11-30T02:07:32+08:00）：「Inference credits are separate, and apply only to the partner models they were granted for.」「They all run through LiveKit Inference」。Deepgram 官方整合文件：「No separate provider API key is required, and usage and rate limits are managed through LiveKit Cloud.」「Use the plugin instead if you want to manage your own billing and rate limits.」",
+          "accessed_at": "2026-11-30T02:08:29+08:00"
         },
         {
           "url": "https://livekit.com/pricing",
@@ -52319,7 +52393,7 @@
     },
     {
       "id": "huggingface-community-gpu-grant-watch",
-      "title": "Hugging Face Community GPU Grant：Spaces可申請免費GPU升級",
+      "title": "Hugging Face Community GPU Grant：硬體贊助與免費個人 ZeroGPU 是兩條路",
       "summary": "Hugging Face 官方 Spaces 文件仍列 Community GPU Grant 申請入口（Space 設定的硬體升級處），並寫可為 side project demo 申請免費升級；金額、時數、名額與審查標準官方未公布。新建以 Gradio／Docker 執行運算的 Space 須付費方案，靜態 Space 免費；GPU 升級按分鐘計費且預設不休眠。另：官方定價頁硬體表把 ZeroGPU（Nvidia RTX Pro 6000 Blackwell、up to 96 GB）列為 FREE，Pro 方案權益寫「8× ZeroGPU quota」，即不經 grant 也有免費 GPU 途徑，但每日額度未在該頁說明。",
       "categories": [
         "QUALIFICATION",
@@ -52344,21 +52418,21 @@
       "valuation_scenario": null,
       "cancellation": null,
       "usable_duration": null,
-      "access_risk": "申請制且額度與核准標準未公布；新建運算型Space須付費方案，GPU按分鐘計費且升級硬體預設持續運行。未核准前勿啟動付費硬體。 ZeroGPU 是免費硬體選項，但官方定價頁未列每日／每次額度與排隊規則。",
-      "verified_at": "2026-11-23T12:08:00+08:00",
+      "access_risk": "Grant 是否涵蓋建立 Space 所需的付費方案、能否從 ZeroGPU Space 轉入及是否有超額扣款未核。付費硬體在 Starting 或 Running 按分鐘計費，沒人用也可能收費；ZeroGPU 另有每日額度與排隊。",
+      "verified_at": "2026-11-30T02:08:45+08:00",
       "discovered_at": "2026-10-25T01:50:39+08:00",
       "announcement_at": null,
       "previous_limit": null,
       "review_cadence": "monthly",
       "next_review_at": "2026-12-07T12:08:00+08:00",
-      "verification_scope": "2026-11-23 12:08 實讀 Hugging Face Spaces GPU 文檔（https://huggingface.co/docs/hub/en/spaces-gpus），確認社群免費 GPU 申請與硬體規格說明維持。",
+      "verification_scope": "2026-11-30 台北時間局部複核：一般 Gradio／Docker 建立規則、免費個人 Gradio ZeroGPU 例外、Grant 入口與付費硬體出帳；未登入、未測個別帳戶建置或 Grant 申請。",
       "priority": "watch",
       "eligibility": {
-        "service_availability": "官方文件仍列Community GPU Grant申請入口；新建Gradio/Docker運算Space另須付費方案，靜態Space可免費。",
+        "service_availability": "Grant 入口在 Space 硬體 repo 設定的 sleep time settings 下方。一般 Gradio／Docker 新建須付費；靜態 Space 免費。例外：電郵已驗證、帳齡超過 30 天且狀態良好的免費個人帳戶可託管最多 2 個 Gradio ZeroGPU Spaces；組織須 Team／Enterprise。",
         "account_eligibility": "需有Hugging Face Space並提交創新demo用途；是否接受個人/學術/公司與遴選標準未公布。",
         "billing_country": "未列國家限制，台灣帳戶資格未核。",
         "identity_residency": "申請人和Space須符合Hugging Face使用條款；具體身分與專案條件未知。",
-        "terms_restrictions": "GPU升級依分鐘計費，運行中即使無人使用也會收費；新建運算型Space須付費方案，grant是否免除前置費未公布。升級硬體預設不休眠，可設定休眠或暫停。",
+        "terms_restrictions": "常規付費 GPU 在 Starting 或 Running 依分鐘計費，沒人使用也會計；升級預設不休眠。一般運算型 Space 的付費方案門檻不等於硬體費，Grant 是否涵蓋前者未公布。",
         "taiwan_note": "官方資料未列台灣排除，但個別申請/付款/帳戶資格未核，不能因全球服務可用即判定可取得grant。"
       },
       "unknowns": [
@@ -52366,7 +52440,7 @@
         "台灣申請是否受理及可獲何種GPU",
         "Space grant核准後是否有自付超額或到期扣款",
         "grant是否免除新建運算型Space所需付費方案",
-        "ZeroGPU 的免費額度（每日／每次）與排隊規則未在定價頁說明，Pro 僅寫 8 倍額度"
+        "免費 Gradio ZeroGPU Space 能否直接用同一入口核准轉成 Grant GPU，以及核准後兩種硬體如何切換"
       ],
       "sources": [
         {
@@ -52375,6 +52449,18 @@
           "evidence": "Space hardware settings仍列Community GPU Grant入口；新建Gradio/Docker運算Space須付費方案，硬體Starting或Running按分鐘計費，升級預設不休眠。未確認grant豁免前置費用。",
           "accessed_time_range": "2026-11-01T19:06:34+08:00/2026-11-01T19:06:58+08:00",
           "accessed_at": "2026-11-23T12:08:00+08:00"
+        },
+        {
+          "url": "https://huggingface.co/docs/hub/en/spaces-overview",
+          "scope": "同一段落明列一般新建限制及 Gradio ZeroGPU 例外",
+          "evidence": "「Gradio and Docker Spaces run on compute and require a paid plan to create」；同段「Free personal accounts in good standing can still host up to 2 Gradio Spaces running on ZeroGPU.」",
+          "accessed_at": "2026-11-30T02:08:45+08:00"
+        },
+        {
+          "url": "https://huggingface.co/docs/hub/spaces-zerogpu",
+          "scope": "免費個人託管帳齡、數量及組織方案",
+          "evidence": "「verified email, account older than 30 days」「up to 2 ZeroGPU Spaces for free」；組織另須 Team 或 Enterprise。這不是 Grant 資格。",
+          "accessed_at": "2026-11-30T02:08:45+08:00"
         },
         {
           "url": "https://huggingface.co/pricing",
@@ -78259,8 +78345,8 @@
     },
     {
       "id": "amazon-polly-free-tier-monthly-characters",
-      "title": "Amazon Polly：新 AWS 帳戶可用抵用金，字元月額依帳戶資格",
-      "summary": "AWS 官方 AI 免費頁確認 Polly 可在 Free 或 Paid plan 使用合格 AWS credits。新戶註冊 US$100，完成活動最多再得 US$100，Free plan 最長 6 個月或額度先耗盡。Polly 定價另列 Standard 每月 500 萬字元及其他聲線首 12 個月月額，現行新帳戶能否同享固定月額仍待核。AWS FAQ 對抵用金到期有 6 與 12 個月兩種說法。",
+      "title": "Amazon Polly：新 AWS 帳戶用抵用金，別預算固定字元月額",
+      "summary": "2025-07-15 起，合資格 AWS 新客註冊得 US$100、完成活動最多另得 US$100；Polly 可用合格抵用金。不能把定價頁另列的 Standard 每月 500 萬字元當成可疊加福利：AWS 將舊版 12 個月福利與新制分開，AI 方案表只確認 Polly 可用抵用金。Free plan 最長 6 個月或額度先耗盡；Paid plan 超額或不適用時按量收費，先查帳戶 Credits 與 Free Tier。",
       "categories": [
         "FREE",
         "HIGH-QUOTA",
@@ -78278,7 +78364,7 @@
         "Global"
       ],
       "verification": "Official",
-      "usage_type": "每月字元數（依聲線分開計算）",
+      "usage_type": "AWS 抵用金抵合格按量用量；固定月額另核帳戶",
       "quota_classification": "HIGH BUT LIMITED",
       "quota_details": "Polly 定價仍列 Standard 500 萬字元／月（未列期限），Neural 100 萬、Long-Form 50 萬、Generative 10 萬字元／月（首 12 個月）。固定月額對新制帳戶的適用性未確認。超出適用額度後按量，四種聲線每百萬字元分別 US$4／16／100／30。快取重播無額外費用。 公開聲線表列普通話 cmn-CN Zhiyu（Standard、Neural）與廣東話 yue-CN Hiujin（Neural），未列台灣中文聲線。",
       "limited_confirmed": true,
@@ -78287,26 +78373,25 @@
       "savings_usd": null,
       "valuation_scenario": null,
       "cancellation": "按量服務。Free plan 在 6 個月或額度耗盡時先到先終止；符合條件的 Paid plan 用量可先抵適用額度。",
-      "usable_duration": "Free plan 最長 6 個月或至抵用金用完。Free Tier 條款寫抵用金在開戶 12 個月後到期，FAQ 各節分別寫 6 個月或 12 個月；實際效期須看帳戶列示。",
-      "access_risk": "Free plan 期滿或額度用盡後帳戶可能停用。Paid plan 超出抵用金或使用不適用額度的服務會按量計費。各聲線月額與新制的適用性仍待核。",
-      "verified_at": "2026-11-29T02:09:26+08:00",
+      "usable_duration": "Free plan 是帳戶使用窗口：開戶 6 個月或額度先耗盡。正式條款列抵用金自開戶 12 個月到期；FAQ 升級與活動額度也列 12 個月，但一般 Q6 及啟用進階功能 Q2 仍寫 6 個月、未明示與條款差異的適用帳戶。請核帳戶逐筆到期日，不用 12 個月估免費帳戶可用時間。",
+      "access_risk": "升級前先在帳戶的 Credits 核對餘額、到期與適用服務，並在 Billing → Free Tier 查有無 Polly 用量列；沒有看到就別把固定字元月額放進預算。Paid plan 超出可抵餘額、額度到期或費用不適用時照牌價。Free plan 加入 AWS Organizations 會自動轉 Paid，且喪失 Free Tier credits；不能把所有升級行為當成保留抵用金。",
+      "verified_at": "2026-11-30T02:07:32+08:00",
       "discovered_at": "2026-11-09T09:13:23+08:00",
       "announcement_at": null,
       "previous_limit": null,
       "review_cadence": "daily",
-      "next_review_at": "2026-11-30T02:00:00+08:00",
+      "next_review_at": "2026-12-01T02:00:00+08:00",
       "eligibility": {
-        "service_availability": "AWS AI 免費方案表明列 Polly 可使用 Free／Paid plan 的合格 AWS credits。固定字元月額另見 Polly 定價。",
-        "account_eligibility": "新 AWS 客戶可選用 Free plan ／使用額度；既有或曾有帳戶者資格依 AWS Free Tier 規則。Polly 定價月額能否另套用取決於帳戶。",
+        "service_availability": "AWS AI 免費方案表明列 Polly 在 Free／Paid plan 可用抵用金（不像 Amazon Transcribe 等產品另列免費月額試用）；只核到有此路徑，不是各聲線月額的承諾。",
+        "account_eligibility": "2025-07-15 前開的 AWS 帳戶屬舊制；舊制首 12 個月從開戶起算。2025-07-15 起的抵用金方案僅限真正 AWS 新客，曾有 AWS 帳戶者不適用；不是首次啟用 Polly 即可重開 12 個月。",
         "billing_country": "官方未列國家清單；多數新客戶註冊不需付款方式，必要時才要求驗證。台灣帳單與發票未逐一核對。 新註冊若要求付款驗證，文件列 US$1 或等值金額暫時預授權 3–5 天。",
         "identity_residency": "未列年齡與居住條件；註冊需真實資料。",
         "terms_restrictions": "Free Tier credits 不可轉帳至其他 AWS 帳戶；Free plan 不得同時領取 AWS Activate 等其他促銷額度；多帳號重複領取屬違規風險。",
         "taiwan_note": "AWS 新註冊體驗依聯絡地址分配專案區域，台灣（TW）分配至雪梨 ap-southeast-2。新版 Free Tier 支援清單列 Polly，Polly 端點表有雪梨，未列台北。聲線、字元月額及計費仍依帳戶適用條件。"
       },
       "unknowns": [
-        "2026 新戶各聲線獨立固定月額的適用性",
-        "Standard 月額效期",
-        "AWS 新舊開戶或升級路徑各筆額度的 6／12 個月效期",
+        "新制 Free／Paid plan 是否另有特定 Polly 月額或 SKU 例外，以及 Standard 月額的適用帳戶與效期；需核帳戶 Free Tier 項目或 AWS 書面確認",
+        "AWS FAQ 的開戶／進階功能 6 個月口徑和條款 12 個月是否分流；需查帳戶 Credits 逐筆效期",
         "台灣帳戶在雪梨端點各中文聲線及引擎的實際可用性與計費",
         "適用法律與監管未核實"
       ],
@@ -78331,9 +78416,9 @@
         },
         {
           "url": "https://aws.amazon.com/free/ai/",
-          "scope": "Polly 在 Free 和 Paid plan 可用額度",
-          "evidence": "Free AI 服務表明列 Amazon Polly 的 Free／Paid plan 功能可使用 AWS credits。",
-          "accessed_at": "2026-11-24T08:08:00+08:00"
+          "scope": "AWS AI 方案表：Polly 抵用金與另列月額試用的服務",
+          "evidence": "Polly：「Use credits to access features in the Free and Paid plan.」相鄰 Transcribe 則明列「12-month free trial with the Paid plan」「60 minutes per month」。較早紀錄（2026-11-24T08:08:00+08:00）：同表列 Polly 可用兩方案的合格抵用金。",
+          "accessed_at": "2026-11-30T02:07:32+08:00"
         },
         {
           "url": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/free-tier.html",
@@ -78343,9 +78428,9 @@
         },
         {
           "url": "https://aws.amazon.com/free/terms/",
-          "scope": "AWS Free Tier 條款",
-          "evidence": "條款寫抵用金自開戶 12 個月到期，Free Plan 則是 6 個月或抵用金用完的較早時點。",
-          "accessed_at": "2026-11-25T09:09:18+08:00"
+          "scope": "正式條款：抵用金效期、Free plan 窗口與 Organizations 例外",
+          "evidence": "標示 2025-07-09 更新：「Free Tier Credits expire twelve months from the date you opened your account.」Free plan 另為 6 個月或抵用金耗盡先到先止；Free plan 加入 AWS Organizations 會升 Paid，且不可再用或賺取 Free Tier credits。較早紀錄（2026-11-25T09:09:18+08:00）同樣區分 12 個月餘額與 6 個月帳戶。",
+          "accessed_at": "2026-11-30T02:07:32+08:00"
         },
         {
           "url": "https://aws.amazon.com/free/free-tier-faqs/",
@@ -78391,15 +78476,28 @@
         },
         {
           "url": "https://aws.amazon.com/free/free-tier-faqs/",
-          "scope": "AWS FAQ 各情境的點數期限",
-          "evidence": "一般 Q6 與進階功能 Q2 列 6 個月；升級至付費 Q8 及活動點數 Q5 列 12 個月。個別帳戶適用口徑未核。",
-          "accessed_at": "2026-11-29T02:09:26+08:00"
+          "scope": "一般及進階功能 6 個月 vs. 升級及活動 12 個月",
+          "evidence": "General Q6 與 Advanced Features Q2：「Free Tier credits expire 6 months from the date you create your AWS account.」Free Plan Q8：「Free Tier credits expire 12 months after you create your account.」Earning Q5 的活動 credits 也是 12 個月。General Q6 指向 Settings Portal 或舊入口 Credits；未明示兩種效期的適用邊界。較早紀錄（2026-11-29T02:09:26+08:00）已見同樣差異。",
+          "accessed_at": "2026-11-30T02:07:32+08:00"
+        },
+        {
+          "url": "https://repost.aws/knowledge-center/aws-free-tier-account-start-expire",
+          "label": "AWS 官方 Knowledge Center",
+          "scope": "依 AWS 開戶日分流，不依首次使用 Polly",
+          "evidence": "2026-06-02 更新：「If you created your account before July 15, 2025, then the legacy AWS Free Tier program applies」；「Legacy accounts have a 12-month free usage period from the account creation date」；「The credit-based AWS Free Tier (launched July 15, 2025) applies only to accounts created on or after that date.」未逐項定義 Polly 的 Always Free 例外。",
+          "accessed_at": "2026-11-30T02:07:32+08:00"
+        },
+        {
+          "url": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/tracking-free-tier-usage.html",
+          "scope": "帳戶端分查 credits 及適用免費用量",
+          "evidence": "Paid plan 在「credits page」看餘額和到期、在「Free Tier page」看當月試用及 Always Free 用量；「Free account plan accounts only have Always Free offerings active.」",
+          "accessed_at": "2026-11-30T02:07:32+08:00"
         }
       ],
       "record_type": "opportunity",
       "status": "terms_conflict",
       "legal_status": "not_verified",
-      "verification_scope": "2026-11-29 台北時間局部複核。核對 Polly 定價的固定字元公開口徑及 AWS Free Tier 一般／升級／活動點數 FAQ。個別新戶的固定字元與實際點數期限待核。",
+      "verification_scope": "2026-11-30 台北時間局部複核：AWS 新舊開戶分界、Polly 抵用金與固定月額主張、Free 帳戶期限與抵用金效期、帳戶對帳入口。未核台灣個別帳戶到期日、額度入帳或實扣。",
       "vpn_research": {
         "status": "not_verified",
         "additional_cost_usd": null,
@@ -84807,7 +84905,7 @@
     },
     {
       "id": "taiwan-multi-store-ai-upgrade-tier3-2026",
-      "title": "商業服務業多店升級AI補助：第3梯受理至11/30 17:00，每案上限NT$300萬",
+      "title": "商業服務業多店 AI 補助：第 3 梯至 11/30 17:00，計畫書須雙格式",
       "summary": "商業發展署第 3 梯公告至 2026-11-30 17:00，每案上限 NT$300 萬且不得超過總經費 50%。送件須附至少半數預定受輔導店家清冊，時間依申請平台後台認定。經費用罄可公告提前截止。已讀公開登入頁，實際送件狀態與剩餘經費待確認。 首期須通過期中審查並補正，尾款須完成驗收、每店使用滿三個月且逐月留存紀錄。 提案方須提出受國際經貿變動影響的證明，新帳號須先驗工商憑證。",
       "record_type": "opportunity",
       "status": "application_based",
@@ -84837,11 +84935,11 @@
       "valuation_scenario": null,
       "cancellation": "核定後依契約執行；經費依輔導量能與帶動家數由審查會議核定，抽查不合格或與提案內容重大不符者不予結案並追回已撥款；受輔導店家不得重複受本計畫個案補助或單店補助。 提案文件送出後不得要求發還、更改、作廢或撤銷。",
       "usable_duration": "第3梯受理 2026-11-02 至 2026-11-30 17:00（經費用罄得提前截止）；計畫期程以 8 個月為原則，自核定公告日起執行。",
-      "access_risk": "補助款不得高於自籌款，自籌款不得高於實收資本額。申請時須備至少半數預定受輔導店家清冊。導入方案須符合申請須知的資通產品限制。未達帶動家數按規定減價驗收。 送出後不得要求修改或撤回。執行單位通知的資格資料補正期限為 3 個工作天。",
+      "access_risk": "補助款不得高於自籌款，自籌款不得高於實收資本額。計畫書須有 Word 或 ODF 加 PDF 各一份；同一案件已獲其他政府補助不得再申報，送出不得自行改撤。3 個工作天補正是接到資格文件通知後，不是交件寬限。通過初審後，未在通知期限內繳 PowerPoint 與 PDF 簡報會取消會議審查資格；入選後逾期未簽約會取消入選。",
       "eligibility": {
         "service_availability": "台灣境內商業服務業；公告日 2026-11-02，第3梯受理至 115/11/30 17:00，經費用罄得公告提前截止或不辦理後續梯次。",
         "account_eligibility": "須為依法公司／商業／有限合夥登記，或無上述登記而有稅籍登記之營利事業，且營業狀況非歇業／停業；資訊服務業（J582／J62／J63）與硬體設備業者可為合作廠商成員，不得擔任提案業者。 提案業者須受國際經貿局勢變動直接或間接影響，並附證明。最近一年度企業淨值須為正值，且不得為銀行拒絕往來戶或有退票紀錄。",
-        "billing_country": "補助款撥入提案業者帳戶；須檢附納稅、財務等資料，自籌款不低於補助款。公開申請費待核。",
+        "billing_country": "補助款撥入提案業者帳戶。申請年度始設立且無營所稅結算申報書者，須知列可用國稅局核章的最近一期 401 或 403 報表。公開申請費待核。",
         "identity_residency": "限台灣登記之營利事業；排除陸資來臺投資事業、外國營利事業在臺分公司與本國企業分公司。",
         "terms_restrictions": "每案補助 ≤ 全案總經費 50%、≤ NT$300萬；補助款≦自籌款≦實收資本額；每家 1 案；受輔導店家不得重複受本計畫個案或單店補助；須帶動至少 20–50 家店家、提供 3 個月以上使用證明與教育訓練佐證；導入方案不得使用中國大陸廠牌資通產品或服務；結案時須提供去識別化數據。 申請階段須提交至少 50% 預定受輔導店家清冊並敘明類型。上傳截止時間以平台後台為準。 尾款審查每店滿三個月且每月有使用紀錄，另須提交會計師全程查核報告或協議程序文件。 申請新帳號須以工商憑證驗證。資格文件缺漏或錯誤須於接獲通知後 3 個工作天內補正。",
         "taiwan_note": "Yes（限台灣登記且符合行業之營利事業；個人、非營利組織與外商在臺分公司不符，資服業只能當合作廠商）。"
@@ -84866,6 +84964,12 @@
           "evidence": "須提出國際經貿變動影響佐證，新帳號先驗工商憑證。提案送出後不得要求發還、變更或撤銷，資格文件依通知於 3 個工作天內補正。 較早紀錄（2026-11-24T15:12:55+08:00）：期中審查通過並補正方可請第一期，契約範本列首期上限 50%。結案驗收審各店滿三個月及逐月紀錄，尾款需會計師查核報告或協議程序。 較早紀錄（2026-11-24T02:09:31+08:00）：執行單位 67 頁 PDF 第 5 至 9 頁列補助不逾總經費一半及新臺幣 300 萬，上傳前須提出 50% 預定受輔導店家清冊，逾時以網站後台認定。",
           "accessed_at": "2026-11-25T14:09:59+08:00",
           "label": "多店 AI 升級正式申請須知"
+        },
+        {
+          "url": "https://www.smebiz.org.tw/project-tenacity_case.php",
+          "scope": "執行單位：當梯同案排他、替代財稅文件、檔案格式及審查失格",
+          "evidence": "官方執行單位列「就本補助案件，未曾獲其他政府計畫或其他法令規定之補助者」「財政部國稅局核章之最近一期401或403報表」及「提案計畫書WORD(或ODF)及PDF電子檔各1份」；另分列簡報和簽約逾期失格。第三梯須知正文同。",
+          "accessed_at": "2026-11-30T02:08:29+08:00"
         },
         {
           "url": "https://www.smebiz.org.tw/apply_aicase",
@@ -84901,12 +85005,12 @@
       ],
       "source_access_notes": "當梯 PDF 的網頁擷取未能解碼，匿名 GET 200 後可抽取正文。公告正文可讀，另一路直取回 403。申請入口核對至公開登入頁。",
       "review_cadence": "daily",
-      "verified_at": "2026-11-29T02:07:34+08:00",
+      "verified_at": "2026-11-30T02:08:29+08:00",
       "discovered_at": "2026-11-10T12:33:00+08:00",
       "announcement_at": "2026-11-02",
       "deadline_at": "2026-11-30T17:00:00+08:00",
-      "next_review_at": "2026-11-30T02:00:00+08:00",
-      "verification_scope": "2026-11-29 台北時間局部複核。核對商發署第 3 梯公告的 11/30 17:00 截止與指定申請平台。剩餘經費、提前截止及登入後收件待核。",
+      "next_review_at": "2026-11-30T16:30:00+08:00",
+      "verification_scope": "2026-11-30 台北時間局部複核：第 3 梯公告期限、當梯須知的同案排他、送件格式、財稅替代文件及審查失格；未核實際剩餘經費、提前停收及登入後送件。",
       "priority_score": 18.3,
       "priority_tier": "S",
       "priority_note": "官方來源·申請審核制·費用未知·台灣Yes·時間未知·有資格門檻",
@@ -107579,31 +107683,31 @@
       ]
     }
   ],
-  "latest_research_at": "2026-11-30T01:12:34+08:00",
+  "latest_research_at": "2026-11-30T02:10:14+08:00",
   "last_research_run": {
-    "started_at": "2026-11-30T01:05:40+08:00",
-    "completed_at": "2026-11-30T01:12:34+08:00",
+    "started_at": "2026-11-30T02:05:39+08:00",
+    "completed_at": "2026-11-30T02:10:14+08:00",
     "reviewed_ids": [
-      "hsinchu-city-ai-youth-digital-tool-subsidy-2026",
-      "fireflies-free-auto-join-storage-credit-conflicts",
-      "autoclaw-weekly-perk-november-nine-hundred-million-tokens",
-      "ntnu-emi-ai-engineering-math-workshop-2026"
+      "amazon-polly-free-tier-monthly-characters",
+      "taiwan-multi-store-ai-upgrade-tier3-2026",
+      "livekit-startup-separate-inference-cloud",
+      "huggingface-community-gpu-grant-watch"
     ],
-    "new_ids": [],
-    "attempted_failed_ids": [
-      "microsoft-data-days-2026-free-exam-vouchers"
+    "new_ids": [
+      "hanzo-open-source-research-credit-grants"
     ],
+    "attempted_failed_ids": [],
     "unreviewed_existing_count": 1283
   },
-  "generated_at": "2026-11-30T01:12:34+08:00",
+  "generated_at": "2026-11-30T02:10:14+08:00",
   "reviewed_ids": [
-    "hsinchu-city-ai-youth-digital-tool-subsidy-2026",
-    "fireflies-free-auto-join-storage-credit-conflicts",
-    "autoclaw-weekly-perk-november-nine-hundred-million-tokens",
-    "ntnu-emi-ai-engineering-math-workshop-2026"
+    "amazon-polly-free-tier-monthly-characters",
+    "taiwan-multi-store-ai-upgrade-tier3-2026",
+    "livekit-startup-separate-inference-cloud",
+    "huggingface-community-gpu-grant-watch"
   ],
-  "attempted_failed_ids": [
-    "microsoft-data-days-2026-free-exam-vouchers"
-  ],
-  "new_ids": []
+  "attempted_failed_ids": [],
+  "new_ids": [
+    "hanzo-open-source-research-credit-grants"
+  ]
 }
