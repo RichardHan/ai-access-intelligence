@@ -8681,3 +8681,28 @@ Fireworks 先前引用的模型發布路徑無法讀取，採用實讀的發布�
 3. 12/29 或 VoAI [購點頁](https://app.voai.ai/api-topup)更新時確認最低包、預設自動儲值與門檻、試用驗證欄位；公告遮住按鈕時查公開價格或 [客服](https://www.voai.ai/contact-us)。雅婷等[平台介紹](https://developer.yating.tw/doc/introduction)或 `contact@yating.tw` 公布生效條款、端點對應費率或零支出硬牆再補。中華電信待 hicloud 有公開 TTS 入門或價格再查。
 
 口徑：兩筆 R 皆為採納實質更正的局部複核，無只刷新日期或整筆失敗。A 均為機會，與 R 不重疊；U＝N−R；attempted 只計整筆失敗，若有仍屬 U。保留既有 ID、首收時間與 3,291 則歷史，追加兩則首次收錄基準，均非生效日。發布驗收採 `make check`、`make check-ui`、四張本輪卡與批次篩選、同提交 Frontend QA、Pages 及公開資料比對。
+
+## 2026-11-29 16:05–2026-11-29 16:11 Asia/Taipei｜N=1,284 · R=2 · A=0 · U=1,282 · attempted=0
+
+### 基準與選題
+
+`c83779d`，本機／遠端 `main` 一致，origin 為 `RichardHan/ai-access-intelligence`，未保護，無開啟 PR。工作樹僅有使用者未追蹤的 `omp-maintenance-prompt.md`，保留。初始無鎖，寫入前取得鎖。Pages 讀 `main:/`，主線觸發 Frontend QA。資料有 1,284 筆、3,293 則政策歷史、921 個首來源主機（供應商覆蓋近似）；非結案 1,157 筆。嚴格複核逾期 5、七日內行動截止 42（20 筆冷卻）、已過結構化行動期限 0；高風險 100 為逾期、七日內截止、最新整筆追查失敗、暫時不限量或狀態含 `conflict` 的聯集。逾期∩高風險 5，逾期∩七日內截止 3。標題直接涉及圖書館的兩筆中，一筆是課程、一筆是公共共用席次，故向一般讀者的非訂閱取得途徑探索。最新 HeyGen、VoAI、雅婷，及近輪 AutoClaw、Cities Deliver、臺大 RTC、AppWorks 均已有範圍和下次時點，不提前輪替。
+
+**主問題：**臺北市合格企業趕 11/30 的 AI 研發補助，若拿不到平台帳號，能否改送紙本，或等到當晚才送？原卡稱「由線上系統送件，徵件截止時刻待核」；原判本梯僅有已證實的線上途徑，合理反例是一般研發須知准許紙本、故可能同樣適用。區分依據是本梯公文是否指定送件動作、一般須知的例外，以及有無本梯公開截止時刻。
+
+### 裁決與讀者行動
+
+- `taipei-industry-incentive-ai-rd-batch2-2026`（局部；實質更正）。[10/21 本梯公告](https://www.industry-incentive.taipei/news_detail/497)第 5 點只寫「至115年11月30日（一）止」，第 9 點「請利用……線上申請系統完成送件」。[下載區的通用研發須知](https://www.industry-incentive.taipei/download/7)第 4 點「如申請人採行線上申請送件，得免送紙本文件」，並非本梯紙本替代。PDF 讀取器未能依 `.php` URL 擷取，改用公開 HTTP 及 `pdftotext` 讀取。第 4 點第 7 款市場營運實績、增資、第三方試營運場域驗證三擇一；第 7 點至少一名大專在學生有薪實習是另項必要回饋。[公開申請帳號頁](https://www.industry-incentive.taipei/application/signup/)「所有欄位皆為必填項目」含兩個備用信箱。合資格企業先備帳號、指定表格與證明，線上完成送件；不要以紙本代替或把 11/30 推定為 23:59。公開登入頁、流程圖及最新消息均未證實確切停收時刻或個案受理；對時間或帳號有疑問，先問公告專案辦公室。
+- `moe-library-aihub-seat-trial-free-paid-ai`（局部；實質更正）。國資圖 [服務頁](https://www.nlpi.edu.tw/StaticPage/readenjoyai)列「本館或臺中市立圖書館個人借閱證」；[服務空間使用須知](https://www.nlpi.edu.tw/FileList/government-information?SubCategoryID=cdc75d0c-75a2-44af-8384-34df9a39d262&ID=2e0befc6-8fcb-487f-807b-e7f97f01366c&PageIndex=1&PageType=1)第 7 點點名讀享AI且引用第 2 點，後者明列兩館本人的實體個人證。AI 專規與啟用公告仍用「本館有效實體個人借閱證」；[借閱證要點](https://www.nlpi.edu.tw/FileList/government-information?SubCategoryID=2cda1376-8660-47a7-8703-6c353ba6b2ee&ID=3bf4c74a-24ed-4d5c-9817-c19845ef93d0&PageIndex=1&PageType=1)第 3 點證實兩館實體個人證通用、毋須重辦，但不證實個案系統實作。智慧空間純文字只回 JS 提示；Chrome 點「2F讀享AI」的 Reserve 到登入與個資政策提示即停止。13 歲以上的市圖實體證持有人可先試預約或問館方；13 至未滿 18 歲須陪同。不把免費館內席次當個人帳號或遠端福利。未重核其他兩館、弘光、模型版本及個案席次。
+- `hsinchu-city-ai-youth-digital-tool-subsidy-2026`（已讀，保留重疊草稿的卡片）。[服務 1323](https://dgservice.hccg.gov.tw/serviceNotice.do?rule=guest&id=1323) 16:08 左右顯示「剩餘補助經費 $23,896(0.4%)」，低於舊卡 NT$24,784；「至115年11月30日、申請額滿或經費用罄止」。購買期仍到 10/31；11/30 不是購買期，月費／年費另有購後 1／2 個月限制。公開入口仍列線上申辦，worker 點到新竹通登入牆，未證實即時收件。
+- `microsoft-data-days-2026-free-exam-vouchers`／`microsoft-foundry-copilot-harness-free-runtime`（已讀，不動重疊草稿）。Data Days [FAQ](https://community.fabric.microsoft.com/kb/fbc_using_the_community/campaign-voucher-faq--support/5359758)明列 100% 券通常 12/31 前應考，已選較早日期者仍依原日期；「Submitting a request does not guarantee a voucher.」兌換訂位日以站內私訊為準，不等於應考日。Worker 的 [表單](https://aka.ms/dd/cert100)讀值稱 11/30 欄標「ended」、12/10 前送件；主代理 16:10–16:11 的文字擷取和 Chrome 只有頁框、curl 403，表單新收件及 12/10 時區不裁決。Foundry [計費公告](https://devblogs.microsoft.com/foundry/microsoft-copilot-harness-in-foundry/)仍列 12/1 起加收 sandbox compute/memory；推論、工具與連接服務不因此免費。[使用文件](https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/use-tools-skills-copilot-harness)只說可 idle、resume、replace，不能推斷閒置免計費。
+- `ntnu-emi-ai-engineering-math-workshop-2026`（已讀無實質差異）。[當場表單](https://forms.gle/68q8EsRqhZwEMpn6A)仍回公開表單欄位；主代理 16:08 左右讀原始表單無停收訊息，仍不能證實後端收件、席次或截至午夜。`google-buildhybridai-2026-firebase-ai-logic`（只讀規則，保留重疊草稿）[第 4–5 節](https://firebasehybridaihackathon.devpost.com/rules)確認最後臨時配額申請已過，不等於交件截止；台北 12/1 06:00 交件，合資格讀者仍可用指定免費工具。Fireflies 未複核。
+
+### 探索、統計與下一步
+
+- 新增 0。教育部三館公告已在既有 `moe-library-aihub-seat-trial-free-paid-ai`，不另收國資圖同款席次。國資圖[一樓「AI藝起畫」與二樓數位共創境](https://www.nlpi.edu.tw/StaticPage/main-floors)是館藏或創作展示，未證實可取得通用模型工作席或可匯出成果，留本節觀察；待[共創境服務頁](https://www.nlpi.edu.tw/StaticPage/co-creation)公布可預約的自主工具、費用、資格或成果使用條款再查。[南市圖暑期系列](https://www.tnpl.tn.edu.tw/n15205556656286887696/n1Content)為 7–8 月限時課程而非現行 AI 帳號或工作席，排除。
+- 研究工具：omp `task` 唯讀 scout 三組，兩組回報 `litellm/deepseek-flash-gmi:medium`，第三組超時終止，取回已讀來源線索，未採信未完成結論。主代理用官方開頁、HTTP/PDF 與匿名 Chrome 複查；未登入供應商、辦證、送件、領取或付款。
+- R＝兩筆有實質更正的局部複核，無全欄複核或只刷新日期；A＝0；U＝N−R，含五筆只讀未寫入批次的既有 ID。attempted 只計整筆追查失敗，與 R／A 不重疊，若有仍屬 U；Data Days 局部讀到 FAQ 且卡片避讓，不計整筆失敗。保留所有既有 ID、首次收錄與 3,293 則歷史；未證實本輪兩張卡有新政策生效，不新增歷史事件。驗收入口為 `make check`、`make check-ui`、本輪卡與篩選、同 SHA 的 Frontend QA、Pages 與公開內容。
+- **優先**：11/30 臺北案先看[產發局最新消息](https://www.industry-incentive.taipei/news/1)及[本梯正式公告](https://www.industry-incentive.taipei/news_detail/497)，若未刊時刻，須承辦書面回覆或登入後的官方收件提示才能填時刻／受理狀態；有延長公告則改日期，結案後退出每日佇列。
+- **同日限時**：五筆外部草稿仍未見交付證據，協調後從新竹 1323 是否停收／用罄、Data Days 同一全額表單及 FAQ 的可申請梯次、Foundry 12/1 可辨識的區域沙箱 meter 及 idle 計價優先。Foundry 需[正式定價表](https://azure.microsoft.com/en-us/pricing/details/foundry-agent-service/)或明示 harness 的出帳資料，不可拿 Hosted Agent SKU 類推。臺師大 11/29 晚間查正式停收訊息；HeyGen 及 AutoClaw 依前輪期限，結案低頻。
+- **一般輪替**：讀享AI有館方文字同步、明確市圖實體證核卡說明或[智慧空間](https://ispace.nlpi.edu.tw/#/)公告時優先複查（可先詢問國資圖辦證處 04-2262-5100 轉 1111）；否則保留 12/24 月度，不能由一次登入提示判定所有讀者帳號。
