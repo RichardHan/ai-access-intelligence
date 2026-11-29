@@ -8439,3 +8439,31 @@ Fireworks 先前引用的模型發布路徑無法讀取，採用實讀的發布�
 ### 資料與發布
 
 以基準和 JSON 差異核算，既有 ID、首次收錄時間及歷史來源均保留。政策歷史保留 3,231 則，追加 8 則。發布以本機測試、同一提交的 Frontend QA 與 Pages，以及公開資產與桌面和手機卡片驗收為準。 [GitHub Actions](https://github.com/RichardHan/ai-access-intelligence/actions)
+
+
+## 2026-11-29 08:05–2026-11-29 08:10 Asia/Taipei｜N=1,273 · R=8 · A=1 · U=1,265 · attempted=0
+
+基準 `4db76b1` 與遠端主線一致，獨立工作樹乾淨，無開啟中的 PR。佇列統計 1,147 筆可行動或待定、38 筆已到複核時點、38 筆七日內截止，其中 28 筆冷卻中，0 筆可行動紀錄有結構化期限已過。高風險聯集 123 筆，涵蓋已到複核時點、七日內截止、上次追查失敗、暫時不限量及官方條款歧異。優先處理逾期入口、席次、資格及付款問題，輪替到圖書館、非營利組織及新創額度。
+
+主工作樹仍有未提交草稿。比對 ID 後避開重疊的 Fireflies、新竹市補助、Microsoft Foundry、Data Days、#BuildHybridAI、東華課程、Code With AI、NumeracyLab 及工研院課程。三位唯讀子代理使用繼承的會話模型，工具未提供 Gemini 3.8 Flash。主代理重讀採納的官方內容。
+
+### 本輪證據與變動
+
+- `ntpclib-xindian-senior-ai-workshop-2026`。12/9 AI 場的公開剩額由 11/25 的 24 名更新至今日查閱時的 9 名。總容量及個別受理待核。 [新北市圖](https://atpass.ntpclib.gov.tw/activities/detail?cntId=7747dc459be14a5c8de2fec198b3c400&svcId=8e109e8bb57a4b44b21e31c34db87dba)
+- `taipei-ywca-her-way-ai-intro-2026`。12/16 改列臺北市婦女館，萬華區艋舺大道 101 號 3 樓。兩類會員狀態皆可報名，50 人額滿，非會員免費。 [YWCA](https://newcourse.ywca-taipei.org.tw/course/6ABC88884E648)
+- `yuanjhen-twnic-ai-brand-marketing-2026` 與 `digiknow-ai-video-workflow-webinar-2026`。補登活動結束時點，分別為 12/9 16:30、12/8 16:00。主辦公開標示預約或報名，實際受理與精確停收待核。 [遠振](https://host.com.tw/twproduct/2026event) [鼎新](https://www.digiknow.com.tw/activity/f082f53964ed4)
+- `taiwan-nsp-youth-ai-training-subsidy-2026`。返還自付額須在規定期間依法投保就業保險。文大第 10 梯公告補助生須高中職以上。班頁採線上書審，簡章採說明會當場甄試並口頭詢問，仍待主辦釐清。 [計畫](https://ttms.etraining.gov.tw/eYVTR/ePlaninfo/Index16?type=7) [班頁](https://www.sce.pccu.edu.tw/courses/0IJTB5120) [簡章](https://elite.taiwanjobs.gov.tw/Files/0e99a013-6cc5-4d1f-a9a4-95cb7f21bc07.pdf)
+- `swarms-startup-program-up-to-tenk`。三級額度、效期與全球資格仍列於官網。三個分級入口各回 404，通用預約仍可讀。改每週追查分級入口及實際受理。 [方案](https://www.swarms.ai/programs/startups) [通用預約](https://cal.com/swarms)
+- `certitraining-ai-video-workflow-webinar-2026-12-29` 與 `niea-genai-ml-soc-blue-team-workshop-2026-12-18` 維持原條件。前者核對免費 Teams 直播與篩選，帳號及停收待核。後者核對 12/11 截止與特定企業員工的免費表單，個別席次及收件待核。 [全域科技](https://www.accupass.com/event/2611091712551466889504) [青創學院](https://www.niea.org.tw/course/normal/673) [免費表單](https://docs.google.com/forms/d/e/1FAIpQLSclJ_bXadjO0e6OWJm4SkG0do3PjliL-7e_4FvPcrH_bbCCIQ/viewform)
+- `nutn-service-ai-practical-training-2027`。新增國立臺南大學服務業 AI 兩梯。每梯 33 人，免學費及預繳，最高 NT$50,000 依兩階段考核申請。12/28 日期級截止，商發署也列入開放班次。匿名報名表回 HTTP 401 並要求 Google 登入，登入後收件與確切時刻待核。與 `aocai-youth-ai-training-2026` 同計畫，依班名、網址、表單識別碼及梯次日期核對為獨立招生。 [南大](https://phpweb4.nutn.edu.tw/ilt/wordpress/?page_id=4596) [市府](https://economic.tainan.gov.tw/News_Content.aspx?n=5141&s=8848169&sms=10078) [商發署](https://serv.gcis.nat.gov.tw/AOCAI/courses/youth) [表單](https://docs.google.com/forms/d/e/1FAIpQLSfhT1aHqQYDlqZEko4JDloao7iWV8ZmytMDQ9WvY2dYr_KctQ/viewform)
+
+### 下一輪
+
+- 11/29 23:59 前後查 AutoClaw 中英文展延及 AppWorks AW#34 最終輪。11/30 12:59 前後查 Cities Deliver，並續追阿里雲個人價、AI CUP 新隊、Antigravity、HeyGen、中央大學、數發部。12/1 前後查 Fireworks SFT。 [前輪交接](https://github.com/RichardHan/ai-access-intelligence/blob/4db76b1ca48bde1918e3f25043cee0d8e2f092e6/MAINTENANCE.md)
+- 11/30 查新尖兵舊站停用與新站查課，確認文大 12/10 甄試方式與收件，也核對中壢第 12 梯。 [舊站](https://elite.taiwanjobs.gov.tw/) [青年職訓資源網](https://ttms.etraining.gov.tw/eYVTR/YipClassApply) [文大](https://www.sce.pccu.edu.tw/courses/0IJTB5120)
+- 11/30 查南大報名入口及主辦補充公告或匿名可見的報名資訊、圖書館剩額與 YWCA 場地。青創學院於 12/4 前查早鳥付款邊界。Swarms 於 12/6 查分級入口或官方新公告。 [南大](https://phpweb4.nutn.edu.tw/ilt/wordpress/?page_id=4596) [圖書館](https://atpass.ntpclib.gov.tw/activities/detail?cntId=7747dc459be14a5c8de2fec198b3c400&svcId=8e109e8bb57a4b44b21e31c34db87dba) [YWCA](https://newcourse.ywca-taipei.org.tw/course/6ABC88884E648) [青創學院](https://www.niea.org.tw/course/normal/673) [Swarms](https://www.swarms.ai/programs/startups)
+- 候選中的清大 ITS AI 班已有 `nthu-its-ai-certification-training-2027`。中教大半導體與 AI 大數據第 4 梯先核對班頁與招生簡章的預繳及自費條件。其餘逾期案例從佇列續接，重疊草稿 ID 保留待協調。 [中教大班頁](https://dce.ntcu.edu.tw/course_detail.php?sn=8246)
+
+### 資料與發布
+
+由基準及 JSON 差異計數。穩定 ID、首次收錄時間與歷史來源保留。政策歷史保留 3,239 則，追加 7 則。發布驗收包含本機資料與瀏覽器測試、同提交 Frontend QA 與 Pages 結果，以及公開資產及桌面和手機卡片。 [GitHub Actions](https://github.com/RichardHan/ai-access-intelligence/actions)
