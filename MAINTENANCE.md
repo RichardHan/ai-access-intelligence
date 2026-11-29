@@ -8530,3 +8530,35 @@ Fireworks 先前引用的模型發布路徑無法讀取，採用實讀的發布�
 ### 資料與發布
 
 由基準及 JSON 差異計數。保留穩定 ID、首次收錄及歷史網址，政策歷史保留 3,255 則並追加 10 則。發布驗收涵蓋同提交的 Frontend QA、Pages、公開資產及桌面與手機卡片。 [GitHub Actions](https://github.com/RichardHan/ai-access-intelligence/actions)
+
+
+## 2026-11-29 11:05–11:12 Asia/Taipei
+
+基準 `81e527b`。N=1,276、R=15（成功局部複核）、A=2、U=1,261、attempted=0（整筆追查失敗）。嚴格逾期 26 筆，七日內讀者期限 40 筆。高風險佇列 62 筆，以逾期、七日內期限或最近整筆追查失敗的非結案紀錄取聯集。避開其他工作樹草稿重疊的案例與上一輪已處理名單。三組唯讀研究使用可用的 GPT‑6.2 Sol high，採用前重讀關鍵原文。
+
+### 研究結果
+
+- `tcfst-ai-agent-finance-workflow-15w350-2026`。原標題仍推廣 11/27 已截止的會員早鳥。以班頁定價 NT$15,000 為標題費用，保留兩人團報與其他優惠的各自條件。 [來源 1](<https://edu.tcfst.org.tw/web/tw/class/show.asp?courseidori=15W350>)
+- `itri-taichung-smart-manufacturing-ai-workflow-2026`。主辦公開設定將臺中班公告名額列為 50，前筆記 40。設定的 11/27 17:00 已過，列為報名截止並退出每日輪替。 [來源 1](<https://amplifier-ai-course.pages.dev/courses/ai-workflow/course.js>)
+- `volcengine-ark-1111-token-giveaway-watch`。區分 11.11 頁面的 2,500 萬促銷合計、一般方舟文件的 500k 示例與控制台實際各模型額度。付費促銷規則的截止日與地區限制仍適用於該促銷。 [來源 1](<https://www.volcengine.com/activity/ai618>) [來源 2](<https://docs.volcengine.com/docs/acitvity-rule/mega-sale?lang=zh>) [來源 3](<https://docs.volcengine.com/docs/ark/free-inference-quota?lang=zh>)
+- `kimi-file-extraction-storage-api-temporarily-free`。將檔案 API 從暫時不限量更正為有限。上傳文件列每檔 100 MiB 及每組織預設 10 GiB，保留暫時免費和 US$1 儲值門檻。 [來源 1](<https://platform.moonshot.ai/docs/pricing/chat>) [來源 2](<https://platform.moonshot.ai/docs/pricing/limits>) [來源 3](<https://platform.kimi.ai/docs/api/files-upload>)
+- `nuk-ai-teaching-research-workshops-2026`。以主辦原始公文 11/11 欄位取代 11/16 轉載日。主辦公文列公務人員，表單列大專校院教職員，實際適用仍待查。 [來源 1](<https://www.npust.edu.tw/portaldoc/news/117244_1.pdf>) [來源 2](<https://forms.gle/iBgA22pY15QSCtSq6>) [來源 3](<https://forms.gle/L2CjTJ5Sa8uCUcZV8>)
+- `goodmem-cloud-fourteen-day-no-card-trial`。新增 GoodMem 工程說明的記憶內容及存取模式兩項調校輸入。保留與 Cloud 條款 §4.4 的適用範圍疑問。 [來源 1](<https://goodmem.ai/pricing>) [來源 2](<https://cloud.goodmem.ai/terms>) [來源 3](<https://goodmem.ai/resources/agent-optimization-architecture>)
+- `airtable-free-plan-monthly-ai-credits`。帳務頁頁首已包含各方案，現行 Q&A 表不再公布固定 10 點；加購與週期文件差異仍保留。 [來源 1](<https://support.airtable.com/docs/airtable-ai-billing>)
+- `lg-exaone-25-api-free-noncommercial`。修正摘要與額度欄互相矛盾之處，官方 FAQ 列預設每日 100 次；官方更新記錄列免費平台涵蓋 K-EXAONE 2.5 與 EXAONE Tabular。 [來源 1](<https://docs.exaone.ai/en/docs/changelog>) [來源 2](<https://docs.exaone.ai/en/terms/faq>) [來源 3](<https://docs.exaone.ai/en/terms/terms-of-service>)
+- `google-maps-demo-key-ai-studio-free-daily`。補登支援 API 的現行名稱與 Places UI Kit，並加入同一 Google 帳戶只可同時有一個可認證 Demo Project 的條款。 [來源 1](<https://developers.google.com/maps/demo-key>) [來源 2](<https://cloud.google.com/terms/maps-platform/demo-project-terms>)
+- `moea-ai-xinxiu-training-stipend-116`。申請須知列培訓單位補助金額與學員獎勵金，對個別專班學員費用缺乏直接證據。將設定費從 0 改為 null，獎勵金上限不變。 [來源 1](<https://ipd.nat.gov.tw/italent/aistar/>)
+- `pan-edge-ai-innovation-award-2027`。新增 2027 潘文淵邊緣 AI 創新應用獎。2027/1/10 截止，國內機構推薦，正式獎金 NT$300,000。核對名稱和公告 ID 去重。 [來源 1](<https://pan.itri.org.tw/dataDetail?MGID=1345442707755644020&Mmmid=1310651426072512600&SiteID=1>) [來源 2](<https://pan.itri.org.tw/WebTools/FilesDownload.ashx?FD=MessagessPic_Files&MenuID=1310651426072512600&PName=%E9%82%8A%E7%B7%A3AI%E5%89%B5%E6%96%B0%E6%87%89%E7%94%A8%E7%8D%8E%E8%A9%95%E5%AF%A9%E8%BE%A6%E6%B3%95.pdf&SiteId=1>) [來源 3](<https://deptfin.ccu.edu.tw/p/406-1118-95737,r311.php?Lang=zh-tw>)
+- `nkust-youth-ai-data-analyst-2026-01`。新增高科大 AI 與數據分析師第 01 期。12/25 截止，240 小時，計畫生先付 NT$10,000，一般自費 NT$65,000；不同於既有 AI Agent 班。 [來源 1](<https://ttms.etraining.gov.tw/eYVTR/YipClassApply/Detail?UUID=A027053AD460459A8530AB5CEAA65203>) [來源 2](<https://elite.taiwanjobs.gov.tw/Files/2a6c477e-b49d-4d96-9a92-340213d1f7d3.pdf>) [來源 3](<https://educationcenter.nkust.edu.tw/p/406-1205-108600,r11.php?Lang=zh-tw>)
+
+另外局部核對 ITSA、文化大學 ewant、東吳 ewant、高科大既有 AI Agent 班及 SerpKite，保留原結論。ITSA 決賽分數公告仍有 1/25 與 2/23 的差異，報名截止一致。TaiwanLIFE 回 503，未刷新該來源與舊證書費的時間。SerpKite 帳務文件列驗證帳戶每月贈點，比較頁另列須綁 Google 或 GitHub。高雄大學教職員、公務人員及學生的個別受理情況、EXAONE Showroom 條款正文與 Kimi 台灣付款待核。GoodMem 條款、工研院課程設定、勞動部新班級及基金會 PDF 經公開 HTTP 補讀。 [ITSA 主辦](https://itsaaicontest.itsa.org.tw/role.php) [教育部計畫](https://proj.moe.edu.tw/itsa/News_Content.aspx?n=2308&s=24666&sms=12739) [SerpKite 帳務](https://serpkite.com/docs/credits-and-billing)
+
+### 下輪交接
+
+- 11/29 深夜後查 `autoclaw-weekly-perk-november-nine-hundred-million-tokens` 與 `appworks-accelerator-aw34` 的結束／延長訊號。11/30 查 `taipei-tvdi-free-ai-vocational-training-116h1`、`ncu-nstc-robotics-talent-training-2026` 以及前輪列出的月底項目。火山方舟 11/30 23:59:59 後確認付費促銷是否撤下。 [AutoClaw](https://autoclaw.z.ai/en/blog/news/M11W4/) [AppWorks](https://appworks.tw/accelerator/) [火山引擎規則](https://docs.volcengine.com/docs/acitvity-rule/mega-sale?lang=zh)
+- 11/30 續追 `nuk-ai-teaching-research-workshops-2026` 表單對非大專公務人員的受理口徑、`tcfst-ai-agent-finance-workflow-15w350-2026` 的開班與團報、`kimi-file-extraction-storage-api-temporarily-free` 的暫免收費範圍。新竹、Foundry、Data Days、#BuildHybridAI、Fireflies 涉及另一工作樹草稿。 [高雄大學公文](https://www.npust.edu.tw/portaldoc/news/117244_1.pdf) [自強 15W350](https://edu.tcfst.org.tw/web/tw/class/show.asp?courseidori=15W350) [Kimi 定價](https://platform.kimi.ai/docs/pricing/chat)
+- 陽明交大職訓 `167553` 暫留線索，先追校方課程日、簡章總費與免負擔資格差異。中教大半導體 AI 第 04 期與 `ntcu-nsp-semiconductor-ai-big-data-cohort-4-2026` 重複。 [政府班級 167553](https://its.taiwanjobs.gov.tw/Course/Detail?ID=167553) [陽明交大簡章](https://base.stem.lasercenter.nycu.edu.tw/storage/backend/courses/de0b1bff07ccd00f80e1926f6bbe7ac4.pdf) [中教大簡章](https://elite.taiwanjobs.gov.tw/Files/e8c160bc-14fb-4f86-a30f-f28b7b50efd3.pdf)
+
+### 資料與發布
+
+保留政策歷史前綴 3,265 則、追加 12 則。品質改善限於有證據的資料更正，發布驗收包含本機驗證、同提交的 Frontend QA、Pages、公開資產與桌機及手機卡片。 [GitHub Actions](https://github.com/RichardHan/ai-access-intelligence/actions)
