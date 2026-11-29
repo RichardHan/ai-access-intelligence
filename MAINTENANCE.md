@@ -8750,3 +8750,27 @@ R 為三筆實質的局部複核，整筆核實與只改日期均為 0；A 為�
 - **決策價值最高的待解問題**：避讓解除後，12/1 從 Foundry 專屬公告、正式價目表與 Azure 成本明細找 harness meter，確認日本東／韓國中部／東南亞的 idle 是否出帳。Fireflies 待 Free 指南改字或有帳務書面證據，再定每隊／每席與補點；其他避讓 ID 沿前輪的新竹 1323、Firebase Devpost 與 Data Days 全額表單進入口。Envision 月度，若 App 說明更新 Android 地區、繁中 AI 或未成年人／資料處理，提前複核。
 
 計數：R 為有卡片實質更正的局部複核，既有整筆核實及僅日期變更均 0；三筆只讀仍屬 U。A 是一筆首次收錄機會。U=N−R；attempted 僅計整筆追查失敗並歸 U，和 R／A 不重疊，來源嘗試不按 URL 加計。使用 omp `task` 三組唯讀 scout（回報 `litellm/deepseek-flash-gmi:medium`），主代理重開決定性官方來源；未建立供應商帳戶、安裝、上傳、送件、領取或付款。發布驗收：`make check`、`make check-ui`、兩張實際卡片、同 SHA 的 Frontend QA 與 Pages、公開 JSON 及畫面內容核對。
+
+## 2026-11-29 19:05–19:10 Asia/Taipei｜N=1,286 · R=2 · A=1 · U=1,284 · attempted=0
+
+基準 `68c968b`，本機／遠端 `main` 相同，無開啟 PR、主線未保護，Pages 讀 `main:/`。無起始鎖，寫入前取鎖。保留使用者未追蹤的 `omp-maintenance-prompt.md`，避讓前輪未證實交付的新竹、BuildHybridAI、Foundry、Data Days、Fireflies 五案。非結案 1,159、嚴格複核逾期 6、七日內行動截止 43（12 冷卻）、已過結構化期限 0；高風險 101 為複核逾期、七日內截止、最新整筆失敗、暫時不限量與狀態含 `conflict` 的聯集。逾期∩高風險 6，逾期∩七日內截止 4。起始歷史 3,296 則、首來源主機 922（供應商覆蓋近似）。AutoClaw、HeyGen、AppWorks、臺大 RTC、Cities Deliver 已充分查核，保留到截止切換或新訊號。新案針對僅有 iOS 輔助看圖卡片、缺台灣 Android 繁中取得路徑。
+
+### 讀者決策
+
+- **主問題**：非高教教師或博士生看到臺師大 Claude 教學工作坊的表單還能開，11/29 晚間可否送件且合資格？原卡寫「主辦表單邀請高教教師及博士生，11/29 截止、11/30 發通知」；原判不能從可見表單推定，反例是校方的「其他」代表正式放寬且收至午夜。辨識證據是主辦明示放寬、受理狀態或精確時刻。`ntnu-emi-ai-engineering-math-workshop-2026` 晚間局部實讀：[主辦表單](https://forms.gle/68q8EsRqhZwEMpn6A)「誠摯邀請各系所教師及博士生踴躍參與」「報名截止日期：115年11月29日 (日)」；[單場行事曆](https://pr.ntnu.edu.tw/chirpy/ntnu_event.php?event=10908)雖列「教職員,學生,校友,其他」，不明示其他身分受理；[9/14 系列公告](https://ctld.ntnu.edu.tw/活動公告與報名/30192)只連最終場表單，沒有補時刻。結論：11/29 只核到日期，未證實晚上仍收、未證實其他身分受理，也不判一律不合格。先問承辦；已送件者等 11/30 通知。免費的是工作坊，不是 Claude 方案。
+- `alibaba-model-studio-token-plan-personal-new-user-discount`（局部、實質更正）：[活動頁](https://www.alibabacloud.com/en/campaign/ai-landing-page-token)在同一 Lite 卡同列「$3 / month」「$3 for the first month (regular $6)」，Essential 同理為 US$5／原價 US$10。[官方部落格](https://www.alibabacloud.com/blog/the-easiest-way-to-try-the-latest-models-in-one-place-token-plan-starting-at-%243-for-the-first-month_603799)明列「50% off the first month」，[總覽](https://www.alibabacloud.com/help/en/model-studio/token-plan-personal-overview)的 11/30 23:59:59（UTC+8）指優惠取得截止。月費欄改列 Lite 原價 US$6；年繳另列，不承諾套五折。FAQ 明列學生券不可用、可關自動續訂而非中途退訂。[一般付款](https://www.alibabacloud.com/help/en/user-center/instruction-of-payment-management/)按簽約主體，卡片需能通過 US$1 預授權；[實名總覽](https://www.alibabacloud.com/help/en/account/account-verification-overview)沒有明示新加坡本方案一律須完成實名，但產品總覽有已驗證身分購買上限。實際購買頁匿名轉登入，未核台灣帳號的首期、續期、年繳優惠、實名或過卡。Qwen4-Max 預覽退役規則未改；沒有證據證明本輪才改價或改條件。
+- `nccu-high-school-ai-entrepreneurship-camp-2026`（只讀，無卡片差異）：[主辦公告](https://cicii.nccu.edu.tw/news-66.html) 11/30 17:00、免費；worker 實讀 8/24 辦法，兩份簽名附件都須上傳、每場 80 人是上限而非餘位，既有卡已寫。公告入口匿名轉 Google 登入／CAPTCHA，未登入，未核實際收件。
+- `nthu-its-ai-certification-training-2027`（只讀，無卡片差異）：[正式公告第七至九點](https://ccd.nthu.edu.tw/event/1317)「收到錄取通知信件並於期限內繳交保證金者才視為報名成功」。11/30 23:59 先送申請，不用在截止前繳 NT$3,000；錄取後依通知繳，首考免費、補考 NT$3,200。公開[報名入口](https://ccd.nthu.edu.tw/regi/1317)轉校方登入，未見個別收件與席次。
+
+### 新案及去重
+
+- `google-talkback-ai-image-description-taiwan-free`：以套件 `com.google.android.marvin.talkback`、TalkBack／Android 無障礙套件及取得方式去重，與 iOS 的 Be My AI、Envision 及 Google Lookout 分開。[台灣商店](https://play.google.com/store/apps/details?id=com.google.android.marvin.talkback&hl=zh_TW&gl=TW)原始價格 TWD 0、11/24 更新列 17.1；[16.1 版本說明](https://support.google.com/accessibility/android/answer/16561624?hl=zh-Hant)明列 zh-TW；[使用指南](https://support.google.com/accessibility/android/answer/15341968?hl=zh-Hant)指出首次啟用、手動選單及 Pixel 9 起在支援 App 的自動描述。套件 Android 7 門檻不能拿來承諾 AI。讀者先更新、用非敏感畫面測手動選項。[17.1](https://support.google.com/accessibility/android/answer/18145136?hl=zh-Hant)的 Gemini 3.1 Flash-Lite 是圖片描述升級；[Gemini Live 視覺引導](https://support.google.com/accessibility/android/answer/18365638?hl=zh-Hant)還在逐步推出，不保證台灣帳號、繁中或同一免費條件。未安裝、登入或傳圖。
+- Lookout 留本節觀察：[台灣指向英文 Play](https://play.google.com/store/apps/details?id=com.google.android.apps.accessibility.reveal&hl=en&gl=TW)也寫「Image descriptions and Q&A available globally in English only」，不是繁中誤譯；[說明](https://support.google.com/accessibility/android/answer/9031274?hl=zh-Hant)仍把英文追問限美、英、加，不能裁決台灣追問。Seeing AI 留觀察：[台灣指向 Android 商店](https://play.google.com/store/apps/details?id=com.microsoft.seeingai&hl=zh_TW&gl=TW)標明免費與「all supported languages」，不等於繁中；[2023 Android 首發](https://blogs.microsoft.com/accessibility/seeing-ai-app-launches-on-android-including-new-and-updated-features-and-new-languages/)未列中文，也不能當現行完整清單。手冊 URL 的網頁讀取轉微軟首頁、匿名 HTTP 6 秒無正文；不再用重複查詢補證據。台灣 iOS 入口由 worker 讀為 404。兩案不新增資料卡。
+
+### 下輪優先與口徑
+
+1. 臺師大 11/29 日期截止後看同一主辦表單是否切換；11/30 查主辦通知／回信，只有公告或可辨識的停收訊號才裁決延長、席次或其他身分；結案退出每日。政大 11/30 17:00、清大 23:59 前後先看主辦公開的新公告及受理訊號；無登入後證據不填席次。
+2. 阿里雲 11/30 23:59:59 後比對活動頁與總覽是否撤首月價或延長。要判定台灣適用，須有合規的台灣帳號訂單價格／續訂列或官方書面確認；登入牆不重試。前輪 AutoClaw 今晚截止、HeyGen 月底窗口照既有交接；確認避讓解除後，12/1 優先對 Foundry 專屬計費公告及價目查區域 meter 和 idle 出帳。
+3. TalkBack 12/29 月度；若 Google 增列各機型 AI 門檻、視覺引導地區／語言或帳務則提前。Lookout 等說明與 Play 同步或有明確區域功能表；Seeing AI 等現行 Android 語言清單、台灣安裝證據或 iOS 上架，先看 Android 商店更新或官方產品頁，勿再靠舊 PDF 路徑。清大課號 1318 是未讀的新線索，不收；等 12/7 報名以校方活動頁找資格、押金與工具費。
+
+四個既有 ID 實讀；R 為兩筆有實質變更的局部複核，既有整筆核實及只換日期均 0；兩筆只讀屬 U。A 為 1 筆首次收錄，U=N−R，attempted 僅計既有 ID 整筆失敗，若有屬 U。保留原 IDs、首次收錄及歷史前綴，只追加一則首次收錄基準。三組 omp `task` 唯讀 scout（`litellm/deepseek-flash-gmi:medium`）完成；主代理實讀官方來源，未登入供應商、送件或付款。發布驗收入口：`make check`、`make check-ui`、本輪三張卡與篩選、同 SHA Frontend QA／Pages、公開資產及卡片。
