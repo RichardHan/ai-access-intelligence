@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-30T02:10:14+08:00",
-  "scope": "2026-11-30 02:05–2026-11-30 02:10 Asia/Taipei 局部複核 4 筆，新增 1 筆，整筆追查失敗 0 筆，其餘 1,283 筆既有紀錄未完成本輪複核。釐清 Polly、LiveKit 與 Hugging Face 的方案邊界、補多店 AI 送件文件，新增 Hanzo 開源及研究資源。",
+  "updated_at": "2026-11-30T03:10:27+08:00",
+  "scope": "2026-11-30 03:05–2026-11-30 03:10 Asia/Taipei 局部複核 4 筆，新增 0 筆，整筆追查失敗 0 筆，其餘 1,284 筆既有紀錄未完成本輪複核。更正 Cloudflare Tier 3 R2 預算與推論抵用、釐清 Firebase 免費交件、Orkas 迎新點數及 TPU 研究意願登記。",
   "offers": [
     {
       "id": "hanzo-open-source-research-credit-grants",
@@ -30766,8 +30766,8 @@
     },
     {
       "id": "cloudflare-startup-tier3",
-      "title": "Cloudflare新創：Tier3總額US$10,000，Workers AI自12月起不納入credits",
-      "summary": "Tier 3（自籌或募資少於 US$1M）核准總額 US$10,000、R2 上限 US$10,000；但 Workers AI 政策已改：對新加入新創自「Dec 1」起完全不納入 credits，$2,500（Tier 3）只是既有新創在 Dec 1 前的過渡上限。頁面未標年份，推定為 2026-12-01 但無官方文字。AI Gateway 仍不納入；較高 tiers 需合作投資方，不把 US$350,000 當一般 API 額度。條款區仍寫 Workers AI 上限 US$50,000，與新政策並存未互引；頁面宣傳 100% SLA 但內嵌條款排除 SLA 的衝突未解。",
+      "title": "Cloudflare 新創 Tier 3：US$10,000 總額不等於 Workers AI 預算",
+      "summary": "Cloudflare 為自籌或募資少於 US$1M 的 Tier 3 列 US$10,000 核准總額。新創 FAQ 寫自「Dec 1」起新加入者不能抵 Workers AI；既有 Tier 3 的 US$2,500 只列至該切換日，年份、時區及帳戶切換未明。R2 也不能按 US$10,000 編列：FAQ 特別列 Tier 3 上限 US$2,500，頁面總覽仍列跨級最高 US$10,000。先把推論獨立編列；台灣公司先問新創團隊確認資格、核准梯次及 SKU，再啟用付費功能。",
       "categories": [
         "FREE",
         "QUALIFICATION",
@@ -30793,14 +30793,15 @@
       "savings_usd": null,
       "valuation_scenario": null,
       "cancellation": "官方條款明示超額自動計費，贈額到期後向留存信用卡扣款（除非另簽預付合約）；需自行停止付費資源，具體取消流程未核",
+      "cost_note": "須留有效付款方式。Workers AI 自有每日 10,000 Neurons 免費量與新創點數不同；部分模型須付費方式。Workers Paid 帳戶每月最低 US$5，超過每日免費量另計 US$0.011／1,000 Neurons。AI Gateway 不抵新創點數；Unified Billing 是另購預付額度，官方列 5% 購買費，非免費轉抵。",
       "usable_duration": "最長一年，舊戶升額不延原到期",
-      "access_risk": "資格、容量及政策可能改變",
-      "verified_at": "2026-11-23T09:15:00+08:00",
+      "access_risk": "新創 FAQ 的 Workers AI 新加入排除，與內嵌條款跨級最高 US$50,000 文字並存；後者也明列實際上限依 tier、適用產品限制。不要用一般天花板或 2025 舊公告預算推論。宣傳 100% SLA 與條款排除 SLA 仍不一致。",
+      "verified_at": "2026-11-30T03:10:27+08:00",
       "discovered_at": "2026-10-23T18:01:35+08:00",
       "announcement_at": null,
       "previous_limit": null,
-      "review_cadence": "monthly",
-      "next_review_at": "2026-11-30T13:06:42+08:00",
+      "review_cadence": "daily",
+      "next_review_at": "2026-12-01T03:10:00+08:00",
       "priority": "watch",
       "eligibility": {
         "service_availability": "公開方案，具體地區條件未完整核實",
@@ -30813,16 +30814,16 @@
       "unknowns": [
         "個人資格、台灣帳戶／付款／身份條件及實際節省",
         "自籌 Tier3 與共通近12個月募資條件衝突；頁面宣傳100% SLA但內嵌條款排除SLA",
-        "Workers AI 新政策的「Dec 1」未標年份，推定 2026-12-01 但無官方文字",
-        "條款區仍寫 Workers AI 上限 US$50,000，與「Dec 1 起不納入」並存且未互引"
+        "FAQ 的「Dec 1」未標年份、時區或精確時刻；未明定跨日送件以申請、核准或入帳何時認定，亦未核既有帳戶的首張切換帳單。",
+        "條款區仍寫 Workers AI 跨級最高 US$50,000，未與 FAQ 切換文字同步；R2 實際抵用依核准 tier 與帳單明細，勿用全計畫最高額。"
       ],
       "sources": [
         {
           "url": "https://www.cloudflare.com/startups/",
           "label": "官方來源",
-          "scope": "現行Tier3及產品上限；官方回述Tier3由5000升10000、Tier1由250000升350000，非本庫既往快照",
-          "evidence": "2026-10-25 19:47 Asia/Taipei 實讀：Tier3總額US$10,000、Workers AI上限US$2,500，申請要件及排除、有效付款方式、超額／到期扣款；SLA及募資文字同頁矛盾",
-          "accessed_at": "2026-11-23T09:15:00+08:00"
+          "scope": "Tier 3 R2 特定上限、Workers AI 新舊梯次、排除項與自動扣款",
+          "evidence": "FAQ：「R2 Object Storage: Covered up to a $2,500 cap for Tier 3, $5,000 for Tier 2, and $10,000 for Tier 1.」「Effective Dec 1 and for all incoming startups: Workers AI is not covered by credits.」「For existing startups until Dec 1」Tier 3 為 US$2,500。內嵌條款：「up to $10,000 of Credits for any R2 service and $50,000 for Workers AI, the actual amount depends on your tier」；另列產品特定限制、超額自動出帳、到期扣款及必須留付款方式。較早紀錄（2026-11-23 查閱）保留 2026-10-25 對總額、申請門檻、SLA 與募資文案的查核。",
+          "accessed_at": "2026-11-30T03:07:27+08:00"
         },
         {
           "url": "https://developers.cloudflare.com/changelog/post/2026-08-07-workers-ai-unified-billing/",
@@ -30830,24 +30831,45 @@
           "scope": "Workers AI與AI Gateway統一計費與速率限制放寬",
           "evidence": "2026-10-25 19:47 Asia/Taipei 複核：此公告談購買的 AI Gateway 預付額度及統一計費，並未支持 Tier3 新創 Workers AI 上限；上限僅據新創方案頁",
           "accessed_at": "2026-11-23T09:15:00+08:00"
+        },
+        {
+          "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+          "label": "Workers AI 定價",
+          "scope": "獨立每日免費額度、超額及特定付費模型",
+          "evidence": "「10,000 Neurons per day at no charge」；付費方案超出免費量「$0.011 / 1,000 Neurons」；「Some models require a paid billing method」。並列 Workers Paid 與預付 AI Gateway credits 兩條不同付款路徑。",
+          "accessed_at": "2026-11-30T03:06:55+08:00"
+        },
+        {
+          "url": "https://developers.cloudflare.com/workers/platform/pricing/",
+          "label": "Workers 定價",
+          "scope": "Workers Paid 帳戶底費",
+          "evidence": "「for a minimum charge of $5 USD per month for an account」。",
+          "accessed_at": "2026-11-30T03:10:27+08:00"
+        },
+        {
+          "url": "https://developers.cloudflare.com/ai-gateway/features/unified-billing/",
+          "label": "AI Gateway Unified Billing",
+          "scope": "另購預付池及出帳條件",
+          "evidence": "「you must purchase and load credits into your Cloudflare account」「A 5% fee is applied to all credits purchased through Unified Billing.」設為 Unified billing 的 Workers AI 呼叫從預付餘額扣除；若餘額罕見轉負，差額向留存付款方式收取。",
+          "accessed_at": "2026-11-30T03:07:27+08:00"
         }
       ],
-      "verification_scope": "2026-11-23 09:09 實讀 Cloudflare for Startups 官網與 Workers AI Changelog：Tier 3 額度為 $10,000，確認自 Dec 1 起新加入新創之 Workers AI 完全不納入 credits（既有新創至 Dec 1 前適用 Tier 3 $2,500 上限）。",
+      "verification_scope": "2026-11-30 局部複核新創產品 FAQ／內嵌條款、R2 分級、Workers AI 計價與 AI Gateway 預付費用；未核台灣公司核准、既有戶切換帳單、合約條款優先順序。",
       "record_type": "opportunity",
       "vpn_research": {
         "status": "not_verified",
         "additional_cost_usd": null,
         "eligibility_note": "VPN僅是網路情境；不授予身分、居住、門號或帳單資格。未推薦或操作跨區繞限制。"
       },
-      "status": "conditional",
+      "status": "terms_conflict",
       "priority_score": 17.3,
       "priority_tier": "B",
-      "priority_note": "官方來源·需符合條件·零設定費·台灣未標記·較費工/未知·有資格門檻",
+      "priority_note": "官方來源·官方條款有差異·零設定費·台灣未標記·較費工/未知·有資格門檻",
       "legal_status": "not_verified",
       "quota_details": {
         "tier3_total_usd": 10000,
-        "r2_cap_usd": 10000,
-        "workers_ai": "新加入新創自「Dec 1」起不納入 credits；既有新創至 Dec 1 前 Tier3 US$2,500／Tier2 US$10,000／Tier1 US$50,000",
+        "r2_cap_usd": 2500,
+        "workers_ai": "新創 FAQ：自「Dec 1」起新加入者不抵；既有 Tier 3／2／1 在切換前列 US$2,500／US$10,000／US$50,000。實際生效年、時區及帳戶分界待確認。",
         "form": "Cloudflare 產品 credits"
       }
     },
@@ -77036,7 +77058,7 @@
     },
     {
       "id": "orkas-free-desktop-five-hundred-lifetime-credits",
-      "title": "Orkas Free：桌面多代理 500 終身 credits，須在 App 內登入領取",
+      "title": "Orkas Free：桌面版仍列 500 迎新點，領取與效期先查",
       "record_type": "opportunity",
       "status": "conditional",
       "verification": "Official",
@@ -77051,32 +77073,32 @@
       ],
       "setup_cost_usd": 0,
       "recurring_cost_usd": 0,
-      "cost_note": "Free 方案 US$0/月、官方未要求信用卡；500 為一次性終身 credits（不按月補充），用完可自帶 API key 繼續使用而不扣 Orkas credits。付費 Lite US$5.99/月起（Card／Link 自動續訂）或單月 US$6.99（支援支付寶、不自動續訂）。",
+      "cost_note": "Free 為 US$0／月，不含月度補點；首頁另列 500 迎新點。定價頁另售 1,000 Lifetime credits（一般 US$3.99、會員 US$2.99），不可把付費點數的效期套到迎新點。Lite US$5.99／月起；自帶金鑰不扣 Orkas 點數，但由所選服務商依各自帳務計價。",
       "effort_minutes_max": 10,
-      "effort_basis": "分析者估計：下載 macOS／Windows 桌面 App 並登入領取，不含試用模型",
+      "effort_basis": "分析者估計：下載 macOS／Windows 桌面 App 並檢查帳戶權益，不含模型驗證",
       "taiwan": "Unknown",
       "regions": [],
-      "usage_type": "一次性 500 終身 credits（模型輸入輸出、網路搜尋、圖片、語音、connector 共用）",
+      "usage_type": "桌面版首頁所列 500 迎新點；兌領與效期未公開確認",
       "quota_classification": "HIGH BUT LIMITED",
       "limited_confirmed": true,
-      "quota_details": "官方：「Lifetime credits: 500」；「New users claim their welcome credits by signing in to the desktop app; web login does not grant them.」；「Monthly and lifetime credits … Monthly credits are used first, followed by lifetime credits.」官方費率例：model input 60～120 credits/1M tokens、web search 0.5 credits/search、image 12 credits/image。",
+      "quota_details": "首頁渲染後顯示「Free · Welcome credits · 500」；現行定價表未列迎新點效期或桌面與網頁的領取區別。另售 1,000 Lifetime credits，與 500 迎新點分開。",
       "usable_benefit_usd": null,
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
-      "usable_duration": "500 credits 為終身額度、不重置；Free 方案本身無到期日。",
+      "usable_duration": "當期公開定價頁未載 500 迎新點有效期間，也未列 Free 方案固定結束日。",
       "cancellation": "Free 無訂閱可取消；付費訂閱為 Card／Link 自動續訂，可於帳戶頁取消，單月方案不自動續訂。",
       "access_risk": "credits 只用於 Orkas 內建模型與服務，自帶 key 的呼叫不扣點；免費層雲端儲存僅 100 MB、最多 5 個共享專案；「open source」為頁面宣稱，未核授權檔。",
       "eligibility": {
         "service_availability": "macOS／Windows 桌面 App；官方頁未列國別限制。",
-        "account_eligibility": "需 Orkas 帳號並在桌面 App 登入才能領 500 credits；網頁登入不發放。",
+        "account_eligibility": "首頁在 macOS／Windows 桌面版下載區宣傳 500 迎新點；未確認個別帳戶會否取得、是否僅限桌面登入或須手動領取。",
         "billing_country": "Free 方案頁未要求付款方式；付費方案以 Stripe 結帳（Card／Link，單月支援支付寶），稅外加。",
         "identity_residency": "頁面與 FAQ 未列居住或國籍條件。",
         "terms_restrictions": "credits 不得轉讓；禁止以共享帳號或轉售方式取得；自帶 key 的服務不計入 Orkas credits。",
         "taiwan_note": "Unknown：官方頁未列國家白名單或排除，亦未列台灣；未實測下載與登入領取。"
       },
       "unknowns": [
-        "500 終身 credits 是否可全額折抵 Claude Opus 5.5／GPT-6.1 Sol 等代管 frontier 模型",
+        "500 迎新點的入帳條件、效期、登入途徑與可抵扣的指定代管模型；須以 App 帳戶權益或官方確認為準",
         "免費層 100 MB 儲存與 5 專案上限在實務上的很快用盡風險",
         "台灣帳號、稅務與支付寶以外付款方式",
         "「open source」授權範圍（頁面宣稱，未核 LICENSE）"
@@ -77086,27 +77108,34 @@
         "additional_cost_usd": null,
         "eligibility_note": "換 IP 不授予帳號、學籍或地區資格；本輪未操作跨區或 VPN。"
       },
-      "verified_at": "2026-11-09T05:15:00+08:00",
+      "verified_at": "2026-11-30T03:08:36+08:00",
       "discovered_at": "2026-11-09T05:15:00+08:00",
       "announcement_at": null,
       "previous_limit": null,
       "review_cadence": "monthly",
-      "next_review_at": "2026-12-09T12:00:00+08:00",
-      "verification_scope": "2026-11-09 05:15 實讀官方 pricing 頁與 FAQ：Free US$0、500 終身 credits、須桌面 App 登入領取、無卡與付費層價格。未下載、未登入、未付款。",
+      "next_review_at": "2026-12-30T03:08:00+08:00",
+      "verification_scope": "2026-11-30 局部複核公開首頁渲染與定價：500 迎新點仍宣傳，與另購 Lifetime credits 區分；已核自帶金鑰不扣點。未安裝、未登入及未核入帳、效期與地區。",
       "offer_validity": "officially_advertised",
-      "terms_compliance": "conditional_on_desktop_app_login_no_resale_and_credit_scope",
+      "terms_compliance": "conditional_on_account_eligibility_no_resale_and_credit_scope",
       "sources": [
         {
           "url": "https://orkas.ai/pricing/",
-          "scope": "Free 方案額度、領取方式、付費層與費率（2026-11-09 05:15 讀取）",
-          "evidence": "「Free／500 bonus credits／New users can claim them by signing in to the desktop app／$0 / month」「Lifetime credits: 500」「Is Orkas free? Yes. You can use Orkas without a subscription and get 500 bonus credits … New users claim their welcome credits by signing in to the desktop app; web login does not grant them.」「Services configured with your own Key do not use Orkas credits.」",
-          "accessed_at": "2026-11-09T05:15:00+08:00"
+          "scope": "Free 方案、另購點數及自帶金鑰計價",
+          "evidence": "「Free」「$0 / month」；另售「Lifetime credits: 1,000」「Standard users $3.99」「Members $2.99」；「Services configured with your own Key do not use Orkas credits.」當期 Free 卡與 FAQ 未給 500 的效期或領取機制。較早紀錄（2026-11-09）：曾列「Lifetime credits: 500」「New users claim their welcome credits by signing in to the desktop app; web login does not grant them.」。",
+          "accessed_at": "2026-11-30T03:07:41+08:00"
+        },
+        {
+          "url": "https://orkas.ai/",
+          "label": "Orkas 首頁（公開瀏覽器渲染）",
+          "scope": "500 迎新點文案及桌面版入口",
+          "evidence": "匿名瀏覽器渲染後在下載旁顯示「Free · Welcome credits · 500」，頁尾亦顯示「500 credits」「macOS & Windows」；未經登入確認入帳。",
+          "accessed_at": "2026-11-30T03:08:36+08:00"
         }
       ],
       "priority_score": 19.4,
       "priority_tier": "A",
       "priority_note": "官方來源·需符合條件·免費·台灣未標記·≤10分鐘",
-      "summary": "AI 桌面多代理 App：Free US$0/月、免卡，新用戶在桌面 App 登入可領 500 一次性終身 credits（網頁登入不發放），用於內建模型、網路搜尋、圖片與語音；自帶 API key 的呼叫不扣 Orkas credits。500 不按月補充，用完需買 Lifetime credits 或訂閱 Lite US$5.99/月起；免費層含 100 MB 雲端儲存與最多 5 個共享專案。官方頁未列地區限制，台灣資格未實測。"
+      "summary": "Orkas 桌面 App 的 Free 方案仍為 US$0／月；首頁渲染後在下載區列 500 迎新點，但現行定價頁未承諾終身有效、只在桌面登入發放或網頁登入不發。先看實際帳戶權益，再使用代管模型或購點。另售的 1,000 終身點不是迎新贈額；自帶金鑰走供應商帳務。Free 仍含 100 MB 共享儲存及最多 5 個自有共享專案。"
     },
     {
       "id": "velork-hobby-free-two-thousand-credits",
@@ -79717,20 +79746,16 @@
     },
     {
       "id": "google-tpu-research-cloud-free-quota",
-      "title": "Google TPU Research Cloud：核准後免費Cloud TPU配額，TPU以外GCP自付",
-      "summary": "官方稱TRC提供超過1,000台Cloud TPU的叢集，獲推薦者可在自己的GCP專案取得免費TPU配額，採滾動邀請、『任何人都可表達意願』。免費範圍僅TPU本身：官方明列其他GCP服務不免費，驅動TPU的小型VM（n1-standard-2）與GCS bucket費用自付，官方稱通常極少。配額以暫時性（temporary）授予，數量與期限未公布；TRC配額不能用於Vertex／CAIP工作流。獲選者有公開研究成果與回饋義務。",
+      "title": "Google TPU Research Cloud：只收未來配額意願，TPU 以外另計費",
+      "summary": "Google TRC 的現行表單寫配額供不應求，只能登記未來取得配額的意願，每人一份且不能查進度；舊申請表已停收，不宜拿來排定專案算力。獲邀才有暫時 Cloud TPU 配額，驅動用 VM 與 GCS 儲存自付，不能用在 Vertex／CAIP，並須公開研究成果、提供回饋。台灣研究者的核准及等候時間未明。",
       "categories": [
-        "FREE",
-        "QUALIFICATION",
-        "HIGH-QUOTA"
+        "QUALIFICATION"
       ],
       "views": [
-        "developer",
-        "free",
-        "quota"
+        "developer"
       ],
       "setup_cost_usd": 0,
-      "recurring_cost_usd": 0,
+      "recurring_cost_usd": null,
       "effort_minutes_max": 90,
       "effort_basis": "分析者估計：撰寫研究說明、建GCP專案並在核准後設定配額；不含滾動邀請的等待時間（官方未給審核期）",
       "taiwan": "Unknown",
@@ -79746,22 +79771,22 @@
       "cancellation": null,
       "usable_duration": "官方只寫配額以 temporary basis 授予、並在數分鐘內可用；未公布單次配額期限或是否可續。",
       "cost_note": "TPU免費。官方FAQ：「While Cloud TPUs are free to use for TRC participants, other GCP services are not.」驅動用VM與GCS自付，官方稱「These costs are generally minimal.」故仍非零帳單成本，且需可用的GCP計費帳戶（是否需綁卡未載明）。",
-      "access_risk": "核准制＋滾動邀請，通過與否、配額大小與期限均由Google決定；TPU以外資源自付；配額不支援Vertex/CAIP工作流；須公開成果。",
-      "verified_at": "2026-11-23T14:08:00+08:00",
+      "access_risk": "現行表單只收意願，送件不保證排期或核准，不提供進度查詢；單案配額、TPU 型號與期限未公布。TPU 以外資源另付；配額不支援 Vertex／CAIP。",
+      "verified_at": "2026-11-30T03:10:27+08:00",
       "discovered_at": "2026-11-09T14:14:00+08:00",
       "announcement_at": null,
       "previous_limit": null,
       "review_cadence": "monthly_or_new_signal",
       "next_review_at": "2026-12-07T14:08:00+08:00",
       "priority": null,
-      "priority_score": 17.8,
-      "priority_tier": "B",
-      "priority_note": "官方來源·申請審核制·免費·台灣未標記·較費工/未知·有資格門檻",
-      "status": "application_based",
+      "priority_score": 12.8,
+      "priority_tier": "D",
+      "priority_note": "官方來源·有限度開放·零設定費·台灣未標記·較費工/未知·有資格門檻",
+      "status": "limited_availability",
       "legal_status": "not_verified",
       "eligibility": {
         "service_availability": "官方：「TRC enables researchers to access a cluster of more than 1,000 Cloud TPU devices.」獲接受者可「access to Cloud TPUs at no charge」；免費範圍僅TPU，其他GCP服務自行付費。",
-        "account_eligibility": "「Anyone can express interest in joining the program by signing up at sites.research.google/trc.」需有Google Cloud Platform專案以接受配額；獲選者須公開研究成果、提供回饋並遵守Google AI Principles。",
+        "account_eligibility": "官方頁的 Express interest 連到未來配額意願表，每人一份，有可分配名額才聯絡；舊申請表不收回覆。獲邀者須有 Google Cloud 專案接受配額，並公開成果、回饋及遵守 Google AI Principles。",
         "billing_country": "未載明國別限制；TPU以外GCP資源依一般GCP計費條款。",
         "identity_residency": "官方未列國籍、居住地或機構身分限制，僅要求接受Google條款與隱私權政策。",
         "terms_restrictions": "義務包含「Share their TRC-supported research with the world through peer-reviewed publications, open source code, blog posts, or other means」與回饋；「Cloud TPU quota granted under the TRC program is not compatible with CMLE / CAIP / Vertex-based workflows」；商用與否未載明。",
@@ -79772,9 +79797,10 @@
         "台灣研究者申請是否需機構或學術身分（官方未列）",
         "是否允許商業用途",
         "配額到期後續期條件",
-        "建GCP專案是否需綁信用卡"
+        "建GCP專案是否需綁信用卡",
+        "目前等候時間與台灣研究者實際核准條件；匿名僅見意願表明文，未確認登入後欄位"
       ],
-      "verification_scope": "2026-11-23 14:08 實讀 Google TPU Research Cloud (TRC) 官網（https://sites.research.google/trc/），確認科研團隊免費 TPU 配額申請管道持續開放。",
+      "verification_scope": "2026-11-30 局部複核 TRC 官網連結、現行意願表與已關閉舊表單，並對 FAQ 確認只免 TPU、VM／儲存另付。未核停收起日、台灣核准、排隊時間與單案配額。",
       "sources": [
         {
           "url": "https://sites.research.google/trc/about/",
@@ -79787,13 +79813,27 @@
           "scope": "申請方式、免費邊界、配額性質、工具限制",
           "evidence": "「Anyone can express interest in joining the program by signing up at sites.research.google/trc. Invitations are sent out to approved applicants on a rolling basis.」「When an invitation is accepted, free Cloud TPU quota is granted to the invitee's Google Cloud Platform project on a temporary basis」「While Cloud TPUs are free to use for TRC participants, other GCP services are not.」「These costs are generally minimal.」「Cloud TPU quota granted under the TRC program is not compatible with CMLE / CAIP / Vertex-based workflows」",
           "accessed_at": "2026-11-23T14:08:00+08:00"
+        },
+        {
+          "url": "https://forms.gle/uwWjUewyxZ5okL3W7",
+          "label": "Google TRC 現行 Express interest 表單",
+          "scope": "登記意願而非正式配額、無審查進度",
+          "evidence": "「TRC is currently oversubscribed; to express interest in potential future placement please complete this form.」「Only one submission per person will be considered」「It is not possible to receive updates on the status of your submission」。主頁原始連結為本表；未登入或送出。",
+          "accessed_at": "2026-11-30T03:10:27+08:00"
+        },
+        {
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSeBXCs4vatyQUcePgRKh_ZiKhEODXkkoeqAKzFa_d-oSVp3iw/viewform",
+          "label": "Google TRC 舊申請表",
+          "scope": "原申請入口目前停收",
+          "evidence": "轉 closedform，具名「Accelerate your research with the TPU Research Cloud」並明寫「表單已不接受回覆」。未標停止收件日期。",
+          "accessed_at": "2026-11-30T03:10:27+08:00"
         }
       ],
       "record_type": "opportunity",
-      "evidence_notes": "兩頁皆為靜態HTML完整可讀（about 以原生抓取、FAQ 以原生抓取）。無JS牆、無需登入。未見任何台灣或國別白名單。",
+      "evidence_notes": "About 與 FAQ 只解釋核准權益；以實際連結表單裁決目前取得途徑。首次觀察停收與意願登記為 2026-11-30，變更日起未知。",
       "gaps": [
-        "未找到任何公布配額數量或期限的頁面（about/FAQ 均無）",
-        "未查TRC的申請表單問題內容（表單為Google Forms，未提交）"
+        "About／FAQ 無單案額度與有效期限",
+        "未登入確認現行意願表的國別或機構欄位"
       ]
     },
     {
@@ -90769,7 +90809,7 @@
     {
       "id": "google-buildhybridai-2026-firebase-ai-logic",
       "title": "Google #BuildHybridAI 2026（Devpost）：Firebase AI Logic 裝置端＋雲端混合推論，總獎金 US$30,000，台北 2026-12-01 06:00 交件截止",
-      "summary": "Google 主辦、Devpost 執行的免費線上黑客松，總獎金 US$30,000。使用 Firebase AI Logic 建立混合推論應用。需要進階模型臨時配額者，最後一輪於台北 11/26 02:00 截止，須先建立 Devpost 專案並通過身分驗證。台灣參賽者須滿 20 歲，台北 12/1 06:00 前交件。參賽可使用免費層。",
+      "summary": "台灣年滿 20 歲且符合規章者，仍可在 12/1 06:00（台北）前用免費層交 #BuildHybridAI 作品，不必申請進階模型配額。11/26 02:00 已過的是選用配額末輪，而非交件截止。想維持零支出，先測裝置端與 Spark 雲端替代路徑，選標示不用計費的模型；Nano Banana 圖像生成需計費。已有四天配額者也應確認有效時間，不宜讓評審測試依賴短期帳戶。",
       "record_type": "opportunity",
       "status": "active",
       "verification": "Official",
@@ -90798,29 +90838,29 @@
       "quota_details": "大獎 US$10,000、第二名 US$7,000、第三名 US$4,000，iOS、Android、Web／Chrome 最佳應用各 US$3,000。官方規章列各獎一個名額。",
       "usable_duration": "主交件 2026-11-30 14:00 PT（台北 2026-12-01 06:00）截止。最後一輪進階模型配額申請至 11/25 10:00 PT（台北 11/26 02:00），預定 11/27 PT 發放，有效四天。評審 12/10–12/16 PT，預定約 12/21 PT 公布。",
       "setup_cost_basis": "運用免費層即可開始；競賽及主辦臨時配額申請均不需購買。",
-      "cost_note": "Spark 的 Gemini Developer API 免費層免付款方式，部分模型及功能有使用限制。連結 Cloud Billing 升級 Blaze 後，Gemini Developer API 全部用量按量計費，多數專案須預付。其他 Firebase 服務依各自免費使用範圍。規章列臨時配額外及逾四天窗口所生費用由使用者負擔。",
+      "cost_note": "保留 Spark（不連 Cloud Billing）可用 Gemini Developer API 部分模型，例如 Gemini 3.8 Flash；Nano Banana 2.1 圖像生成標 billing required。Blaze 的 Gemini Developer API 全部用量按量計費，多數專案須預付。主辦臨時帳戶只從核發日起四天，配額外及逾期所生費用由使用者負擔；其他 Firebase 服務依各自免費範圍。",
       "valuation_scenario": null,
       "cancellation": "不適用（免費報名）；規則載官方得修改或取消競賽，獎項由評審依評分標準裁量。",
       "access_risk": "額外配額須有已建立的 Devpost 專案，每專案每輪一個帳戶，團隊由一人申請。表單姓名須與 Devpost 及證件一致。通過資格審查後由 Didit 核對政府證件及自拍。未曾獲批的專案優先，最終輪逾期申請不予核准。Firebase AI Logic 需 App Check（交件可用 debug token）。裝置端功能有硬體及 OS 條件。",
-      "verified_at": "2026-11-25T04:08:12+08:00",
+      "verified_at": "2026-11-30T03:08:44+08:00",
       "discovered_at": "2026-11-14T19:18:00+08:00",
       "announcement_at": "2026-11-11",
       "previous_limit": null,
       "deadline_at": "2026-12-01T06:00:00+08:00",
       "expires_at": null,
       "review_cadence": "daily",
-      "next_review_at": "2026-11-26T02:05:00+08:00",
-      "verification_scope": "2026-11-25 台北時間局部複核主辦規章、活動頁及公開配額表單。核對兩種截止、團隊配額、身分驗證、政府機構聘僱排除及交件要求。實際收件、配額餘量與重複申請適用性待核。",
+      "next_review_at": "2026-12-01T02:00:00+08:00",
+      "verification_scope": "2026-11-30 局部複核規章 §3–6、Firebase 計費及模型文件：免費層交件、選用配額截止、指定模組計費、評審可用期。未核登入後交件、個別配額、裝置支援及稅務。",
       "eligibility": {
         "service_availability": "Devpost 線上競賽，適用官方規章所列居住地、制裁及利益衝突條件。各項 Firebase 功能地區條件待核。",
         "account_eligibility": "需 Devpost 帳號並在賽期內完成提交。可個人、團隊或代表組織參賽。規章排除受僱於政府機構的個人或組織，代表雇主或組織參賽須獲其同意。團隊全員須符合資格並列於 Devpost 專案。",
         "billing_country": "無報名費；獎金以美元發放，得獎者須完成稅務與身分文件（規則由 Google 與 Devpost 處理，細節未核）。",
         "identity_residency": "競賽規章明列台灣參賽者須年滿 20 歲。額外臨時帳戶配額另須 Didit 身分驗證。",
-        "terms_restrictions": "既有 app 須在賽期開始後有重大更新並說明。GitHub／GitLab repo 須公開、附開源授權且在執行時呼叫 Firebase AI Logic。應用須支援英文，提交須附作品、說明與公開 YouTube 示範影片，非英文材料須提供英文翻譯。",
+        "terms_restrictions": "既有 app 須在賽期開始後有重大更新並說明。公開 GitHub／GitLab repo 須有開源授權並實際呼叫 Firebase AI Logic，App Check 允許 debug token；應用須支援英文並附說明與公開 YouTube 示範（英文或字幕，僅前 3 分鐘可能受評）。規章要求作品在評審期間結束（12/16 14:00 PT）前可供評審免費測試，不得公開 production API keys。",
         "taiwan_note": "Yes：官方 Rules 以「at least twenty years old in Taiwan」明文把台灣列入適用範圍（不是排除名單），因此台灣參賽者需滿 20 歲；未核獎金匯入台灣的稅務處理與 Firebase 在台灣的完整服務條款。"
       },
       "unknowns": [
-        "公開表單仍可讀。實際收件、核准結果、可發帳戶數與各模型用量上限待核",
+        "未驗證 Devpost 登入後實際交件；進階配額末輪已按規章結束，已核發帳戶的個別期限與餘量待核",
         "Spark 適用模型的個別免費額度及完整 Firebase 服務地區",
         "台灣獎金稅務與扣繳",
         "iOS 裝置與 OS 精確門檻、App Check 正式用量與費用",
@@ -90859,16 +90899,16 @@
         {
           "url": "https://firebase.google.com/docs/ai-logic/pricing",
           "label": "Firebase 官方計費文件",
-          "scope": "Spark 免卡免費層與 Blaze 計費",
-          "evidence": "Spark 的 Gemini Developer API 免費層不需付款方式且只提供部分模型與功能。專案連結 Cloud Billing 後升級 Blaze，Gemini Developer API 全部用量按量計費，多數專案須預付。其他 Firebase 服務適用各自的免費使用範圍。",
-          "accessed_at": "2026-11-24T06:08:59+08:00"
+          "scope": "Spark 免卡免費層、Blaze 計費與配額界線",
+          "evidence": "Gemini Developer API 免費層「without having to provide a payment method」「limited access to certain models」；「you do not link your project to a Cloud Billing account」。Blaze 則「all usage … is pay-as-you-go pricing」，多數專案要求預付；以各服務及模型文件判斷免費邊界。",
+          "accessed_at": "2026-11-30T03:06:55+08:00"
         },
         {
           "url": "https://firebasehybridaihackathon.devpost.com/rules",
           "label": "Devpost 主辦規章",
-          "scope": "主賽與配額截止、參賽排除、重複申請與交件",
-          "evidence": "第 3–6 節列台灣門檻 20 歲、政府機構聘僱排除、雇主同意及團隊全員資格。主賽 11/30 14:00 PT 交件。最終配額 11/25 10:00 PT 截止，11/27 PT 預定發出，核准帳戶效期四天。後續輪次可替新專案再申請。作品須支援英文，公開 repo 須附開源授權，並提交公開示範影片。",
-          "accessed_at": "2026-11-25T04:08:12+08:00"
+          "scope": "免費無配額交件、台灣年齡、兩個截止及評審測試期",
+          "evidence": "§5「All required tools, including Firebase AI Logic and Gemini Nano 4, can be used at no cost through the free tier.」進階配額只供「billing-required models」選用；§3「at least twenty years old in Taiwan」；§4 交件「2:00 P.M. PT on Nov 30, 2026」；§6「free of charge and without any restriction … until the Judging Period ends」。較早紀錄（11/25）：政府機構聘僱排除、雇主同意、團隊全員資格，末輪 11/25 10:00 PT 截止，11/27 PT 預定發、效期四天，後續輪次可替新專案再申請。",
+          "accessed_at": "2026-11-30T03:06:55+08:00"
         },
         {
           "url": "https://firebasehybridaihackathon.devpost.com/",
@@ -90883,6 +90923,13 @@
           "scope": "最終輪逾期處理、帳戶分配與名稱及驗證要求",
           "evidence": "表單說明最終輪逾期不會核准。須先於 Devpost 建好專案，團隊一人申請。姓名與 Devpost 及證件一致，資格通過後由 Didit 核對證件與自拍。每輪帳戶有限，先給未獲帳戶的專案，有剩餘才考慮已獲帳戶的專案。",
           "accessed_at": "2026-11-25T04:07:57+08:00"
+        },
+        {
+          "url": "https://firebase.google.com/docs/ai-logic/models",
+          "label": "Firebase AI Logic 支援模型",
+          "scope": "示例模型的 Cloud Billing 門檻",
+          "evidence": "Gemini 3.8 Flash「billing not required」；Gemini Nano Banana 2.1「billing required」。免費雲端文字推論不是圖像生成額度。",
+          "accessed_at": "2026-11-30T03:08:44+08:00"
         }
       ],
       "priority_note": "官方來源·方案仍列示·免費·台灣Yes·時間未知",
@@ -107683,31 +107730,27 @@
       ]
     }
   ],
-  "latest_research_at": "2026-11-30T02:10:14+08:00",
+  "latest_research_at": "2026-11-30T03:10:27+08:00",
   "last_research_run": {
-    "started_at": "2026-11-30T02:05:39+08:00",
-    "completed_at": "2026-11-30T02:10:14+08:00",
+    "started_at": "2026-11-30T03:05:40+08:00",
+    "completed_at": "2026-11-30T03:10:27+08:00",
     "reviewed_ids": [
-      "amazon-polly-free-tier-monthly-characters",
-      "taiwan-multi-store-ai-upgrade-tier3-2026",
-      "livekit-startup-separate-inference-cloud",
-      "huggingface-community-gpu-grant-watch"
+      "cloudflare-startup-tier3",
+      "google-buildhybridai-2026-firebase-ai-logic",
+      "orkas-free-desktop-five-hundred-lifetime-credits",
+      "google-tpu-research-cloud-free-quota"
     ],
-    "new_ids": [
-      "hanzo-open-source-research-credit-grants"
-    ],
+    "new_ids": [],
     "attempted_failed_ids": [],
-    "unreviewed_existing_count": 1283
+    "unreviewed_existing_count": 1284
   },
-  "generated_at": "2026-11-30T02:10:14+08:00",
+  "generated_at": "2026-11-30T03:10:27+08:00",
   "reviewed_ids": [
-    "amazon-polly-free-tier-monthly-characters",
-    "taiwan-multi-store-ai-upgrade-tier3-2026",
-    "livekit-startup-separate-inference-cloud",
-    "huggingface-community-gpu-grant-watch"
+    "cloudflare-startup-tier3",
+    "google-buildhybridai-2026-firebase-ai-logic",
+    "orkas-free-desktop-five-hundred-lifetime-credits",
+    "google-tpu-research-cloud-free-quota"
   ],
   "attempted_failed_ids": [],
-  "new_ids": [
-    "hanzo-open-source-research-credit-grants"
-  ]
+  "new_ids": []
 }
