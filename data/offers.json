@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-29T14:12:55+08:00",
-  "scope": "2026-11-29 14:05–2026-11-29 14:12 Asia/Taipei 局部複核 3 筆，新增 1 筆，整筆追查失敗 0 筆，其餘 1,278 筆既有紀錄未完成本輪複核。釐清中華電信開通贈點、Cursor 學生續訂與 Google Skills 學習額度；新增 ModelRunner 開源推論額度。",
+  "updated_at": "2026-11-29T15:10:15+08:00",
+  "scope": "2026-11-29 15:05–2026-11-29 15:10 Asia/Taipei 局部複核 2 筆，新增 2 筆，整筆追查失敗 0 筆，其餘 1,280 筆既有紀錄未完成本輪複核。釐清 HeyGen 免費語音型號與網頁影片地區額度，新增 VoAI 與雅婷語音合成試用。",
   "offers": [
     {
       "id": "octoparse-ai-free-new-user-five-credit",
@@ -23236,7 +23236,7 @@
     },
     {
       "id": "heygen-free-three-monthly-noncommercial-videos",
-      "title": "HeyGen Free：免卡每月最多3部一分鐘影片，僅限非商用",
+      "title": "HeyGen 網頁 Free：免卡、每月 1–3 部影片依地區，非 API 額度",
       "summary": "免卡 US$0、每月最多 3 部一分鐘影片、有浮水印（比較表 Free 不提供移除浮水印）；官方 FAQ 逐字「no credit card required」。2026-11-16 複核條款：Free 輸出僅授權「personal, non-commercial, and internal evaluation purposes」，明文禁止出售、再授權、散布、變現、廣告、客戶工作與營收產品；禁止「Create more than one account to benefit from Our Services」——不是字面上的每人一帳號。18 歲以上。價格頁 Free 的 Export resolution 沒有數值，不得推測解析度。台灣註冊與 IP 可用性未核。",
       "categories": [
         "FREE"
@@ -23258,9 +23258,9 @@
       "savings_usd": null,
       "valuation_scenario": null,
       "cancellation": "純Free不用卡；可於帳戶設定刪除帳號。另選付費方案自動續費，非本免費額度。",
-      "usable_duration": "每月最多3部影片，每部最多1分鐘；重置日未核",
+      "usable_duration": "每月 1–3 部依地區，每部最長 1 分鐘；重置日與台灣配額待核。",
       "access_risk": "免費輸出不可商用；須有肖像、聲音及素材使用同意，服務可變更Free功能。",
-      "verified_at": "2026-11-16T01:17:00+08:00",
+      "verified_at": "2026-11-29T15:09:52+08:00",
       "discovered_at": "2026-10-27T13:04:49+08:00",
       "announcement_at": null,
       "previous_limit": null,
@@ -23270,18 +23270,18 @@
       "status": "active_verified",
       "legal_status": "not_verified",
       "eligibility": {
-        "service_availability": "公開Free方案免信用卡，每月最多3部、每部最多1分鐘影片；現行定價頁確認輸出帶有HeyGen浮水印。",
-        "account_eligibility": "18歲以上，每人僅限一個Free帳戶；免費輸出嚴格限制為個人非商業用途與內部評估。",
+        "service_availability": "網頁 Free 定價列有浮水印影片，每部最長 1 分鐘；說明中心列每月 1–3 部依地區而定。",
+        "account_eligibility": "須年滿 18 歲；主條款禁止 Free 用戶為取得服務利益建立多個帳戶，未寫成字面上的每人一帳戶。",
         "billing_country": "Free方案標價US$0，免提供信用卡；台灣註冊與付款未測。",
         "identity_residency": "官方所讀頁未明示台灣帳戶保證，出口管制限制另適用。",
         "terms_restrictions": "須取得肖像、聲音及素材權利；Free輸出禁止商業使用、廣告、轉授權、重分發或變現；禁止多帳號重複領取。",
-        "taiwan_note": "Unknown：公開頁可讀不證台灣個人實際開戶或使用資格；不以跨區規避。"
+        "taiwan_note": "Unknown：官方未公布台灣帳戶分配到的 1–3 部影片數，註冊或 IP 可用性未實測。"
       },
       "unknowns": [
         "台灣註冊、IP 可用性與帳單國家",
         "每月重置基準、未用完影片是否結轉，以及 premium 功能試用額度",
         "Free 的匯出解析度：比較表該欄沒有數值（1080p 起自 Creator）",
-        "Voice Supplemental Terms 對擬定語音流程的適用性",
+        "Video Agent 列每月 3 部；是否疊加或占用主影片額度未核。",
         "「internal evaluation」是否允許在營利公司內部使用，條款未進一步定義"
       ],
       "sources": [
@@ -23294,19 +23294,31 @@
           "accessed_at": "2026-11-16T01:13:00+08:00"
         },
         {
+          "url": "https://help.heygen.com/en/articles/15125761-heygen-credit-based-pricing-plans-subscriptions-explained",
+          "scope": "網頁 Free 地區配額、與 API 分流及分享連結",
+          "evidence": "「1–3 free videos, depending on your region」；另列「3 Video Agent videos per month」與「720p video sharing link」，未說配額可疊加或 720p 可下載。本文開頭：「These are separate from API credits (pay-as-you-go) and LiveAvatar plans.」",
+          "accessed_at": "2026-11-29T15:09:52+08:00"
+        },
+        {
           "url": "https://www.heygen.com/terms",
           "title": "Terms of Service - HeyGen",
           "date": "2026-11-08",
           "scope": "非商業授權限制與多帳號禁止",
           "evidence": "Free plan outputs are strictly for personal, non-commercial use. Users may not monetize, resell, or distribute Free outputs commercially. One Free account per person. 2026-11-16 複核：§4「you are granted a limited, non-exclusive, non-transferable, revocable license to your User Output solely for personal, non-commercial, and internal evaluation purposes. User Output generated under a Free Plan may not be sold, sublicensed, redistributed, monetized, or used in connection with commercial activities, advertising, client work, revenue-generating product or any other services.」；§2「Create more than one account to benefit from Our Services (for Users in the Free Plan).」；「you are 18 years or older」。舊版引用的『One Free account per person』不在現行頁面，已撤換。",
           "accessed_at": "2026-11-16T01:13:00+08:00"
+        },
+        {
+          "url": "https://www.heygen.com/voice-terms",
+          "scope": "影片使用語音及免費產出授權界線",
+          "evidence": "適用「whether used on their own, in videos or through an authorized API or integration」；§6「These Voice Terms do not expand Free Plan output rights」。",
+          "accessed_at": "2026-11-29T15:07:13+08:00"
         }
       ],
       "record_type": "opportunity",
       "priority_score": 19.0,
       "priority_tier": "A",
       "priority_note": "官方來源·已核實列明主張·免費·台灣未標記·時間未知",
-      "verification_scope": "2026-11-16 00:57–01:04 實讀 pricing 與 terms：確認 3 videos/月、每部 1 分鐘、有浮水印、FAQ 免卡；條款 §4 逐字限制 Free 輸出為個人／非商業／內部評估，列廣告、客戶工作、營收產品禁用；§2 禁止為取得 Free 利益多開帳號；18 歲以上。Export resolution 無數值；台灣註冊未核、未登入。"
+      "verification_scope": "2026-11-29 台北時間局部複核：對讀網頁定價、區域配額及 API credits 說明、主條款與 Voice 補充條款；未核台灣帳戶、Video Agent 是否疊加或下載解析度。"
     },
     {
       "id": "notta-education-half-price-pro-business",
@@ -73234,8 +73246,8 @@
     },
     {
       "id": "heygen-voice-turbo-free-api-until-2026-11-30",
-      "title": "HeyGen Voice Turbo Free：TTS API 文件列 11/30 免費期限",
-      "summary": "TTS 文件及 10 月產品回顧列免費至 2026-11-30。11/24 改版的發布頁只寫限時免費和變更前通知。免費型號當期免卡、免 API credit 餘額，預設每工作區成員每端點每分鐘 30 次，另受共享容量限制。免費請求無自動轉付費型號。現行獨立付費 Turbo 的公開費率為每百萬字元 US$4。Free 方案輸出僅限個人、非商業與內部評估用途。",
+      "title": "HeyGen Voice Turbo Free：TTS 需明確選免費型號，文件列至 11/30",
+      "summary": "原型測試須明確指定 heygen-voice-1-turbo-free：免卡、免 API 點數餘額；HTTP 與 WebSocket 若省略 model，預設是付費的 heygen-voice-1。免費請求不會自動換到付費型號，不代表帳戶不會自動儲值。文件列免費至 2026-11-30，未見延期。Free 方案輸出不可交付客戶；買 API 點數不等於升級輸出授權。",
       "record_type": "opportunity",
       "status": "active_verified",
       "verification": "Official",
@@ -73262,15 +73274,15 @@
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
-      "verified_at": "2026-11-29T02:07:24+08:00",
+      "verified_at": "2026-11-29T15:09:52+08:00",
       "discovered_at": "2026-11-08T13:20:00+08:00",
       "announcement_at": "2026-10-21",
       "review_cadence": "daily",
       "next_review_at": "2026-11-30T02:00:00+08:00",
-      "verification_scope": "2026-11-29 台北時間局部複核。核對 TTS 文件的日期、免費型號、共用容量與付費切換，以及 11/24 發布頁的限時口徑。精確結束時刻、期滿安排及台灣帳戶待核。",
-      "usable_duration": "TTS 文件與 10 月產品回顧仍列至 2026-11-30。11/24 更新的發布頁僅寫限時免費及變更前通知。精確截止時刻、時區與期滿安排待查。",
-      "cancellation": "API 文件說明免費期內的 Free 模型請求不會自動轉向付費模型。11/30 後的模型回應、是否延長或扣款方式待官方說明。",
-      "cost_note": "指定 Turbo Free 型號時免卡且無須 API credit 餘額。預設型號與付費 Turbo 另計，免費請求無自動轉付費型號。現行付費 Turbo 語音的公開費率為 US$4／100 萬字元或 80 API credits，API credits 可按量購買。免費型號期滿的安排待查。",
+      "verification_scope": "2026-11-29 台北時間局部複核：HTTP／WebSocket model 預設、API 點數與自動儲值、公開定價、截止日期與 Free 方案輸出授權；未核台灣帳戶、精確截止或到期後行為。",
+      "usable_duration": "TTS 與模型文件列免費至 2026-11-30。11/24 更新的發布頁正文寫限時免費，頁面描述仍寫 11/30，不能當成延期。未見精確時刻或時區。",
+      "cancellation": "送出免費型號的請求不會自動轉付費；錢包的 auto_reload 另計。若不接受支出，先核對錢包設定，不讓程式在免費請求失敗時改送付費型號。",
+      "cost_note": "指定免費型號免卡、免 API 點數餘額；省略 model 或明確選付費 Turbo 都要計費。公開發布頁每 100 萬字元：付費 Turbo US$4，預設 HeyGen Voice US$15。API 點數另買，帳務說明列 2026 年 2 月起不提供每月免費 API 點數。",
       "access_risk": "共用容量可能隨時回429；無SLA、無TTFA保證；professional clone不可用；zh-HK 等區域標籤會被拒，須送基底碼 zh。商用授權已被主條款排除：ToS §4「License to your Content (For Users in the Free Plan)」逐字「you are granted a limited, non-exclusive, non-transferable, revocable license to your User Output solely for personal, non-commercial, and internal evaluation purposes」，並明列「may not be sold, sublicensed, redistributed, monetized, or used in connection with commercial activities, advertising, client work, revenue-generating product or any other services」。Voice 補充條款只說不擴大 Free 方案權利，適用者就是主條款 §4；要商用須付費方案。",
       "eligibility": {
         "service_availability": "API 文件僅列模型與限制，未列可用國家或排除清單；端點公開可讀。ToS 與 Voice 補充條款亦無國別白名單。",
@@ -73285,7 +73297,7 @@
         "文件提到 socket 超過「free quota」會以 1008 關閉，但未公布該配額數值",
         "2026-11-30 後是否改為付費或延長",
         "免費層輸入資料保留與訓練條款",
-        "「client work」與「internal evaluation」的界線由 HeyGen 個案判定，官方未給白名單情境",
+        "只買 API 點數但未升級帳戶時的商用授權；交付前須確認適用協議。",
         "11/30 免費結束的精確時刻與時區"
       ],
       "sources": [
@@ -73354,20 +73366,26 @@
           "url": "https://help.heygen.com/en/articles/10060327-heygen-api-pricing-credits-explained",
           "label": "HeyGen 官方 API 價目表",
           "scope": "獨立付費 Turbo 語音和 API credits",
-          "evidence": "11/9 版列付費 Turbo（instant voices）每 100 萬字元 US$4 或 80 credits。API credits 是獨立按量購買，無須訂閱。",
-          "accessed_at": "2026-11-25T17:08:57+08:00"
+          "evidence": "11/9 版 FAQ：「HeyGen does not offer free API credits starting Feb 2026.」與「API credits are a standalone purchase, separate from HeyGen plans.」較早紀錄（2026-11-25T17:08:57+08:00）：付費 Turbo（instant voices）每 100 萬字元 US$4 或 80 credits。",
+          "accessed_at": "2026-11-29T15:07:02+08:00"
         },
         {
           "url": "https://developers.heygen.com/docs/voices/heygen-voice-speech",
-          "scope": "限時免費日期、容量與計費邊界",
-          "evidence": "TTS 文件仍寫免費至 2026/11/30，預設每位工作區成員各端點每分鐘 30 次，另受共享容量限制。免費請求不會自動改用付費型號。",
-          "accessed_at": "2026-11-29T02:07:24+08:00"
+          "scope": "免費日期、HTTP／WebSocket 預設與付費回退",
+          "evidence": "「HeyGen Voice Turbo Free is free until November 30, 2026」；「model defaults to heygen-voice-1」；「Requests to the default model or paid Turbo are still charged」；「A free request never switches to a paid model.」HTTP 與 WebSocket 都預設標準型號。較早紀錄（2026-11-29T02:07:24+08:00）：每位工作區成員每端點預設每分鐘 30 次，另受共享容量限制。",
+          "accessed_at": "2026-11-29T15:07:13+08:00"
         },
         {
           "url": "https://www.heygen.com/blog/heygen-voice-turbo",
-          "scope": "11/24 發布頁的限時文字",
-          "evidence": "11/24 更新的產品發布頁寫限時免費，未列日期。",
-          "accessed_at": "2026-11-29T02:07:24+08:00"
+          "scope": "11/24 更新版正文、描述與公開單價",
+          "evidence": "正文「Free for a limited time」；描述仍寫「through November 30」；FAQ 信用卡答「No」；比較表每百萬字元 Turbo US$4、HeyGen Voice US$15。較早紀錄（2026-11-29T02:07:24+08:00）：正文未列期限日期。",
+          "accessed_at": "2026-11-29T15:07:13+08:00"
+        },
+        {
+          "url": "https://developers.heygen.com/docs/user-profile.md",
+          "scope": "API 錢包自動儲值與訂閱分流",
+          "evidence": "wallet 是「prepaid balance, typically for API key auth」；「wallet.auto_reload settings (enabled, threshold_usd, amount_usd)」。subscription 為不同帳務類型。",
+          "accessed_at": "2026-11-29T15:09:52+08:00"
         }
       ],
       "priority_score": 22.1,
@@ -107012,31 +107030,204 @@
           "accessed_at": "2026-11-29T14:12:03+08:00"
         }
       ]
+    },
+    {
+      "id": "voai-connectapi-new-account-20000-points",
+      "title": "VoAI 台灣口音 TTS API：新戶一次 20,000 點，試用音檔有背景音樂",
+      "summary": "絕好聲創新戶首次登入贈 20,000 點，每帳號一次。語音合成每字 1 點，API 與 MCP 共用餘額；Mosa Beta 支援台語優先。免費音檔有背景音樂，不能用 PCM 串流或商用。網頁 Starter／Creator 訂閱不會解除 API 音檔背景音樂；API 須另購點，可設定自動儲值。",
+      "record_type": "opportunity",
+      "status": "conditional",
+      "verification": "Official",
+      "legal_status": "not_verified",
+      "categories": [
+        "FREE"
+      ],
+      "views": [
+        "free",
+        "developer"
+      ],
+      "setup_cost_usd": 0,
+      "recurring_cost_usd": 0,
+      "setup_cost_basis": "僅指新戶免費試用，不含商用、PCM 串流或追加點數。",
+      "taiwan": "Yes",
+      "regions": [
+        "Taiwan"
+      ],
+      "usage_type": "新戶一次性 API 點數，與 MCP 共池",
+      "quota_classification": "HIGH BUT LIMITED",
+      "limited_confirmed": true,
+      "effort_minutes_max": null,
+      "usable_benefit_usd": null,
+      "benefit_cost_ratio": null,
+      "savings_usd": null,
+      "cost_note": "API 點數獨立儲值。公開頁顯示其中一檔 NT$6,000／750,000 點，不代表最低加購金額。",
+      "usable_duration": "新戶一次；官網寫 API 點數不會過期，與 API 金鑰效期不同。",
+      "access_risk": "免費音檔有背景音樂、影片有浮水印、不支援 PCM 串流；不得向第三方提供免費生成內容或嵌入商業產品。條款要求向終端用戶明示 AI 生成。",
+      "cancellation": "API 採儲值制。公開購點頁寫可設定自動儲值；零支出測試先確認未開。服務協議列付款後原則上不可退款，法律另有規定除外。",
+      "eligibility": {
+        "service_availability": "台灣口音及 Mosa Beta 台語優先有公開 REST API 文件；可用 WAV／MP3 做非串流原型。",
+        "account_eligibility": "新帳戶首次登入贈點；用桌面瀏覽器到聲音創造所的 API Key 管理。MCP 用 Google 登入並共用同一餘額。",
+        "billing_country": "API 點數公開以新台幣標價；未實測付款。",
+        "identity_residency": "公開試用條件列新帳戶，未另列居住地、學籍或組織資格。",
+        "terms_restrictions": "服務協議 §2.3 免費內容限個人非商業；§2.4 明示 AI 生成；商用須有適用付費授權或書面許可。",
+        "taiwan_note": "Yes：台灣業者公開提供在地入口與新台幣購點，個別帳號入點未實測。"
+      },
+      "unknowns": [
+        "最低 API 購點金額、付款方式、自動儲值預設和觸發門檻。",
+        "免費金鑰能否直接領用、是否有額外驗證或付款欄位，以及實際併發數。",
+        "勿假定先試用後購點可追溯取得商用權利。"
+      ],
+      "verification_scope": "2026-11-29 台北時間實讀試用入口、TTS、帳務及 EULA，渲染購點頁；確認點數、模型、共用池、試用輸出與自動儲值。未登入、生成或付款。",
+      "discovered_at": "2026-11-29T15:07:46+08:00",
+      "verified_at": "2026-11-29T15:09:33+08:00",
+      "review_cadence": "monthly",
+      "next_review_at": "2026-12-29",
+      "priority_score": 20.8,
+      "priority_tier": "S",
+      "priority_note": "官方來源·需符合條件·免費·台灣Yes·時間未知",
+      "sources": [
+        {
+          "url": "https://www.voai.ai/api",
+          "scope": "一次性新戶額度及與網頁訂閱的界線",
+          "evidence": "「新戶首次登入贈 20,000 點」；「每個帳號限領一次」；「尚未購買過 API 點數的帳號，產出的音檔都會含背景音樂，網頁版 Starter、Creator 訂閱戶也一樣。」",
+          "accessed_at": "2026-11-29T15:07:46+08:00"
+        },
+        {
+          "url": "https://connect.voai.ai/docs/features/text-to-speech.html",
+          "scope": "試用格式、台語模式與單次限制",
+          "evidence": "PCM「免費版無法使用」；簡易和進階端點均列上限 1000 字；Mosa Beta 的 nan-TW 為台語優先；400 可為額度不足。",
+          "accessed_at": "2026-11-29T15:07:46+08:00"
+        },
+        {
+          "url": "https://connect.voai.ai/docs/features/billing.html",
+          "scope": "文字及虛擬人扣點、MCP 共池與金鑰效期",
+          "evidence": "TTS「1 字 1 點」，虛擬人「每秒 200 點」；MCP「扣的是同一份 API 點數」；data.expiration 是「API 金鑰的有效期限」。",
+          "accessed_at": "2026-11-29T15:08:07+08:00"
+        },
+        {
+          "url": "https://app.voai.ai/api-topup",
+          "scope": "瀏覽器顯示的公開儲值和可選自動儲值",
+          "evidence": "正文「避免服務中斷，可設定 自動儲值」；其中一檔「750,000 點」「NT$6,000」。5/21 內嵌舊公告「API 點數不會過期」，當時自動儲值列「即將開放」。未登入或進入結帳。",
+          "accessed_at": "2026-11-29T15:09:17+08:00"
+        },
+        {
+          "url": "https://www.voai.ai/eula",
+          "scope": "2026-02-14 版 EULA：免費內容、第三方交付及付款",
+          "evidence": "§2.3「包括但不限於 API 服務」，免費「僅可將本服務生成內容用於個人、非商業性之用途」，禁止向第三方提供；§2.4 明示 AI 生成；§11 付款後原則不退款。",
+          "accessed_at": "2026-11-29T15:08:07+08:00"
+        }
+      ]
+    },
+    {
+      "id": "yating-tts-payg-twd-1000-credit",
+      "title": "雅婷 TTS API：新會員等值 NT$1,000 測試點數，超額要另開帳務",
+      "summary": "雅婷智慧開發者平台新會員可得等值 NT$1,000 測試點數。v2 文件列台語聲音，Sync v3 列 zh_tw。文字轉語音 NT$298／十萬字元，多國語言配音 NT$596／十萬字元，另加 5% 稅。超過 NT$1,000 須新增信用卡或洽購點；付費用量月結，不是 Studio 的免費轉錄分鐘。交付客戶音檔前確認現行授權。",
+      "record_type": "opportunity",
+      "status": "conditional",
+      "verification": "Official",
+      "legal_status": "not_verified",
+      "categories": [
+        "QUALIFICATION"
+      ],
+      "views": [
+        "developer"
+      ],
+      "setup_cost_usd": 0,
+      "recurring_cost_usd": null,
+      "setup_cost_basis": "平台明示無需事先支付；按量帳款另計，不代表全程零費用。",
+      "taiwan": "Yes",
+      "regions": [
+        "Taiwan"
+      ],
+      "usage_type": "新會員測試點數，超額按量計費",
+      "quota_classification": "HIGH BUT LIMITED",
+      "limited_confirmed": true,
+      "effort_minutes_max": null,
+      "usable_benefit_usd": null,
+      "benefit_cost_ratio": null,
+      "savings_usd": null,
+      "usable_duration": "新會員一次性測試點數，未公布效期，不是每月補發。",
+      "cost_note": "兩種公開費率為 NT$298、NT$596／十萬字元，均另加 5% 稅。用量次月列帳；未證實點數抵稅、端點對應費率或帳單字元計量。",
+      "access_risk": "v2 純文字上限 600 字元，中文一字算 2 字元，每 key 最多 3 個並行請求。公開條款 PDF 標作草案，不由不主張著作權推定可交付客戶。",
+      "cancellation": "官方介紹列超過 NT$1,000 須新增信用卡或洽購點；已提供付款資訊者先確認扣款與停用方式，公開條款 PDF 列已產生費用按月扣款。",
+      "eligibility": {
+        "service_availability": "公開定價與註冊入口；v2 列台語聲音代碼、Sync v3 列 zh_tw。",
+        "account_eligibility": "需註冊開發者帳戶取得金鑰；公開 PDF 列 18 歲以上、禁止多帳戶取得額外贈點。",
+        "billing_country": "新台幣報價；超過試用須新增信用卡或洽供應商買點。",
+        "identity_residency": "台灣本地平台提供公開註冊，未見台灣讀者另需特定身分。",
+        "terms_restrictions": "公開 PDF 標示 Draft；§2(c) 不主張 API 生成內容著作權，§3(b)(i) 仍限制第三方轉交，列應用內終端使用者例外；交付前須核實生效條款。",
+        "taiwan_note": "Yes：台灣業者公開提供註冊與新台幣帳務；未驗個別帳戶入帳或付款。"
+      },
+      "unknowns": [
+        "贈點效期、稅是否占用點數，以及進位口徑是否適用文字字元。",
+        "現行註冊同意版本、純試用付款資料欄、自動扣款觸發點與零支出硬牆。",
+        "各端點對應計價 SKU，與交付或再授權音檔所需書面同意。"
+      ],
+      "verification_scope": "2026-11-29 台北時間實讀平台介紹、定價、API v2／Sync v3 與公開條款 PDF；確認贈額、費率、超額分界與授權缺口。未登入、生成或付款。",
+      "discovered_at": "2026-11-29T15:07:46+08:00",
+      "verified_at": "2026-11-29T15:09:02+08:00",
+      "review_cadence": "monthly",
+      "next_review_at": "2026-12-29",
+      "priority_score": 17.3,
+      "priority_tier": "S",
+      "priority_note": "官方來源·需符合條件·零設定費·台灣Yes·時間未知·有資格門檻",
+      "sources": [
+        {
+          "url": "https://developer.yating.tw/doc/introduction",
+          "scope": "新戶與超出贈額的付款門檻",
+          "evidence": "「只要是新會員就可獲得等值 TWD1,000 點數」；「如要使用超過 1,000 新台幣，您必須新增信用卡或聯繫我們購買點數。」",
+          "accessed_at": "2026-11-29T15:08:36+08:00"
+        },
+        {
+          "url": "https://developer.yating.tw/pricing",
+          "scope": "兩種費率、未稅與月結",
+          "evidence": "「無需事先支付即可使用，費用會在下個月寄出」；文字轉語音「TWD 298 每十萬字元」，多國語言配音「TWD 596 每十萬字元」；「以上價格不包含 5% 稅」。",
+          "accessed_at": "2026-11-29T15:08:07+08:00"
+        },
+        {
+          "url": "https://developer.yating.tw/doc/tts-TTS%20%E8%AA%9E%E9%9F%B3%E5%90%88%E6%88%90v2",
+          "scope": "台語聲音及 v2 請求限制",
+          "evidence": "「tai_female_1 … Taiwanese」；「最大文本長度為 600 個字符」「一個中文字用 2 個字符計算」；「每個key的最大同時需求處理數：3」。",
+          "accessed_at": "2026-11-29T15:09:02+08:00"
+        },
+        {
+          "url": "https://developer.yating.tw/doc/tts-TTS%20%E8%AA%9E%E9%9F%B3%E5%90%88%E6%88%90-Sync%20v3",
+          "scope": "Sync v3 路徑及語言代碼",
+          "evidence": "「/v3/speeches/synchronize」；voice.lang 列「中文 (zh_tw)」。公開定價未逐一對照端點。",
+          "accessed_at": "2026-11-29T15:09:02+08:00"
+        },
+        {
+          "url": "https://developer.yating.tw/files/terms-of-service.pdf",
+          "scope": "公開草案的輸出權利、帳務及新戶限制，不作生效日期",
+          "evidence": "封面「Terms of Use Draft June 6, 2022」。§2(c)「Yating will not assert copyright over Content generated by the API」；§3(b)(i) 限制「distribute, sell, lend, transfer … to any third party」，列應用內終端使用者例外；§10(d)「charge your credit card or digital payment method on a monthly basis」。",
+          "accessed_at": "2026-11-29T15:08:07+08:00"
+        }
+      ]
     }
   ],
-  "latest_research_at": "2026-11-29T14:12:55+08:00",
+  "latest_research_at": "2026-11-29T15:10:15+08:00",
   "last_research_run": {
-    "started_at": "2026-11-29T14:05:38+08:00",
-    "completed_at": "2026-11-29T14:12:55+08:00",
+    "started_at": "2026-11-29T15:05:39+08:00",
+    "completed_at": "2026-11-29T15:10:15+08:00",
     "reviewed_ids": [
-      "cht-google-ai-plus-first-year-free-2026",
-      "cursor-students-policy",
-      "google-developer-program-standard-gear"
+      "heygen-voice-turbo-free-api-until-2026-11-30",
+      "heygen-free-three-monthly-noncommercial-videos"
     ],
     "new_ids": [
-      "modelrunner-open-source-program"
+      "voai-connectapi-new-account-20000-points",
+      "yating-tts-payg-twd-1000-credit"
     ],
     "attempted_failed_ids": [],
-    "unreviewed_existing_count": 1278
+    "unreviewed_existing_count": 1280
   },
-  "generated_at": "2026-11-29T14:12:55+08:00",
+  "generated_at": "2026-11-29T15:10:15+08:00",
   "reviewed_ids": [
-    "cht-google-ai-plus-first-year-free-2026",
-    "cursor-students-policy",
-    "google-developer-program-standard-gear"
+    "heygen-voice-turbo-free-api-until-2026-11-30",
+    "heygen-free-three-monthly-noncommercial-videos"
   ],
   "attempted_failed_ids": [],
   "new_ids": [
-    "modelrunner-open-source-program"
+    "voai-connectapi-new-account-20000-points",
+    "yating-tts-payg-twd-1000-credit"
   ]
 }
