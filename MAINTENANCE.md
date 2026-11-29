@@ -8562,3 +8562,32 @@ Fireworks 先前引用的模型發布路徑無法讀取，採用實讀的發布�
 ### 資料與發布
 
 保留政策歷史前綴 3,265 則、追加 12 則。品質改善限於有證據的資料更正，發布驗收包含本機驗證、同提交的 Frontend QA、Pages、公開資產與桌機及手機卡片。 [GitHub Actions](https://github.com/RichardHan/ai-access-intelligence/actions)
+
+
+## 2026-11-29 12:05–12:11 Asia/Taipei｜N=1,278 · R=7 · A=2 · U=1,271 · attempted=0
+
+基準 `d9f36ff` 與遠端主線一致，本工作樹乾淨，沒有開啟的 PR。本輪有 1,151 筆可行動或待定、11 筆嚴格逾期、40 筆七日內到期，當中 32 筆在冷卻期；沒有已跨過結構化期限的可行動紀錄。高風險聯集 101 筆，涵蓋到期複核、近期截止、最近查閱失敗、暫時不限量及狀態明列衝突。按時效、條件歧異及讀者行動成本分流，避開另一工作樹草稿及剛完成的複核。三組唯讀研究使用會話繼承模型，主代理重讀採納的官方證據。
+
+### 證據及變更
+
+- `moe-ilink-aiea-winter-2026-teacher-workshops`。移除未獲支持的全程免費說法。12/4、12/5 四場仍顯示參加選項，11 月八場已過且表單標額滿。40 人上限的計算單位待核。 [來源 1](<https://www.ilink-hss.org/AIEA>) [來源 2](<https://forms.gle/ViG5qCeBpJ3NL1K3A>)
+- `ntpu-generative-ai-intro-cohort-2-2027`。補登課程頁確定開班及尚有名額。簡章與網站各列 12/30、12/31，維持較早日期供讀者安排行動。 [來源 1](<https://dce.ntpu.edu.tw/list.php?p=3263>) [來源 2](<https://dce.ntpu.edu.tw/lyadmin/pages/uploads/file/cus2_r9aofl07kp.pdf>) [來源 3](<https://cof.ntpu.edu.tw/pls/cini/third_stud_register.step1?dpno=1543>)
+- `lucid-education-free-ai-beta`。補登啟用 AI 後的自動個人化記憶與管理員控制。方案表未單列 Education，補充條款讀取仍有缺口。 [來源 1](<https://help.lucid.co/hc/en-us/articles/360049831771-Sign-up-for-a-free-Educational-account>) [來源 2](<https://help.lucid.co/hc/en-us/articles/30324063850516-Boost-productivity-with-Lucid-AI>)
+- `cleanapis-free-500k-tokens-month`。讀到退款政策 §2 全部條件。限首次付費訂閱的 7 日退款與未用預付餘額的 14 日申請分列；限流歧異仍在。 [來源 1](<https://cleanapis.com/pricing>) [來源 2](<https://cleanapis.com/refund>)
+- `aicu-evaluation-ap`。補登 API 文件的每金鑰預設 60 請求／分，及 FAQ 的 Groq 模型 30 請求／分。維持 AP 換算與購入效期衝突。 [來源 1](<https://api.aicu.ai/>) [來源 2](<https://api.aicu.ai/docs/api-reference/>) [來源 3](<https://api.aicu.ai/faq>) [來源 4](<https://api.aicu.ai/terms>)
+- `ntcu-adl-highschool-math-ai-workshop-2026`。新增可讀校方轉知及主辦表單核對，補登 12/12 12:00 活動結束與 Google Meet。 [來源 1](<https://www.shsh.tn.edu.tw/Content/newsdetail.aspx?nsid=16416&ntid=27>) [來源 2](<https://docs.google.com/forms/d/e/1FAIpQLSd5C8Q1AjMll4cmOkcFtHiUj37bM-Dvh2kEPiFlXMFkOd9UWA/viewform>)
+- `tmba-ipas-ai-planner-member-training-2026`。補登活動結束時刻和公司名稱、部門、職稱與公司電話必填。公告和表單未列停收時間。 [來源 1](<https://www.tmba.org.tw/zh-TW/news/info/2583>) [來源 2](<https://docs.google.com/forms/d/e/1FAIpQLScQ0aZOQAniH1fdtaQps_yuqRWb6ZVAXJ_cZTgYKkxIhpL50g/viewform?usp=send_form>)
+- `nycu-mol-semiconductor-ai-pretraining-167553-2027`。新增陽明交大第 07 期，與 165782 第 06 期不同。揭露班期總覽、政府平台及簡章的日期、總費與特殊表單歧異。 [來源 1](<https://its.taiwanjobs.gov.tw/Course/Detail?ID=167553>) [來源 2](<https://base.stem.lasercenter.nycu.edu.tw/storage/backend/courses/de0b1bff07ccd00f80e1926f6bbe7ac4.pdf>) [來源 3](<https://base.stem.lasercenter.nycu.edu.tw/about/class-pre-training>) [來源 4](<https://forms.gle/E1cLkbK2XyDvECDE8>)
+- `ncku-matlab-machine-learning-workshop-17877-2026`。新增成大校內 MATLAB 機器學習工作坊。12/2 凌晨截止、正取 45／備取 10；課費待核。 [來源 1](<https://cc.ncku.edu.tw/p/404-1213-305279.php?Lang=zh-tw>) [來源 2](<https://activity.ncku.edu.tw/index.php?c=apply&no=17877>)
+
+### 下輪交接
+
+- 11/29 晚間及 11/30 優先查 `ntnu-emi-ai-engineering-math-workshop-2026`、`autoclaw-weekly-perk-november-nine-hundred-million-tokens`、`appworks-accelerator-aw34`。臺師大 11/29 中午仍可讀公開欄位，無新停收訊號，本輪維持原排程。其他月底期限沿用上輪交接。 [臺師大](https://pr.ntnu.edu.tw/chirpy/ntnu_event.php?event=10908) [AutoClaw](https://autoclaw.z.ai/en/blog/news/M11W4/) [AppWorks](https://appworks.tw/accelerator/)
+- `nycu-mol-semiconductor-ai-pretraining-167553-2027` 查第 07 期專用特殊入口、正式開課日期及費用矛盾。成大 MATLAB 查校內席次、費用及 12/2 凌晨停收。 [台灣就業通](https://its.taiwanjobs.gov.tw/Course/Detail?ID=167553) [校方班期](https://base.stem.lasercenter.nycu.edu.tw/about/class-pre-training) [成大](<https://activity.ncku.edu.tw/index.php?c=apply&no=17877>)
+- 成大 NVIDIA Isaac 工作坊的主辦公告仍列 12/1，指定表單已停止收件，校方活動平台報名欄另列 11/24。未發現替代入口，保留研究線索，待主辦公布候補或重開再納入。 [成大公告](https://aitc.ncku.edu.tw/project/NVIDIA_Course.html) [校方活動平台](<https://activity.ncku.edu.tw/index.php?c=apply&no=18109>) [停止收件表單](https://docs.google.com/forms/d/e/1FAIpQLScYXFZJ9yvyTGZHRTKwEqOZ8D1wW1K6F3UE4Rqspw5FFyqb-Q/closedform)
+- iLink 查 12 月四場席次、收件與費用。北大追 12/30 與 12/31 的截止歧異；中教大公文附件未取得新讀本，已補可讀高校轉知及主辦表單。Lucid 補充條款入口只顯示文件佔位，匿名 HTTP 回 403；該來源查閱時間保留。Clean APIs 與 AICU 維持每日追來源衝突，另待台灣付款證據。 [iLink](https://forms.gle/ViG5qCeBpJ3NL1K3A) [北大](https://dce.ntpu.edu.tw/list.php?p=3263) [Lucid](https://lucid.co/supplemental-AI-terms)
+- Foundry、Data Days、#BuildHybridAI、Fireflies、新竹等草稿項目仍待原工作樹協調。延續前輪其餘月底優先清單。 [前輪交接](https://github.com/RichardHan/ai-access-intelligence/blob/d9f36ff64a6913bf2de74cd83a03f6660966a1b1/MAINTENANCE.md)
+
+### 資料與發布
+
+由 Git 基準與 JSON 差異計數。保留穩定 ID、首次收錄及來源網址，政策歷史保留 3,277 則並追加 9 則。資料品質修正包括費用宣稱、可報名選項和適用範圍，使用既有 schema 與頁面。發布驗收以本機資料與瀏覽器檢查、同提交的 Frontend QA 與 Pages、公開資產比對及手機與桌機卡片為準。 [GitHub Actions](https://github.com/RichardHan/ai-access-intelligence/actions)
