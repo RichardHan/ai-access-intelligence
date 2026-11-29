@@ -8591,3 +8591,27 @@ Fireworks 先前引用的模型發布路徑無法讀取，採用實讀的發布�
 ### 資料與發布
 
 由 Git 基準與 JSON 差異計數。保留穩定 ID、首次收錄及來源網址，政策歷史保留 3,277 則並追加 9 則。資料品質修正包括費用宣稱、可報名選項和適用範圍，使用既有 schema 與頁面。發布驗收以本機資料與瀏覽器檢查、同提交的 Frontend QA 與 Pages、公開資產比對及手機與桌機卡片為準。 [GitHub Actions](https://github.com/RichardHan/ai-access-intelligence/actions)
+
+
+## 2026-11-29 13:05–2026-11-29 13:09 Asia/Taipei｜N=1,280 · R=4 · A=1 · U=1,276 · attempted=0
+
+基準 `10b20c8` 與遠端主線一致，本工作樹乾淨，無開啟 PR。按本輪開始時間計算：可行動或待定 1,153 筆、嚴格逾期 5 筆、7 日內截止 42 筆（33 筆冷卻）、已越過結構化期限 0 筆。高風險聯集 59 筆，涵蓋複核逾期、7 日內截止、最近整筆追查失敗、暫時不限量及明列官方衝突。5 筆嚴格逾期與另一工作樹未提交草稿重疊，本輪跳過。三組唯讀研究使用會話繼承模型，主代理重讀採納證據。
+
+### 證據與變更
+
+- `taipei-tvdi-free-ai-vocational-training-116h1`。首梯最長時數更正為 560 小時，補登身分類別、現場時間、附件期限與甄試依據。 [來源 1](<https://www.tvdi.gov.taipei/News_Content.aspx?n=A0A874C46637EF1F&sms=78D644F2755ACCAA&s=817CC914A319B1B3>) [來源 2](<https://www-ws.gov.taipei/Download.ashx?u=LzAwMS9VcGxvYWQvNDUxL3JlbGZpbGUvMTAxNzMvOTcxMjY0NC9iMGZjMTgzNC05ZTFiLTRhOTYtOWFhOS0wMmIxZDZlODk4N2MucGRm&n=6ZmE5Lu2MS0xMTblubTluqbkuIrljYrlubTogbfmpa3oqJPnt7ToqrLnqIvmi5vnlJ%2FnsKHnq6AucGRm&icon=..pdf>) [來源 3](<https://www.tvdi.gov.taipei/News_Content.aspx?n=A0A874C46637EF1F&s=FB24692DE76A70A9&sms=78D644F2755ACCAA>)
+- `ncu-nstc-robotics-talent-training-2026`。補入主辦招生頁，將公開名額 20、表單身分門檻與簡報核定規則並列，提醒 1/9 星期六課程。 [來源 1](<https://forms.gle/BTVF7vSzagMeCJFz9>) [來源 2](<https://www.tami.org.tw/_uploadFiles/evt_file_20261103-VqJOy.pdf>) [來源 3](<https://www.caic.ncu.edu.tw/robot-training/>)
+- `cities-deliver-rockefeller-openai-2026`。正式條款補正公立大學例外，並列專案負責人年滿 18 歲及能參與英語活動。 [來源 1](<https://www.rockefellerfoundation.org/wp-content/uploads/2026/10/Cities-Deliver-AI-Solutions-for-Public-Services-Terms-and-Conditions-Final.pdf>) [來源 2](<https://citiesdeliver.rockefellerfoundation.org/>)
+- `thu-khvs-ai-exploration-camp-2026`。新增東海大學與光華高工免費 AI 探險營。核對年級、3 小時、共學方式與表單。 [來源 1](<https://fyjh.tc.edu.tw/p/406-1138-653555,r231.php>) [來源 2](<https://forms.gle/kSkYo4XJ7KVqdA6F6>)
+- `ntu-rtc-local-ai-multimodal-workshop-2026`。截止前一日複核。單堂公告維持 11/30 12:00 截止、12/1 前通知。表單仍將 11/30 標作週二，實際通知、借用席次和收件待查。 [主辦公告](https://www.dlc.ntu.edu.tw/2026/11/13/local-ai-workshop-05/) [表單](https://forms.gle/4uaiyRFharpH9EwG9)
+
+### 下輪交接
+
+- 11/29 晚間檢查 `ntnu-emi-ai-engineering-math-workshop-2026`。11/29 深夜後查 AutoClaw 活動結束與 AppWorks 首輪切換。11/30 分別在 12:00 與 12:59 後查臺大 RTC 與 Cities Deliver 是否延長或停止收件；Cities Deliver 台灣個案及間接成本仍待核。 [臺師大](https://pr.ntnu.edu.tw/chirpy/ntnu_event.php?event=10908) [AutoClaw](https://autoclaw.z.ai/en/blog/news/M11W4/) [AppWorks](https://appworks.tw/accelerator/) [臺大 RTC](https://www.dlc.ntu.edu.tw/2026/11/13/local-ai-workshop-05/) [Cities Deliver](https://citiesdeliver.rockefellerfoundation.org/)
+- 11/30 查北市職訓現場異動及 12/2 停收；中大追表單所列身分及學位日期、名額和甄選安排；光華高工查名額、12/10 是否包含當日及確切時刻。北市簡章與中大表單經公開 HTTP 補讀，實際送件未驗證。 [北市職訓](https://www.tvdi.gov.taipei/News_Content.aspx?n=A0A874C46637EF1F&sms=78D644F2755ACCAA&s=817CC914A319B1B3) [中大](https://www.caic.ncu.edu.tw/robot-training/) [營隊](https://forms.gle/kSkYo4XJ7KVqdA6F6)
+- 彰師大 B5-2 高中英語工作坊（課號 5822012）擱置。公告與課程單支持 12/13 23:59 或額滿、20 人、免費及 B5-1 研習證明；指定表單匿名要求授權。先找承辦附件或公開收件說明。延續上一輪的陽明交大第 07 期、成大 MATLAB 與 iLink 缺口。 [校方轉知](https://www.sfhs.ntpc.edu.tw/p/406-1000-21302,r58.php?Lang=zh-tw) [指定表單](https://forms.gle/DyRvSiTZzTRS9f9t7)
+- 草稿中的新竹、Foundry、Data Days、#BuildHybridAI、Fireflies，待原工作樹協調。LangWatch 和 Couchbase 尚無提前輪替的新訊號，維持既有排程。
+
+### 資料與發布
+
+由 Git 基準與 JSON 差異計數。保留穩定 ID、首次收錄與政策歷史前綴 3,286 則，追加 4 則。品質改善限於證據支援的資料更正。發布驗收包含本機資料與瀏覽器檢查、同提交 Frontend QA、Pages 及公開資產與卡片。 [GitHub Actions](https://github.com/RichardHan/ai-access-intelligence/actions)
