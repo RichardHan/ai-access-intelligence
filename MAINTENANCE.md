@@ -8728,3 +8728,25 @@ Fireworks 先前引用的模型發布路徑無法讀取，採用實讀的發布�
 - **限時與一般輪替**：Shorts 截止前後對照報名入口是否停收或延期；未結案每日，有終止證據才移除日追。Zep 月度或收到改約通知時看簽約版本、DPA／訂單是否涵蓋既有資料；中小微草案等議案頁出現委員會報告／三讀／公布，另向財政部核 SaaS 發票支出類型。
 
 R 為三筆實質的局部複核，整筆核實與只改日期均為 0；A 為一筆首次收錄機會；U=N−R，含 Fireflies 只讀案；attempted＝整筆追查失敗既有 ID，若有屬 U、與 R／A 不重疊。三組 omp `task` 唯讀 scout（`litellm/deepseek-flash-gmi:medium`）均完成；主代理開官方文件裁決。研究未建立帳戶、上傳、送件或付款。發布驗收：`make check`、`make check-ui`、本輪四卡與篩選、同 SHA Frontend QA 與 Pages，最後核對公開 JSON 和卡片內容。
+
+## 2026-11-29 18:05–18:09 Asia/Taipei｜N=1,285 · R=1 · A=1 · U=1,284 · attempted=0
+
+基準 `842dae0`，本機與 `origin/main` 同步，無開放 PR，主線未保護，Pages 讀 `main:/`。起始無鎖；向前兩輪代理確認 AutoClaw／Envision 無重疊後取得維護鎖。保留使用者的 `omp-maintenance-prompt.md`；歷史提及的五筆外部草稿未證實已交付，不寫其卡片。索引共 3,296 則歷史、922 個首來源主機（供應商覆蓋近似值）、1,158 筆非結案；嚴格複核逾期 7、七日內截止 43（其中 16 筆冷卻未排）、已過結構化期限 0。沿用高風險定義：逾期、七日內截止、最新整筆失敗、暫時不限量、狀態含 `conflict` 的聯集 101，和逾期交集 7；逾期和七日內截止交集 5。上輪 Zep、Shorts、中小微草案及 Be My AI 不重查；新機會探索補手機視覺輔助的供應商、平台及純 App 路徑。
+
+**主問題：**台灣 AutoClaw 既有帳戶想在 M11W4 截止前用免費積分，能否從網頁語言判斷會入帳 5,000 還是 10,000 積分，且避免誤用付費額度？原卡「英文公告列 50M／中文列 100M」「兩版條款的帳戶體系不同」；暫定不能預測。合理反解是兩個帳戶體系各有固定福利；區分證據是官方帳戶對照條款、相鄰期的反例及扣抵文件。
+
+### 裁決
+
+- `autoclaw-weekly-perk-november-nine-hundred-million-tokens`（局部、實質更正）。11/20 [英文 M11W4](https://autoclaw.z.ai/en/blog/news/M11W4/)「50 million Tokens (worth 5,000 credits) — one claim per account」，[中文 M11W4](https://autoclaw.z.ai/cn/blog/news/M11W4/)「100M Tokens（相当于 10,000 积分），每个账号限领一次」。共同領取窗自 11/23 00:00 至 11/29 23:59（英文 UTC+8／中文北京時間）；福利同時到期。[英文 M11W2](https://autoclaw.z.ai/en/blog/news/M11W2/) 100M、[中文 M11W2](https://autoclaw.z.ai/cn/blog/news/M11W2/) 50M，排除「語言固定代表較高或較低額度」，不能排除各梯分流或文案錯誤。兩版條款的 Z.ai／AutoGLM 帳戶體系不等於活動資格對照。依[英文積分指南](https://autoclaw.z.ai/en/docs/account/account-and-subscription/)查 Settings → Credits → Earned，不能只看總餘額；[中文指南](https://autoclaw.z.ai/cn/docs/account/account-and-subscription/)列「优先消耗奖励积分，其次是每日积分，最后是用户购买的积分」，英文只寫已購積分包的到期優先，不可互套。英文一般條款第 IV 節明定自接第三方 API 由第三方直接出帳。行動：期限前只依本帳戶實際入帳安排用量，不因另一版公告加購或當成支出上限。未查到台灣對應帳戶、實際入帳、先後扣抵或英文獨立付款細則；沒有證據說這是新生效政策，不追加政策歷史。
+- `ntnu-emi-ai-engineering-math-workshop-2026`（只讀）：[正式表單](https://forms.gle/68q8EsRqhZwEMpn6A)仍列 11/29、只給日期，邀高教教師及博士生；[校園行事曆](https://pr.ntnu.edu.tw/chirpy/ntnu_event.php?event=10908)另列教職員、學生、校友、其他，是既記的對象差異，未見新規則。表單可讀不證明收件、席次或午夜截止，保留卡片。
+- `microsoft-foundry-copilot-harness-free-runtime`（只讀，避免重疊）：[專屬公告](https://devblogs.microsoft.com/foundry/microsoft-copilot-harness-in-foundry/)列 12/1 起沙箱 US$0.0994/vCPU-hour、US$0.0118/GiB-hour，依地區／協議；[正式價目表](https://azure.microsoft.com/en-us/pricing/details/foundry-agent-service/)寫普通 Foundry-native prompt/workflow 不加收，算力列標的是 Hosted agents。不是 harness 免費的反證，亦不能拿 Hosted 區域價套用；公開表未找到 harness 專用 meter 或 idle 出帳邊界。
+- `fireflies-free-auto-join-storage-credit-conflicts`（只讀，避免重疊）：新找到[Free 功能表](https://guide.fireflies.ai/articles/6176608577-free-tier-features)「20 free one-time AI credits per seat」，[帳務條款](https://guide.fireflies.ai/articles/9606045468-fireflies-billing-terms)為一次入帳、全隊共享不隨席數加，純 Free 用盡不主動升級就不扣費；[Free 指南](https://guide.fireflies.ai/articles/4027724828-learn-about-the-fireflies-free-plan)仍寫「20 AI credits per month」。行動上不要預算每月補點或每席加點；這不是供應商已正式改規則。一般摘要與自訂摘要的扣點仍不同頁不同說法。
+
+### 新機會與續查
+
+- 新增 `envision-ai-app-taiwan-free-ask`。[台灣 App Store](https://apps.apple.com/tw/app/envision-ai/id1268632314)列免費、iOS／iPadOS 16.6 以上；[App 帳戶說明](https://support.letsenvision.com/hc/en-us/articles/8117978971537-Creating-An-Account-To-Login)「all Envision App features for free」，[App 問答說明](https://support.letsenvision.com/hc/en-us/articles/22550442790801-Envision-App-Ask-Envision)列 Scan Text、Batch Scan、Describe Scene 及匯入路徑，不需購買 Glasses。這是現行免費 App 的首次收錄，不是本輪才變免費。另有 Android 台灣商店查詢頁，但未把它等同已核台灣 Ask Envision。未成年：一般條款稱 16 歲以下須家長同意，隱私政策稱非面向未滿 18 歲；不要用商店分級或介面語言推定資格或繁中 AI 輸出。沒有 Ask Envision 專屬資料保留／訓練條款，宜先用非敏感測試資料。
+- 以商店 ID、別名、供應商與取得方式去重，Envision 不是 Be My AI 或 Envision Glasses／Ally。Seeing AI [台灣 Android 查詢頁](https://play.google.com/store/apps/details?id=com.microsoft.seeingai&hl=zh_TW&gl=TW)列免費及「Ask Seeing AI is now available in all supported languages」，未列繁中於支援語言；iOS 台灣入口未證實，留交接觀察，待官方 Android 語言清單或台灣 iOS 上架。Lookout [台灣指向的商店頁](https://play.google.com/store/apps/details?id=com.google.android.apps.accessibility.reveal&hl=zh_TW&gl=TW)列英文圖片描述和問答全球提供，[英語說明](https://support.google.com/accessibility/android/answer/9031274?hl=en)仍限英語追問於美、英、加，繁中說明也相同。保留矛盾，不當作台灣可追問或已排除；待兩處同步或明確官方區域功能表。
+- **立即期限**：AutoClaw 台北 11/29 23:59 後先看[英文索引](https://autoclaw.z.ai/en/blog/news/)和[中文索引](https://autoclaw.z.ai/cn/blog/news/)是否有展延／新梯；沒有就將已結束部分退出每日佇列。帳戶對照須官方書面規則或讀者自有帳戶的去識別入帳證明。臺師大次日看同一表單停收與通知，未公告延長勿視為繼續收件。
+- **決策價值最高的待解問題**：避讓解除後，12/1 從 Foundry 專屬公告、正式價目表與 Azure 成本明細找 harness meter，確認日本東／韓國中部／東南亞的 idle 是否出帳。Fireflies 待 Free 指南改字或有帳務書面證據，再定每隊／每席與補點；其他避讓 ID 沿前輪的新竹 1323、Firebase Devpost 與 Data Days 全額表單進入口。Envision 月度，若 App 說明更新 Android 地區、繁中 AI 或未成年人／資料處理，提前複核。
+
+計數：R 為有卡片實質更正的局部複核，既有整筆核實及僅日期變更均 0；三筆只讀仍屬 U。A 是一筆首次收錄機會。U=N−R；attempted 僅計整筆追查失敗並歸 U，和 R／A 不重疊，來源嘗試不按 URL 加計。使用 omp `task` 三組唯讀 scout（回報 `litellm/deepseek-flash-gmi:medium`），主代理重開決定性官方來源；未建立供應商帳戶、安裝、上傳、送件、領取或付款。發布驗收：`make check`、`make check-ui`、兩張實際卡片、同 SHA 的 Frontend QA 與 Pages、公開 JSON 及畫面內容核對。
