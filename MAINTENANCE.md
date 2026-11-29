@@ -8638,3 +8638,27 @@ Fireworks 先前引用的模型發布路徑無法讀取，採用實讀的發布�
 5. 五筆草稿衝突先查是否已有他人交付；協調後優先新竹 11/30、#BuildHybridAI 12/1 06:00、Foundry 12/1 的截止或計費，其次 Data Days、Fireflies。
 
 批次數字依 Git 基準、逐 ID 裁決及最終 JSON 核算：五筆局部複核且有實質更正；另有臺師大本輪無差異，無只刷新日期。保留首次收錄及 3,290 則歷史；未證明可定年日的政策變動，不增事件。發布驗收採 `make check`、`make check-ui`、代表卡片本機與公開瀏覽器核對、同 SHA 的 [Frontend QA 和 Pages](https://github.com/RichardHan/ai-access-intelligence/actions) 與公開資料比對。
+
+## 2026-11-29 14:05–2026-11-29 14:12 Asia/Taipei｜N=1,281 · R=3 · A=1 · U=1,278 · attempted=0
+
+基準 `82d07d9`，本機 `main` 與 `origin/main` 相同，無開啟 PR、初始無鎖；保留未追蹤的 `omp-maintenance-prompt.md`，寫入前取得維護鎖。三組 omp `task` 唯讀 scout（`litellm/deepseek-flash-gmi:medium`）均完成；主代理實讀採納來源。未登入供應商、送件、領取或付款。非結案 1,154；複核逾期 5、七日內截止 42（冷卻 31）、結構化期限已過 0。高風險 100＝逾期、七日內截止、最新整筆追查失敗、暫時不限量及狀態含 `conflict` 的聯集；逾期∩高風險 5、逾期∩七日內截止 3。五筆逾期都有前輪標記的草稿重疊，本 clone 未見另一 worktree，但不能證實外部草稿已交付，維持跳過。
+
+### 決策與裁決
+
+- **主問題**：台灣中華電信用戶為 Hami Point 100 點選 Google AI 方案，11/30 只申辦就算嗎？首年 0 元也到期嗎？原判須開通，但舊卡片核實範圍寫「11/30 前申辦加贈」，導購卡也可能讓人以為 1/31 前開通仍算、或所有贈品都到 11/30 為止。[活動頁「最新消息 → Google AI 開通好禮贈 → 活動詳情」](https://www.cht.com.tw/home/campaign/googleone/index.html#news)第 5–9 點與[11/4 新聞稿](https://www.cht.com.tw/zh-tw/home/cht/messages/2026/1104-1520)裁決：「限115/11/4~11/30期間內完成適用方案申辦並開通者」；5GB 則「115/11/4~116/1/31 … 不限名額且流量可轉贈」。不拿子福利日期冒充整筆首年截止。細則列限量、仍租用且無欠費、2027/3/31 前寄序號與 2027/12/31 兌換；單月租卡有贈禮標籤但適用清單沒列，先查客服。舊 666 點抽獎只收 7/21–9/30 申辦者。啟用用個人而非企業或教育帳號；舊通路訂閱先查到期避免雙扣。7/2 [1399／2TB 公告](https://www.cht.com.tw/zh-tw/home/cht/messages/2026/0702-1200)列 NT$330 原價與提前解約補貼款，當期合約仍須核對。[Q4 主約附件](https://www.cht.com.tw/home/cht/-/media/web/pdf/messages/2026/2026q4_mobile/44.pdf?sc_lang=zh-tw)也要求簽認，不能用主約促銷日替代 AI 方案期限。更新 `cht-google-ai-plus-first-year-free-2026`，是證據釐清而非新政策。
+- `cursor-students-policy`：[學生條款](https://cursor.com/help/account-and-billing/student-discount)仍分本科生活動與碩博／學研／教師表單，未重開舊免費年；[Campus Leads](https://cursor.com/campus-leads)「Access to 6 months of Cursor Ultra」限選拔，1 月重開未給確切日期。[取消文件](https://cursor.com/help/account-and-billing/cancel.md)列 legacy 網頁帳務 `Manage in Stripe` → `Cancel Subscription`，不把現行方案的提早取消規則套到所有 legacy。學研 Typeform 匿名只見公開摘要，取不到台灣資格、額度或表單欄位。
+- `google-developer-program-standard-gear`：[GEAR FAQ](https://developers.google.com/program/gear)要求「same email address」，Get Certified 則另限 Google Cloud 客戶員工。[福利 FAQ](https://developers.google.com/profile/help/benefits)總覽另列 Innovators，無可疊加證據；獨立 Premium 不再接受新訂／續訂。35 點是學習點數，Google AI Pro 的 US$10 是不同的帳務抵用權益。未驗個別入帳、台灣、重置或結轉。
+- `moda-civil-service-ai-agent-seminar-2026`：再查[公開表單](https://gov.tw/wqZ)，仍可見兩場及單一出席方式；未見提前停收提示，不等於後端已驗，也不能保證分兩次送件能混搭。維持原卡片及排程，不計 R 或整筆失敗。近期 AutoClaw、AppWorks、臺師大、RAP、臺大 RTC、Cities Deliver 等留至已交接的截止或新訊號。
+
+### 新機會與未採納線索
+
+- 新增 `modelrunner-open-source-program`：[方案及表單](https://modelrunner.ai/oss-program)「When it merges … a one-time credit of $25 to $500」「Credits cannot be used with coding assistants or AI coding agents」「Every credit expires 365 days after it is added」。須審查並合併供應商 PR，不是通用免費點數；[一般條款 §8](https://modelrunner.ai/terms)明列餘額不足須買點。`docs/api-reference/errors` 原頁和 `.md` 匿名回 403，未證實是否免卡或可自動加值。台灣仍待核；與既有 fal、Inference.net grant 為不同入口。歷史只追加首次收錄基準。
+- Atlas Cloud：官方 `/oss-program` 轉首頁、`/docs/oss-program` 404（scout 實讀），不把舊索引當現行條款，等[官方入口](https://www.atlascloud.ai/oss-program)重新公布本期資格。Cloudflare [Project Alexandria](https://www.cloudflare.com/lp/project-alexandria/)要求「solely on a non-profit basis」且付款依據，只列 Workers／Pages 等資源，未承諾 Workers AI；排除。CNCF [Project Services](https://contribute.cncf.io/resources/services/)一般雲端額度不等於推論額度；Workers AI、HF ZeroGPU／GPU Grant、OpenRouter Free、Ona、Codex OSS、Claude OSS 只做去重，不重收。
+
+### 下輪優先
+
+1. `cht-google-ai-plus-first-year-free-2026`：12/1 查[活動詳情](https://www.cht.com.tw/home/campaign/googleone/index.html#news)是否延期，分開 100 點、5GB、首年 0 元。`/CloudSave/agree.do` 匿名是預約提醒隱私頁，不是首年同意書。查[主約頁](https://www.cht.com.tw/home/campaign/5gdigitalservice)對應現行通路同意書或 123 客服書面資訊，確認可否加掛、400GB／2TB 起算與續租、補貼金額；未到期贈禮短期複核，再回月度。
+2. 五筆逾期先確認外部草稿是否交付：優先新竹[市府受理頁](https://dgservice.hccg.gov.tw/serviceNotice.do?rule=guest&id=1323)、#BuildHybridAI [交件規則](https://firebasehybridaihackathon.devpost.com/rules)、Foundry [計費公告](https://devblogs.microsoft.com/foundry/microsoft-copilot-harness-in-foundry/)，再處理 Data Days 與 Fireflies。月底限時件照前輪時點。`moda-civil-service-ai-agent-seminar-2026` 於 11/30 15:00 後查停收、12/4 查[錄取公告](https://training.moda.gov.tw/News)，混搭須先取得承辦說明。
+3. `modelrunner-open-source-program`：待官方補台灣或帳務條款時查[申請頁客服入口](https://modelrunner.ai/oss-program#apply)，確認在台使用贈額是否須先儲值、是否可關自動加值。不第三次換匿名讀法。Cursor 查學研表單公開欄位、台灣活動公告或 1 月校園領袖重開；GEAR 查福利 FAQ 改版或實際入帳證據。一般按月；結案活動只在重開或延長訊號出現時複核。
+
+口徑：R 為 3 筆採納且有實質更正的局部複核，僅刷新日期 0；另 1 筆實讀無採納，仍屬 U。A 為 1 筆新機會，非 R。attempted 只計既有 ID 整筆追查失敗；若有，屬 U。保留所有既有 ID、首次收錄與 3,290 則歷史前綴。發布驗收以 `make check`、`make check-ui`、代表卡片與本批次篩選、同提交 Frontend QA、Pages 和公開內容對照為準。
