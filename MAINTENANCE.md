@@ -8498,3 +8498,35 @@ Fireworks 先前引用的模型發布路徑無法讀取，採用實讀的發布�
 ### 資料與發布
 
 程式依 Git 基準和 JSON 差異計數。既有穩定 ID、首次收錄時間及來源網址均保留，政策歷史保留 3,246 則並追加 9 則。發布驗收以本機檢查、同一提交的 Frontend QA 與 Pages、公開 JSON 內容及桌面與手機卡片為準。 [GitHub Actions](https://github.com/RichardHan/ai-access-intelligence/actions)
+
+## 2026-11-29 10:05–2026-11-29 10:11 Asia/Taipei｜N=1,275 · R=10 · A=1 · U=1,265 · attempted=0
+
+基準 `edda968` 與遠端主線一致，獨立工作樹乾淨，無開啟中的 PR。以佇列基準計有 1,149 筆可行動或待定、36 筆已到複核時點、39 筆七日內到期，其中 30 筆冷卻中。0 筆可行動紀錄有結構化期限已過。高風險聯集 111 筆，涵蓋複核到期、近期截止、最新追查失敗、暫時不限量及摘要或查核範圍明列條款歧異。優先確認公開收件、席次與付款，輪替至開發工具、語音與會議服務。
+
+三位唯讀研究子代理使用繼承的會話模型。環境未提供 Gemini 3.8 Flash，主代理使用當前會話模型重讀採納的官方資料。主工作樹有未提交草稿，本輪避開重疊 ID。長榮 20322 的額滿及 54 人報名、48 人核准已見於既有紀錄，依原複核時間接續。 [長榮大學](https://eweb.cjcu.edu.tw/act/act.aspx?id=20322)
+
+### 本輪證據與變更
+
+- `ntpc-digital-academy-sanchong-ai-music-2026`。上午班官方招生由 22 改列 20，下午班仍列 25。兩班公開入口顯示額滿，轉為暫停開放並每日追候補和釋位。 [來源 1](https://ezlearn.ntpc.gov.tw/college/5?page=3) [來源 2](https://ezlearn.ntpc.gov.tw/courses/detail/22365) [來源 3](https://ezlearn.ntpc.gov.tw/courses/detail/22366)
+- `ntu-koolib-ai-academic-english-workshops-2026`。閱讀場已結束。寫作場依然顯示開放但餘 0 席，12/2 17:00 仍列為名義截止。 [來源 1](https://my.ntu.edu.tw/actregister/sessionList.aspx?actID=20261911_05) [來源 2](https://my.ntu.edu.tw/actregister/sessionView.aspx?actID=20261911_05&sesID=4)
+- `twtbia-ai-microbiome-precision-health-forum-2026`。補登主辦公開的 12/4 17:30 活動結束時間。正式停收時間仍未知。 [來源 1](https://www.twtbia.org.tw/index.php/?q=zh/news/show/1883) [來源 2](https://forms.gle/uVqsRtQpuNYEeLPM8)
+- `kaohsiung-carbon-price-ai-forum-2026`。補登主辦公開的 12/9 16:30 活動結束時間。正式停收時間仍未知。 [來源 1](https://www.accupass.com/event/2611050253381390325750) [來源 2](https://docs.google.com/forms/d/e/1FAIpQLSf08PO5jqtFSVp7-0T86zdTrJHL50r6iMj_bX1FZBwAUokpFQ/viewform?usp=send_form)
+- `grok-watch`。同頁 FAQ 的參與服務清單與正式條款一致，與首頁橫幅列 Cursor 的文字仍有差異。將估計用量與贈額效期分開表述。 [來源 1](https://x.ai/startups) [來源 2](https://x.ai/legal/startup-program-terms)
+- `devin-free-light-agent-quota`。補登第三個模型 SWE-2.1 的窗口，將 SWE-2、SWE-2 Flash、SWE-2.1 各自的日期與 Free 方案權限分開。 [來源 1](https://docs.devin.ai/desktop/models) [來源 2](https://devin.ai/pricing)
+- `sloyd-guest-daily-plus-separated-pools`。黑五年繳標示 Plus 預付 US$120、Pro 預付 US$360，頁面列 12/1 結束。Guest 每日一次與商用列印條款差異持續。 [來源 1](https://www.sloyd.ai/pricing) [來源 2](https://www.sloyd.ai/terms-of-use) [來源 3](https://www.sloyd.ai/api/pricing)
+- `speechify-api-free-monthly-500k`。現行摘要以官方價目顯示的 Free 月額度 500K 與 Simba 3.5 的 333K 為準，首發價保存在來源及歷史。 [來源 1](https://speechify.ai/pricing) [來源 2](https://docs.speechify.ai/build/guides/concepts/api-limits.md)
+- `tactiq-free-monthly-ten-transcripts-five-ai`。Help 改以每場最多 1 AI 點表述，定價仍稱按操作扣點。補入短會議與封存規則。 [來源 1](https://help.tactiq.io/en/articles/9514873-how-tactiq-ai-credits-work) [來源 2](https://tactiq.io/buy) [來源 3](https://help.tactiq.io/en/articles/9530978-what-are-meeting-credits)
+- `tku-google-cloud-personalized-ai-agent-workshop-2026`。新增淡江 12/17 校內 AI 代理場次。12/15 17:00 截止，上限及預估錄取 20，費用與教職員實際資格待核。依場次代碼 tk11501aiws18、班名及 URL 去重。 [來源 1](https://enroll.tku.edu.tw/course.aspx?cid=tk11501aiws18) [來源 2](https://sso.tku.edu.tw/enroll/signup.aspx?m=local&cid=tk11501aiws18&l=c)
+
+另重讀 `ntut-ai-teaching-modules-workshop-2026`，核對教師資格、500 人上限、12/7 11:00 或額滿截止及電子證明程序。非教師受理和課費待核。新北課程明細、北科大教師表單與成大表單的網頁擷取器未能讀取，以匿名 HTTP 複核。高雄活動頁匿名 HTTP 回 403，網頁擷取可讀。任何登入後受理均待核。 [北科大公文](https://info.tcu.edu.tw/hot_news/attch/1151117025/430323-11511755-1.pdf) [北科大表單](https://forms.gle/gVDe8TW3Vw9wCoxv8)
+
+### 下一輪
+
+- 11/29 深夜前後查 AutoClaw 與 AppWorks AW#34。11/30 追 NextWave、Cities Deliver、AI CUP、阿里雲個人價、Antigravity、HeyGen、中央大學及數發部。Foundry、Data Days、#BuildHybridAI、Fireflies 與新竹等草稿重疊，續待協調。 [前輪交接](https://github.com/RichardHan/ai-access-intelligence/blob/edda9689dd414aca75536861ea14ac902cffd5b3/MAINTENANCE.md)
+- 11/30 查新北三重兩班有無候補或釋位、臺大寫作場零席與登入後受理、北科大關表訊號及淡江教職員與費用。淡江的 4 人次為公開報名快照。 [三重下午班](https://ezlearn.ntpc.gov.tw/courses/detail/22366) [臺大](https://my.ntu.edu.tw/actregister/sessionList.aspx?actID=20261911_05) [淡江](https://enroll.tku.edu.tw/course.aspx?cid=tk11501aiws18)
+- 11/30 至 12/1 查 Sloyd 年繳停收時區與續費、Devin 免費窗口切換及 Tactiq 扣點新舊文件。Grok 追 Cursor 與台灣資格。Speechify 排月度複核。續追 Synthesia 與 Fireworks 短期切換。 [Sloyd](https://www.sloyd.ai/pricing) [Devin](https://docs.devin.ai/desktop/models) [Tactiq](https://tactiq.io/buy) [Grok](https://x.ai/startups)
+- 成大 NVIDIA Isaac 工作坊公告收件至 12/1，指定表單匿名讀取已顯示停止回覆。此候選留交接，先追替代入口、候補與提前關表原因。 [成大公告](https://aitc.ncku.edu.tw/project/NVIDIA_Course.html) [指定表單](https://forms.gle/H9FPg9KUKpwwWKEd9)
+
+### 資料與發布
+
+由基準及 JSON 差異計數。保留穩定 ID、首次收錄及歷史網址，政策歷史保留 3,255 則並追加 10 則。發布驗收涵蓋同提交的 Frontend QA、Pages、公開資產及桌面與手機卡片。 [GitHub Actions](https://github.com/RichardHan/ai-access-intelligence/actions)
