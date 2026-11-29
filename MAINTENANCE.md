@@ -8706,3 +8706,25 @@ Fireworks 先前引用的模型發布路徑無法讀取，採用實讀的發布�
 - **優先**：11/30 臺北案先看[產發局最新消息](https://www.industry-incentive.taipei/news/1)及[本梯正式公告](https://www.industry-incentive.taipei/news_detail/497)，若未刊時刻，須承辦書面回覆或登入後的官方收件提示才能填時刻／受理狀態；有延長公告則改日期，結案後退出每日佇列。
 - **同日限時**：五筆外部草稿仍未見交付證據，協調後從新竹 1323 是否停收／用罄、Data Days 同一全額表單及 FAQ 的可申請梯次、Foundry 12/1 可辨識的區域沙箱 meter 及 idle 計價優先。Foundry 需[正式定價表](https://azure.microsoft.com/en-us/pricing/details/foundry-agent-service/)或明示 harness 的出帳資料，不可拿 Hosted Agent SKU 類推。臺師大 11/29 晚間查正式停收訊息；HeyGen 及 AutoClaw 依前輪期限，結案低頻。
 - **一般輪替**：讀享AI有館方文字同步、明確市圖實體證核卡說明或[智慧空間](https://ispace.nlpi.edu.tw/#/)公告時優先複查（可先詢問國資圖辦證處 04-2262-5100 轉 1111）；否則保留 12/24 月度，不能由一次登入提示判定所有讀者帳號。
+
+## 2026-11-29 17:05–17:14 Asia/Taipei｜N=1,284 · R=3 · A=1 · U=1,281 · attempted=0
+
+基準 `fd2d7b9`（本機與遠端 `main` 相同）、無 PR、主線未保護，Pages 讀 `main:/`。起始無鎖，編輯前取得鎖；保留使用者的 `omp-maintenance-prompt.md`。全庫 3,293 則歷史、921 個首來源主機（供應商覆蓋的近似值）、1,157 筆非結案；嚴格逾期 5，七日內截止 43（17 筆冷卻），已過結構化期限 0。沿前輪同口徑，高風險＝逾期、七日內截止、最新整筆失敗、暫時不限量及狀態含 `conflict` 的聯集，共 101 筆；逾期交集 5、逾期與七日內截止交集 3。前輪五筆重疊外部草稿未見交付證明，不改卡。HeyGen、AutoClaw、臺師大、臺大 RTC、臺北送件及中華電信電信贈點已近期查核，沿用原日期／新訊號追蹤。
+
+**主問題：**台灣開發者以 Zep Free 做客服記憶原型，若不能授予訓練權，能否上傳真實客戶對話？原卡「條款授予廣泛資料使用及模型訓練權利」支持先不傳；反例是 §7 的依指示處理、企業自備模型或舊版可能只限提供服務。區分證據是現版及前版實際納入的資料授權文字、例外條件和適用方案。
+
+### 逐筆裁決
+
+- `zep-free-monthly-tenk-data-training`（局部，實質）：[現版條款](https://www.getzep.com/legal/terms/)標示 2026-08-17，§5.2「perpetual, irrevocable」「to train and improve machine learning and artificial intelligence models」，對比 [Zep 2025-08-07 版](https://www.getzep.com/legal/terms/2025-08-07/)引用的 [Common Paper §1.7](https://commonpaper.com/standards/cloud-service-agreement/1.1/)「only as needed to provide and maintain the Product and related offerings」。這是有日期的版本差異，不是本輪生效。§7 不是一律免訓練，已簽 DPA 只在個資處理衝突時優先；§15.4 須見替代條文；§10.3 不支持停用即撤回。企業 [BYOM](https://help.getzep.com/bring-your-own-llm.md)只控制模型供應商端，可另行出帳；不等於 Zep 放棄 §5.2。真實對話等書面排除及資料範圍確認後才考慮；現在用合成資料。匿名定價仍列 Free 每月 10,000、不自動補值，Flex／Plus 自動補值不同。未驗帳戶適用版本、實際訓練、台灣開通與免卡。
+- `cht-gemini-shorts-contest-2026`（局部，實質）：[正式辦法](https://www.cht.com.tw/home/campaign/gemini_youtubeshorts/index.html)「勾選授權同意即完成送件」，[報名表](https://festival.cht.com.tw/gemini)「影片需設定『不公開』，待審核通過後再設定為公開」。11/04 [新聞稿](https://www.cht.com.tw/zh-tw/home/cht/messages/2026/1104-1520)的「於審核通過後上傳至 YouTube」與正式順序不同。同頁推廣訂閱不是比賽條件；辦法未要求付費，但未核實台灣免費層製片能力或個案審理。11/30 18:00 前送表，不把該時點當審核 SLA；審核過才改公開，最後一週抽獎仍須通過。
+- `taiwan-sme-transformation-act-ai-investment-credit-draft-2026`（局部，實質）：[案號 201110241510000](https://ppg.ly.gov.tw/ppg/bills/201110241510000/details)列「交付審查」及經濟委員會；不是通過。11/11 委員提案 202110251870000 是另一版本，不當行政院版進度。現行 [第 10 條之 1](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=10-1&pcode=J0040051)「一百萬元以上、二十億元以下」且另須專案核准，別用草案 NT$25 萬門檻編列確定抵減。[國稅局](https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=2a26f7a6395645e4807e5a921a4f930f)明列交貨年度、線上申辦及結算附證明；其申辦連結匿名回 Request Rejected（support ID 6107879431056341018），用公告與法規核規則，不聲稱實際受理。
+- `fireflies-free-auto-join-storage-credit-conflicts`（只讀，仍屬 U）：重開[點數專頁](https://guide.fireflies.ai/articles/2114151875-learn-about-ai-credits)「one-time and do not expire」且全隊共享，與仍寫「20 AI credits per month」的 [Free 指南](https://guide.fireflies.ai/articles/4027724828-learn-about-the-fireflies-free-plan)衝突。付費加購有週期，不能用來解釋掉 Free 指南的明文。保守不把每月補充當承諾；避讓外部草稿，不寫卡片、不算整筆失敗。
+
+### 新機會、排除及下輪
+
+- 新增 `be-my-eyes-be-my-ai-ios-taiwan-free`。[台灣 App Store](https://apps.apple.com/tw/app/be-my-eyes/id905177575)顯示免費含 AI；[服務條款](https://www.bemyeyes.com/terms-of-service/)「You must be at least 18 years old」，勝過拿 4+ 內容分級推論可讓未成年使用。僅限合資格失明或低視能者；不在安全情境依賴 AI。隱私政策承諾 Be My AI 不拿照片、提問及回答訓練；真人錄影另有分享／退出規則。30 日聊天封存與 60 日 inquiries 並列，不承諾刪除時限相同。官方舊 `/be-my-ai` 回 404，以可讀 Help Center 為準；未登入、安裝、傳圖或付款。
+- 別名、標題及來源 URL 未找到重複紀錄。Seeing AI [產品頁](https://www.seeingai.com/)證實免費，台灣 iOS 入口回 404，Android 在地化商店頁不證明繁中 AI 能力；留線索待商店重新上架或功能語言表。Google Lookout [繁中說明](https://support.google.com/accessibility/android/answer/9031274?hl=zh-Hant)明列英文 AI 追問限美、英、加，排除為台灣同等機會，等地區名單改版。Envision AI 為額外線索，未主編裁決，待現行收費及維護聲明；不重收 Be My Eyes 的志工或 Workplace。Be My AI 待[說明中心](https://support.bemyeyes.com/hc/en-us/articles/18133134809105-Using-Be-My-AI)同步保留條款或列繁中生成支援、台灣 Android 可核時追查，否則月度。
+- **最高優先**：`microsoft-foundry-copilot-harness-free-runtime` 協調解除草稿避讓後，12/1 對[計費公告](https://devblogs.microsoft.com/foundry/microsoft-copilot-harness-in-foundry/)與[正式定價](https://azure.microsoft.com/en-us/pricing/details/foundry-agent-service/)查台灣部署可用區域的 harness compute／memory 費率與 idle 是否計費；不能類推 Hosted Agent。其他逾期草稿先協調，再查新竹是否停收、BuildHybridAI 交件、Data Days 同一全額券表單、Fireflies 帳務書面說明。
+- **限時與一般輪替**：Shorts 截止前後對照報名入口是否停收或延期；未結案每日，有終止證據才移除日追。Zep 月度或收到改約通知時看簽約版本、DPA／訂單是否涵蓋既有資料；中小微草案等議案頁出現委員會報告／三讀／公布，另向財政部核 SaaS 發票支出類型。
+
+R 為三筆實質的局部複核，整筆核實與只改日期均為 0；A 為一筆首次收錄機會；U=N−R，含 Fireflies 只讀案；attempted＝整筆追查失敗既有 ID，若有屬 U、與 R／A 不重疊。三組 omp `task` 唯讀 scout（`litellm/deepseek-flash-gmi:medium`）均完成；主代理開官方文件裁決。研究未建立帳戶、上傳、送件或付款。發布驗收：`make check`、`make check-ui`、本輪四卡與篩選、同 SHA Frontend QA 與 Pages，最後核對公開 JSON 和卡片內容。

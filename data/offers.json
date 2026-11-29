@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-29T16:11:50+08:00",
-  "scope": "2026-11-29 16:05–2026-11-29 16:11 Asia/Taipei 局部複核 2 筆，新增 0 筆，整筆追查失敗 0 筆，其餘 1,282 筆既有紀錄未完成本輪複核。釐清臺北 AI 研發補助線上送件及臺中市圖實體證使用國資圖讀享AI的條件。",
+  "updated_at": "2026-11-29T17:14:15+08:00",
+  "scope": "2026-11-29 17:05–2026-11-29 17:14 Asia/Taipei 局部複核 3 筆，新增 1 筆，整筆追查失敗 0 筆，其餘 1,281 筆既有紀錄未完成本輪複核。釐清 Zep Free 訓練授權、中華電信 Shorts 送件與 AI 投資抵減草案；新增台灣 iOS 的 Be My AI。",
   "offers": [
     {
       "id": "octoparse-ai-free-new-user-five-credit",
@@ -16942,7 +16942,7 @@
     {
       "id": "zep-free-monthly-tenk-data-training",
       "title": "Zep Free：每月10,000代理記憶credits，資料可供模型訓練",
-      "summary": "免費層每月10,000 credits、2專案及1個Context MCP Server席位；依Episode位元組扣點，檢索與儲存不扣點。額度不結轉、不自動補值；不是通用模型推論額度。Agent Skills 在含 Free 的每個方案免費至 2027-01-04。條款授予廣泛資料使用及模型訓練權利，勿輸入機密。",
+      "summary": "Zep Free 每月 10,000 代理記憶 credits，不結轉、不自動補值，不是模型推論額度。現行公開條款 §5.2 明列可使用客戶資料訓練模型，舊版用途較窄。不能授予訓練權的團隊，原型先用合成資料。付費或自備模型憑證不等於免除 Zep 的訓練授權。Agent Skills 在含 Free 的每個方案免費至 2027-01-04。",
       "record_type": "opportunity",
       "status": "conditional",
       "verification": "Official",
@@ -16966,7 +16966,7 @@
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
-      "verified_at": "2026-11-09T09:13:23+08:00",
+      "verified_at": "2026-11-29T17:07:56+08:00",
       "discovered_at": "2026-10-30T10:08:00+08:00",
       "announcement_at": null,
       "review_cadence": "monthly",
@@ -16976,7 +16976,8 @@
       "priority_note": "官方來源·需符合條件·免費·台灣未標記·時間未知",
       "cancellation": "Free無自動補值；升Flex後自動補值，付費訂閱自動續訂，須於當期結束前取消。",
       "usable_duration": "每月 10,000 credits 不結轉；Agent Skills 免費至 2027-01-04；免費層為 at-will，任一方可隨時終止。",
-      "access_risk": "條款授予永久、不可撤回的資料使用及模型訓練授權；免費層速率浮動且優先度較低，勿輸入機密。",
+      "access_risk": "客戶資料包括輸入與輸出；§5.2 授權永久且不可撤回，§10.3 列 §5（有期限授權除外）終止後存續。不要把停用或刪資料當作撤回授權。雙方簽妥的 DPA 只就個資處理的衝突優先；另簽訂單應確認是否明列取代 §5.2、涵蓋哪些資料及既有資料如何處理。",
+      "quota_note": "Free 不自動補值。Flex／Flex Plus 餘額低於 20% 時自動加 10,000 credits（US$25）／40,000 credits（US$75）。自備模型憑證（BYOM）是企業加購，推論由模型供應商另行出帳，不是 Free 免訓練選項。",
       "eligibility": {
         "service_availability": "定價頁列Start free，未登入驗證。",
         "account_eligibility": "需帳戶及API key；代表法人須有簽約權。",
@@ -16987,23 +16988,42 @@
       },
       "unknowns": [
         "台灣准入及免卡與否",
-        "重置時區、實際速率、刪除資料與既有授權後續影響",
+        "重置時區、實際速率、是否實際用於訓練及刪除時程；既有帳戶何時收到通知、接受哪一版或另簽哪些例外",
         "法律與監管限制"
       ],
-      "verification_scope": "2026-11-09 09:07–09:12 主 agent 重讀各筆官方頁（見來源）。僅核列明主張；未登入、未註冊、未付款。",
+      "verification_scope": "2026-11-29 局部複核：現版與前版訓練授權、DPA 與訂單例外、企業 BYOM、Free 額度及付費補值。未登入或驗證實際資料流、台灣准入及免卡。",
       "sources": [
         {
           "url": "https://www.getzep.com/pricing/",
           "scope": "Free 方案額度、扣點規則、Free 限制與 Agent Skills 免費期（2026-11-09 重讀）",
           "evidence": "「Prototyping? Start free with 10,000 credits a month. Limits apply.」；「Agent Skills is free on every plan, including Free, until January 4, 2027.」；「**50,000** credits per month…30-day rollover」等付費列另註「Free trial credits 10,000 / mo」（屬付費方案列的試用，與 Free 方案的 10,000/月為不同語意）；扣點「1 credit per Episode up to 350 bytes; +1 credit per additional 350 bytes (or part)」「0 credits for retrieval, storage, threads, users, and graph storage」｜較早紀錄：每月10000點、2專案及1個Context MCP Server席位；Episode首350 bytes一點、後續每350 bytes或不足一點；檢索及儲存不扣點，不結轉或自動補值。",
           "accessed_time_range": "2026-10-30T10:06:00+08:00–2026-10-30T10:08:00+08:00",
-          "accessed_at": "2026-11-09T09:13:23+08:00"
+          "accessed_at": "2026-11-29T17:06:50+08:00"
         },
         {
           "url": "https://www.getzep.com/legal/terms/",
-          "scope": "資料授權及免費層條款",
-          "evidence": "2026-08-17版§5.2授予永久、不可撤回之Customer Data使用權，含訓練及改善AI模型；§10.1免費存取可隨時終止，§6資料安全承諾限付費方案。",
-          "accessed_time_range": "2026-10-30T10:06:00+08:00–2026-10-30T10:08:00+08:00"
+          "scope": "現版合約資料定義、訓練授權、例外及終止",
+          "evidence": "版本日 2026-08-17。§1.5 客戶資料含 Inputs、Outputs 及其他上傳資料；§5.2「perpetual, irrevocable」及「to train and improve machine learning and artificial intelligence models」；§7 簽妥 DPA 僅在個資處理衝突時優先；§10.3 §5 除有期限授權外存續；§15.4 訂單須明列取代條文；§15.10 自助帳戶改約須至少提前 30 天通知。較早已核 §10.1 Free 可隨時終止，§6 資安承諾限付費。",
+          "accessed_time_range": "2026-10-30T10:06:00+08:00–2026-10-30T10:08:00+08:00",
+          "accessed_at": "2026-11-29T17:06:50+08:00"
+        },
+        {
+          "url": "https://www.getzep.com/legal/terms/2025-08-07/",
+          "scope": "官方前版與引用的合約",
+          "evidence": "2025-08-07 版引用 Common Paper CSA Standard Terms v1.1。同一帳戶另簽的 Cover Page 若仍有效，適用該獨立協議。",
+          "accessed_at": "2026-11-29T17:07:19+08:00"
+        },
+        {
+          "url": "https://commonpaper.com/standards/cloud-service-agreement/1.1/",
+          "scope": "前版納入的客戶內容用途限制",
+          "evidence": "§1.7「only as needed to provide and maintain the Product and related offerings」；使用統計與回饋另有 §1.6。舊版用途限制不是現行 Free 規則。",
+          "accessed_at": "2026-11-29T17:07:19+08:00"
+        },
+        {
+          "url": "https://help.getzep.com/bring-your-own-llm.md",
+          "scope": "企業 BYOM 功能與計費",
+          "evidence": "「Enterprise Add-on」；可用模型供應商端點與合約限制其訓練和保存；「LLM inference charges come directly from your vendors」。沒有撤回 Zep §5.2 授權的承諾。",
+          "accessed_at": "2026-11-29T17:07:56+08:00"
         }
       ],
       "quota_details": "Free：每月 10,000 credits、2 專案、1 個 Context MCP Server 席位、5 個自訂 entity & edge types、速率依服務整體負載浮動、Episode 處理優先度較低；不結轉、無自動補值。扣點：每個 Episode 350 bytes 內 1 credit，之後每 350 bytes（不足亦計）再加 1；檢索、儲存、threads、users 不扣點。Agent Skills 免費至 2027-01-04。"
@@ -76302,7 +76322,7 @@
     },
     {
       "id": "taiwan-sme-transformation-act-ai-investment-credit-draft-2026",
-      "title": "中小微企業轉型升級條例草案：AI 產品或服務支出 25 萬～5 億元可抵 5% 營所稅（立法院審議中）",
+      "title": "中小微企業轉型升級條例草案：AI 投資抵減擬自 NT$25 萬起，已交委員會審查",
       "record_type": "policy",
       "status": "watchlist",
       "verification": "Official",
@@ -76332,7 +76352,7 @@
       "usable_duration": "草案階段；施行日期與租稅優惠施行期間由草案授權另定。",
       "access_risk": "僅為草案，條文可能被刪改或延宕；限公司／有限合夥（草案說明：107 年度起獨資、合夥商號已無須繳營利事業所得稅）；適用本條者當年度全部機器設備支出不得再適用產創條例第 10-1 條等其他投資抵減。",
       "eligibility": {
-        "service_availability": "仍為草案（行政院通過、函送立法院），無受理窗口；適用範圍、申請期限、程序、核定機關與抵減率授權中央主管機關會同財政部另定。",
+        "service_availability": "行政院版草案已交經濟委員會，未見公布，不可按 NT$25 萬門檻申報。現行《產業創新條例》第 10 條之 1 另有 NT$100 萬–20 億的合格投資門檻，含符合定義的 AI 產品或服務，須專案核准；交貨年度依財政部所列期間先線上申辦，結算申報時附證明。",
         "account_eligibility": "限依法辦理公司或有限合夥登記之中小微企業；商號型態不適用此項抵減。",
         "billing_country": "以台灣營利事業所得稅稅籍為前提，非台灣課稅主體不適用。",
         "identity_residency": "依台灣公司／有限合夥登記與稅籍認定，不涉及個人居住地。",
@@ -76340,7 +76360,8 @@
         "taiwan_note": "專為台灣中小微企業設計、門檻低於產創條例；但僅為草案，立法院審議結果、施行日與子法認定標準均未定，不可寫成現在可申請。"
       },
       "unknowns": [
-        "立法院審議進度與條文是否被刪改或延宕",
+        "案號 201110241510000 已交經濟委員會；有無後續審查報告、併案版本與最終條文待查。",
+        "現行第 10 條之 1 的個別 AI SaaS 帳單是否符合軟體授權或技術服務認定。",
         "施行日期與租稅優惠施行期間（草案僅授權另定）",
         "「具一定效益之投資計畫」的認定標準與專案核准流程",
         "AI SaaS 訂閱是否計入（草案援引產創條例第 10-1 條第 3–7 項定義，未逐項比對）",
@@ -76358,14 +76379,32 @@
           "scope": "草案條文對照表：第 18 條金額門檻與抵減率、第 13 條 AI 算力資源、第 2 條中小微企業定義、第 11 條公司／有限合夥限制說明",
           "evidence": "「投資於自行使用之全新智慧機械、導入第五代行動通訊系統、資通安全產品或服務、人工智慧產品或服務、數位管理產品或服務、節能減碳之相關全新硬體、軟體、技術或技術服務，其支出金額在同一課稅年度內合計達新臺幣二十五萬元以上、五億元以下之範圍」；「於支出金額百分之五限度內，抵減當年度應納營利事業所得稅額」；「於支出金額百分之三限度內，抵減自當年度起三年內各年度應納營利事業所得稅額」；「各年度抵減金額並以不超過該年度應納營利事業所得稅額百分之三十為限」；「應提出具一定效益之投資計畫，經各中央目的事業主管機關專案核准，且於同一課稅年度以申請一次為限」；第 13 條「促進公平、合理使用政府建置或支持之人工智慧算力、資料、模型及相關基礎設施資源」",
           "accessed_at": "2026-11-09T02:18:00+08:00"
+        },
+        {
+          "url": "https://ppg.ly.gov.tw/ppg/bills/201110241510000/details",
+          "scope": "行政院版付委紀錄，非通過或生效",
+          "evidence": "「排入院會 (交經濟委員會)」「交付審查」；第 11 屆第 6 會期第 3 次院會列 2026-10-16、2026-10-20，未分列決議時點。",
+          "accessed_at": "2026-11-29T17:08:29+08:00"
+        },
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=10-1&pcode=J0040051",
+          "scope": "另一部現行法的 AI 投資抵減門檻",
+          "evidence": "列「人工智慧產品或服務」「一百萬元以上、二十億元以下」，投資期間民國 114-01-01 至 118-12-31，須專案核准。",
+          "accessed_at": "2026-11-29T17:07:56+08:00"
+        },
+        {
+          "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=2a26f7a6395645e4807e5a921a4f930f",
+          "scope": "北區國稅局的現行申辦說明",
+          "evidence": "2026-03-30：新增 AI 項目適用於民國 114-01-01 起訂購；交貨年度「營利事業所得稅結算申報期間開始前4個月起至申報截止日前」先線上申辦，再於結算申報附證明。軟體授權有交貨認定，非保證一般 SaaS 適格。",
+          "accessed_at": "2026-11-29T17:07:56+08:00"
         }
       ],
-      "verified_at": "2026-11-09T02:18:00+08:00",
+      "verified_at": "2026-11-29T17:08:29+08:00",
       "discovered_at": "2026-11-09T02:13:00+08:00",
       "announcement_at": "2026-10-08",
       "review_cadence": "monthly_or_new_signal",
       "next_review_at": "2026-12-09T02:18:00+08:00",
-      "verification_scope": "2026-11-09 02:17–02:18 實讀行政院院會新聞稿與草案條文對照表 PDF：通過日期、法案名稱、第 18 條金額門檻與抵減率、第 13 條 AI 算力條款、主體限制。未查立法院議事進度，未諮詢會計師。",
+      "verification_scope": "2026-11-29 局部複核：行政院版案號、付委及現行第 10 條之 1 的門檻和申辦程序。未判定個別支出、系統受理或草案最終內容。",
       "priority": "watch",
       "priority_score": null,
       "priority_tier": null,
@@ -87269,7 +87308,7 @@
     },
     {
       "id": "cht-gemini-shorts-contest-2026",
-      "title": "中華電信「Gemini 超行」YouTube Shorts 創作大賽：11/30 18:00 截稿，需用 Google AI 工具，限中華民國國籍 18 歲以上",
+      "title": "中華電信 Gemini Shorts：11/30 18:00 前以不公開連結送件，未要求付費方案",
       "summary": "中華電信主辦的 Shorts 創作競賽，活動期間 2026-11-04 12:00 至 12-23，作品徵件至 2026-11-30 18:00。限報名時已年滿 18 歲且具中華民國國籍之自然人。作品須使用至少一種 Google AI 生成工具，並保留提示詞和生成歷程。旗艦大獎 1 名總值 NT$82,149。最佳觀看獎：金獎 Pixel 11 Pro Fold 1 名、銀獎 Pixel 11 Pro XL 2 名、銅獎 Pixel 11 Pro 2 名，以 2026-12-14 14:00 公開累積觀看數排名。第三週抽獎名單已公布，第四週預定 2026-12-04 14:00 公告。中獎總價值超過 NT$20,001 的境內居住者，活動辦法寫須先扣繳 10%。這是獎品競賽，不是模型額度。 旗艦大獎先取公開觀看數前 30 名作品，再由評審加權選出；同一參賽者兼得資格時，以旗艦大獎優先。",
       "categories": [
         "VALUE-DEAL",
@@ -87295,10 +87334,10 @@
       "savings_usd": null,
       "valuation_scenario": null,
       "cancellation": "審核前以不公開（Unlisted）送件並勿散布連結；審核通過後須將同一作品改為公開。通過後不得替換、重傳、刪除或改回非公開。",
-      "usable_duration": "徵件 2026-11-04 12:00–2026-11-30 18:00；最佳觀看獎與旗艦大獎觀看數統計截止 2026-12-14 14:00，得獎公告 2026-12-23 14:00。",
+      "usable_duration": "2026-11-04 12:00 至 2026-11-30 18:00 為表單送件窗口；收到通知才把同一作品改公開，辦法未列審核須在送件截止前完成。最佳觀看獎與旗艦大獎於 2026-12-14 14:00 停止統計觀看數，2026-12-23 14:00 公告。",
       "access_risk": "限「報名時已年滿 18 歲且具有中華民國國籍之自然人」，非本國籍者不符；每人最多 3 件作品、週週抽僅能中 1 次；獎項不得折現或轉讓；中獎價值超過 NT$20,001 需先扣繳 10% 機會中獎稅（非境內居住者 20%）。未使用指定圖樣、比例或 Hashtag 即不符資格。 報名前先以不公開連結送審，通知通過後再將同一作品改公開。通過後不得替換、重傳、刪除或改為非公開。 公開登錄表含圖形驗證碼，並提示「登記後不可更改」。送出前須核對資料與作品連結。",
-      "verified_at": "2026-11-29T02:06:40+08:00",
-      "verification_scope": "2026-11-29 台北時間局部複核。核對主辦辦法的投稿截止、公開觀看數篩選、旗艦大獎評分及獎項互斥。實際收件與審核時程待核。",
+      "verified_at": "2026-11-29T17:08:29+08:00",
+      "verification_scope": "2026-11-29 局部複核：比對正式辦法、報名入口與 11/04 新聞稿的送件、公開順序及付費方案要求。未送件，未驗免費層生成能力或個案查驗。",
       "discovered_at": "2026-11-11T07:25:00+08:00",
       "announcement_at": "2026-11-04",
       "previous_limit": "未收錄",
@@ -87314,8 +87353,8 @@
         "taiwan_note": "Yes：限具中華民國國籍者，台灣使用者為主要適用對象；外籍人士不符。"
       },
       "unknowns": [
-        "公開登錄欄位已核，實際收件與個別作品審核所需時間待核。",
-        "使用免費 Gemini 層是否符合「至少一種 Google AI 生成工具」的查驗標準",
+        "公開登錄欄位可讀；未證實後端收件、審核時數、末日送件能否趕上最後一週抽獎。",
+        "辦法未要求付費方案；台灣免費 Gemini 帳戶的生成能力、只用 Google AI 生靜態素材再搭配其他工具的個案審核待核。",
         "觀看數統計是否計入 Shorts 以外的播放來源"
       ],
       "sources": [
@@ -87371,9 +87410,15 @@
         },
         {
           "url": "https://www.cht.com.tw/home/campaign/gemini_youtubeshorts/index.html",
-          "scope": "作品徵件截止及獎項評選",
-          "evidence": "作品徵件至 11/30 18:00。12/14 14:00 統計公開累積觀看數；旗艦大獎取前 30 名作品進入評審，與最佳觀看獎不得由同一參賽者重複獲得。",
-          "accessed_at": "2026-11-29T02:06:40+08:00"
+          "scope": "正式辦法對送件、工具及評獎的規定",
+          "evidence": "「應使用至少一種Google AI生成工具製作影片」並保留生成歷程；「勾選授權同意即完成送件」；之後收到通知才把同一支作品改公開。徵件至 11/30 18:00，無付費方案或截止前須核准明文。02:06 所核：12/14 14:00 統計公開觀看數，前 30 名進旗艦評審，兩獎不得由同一人獲得。",
+          "accessed_at": "2026-11-29T17:08:29+08:00"
+        },
+        {
+          "url": "https://www.cht.com.tw/zh-tw/home/cht/messages/2026/1104-1520",
+          "scope": "11/04 新聞稿與正式辦法用詞差異",
+          "evidence": "新聞稿寫「於審核通過後上傳至 YouTube」，同頁推廣付費方案。註 1 指向正式辦法；應先不公開上傳再送件，審核通過後改公開，方案銷售不是資格。",
+          "accessed_at": "2026-11-29T17:08:29+08:00"
         }
       ],
       "record_type": "opportunity",
@@ -107224,25 +107269,109 @@
           "accessed_at": "2026-11-29T15:08:07+08:00"
         }
       ]
+    },
+    {
+      "id": "be-my-eyes-be-my-ai-ios-taiwan-free",
+      "title": "Be My AI：台灣 iOS 免費照片描述，限成年失明或低視能使用者",
+      "summary": "台灣 App Store 免費列出 Be My Eyes 及內建 Be My AI。成年失明或低視能使用者可上傳照片取得描述、追問，或另找真人志工。商店 4+ 是內容分級，不是服務年齡；繁中介面不保證 AI 回答是繁中。須連網；不可用來判斷藥量、過敏原或過馬路。",
+      "record_type": "opportunity",
+      "status": "conditional",
+      "verification": "Official",
+      "legal_status": "not_verified",
+      "categories": [
+        "FREE",
+        "QUALIFICATION"
+      ],
+      "views": [
+        "free"
+      ],
+      "setup_cost_usd": 0,
+      "recurring_cost_usd": 0,
+      "effort_minutes_max": null,
+      "taiwan": "Yes",
+      "regions": [
+        "Taiwan"
+      ],
+      "usage_type": "消費者版照片描述與追問，非 API 額度",
+      "quota_classification": "NO FIXED CAP PUBLISHED",
+      "limited_confirmed": false,
+      "usable_benefit_usd": null,
+      "savings_usd": null,
+      "benefit_cost_ratio": null,
+      "valuation_scenario": null,
+      "verified_at": "2026-11-29T17:07:19+08:00",
+      "discovered_at": "2026-11-29T17:06:50+08:00",
+      "review_cadence": "monthly",
+      "next_review_at": "2026-12-29T17:00:00+08:00",
+      "priority_score": 20.8,
+      "priority_tier": "S",
+      "priority_note": "官方來源·需符合條件·免費·台灣Yes·時間未知·有資格門檻",
+      "access_risk": "照片及提問送美國處理。隱私政策稱 Be My AI 的輸入與回答不供模型訓練，仍可用於非訓練的服務改善；真人志工通話錄影適用另一套分享規則。不要傳證件、財務、健康資訊或未獲同意的人臉。",
+      "eligibility": {
+        "service_availability": "台灣 App Store 免費列內建 Be My AI；iOS／iPadOS 15.0 以上，需有網路。",
+        "account_eligibility": "須年滿 18 歲且為失明或低視能使用者。註冊蒐集姓名、Email、偏好語言、居住國與時區；可能因安全需 SMS 驗證。",
+        "billing_country": "台灣 iOS 商店及官方說明列此功能免費；電信、資料等第三方費用自付。",
+        "identity_residency": "台灣商店有下載入口；未實測帳戶啟用與個別驗證。",
+        "terms_restrictions": "限消費者功能，不含 Workplace。不得用來替代移動輔具、應急或醫療決策。有意提交他人人臉須取得同意。",
+        "taiwan_note": "Yes：台灣 iOS／iPadOS 商店直接列內建 Be My AI，且有年齡及角色限制；未實測個別帳戶或台灣 Android。"
+      },
+      "unknowns": [
+        "繁中 AI 輸出覆蓋、固定用量及尖峰限制未核，不能宣稱不限量。",
+        "台灣個別帳戶啟用、SMS 門檻、Android 安裝及 AI 分頁未實測。",
+        "說明中心列聊天預設封存 30 天且可手動保留；隱私政策另列 inquiries 60 天或合資格刪除請求後 30 天內。不同資料項目及手動保留的後端上限待核。"
+      ],
+      "verification_scope": "2026-11-29 實讀台灣 App Store、官方說明、條款與隱私政策，核 iOS 下載、費用、角色、年齡及資料處理。未建帳戶、安裝、上傳或試用。",
+      "sources": [
+        {
+          "url": "https://apps.apple.com/tw/app/be-my-eyes/id905177575",
+          "scope": "台灣 iOS 入口、費用與相容性",
+          "evidence": "列「免費」、Be My AI「整合在 Be My Eyes 應用程式」、iOS 15.0 以上、介面含繁體中文、內容分級 4+。",
+          "accessed_at": "2026-11-29T17:07:09+08:00"
+        },
+        {
+          "url": "https://support.bemyeyes.com/hc/en-us/articles/18133134809105-Using-Be-My-AI",
+          "scope": "AI 功能、費用、網路及聊天封存",
+          "evidence": "「Our current business plan is to keep Be My AI free」「You need an internet connection」「automatically archives your chat history for 30 days」；可用 Keep 延長。照片可追問，不供即時導航。",
+          "accessed_at": "2026-11-29T17:07:09+08:00"
+        },
+        {
+          "url": "https://www.bemyeyes.com/terms-of-service/",
+          "scope": "對象、年齡與安全條件",
+          "evidence": "新人 2026-02-12 生效、舊帳戶 2026-03-01 生效。「You must be at least 18 years old」「Be My AI allows blind and low-vision users」；不得用於緊急、用藥、過敏或替代移動輔具。",
+          "accessed_at": "2026-11-29T17:07:19+08:00"
+        },
+        {
+          "url": "https://www.bemyeyes.com/privacy-policy/",
+          "scope": "Be My AI 不訓練、保留及與真人通話的區別",
+          "evidence": "2026-09-01 生效。「We do not and will not train artificial intelligence models using your submissions, your queries, or Be My AI responses」；送美國處理，可作非訓練的服務改善。Data Retention 列 inquiries 60 天。真人通話錄影可另按政策提供研究或訓練；分享可向供應商提出退出。",
+          "accessed_at": "2026-11-29T17:07:19+08:00"
+        }
+      ]
     }
   ],
-  "latest_research_at": "2026-11-29T16:11:50+08:00",
+  "latest_research_at": "2026-11-29T17:14:15+08:00",
   "last_research_run": {
-    "started_at": "2026-11-29T16:05:38+08:00",
-    "completed_at": "2026-11-29T16:11:50+08:00",
+    "started_at": "2026-11-29T17:05:37+08:00",
+    "completed_at": "2026-11-29T17:14:15+08:00",
     "reviewed_ids": [
-      "taipei-industry-incentive-ai-rd-batch2-2026",
-      "moe-library-aihub-seat-trial-free-paid-ai"
+      "zep-free-monthly-tenk-data-training",
+      "cht-gemini-shorts-contest-2026",
+      "taiwan-sme-transformation-act-ai-investment-credit-draft-2026"
     ],
-    "new_ids": [],
+    "new_ids": [
+      "be-my-eyes-be-my-ai-ios-taiwan-free"
+    ],
     "attempted_failed_ids": [],
-    "unreviewed_existing_count": 1282
+    "unreviewed_existing_count": 1281
   },
-  "generated_at": "2026-11-29T16:11:50+08:00",
+  "generated_at": "2026-11-29T17:14:15+08:00",
   "reviewed_ids": [
-    "taipei-industry-incentive-ai-rd-batch2-2026",
-    "moe-library-aihub-seat-trial-free-paid-ai"
+    "zep-free-monthly-tenk-data-training",
+    "cht-gemini-shorts-contest-2026",
+    "taiwan-sme-transformation-act-ai-investment-credit-draft-2026"
   ],
   "attempted_failed_ids": [],
-  "new_ids": []
+  "new_ids": [
+    "be-my-eyes-be-my-ai-ios-taiwan-free"
+  ]
 }
