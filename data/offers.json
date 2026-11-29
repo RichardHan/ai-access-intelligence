@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-30T04:12:23+08:00",
-  "scope": "2026-11-30 04:05–2026-11-30 04:12 Asia/Taipei 局部複核 4 筆，新增 1 筆，整筆追查失敗 0 筆，其餘 1,284 筆既有紀錄未完成本輪複核。釐清 Google TTS 帳務、佛大評審期間可用性、Tripo 商用文件與雅婷摘要，新增 AI 開發板試用入口。",
+  "updated_at": "2026-11-30T05:10:20+08:00",
+  "scope": "2026-11-30 05:05–2026-11-30 05:10 Asia/Taipei 局部複核 3 筆，新增 0 筆，整筆追查失敗 0 筆，其餘 1,286 筆既有紀錄未完成本輪複核。釐清 Foundry 沙箱計費、Google PAA 考試券與 AppWorks 點數。",
   "offers": [
     {
       "id": "ideas-hatch-domestic-ic-board-free-trial",
@@ -77922,9 +77922,9 @@
       "savings_usd": null,
       "valuation_scenario": null,
       "usable_duration": "Copilot harness 執行環境於 2026-12-01 前免費，官方列該日起依沙箱用量計費，未公布生效時區或時刻。公開預覽結束日未公布。",
-      "cancellation": "官方使用指南說平台可閒置、恢復或替換沙箱。停止呼叫與停止計費的關係待核。",
-      "access_risk": "免費只涵蓋 harness 執行環境：模型推論與工具另計，Azure 模型部署本身也可能收費；公開預覽無 SLA，建立後不支援切換 harness。",
-      "verified_at": "2026-11-25T03:09:09+08:00",
+      "cancellation": "Foundry 管理沙箱生命週期，不能自行設定閒置逾時。刪除對話會清理其 harness 工作階段，未公布何時停計費；停送請求不等於停計費，刪除前先保存所需資料。",
+      "access_risk": "12/1 前免費只涵蓋 harness 執行環境。模型推論、另行計費的工具及連接服務各自收費；公開預覽無 SLA，建立後不支援切換 harness。",
+      "verified_at": "2026-11-30T05:08:13+08:00",
       "discovered_at": "2026-11-09T07:14:38+08:00",
       "announcement_at": "2026-10-28",
       "previous_limit": null,
@@ -77939,19 +77939,19 @@
         "此預覽是否需要申請或白名單開通",
         "免費期間是否另有未公布的速率上限",
         "台灣帳戶的實際計費、發票與資料落地",
-        "Copilot harness 區域實價、所用計費項目及閒置或停止呼叫時的計費規則"
+        "日本東／韓國中部／東南亞的 Copilot harness 計費項目 ID、區域實價、閒置逾時與停計費時點"
       ],
       "id": "microsoft-foundry-copilot-harness-free-runtime",
-      "title": "Foundry Copilot harness：12/1 前執行環境免費",
+      "title": "Foundry Copilot harness：12/1 起沙箱計費，勿套用 Hosted Agents 牌價",
       "status": "conditional",
       "categories": [
         "BETA-ACCESS"
       ],
       "effort_basis": "分析者估計：需 Azure 訂閱、Foundry 專案、模型部署與 azd 或入口設定",
       "quota_details": "官方只寫 harness runtime 在 2026-12-01 前免費，未公布呼叫數或工作階段上限；同頁限制：skills 最多 50 個頂層引用、BYOM 與 Foundry Memory 不支援、strict 函式 schema 不支援、store:false 與 previous_response_id 不支援。",
-      "cost_note": "官方公告列 2026-12-01 起沙箱運算 US$0.0994/vCPU-hour、記憶體 US$0.0118/GiB-hour，並說費率依地區與協議而異。Azure 零售價目表的 Hosted agents 區域價格列在來源供對照，Copilot harness 的實際區域費率及對應計費項目待官方確認。",
+      "cost_note": "專屬公告列 2026-12-01 起沙箱運算 US$0.0994/vCPU-hour、記憶體 US$0.0118/GiB-hour，依地區及協議而異。Azure 一般價目仍稱 prompts／workflows 不另收執行費，公開沙箱費率只列在 Hosted agents；是否收費以 harness 專屬公告為準，不把 Hosted 區域價或停止計費條件當成 harness 規則。",
       "deadline_at": null,
-      "next_review_at": "2026-11-26T03:30:00+08:00",
+      "next_review_at": "2026-12-01T09:00:00+08:00",
       "eligibility": {
         "service_availability": "需 Azure 訂閱、Foundry 專案與已部署的相容模型；harness 支援區為 22 區（含日本東、韓國中部、東南亞、美歐多區），未列台灣。",
         "account_eligibility": "需在支援區建立新 prompt agent，使用相容模型與具 Foundry User 專案角色的身分。公開指南未列白名單要求。",
@@ -77964,45 +77964,51 @@
         {
           "url": "https://devblogs.microsoft.com/foundry/microsoft-copilot-harness-in-foundry/",
           "scope": "免費窗、12/1 沙箱計費、公告費率與變因",
-          "evidence": "文章於 2026-10-28 發布，HTML 更新時間為 2026-11-22 22:02 UTC。公告列 12/1 開始按量計費，運算 US$0.0994/vCPU-hour、記憶體 US$0.0118/GiB-hour，並列費率可依地域與協議變動。模型推論、另行計費工具與連接服務均依各自費率。",
-          "accessed_at": "2026-11-25T03:08:06+08:00",
+          "evidence": "「Harness runtime usage is free before December 1」；「Starting December 1, sandbox compute and memory are billed at USD $0.0994 per vCPU-hour and $0.0118 per GiB-hour, respectively. Prices may vary by region and agreement.」未列生效時區。較早紀錄：文章 2026-10-28 發布，HTML 更新時間為 2026-11-22 22:02 UTC；模型推論、另行計費工具與連接服務均依各自費率。",
+          "accessed_at": "2026-11-30T05:06:56+08:00",
           "label": "Microsoft Foundry 10/28 公告"
         },
         {
           "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/limits-quotas-regions",
-          "scope": "核對 Copilot harness 支援區與支援限制",
-          "evidence": "harness 適用於部分 prompt agents 區域。所列 22 區含日本東、韓國中部與東南亞，未列台灣。BYOM 與 Foundry Memory 均不支援。",
-          "accessed_at": "2026-11-25T03:08:06+08:00",
+          "scope": "Copilot harness 支援區、沙箱設定與對話清理",
+          "evidence": "Learn 文件 2026-11-28 15:09 UTC 更新，列 22 區，含日本東、韓國中部、東南亞，未列台灣。「CPU, memory, and lifecycle settings aren't customer-configurable.」「Delete the conversation instead; Foundry also cleans up its backing harness session.」未列停計費時點。較早紀錄：BYOM 與 Foundry Memory 均不支援。",
+          "accessed_at": "2026-11-30T05:07:22+08:00",
           "label": "Microsoft Learn 限制與區域"
         },
         {
           "url": "https://prices.azure.com/api/retail/prices",
           "label": "Azure 零售價目表 API",
           "scope": "Foundry Agents Hosted SKU 費率對照",
-          "evidence": "查詢 Foundry Tools／Foundry Agents 回 156 項，未見名稱含 Harness 的計費項目。Hosted vCPU Usage／Hosted Memory Usage 的每小時牌價，East US 分別 US$0.0994／US$0.0118，日本東及韓國中部 US$0.10934／US$0.01298，東南亞 US$0.11928／US$0.01416。這些 Hosted 條目起算日分別是 2026-02-01 UTC 及 2026-11-01 UTC，對應 harness 的關係待核。",
-          "accessed_at": "2026-11-25T03:08:07+08:00"
+          "evidence": "以 contains(productName, 'Foundry Agents') 查得 156 項，未見名稱含 Harness；亞洲三區條目為 Hosted vCPU Usage／Hosted Memory Usage，沒有官方資料對應至 harness。較早紀錄：East US 分別 US$0.0994／US$0.0118，日本東及韓國中部 US$0.10934／US$0.01298，東南亞 US$0.11928／US$0.01416，該批 Hosted 條目起算日為 2026-02-01 UTC 及 2026-11-01 UTC。",
+          "accessed_at": "2026-11-30T05:07:22+08:00"
         },
         {
           "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/use-tools-skills-copilot-harness",
           "label": "Microsoft Learn Copilot harness 使用指南",
           "scope": "prompt agent 類型、專案角色、建立與沙箱管理",
-          "evidence": "保留 prompt agent 類型，需支援區專案、相容模型、有 Foundry User 專案角色的身分及新 prompt agent。平台可閒置、恢復或替換沙箱。",
-          "accessed_at": "2026-11-25T03:09:09+08:00"
+          "evidence": "「Your resource remains a prompt agent」；「Foundry can idle, resume, or replace the sandbox without changing the conversation.」較早紀錄：需支援區專案、相容模型、Foundry User 專案角色及新 prompt agent。",
+          "accessed_at": "2026-11-30T05:06:56+08:00"
         },
         {
           "url": "https://azure.microsoft.com/en-us/pricing/details/foundry-agent-service/",
           "label": "Azure Foundry Agent Service 定價",
           "scope": "公開計價表中的 Hosted agents 類別",
-          "evidence": "公開價目表將 vCPU 與記憶體按量費率列在 Hosted agents 下，並將此類 agent 說明為以外部框架建置及放在代管容器中的 agent。頁面未個別列出 Copilot harness 區域價。",
-          "accessed_at": "2026-11-25T03:09:09+08:00"
+          "evidence": "「There is no additional charge for creating or running Foundry-native agents using prompts and workflows.」概覽未列 Copilot harness；表格的 vCPU 與記憶體只列外部框架容器的 Hosted agents。",
+          "accessed_at": "2026-11-30T05:06:56+08:00"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agents#pricing",
+          "scope": "Hosted agents 的配置計量與閒置規則",
+          "evidence": "「Allocation, not utilization, is billed.」「Idle time before suspension is billed.」Hosted 可設定閒置逾時 2–240 分鐘、預設 15 分鐘；不能套用至 Copilot harness。",
+          "accessed_at": "2026-11-30T05:08:13+08:00"
         }
       ],
-      "summary": "Microsoft Foundry 的 Copilot harness 於 2026-12-01 前免執行環境費，模型推論、另行計費的工具和連接服務各自收費。12/1 起沙箱按量計費，公告費率 US$0.0994/vCPU-hour、US$0.0118/GiB-hour，依部署地區與協議而異。台灣未列為部署區，亞洲支援區含日本東、韓國中部、東南亞。",
+      "summary": "Microsoft 公告 2026-12-01 起對 Foundry Copilot harness 的沙箱運算與記憶體收費，未列生效時區。原免費項目僅是 harness 執行環境，不含模型推論、另行計費的工具與連接服務。台灣團隊可先核日本東、韓國中部或東南亞的模型與專案資格；不要套用 Hosted Agents 區域牌價或閒置規則，先向 Azure 確認該區與訂用帳戶的實際計量。",
       "priority_score": 13.3,
       "priority_tier": "D",
       "priority_note": "官方來源·需符合條件·費用未知·台灣未標記·較費工/未知",
-      "verification_scope": "2026-11-25 台北時間局部複核 Microsoft 公告、區域文件、使用指南、Azure 定價與零售 API。核對執行環境免費窗、沙箱公布費率與按區收費變因、部署角色及 SKU 證據邊界。區域實際費率、開通、切換時區及個案帳務未核。",
-      "expires_at": "2026-12-01",
+      "verification_scope": "2026-11-30 台北時間局部複核：專屬公告與通用價目、零售目錄、支援部署區，以及 Hosted 與 harness 沙箱及閒置規則差別。未核實際出帳、地區費率、帳戶資格或停計費時點。",
+      "expires_at": null,
       "setup_cost_basis": "公告的免費項目為 Copilot harness 執行環境。模型推論、另行計費的工具與連接服務依各自費率。"
     },
     {
@@ -91081,9 +91087,7 @@
         "value",
         "qualification"
       ],
-      "regions": [
-        "Global"
-      ],
+      "regions": [],
       "setup_cost_usd": 0,
       "recurring_cost_usd": 0,
       "benefit_cost_ratio": null,
@@ -91096,31 +91100,31 @@
       "quota_details": "每場 cohort 名額有限、先到先得；每人一張 PAA 考試券（完成 Stage 1 on-demand 里程碑、Stage 2 vILT capstone 出席與表單）；學習期間使用 GEAR 每月 35 點額度；申請窗口 2026-11-11 至 2026-12-09。",
       "usable_duration": "申請 2026-11-11 至 2026-12-09；on-demand 訓練自錄取起（2026-11-11 至 2027-01-13 期間）至 2027-01-13 前提交 Google Skills profile；2027-02-01 當週一日 vILT capstone；之後取得考試券並報考 PAA。",
       "setup_cost_basis": "官方標示 no-cost program，報名與訓練不收費；但需具備 Google Workspace／Cloud 公司帳號（由雇主提供）。",
-      "cost_note": "申請、訓練與考試券皆免費；參與者需自備可參加 Google Meet 與 Google Groups 的環境，並以 GEAR 每月 35 點額度完成課程與 labs（超出是否收費未載）。",
+      "cost_note": "訓練與達標後發給的考試券免費；35 個月度 Google Skills 點數是學習額度，不是考試券。自行報考公開牌價 US$200（適用時加稅）；券是否含稅與重考待核。",
       "valuation_scenario": null,
       "cancellation": "不適用（免費）；官方載通過資格審查後以 email 通知，未完成里程碑則不會取得考試券，且無法變更申請時選定的 track。",
-      "access_risk": "個人與學生信箱不能申請，必須是 Google Cloud 客戶員工並持有對應公司信箱；名額有限先到先得；Stage 2 要求 live vILT 出席（台北時間可能落在深夜），缺席即失去考試券；track 選定後不可更改。",
-      "verified_at": "2026-11-23T03:08:00+08:00",
+      "access_risk": "免費 Standard 不能代替公司資格。須分別註冊 GEAR 及申請 Get Certified。官網只列 12/9，勿假定可等到台北時間 23:59；即時 capstone 時區以通知確認，錄取或得券不等於通過認證。",
+      "verified_at": "2026-11-30T05:07:39+08:00",
       "discovered_at": "2026-11-14T19:18:00+08:00",
       "announcement_at": null,
       "previous_limit": null,
       "deadline_at": "2026-12-09",
       "expires_at": null,
       "review_cadence": "weekly",
-      "next_review_at": "2026-11-30T03:08:00+08:00",
-      "verification_scope": "於 2026-11-23 03:08 (Asia/Taipei) 實測 Google Cloud 挑戰官方說明與技能網頁（HTTP 200）。挑戰截止至 2026-12-09 23:59 (Asia/Taipei)，持續有效。",
+      "next_review_at": "2026-12-07",
+      "verification_scope": "2026-11-30 台北時間局部複核：特別場期限精度、公司資格、GEAR 點數與得券門檻、直接報考定價及兩階段認證。台灣收件、券的稅費與兌換細則未核。",
       "eligibility": {
         "service_availability": "線上（on-demand 課程＋Google Meet 的虛擬講師帶領訓練），官方頁未列國家或地區封鎖。",
         "account_eligibility": "限 Google Cloud 客戶的員工，須以綁定公司 Google Workspace／Cloud 帳號的公司信箱申請；官方逐字「Personal and student email accounts cannot be used」。名額有限、先到先得；完成學習里程碑並出席 2027-02-01 當週的線上講師帶領 capstone 才解鎖免費考試券。",
-        "billing_country": "無付款流程；但組織需已是 Google Cloud 客戶（即有 Google Workspace／Cloud 帳號與計費關係）。",
-        "identity_residency": "官方頁未列居住地或國籍限制；僅以「受僱於 Google Cloud 客戶並持有公司信箱」作為資格條件。",
+        "billing_country": "特別場公布訓練與考試券免費；一般報考是另一途徑，官網列 US$200、適用時加稅，台灣實際結帳未核。",
+        "identity_residency": "特別場未列國別清單，不等於全球適用。須受僱於 Google Cloud 客戶且使用其有效公司 Workspace 帳號。",
         "terms_restrictions": "申請時選定的認證 track 在報名截止後不可更改；考試券只在完成全部里程碑（含 live vILT 出席與出席表單）後發放，不自動提供；每位參與者以一張考試券為原則（官方未寫明重複參與規則）。",
-        "taiwan_note": "Unknown：官方兩頁均未列居住地或國別限制，硬門檻是受僱於 Google Cloud 客戶並持公司 Workspace／Cloud 信箱（個人與學生信箱不受理）。台灣企業若為 Google Cloud 客戶應可符合，但未自台灣網域實測 GEAR 報名流程，故不標 Yes。"
+        "taiwan_note": "Unknown：台灣員工先問雇主是否為 Google Cloud 客戶，並核公司 Workspace 帳戶與 Groups／Meet 權限。活動頁未載台灣是否受理。"
       },
       "unknowns": [
         "台灣企業的 Google Workspace／Cloud 帳號是否能完成 GEAR 報名並取得每月 35 點（既有紀錄 google-developer-program-standard-gear 同缺口）",
-        "Professional Agentic Architect 考試的官方定價（本輪未讀定價頁，故不估算考試券金額）",
-        "各語言／時區 cohort 是否包含台北時段",
+        "2026-12-09 申請截止時刻及時區、即時 capstone 場次與台北時段",
+        "考試券是否含適用稅費、效期及重考；US$200 是一般報考牌價，非個人實際折抵額",
         "GEAR 每月 35 點額度用盡後是否收費",
         "特別場的總名額與目前已錄取人數",
         "法律與監管限制未查核官方法規來源"
@@ -91131,14 +91135,20 @@
           "url": "https://developers.google.com/program/gear/getcertified",
           "scope": "課程性質、免費範圍、申請窗口、取得考試券的里程碑、資格限制與 FAQ",
           "evidence": "2026-11-19 19:08 實讀：no-cost，僅 Google Cloud customers with an active Google Workspace corporate account。APPLY Nov 11 - Dec 9。Personal and student email accounts cannot be used。特別場仍 Apply by Dec 9。；較早紀錄：原文：「Prepare for your Google Cloud certification exam with instructor-led training and hands-on labs. This no-cost program is available only for Google Cloud customers who have an active Google Workspace corporate account.」「Special Edition ... TRACKS OFFERED - Professional Agentic Architect」「APPLY Nov 11 - Dec 9」「On-demand training start: Upon acceptance (from Nov 11 - Jan 13)」「Live capstone training start: Week of Feb 1, 2027」「Reach the required milestones in each phase to progress and unlock a certification exam voucher at no cost.」「Personal and student email accounts cannot be used for the Get Certified application, as this program is only available to Google Cloud customers.」「Each cohort has limited capacity ... Spots are filled on a first-come, first-served basis during the registration window.」「Participants use their GEAR monthly credits (35 per month)」「Edition 1 / Edition 2 / Edition 3 — Registration closed」。｜2026-11-16 08:13 重讀（HTTP 200）：仍逐字「This no-cost program is available only for Google Cloud customers who have an active Google Workspace corporate account.」「Personal and student email accounts cannot be used for the Get Certified application」。",
-          "accessed_at": "2026-11-23T03:08:00+08:00"
+          "accessed_at": "2026-11-30T05:06:56+08:00"
         },
         {
           "url": "https://developers.google.com/program/plans-and-pricing?hl=en",
           "label": "Google Developer Program 方案與定價",
           "scope": "GEAR／Standard 免費、每月 Google Skills 點數；是否有國別限制",
           "evidence": "2026-11-19 19:08 實讀：Standard 為 no cost。比較表 35 credits/month with GEAR signup。全頁未列國別。；較早紀錄：2026-11-16 08:13 實讀：GEAR／Standard 為 no cost，福利列「Monthly Google Skills credits (with GEAR signup)」，全頁未列國別或居住地條件。",
-          "accessed_at": "2026-11-23T03:08:00+08:00"
+          "accessed_at": "2026-11-30T05:06:56+08:00"
+        },
+        {
+          "url": "https://cloud.google.com/learn/certification/agentic-architect",
+          "scope": "一般報考定價、語言與兩階段認證",
+          "evidence": "「Registration fee: $200 (plus tax where applicable)」「Languages: English, Japanese」。通過 Pearson 監考測驗後才收到在 Google Skills 實作的指示。未核個案兌換與稅費。",
+          "accessed_at": "2026-11-30T05:07:39+08:00"
         }
       ],
       "priority_note": "官方來源·台灣可用度待核·免費·台灣未標記·時間未知·有資格門檻",
@@ -101038,22 +101048,22 @@
       ],
       "quota_classification": "UNKNOWN",
       "usage_type": "合作夥伴雲端與 AI 抵用額度、創業導師與市場媒合",
-      "quota_details": "額度、數量、適用方案及個別供應商核發條件未公布。",
+      "quota_details": "AppWorks 2024-11-21 公告透過 Google for Startups Cloud Program 提供專屬 Google Cloud 點數，但未寫 AW#34 金額、另審、效期或適用 SKU。Google 一般新創方案排除第三方模型、Marketplace 第三方商品及訂閱型產品；AW#34 是否採相同規則須看當期核准條款，勿直接套用一般方案最高額度。",
       "announcement_at": "2026-11-09",
-      "verified_at": "2026-11-29T13:32:34+08:00",
+      "verified_at": "2026-11-30T05:09:04+08:00",
       "discovered_at": "2026-11-24T08:08:45+08:00",
       "deadline_at": "2026-12-27T23:59:00+08:00",
       "usable_duration": "約三個月。2027-03-09 啟動、06-03 Demo Day。 表單列面試預計於 2027 年 1 月中完成。",
-      "review_cadence": "daily",
-      "next_review_at": "2026-11-30T00:10:00+08:00",
+      "review_cadence": "weekly",
+      "next_review_at": "2026-12-07",
       "access_risk": "須經遴選。台北時間 11/29 23:59 首輪截止，11/30 起為最終輪。雲端與 AI 合作禮遇的個案額度、效期及資格待核。",
-      "verification_scope": "2026-11-29 台北時間局部複核：主頁、FAQ、公開申請表的兩輪時程、遴選及合作點數說明。未送件，未確認實際核發或結帳。",
+      "verification_scope": "2026-11-30 台北時間局部複核：最終輪日期、2024 AppWorks × Google Cloud 合作公告與 Google 一般新創方案的帳務排除。未查到 AW#34 核發細則，未送件或核實個別帳務。",
       "eligibility": {
         "service_availability": "三個月新創加速器，以線上及實體活動進行，並有台灣及亞洲活動。",
         "account_eligibility": "新創創辦團隊可申請，種子期亦可，主辦滾動面試與遴選。",
         "billing_country": "加速器不收參與費、股權或代幣。合作夥伴的平台付款條件待核。",
         "identity_residency": "接受台灣與其他地區團隊。主辦 FAQ 寫未必須先成立公司。",
-        "terms_restrictions": "申請表須填團隊及產品資料，CEO 或主要創辦人的一分鐘自介影片須用英文。主辦只列合作夥伴提供點數，未公布是否隨錄取發放、是否另審或各家額度。",
+        "terms_restrictions": "申請表須填團隊及產品資料，CEO 或主要創辦人的一分鐘自介影片須用英文。申請前可問 AppWorks 點數是否另審，及指定帳戶、額度、效期和可抵用產品；各合作夥伴須分開確認。",
         "taiwan_note": "官方 FAQ 明列台灣團隊在涵蓋範圍。"
       },
       "unknowns": [
@@ -101079,6 +101089,18 @@
           "scope": "公開表單狀態、精確輪次與面試安排",
           "evidence": "公開設定顯示表單未關閉。台灣時間 11/29 23:59 首輪截止，11/30 至 12/27 23:59 為最終輪，面試預計於 2027 年 1 月中完成。｜較早紀錄：公開表單以 GMT+8／Taiwan Standard Time 列 11/29 23:59 及 12/27 23:59 截止，要求 CEO 或主要創辦人提交一分鐘英文自介影片。｜較早紀錄：網頁工具取不到正文，直接 GET 200 讀到 AW#34 表單及未關閉旗標。未提交資料。",
           "accessed_at": "2026-11-29T04:08:43+08:00"
+        },
+        {
+          "url": "https://appworks.tw/appworks-partners-with-google-cloud-to-provide-dedicated-support-for-the-next-generation-of-ai-and-web3-startups-across-greater-southeast-asia/",
+          "scope": "歷史合作途徑，不是 AW#34 具體條款",
+          "evidence": "2024-11-21 AppWorks 公告列「Dedicated package of Google Cloud credits」，明指 Google for Startups Cloud Program，未載這一梯金額與個案核准規則。",
+          "accessed_at": "2026-11-30T05:08:19+08:00"
+        },
+        {
+          "url": "https://cloud.google.com/startup",
+          "scope": "一般新創方案審核、入帳與排除，不預設適用 AW#34",
+          "evidence": "「Third-party models are billed directly and are not covered by the program credits.」排除第三方 Marketplace／Model Garden 與訂閱、預付、年約。通過審核後發到選定的 Cloud Billing 帳戶。",
+          "accessed_at": "2026-11-30T05:09:04+08:00"
         }
       ],
       "priority_score": 19.6,
@@ -107855,31 +107877,25 @@
       ]
     }
   ],
-  "latest_research_at": "2026-11-30T04:12:23+08:00",
+  "latest_research_at": "2026-11-30T05:10:20+08:00",
   "last_research_run": {
-    "started_at": "2026-11-30T04:05:39+08:00",
-    "completed_at": "2026-11-30T04:12:23+08:00",
+    "started_at": "2026-11-30T05:05:39+08:00",
+    "completed_at": "2026-11-30T05:10:20+08:00",
     "reviewed_ids": [
-      "google-cloud-tts-monthly-free-characters",
-      "fgu-three-good-ai-innovation-contest-2026",
-      "tripo-studio-free-200-monthly",
-      "yating-studio-basic-free-monthly-120-minutes"
+      "microsoft-foundry-copilot-harness-free-runtime",
+      "google-gear-get-certified-special-edition-paa-2026",
+      "appworks-accelerator-aw34"
     ],
-    "new_ids": [
-      "ideas-hatch-domestic-ic-board-free-trial"
-    ],
+    "new_ids": [],
     "attempted_failed_ids": [],
-    "unreviewed_existing_count": 1284
+    "unreviewed_existing_count": 1286
   },
-  "generated_at": "2026-11-30T04:12:23+08:00",
+  "generated_at": "2026-11-30T05:10:20+08:00",
   "reviewed_ids": [
-    "google-cloud-tts-monthly-free-characters",
-    "fgu-three-good-ai-innovation-contest-2026",
-    "tripo-studio-free-200-monthly",
-    "yating-studio-basic-free-monthly-120-minutes"
+    "microsoft-foundry-copilot-harness-free-runtime",
+    "google-gear-get-certified-special-edition-paa-2026",
+    "appworks-accelerator-aw34"
   ],
   "attempted_failed_ids": [],
-  "new_ids": [
-    "ideas-hatch-domestic-ic-board-free-trial"
-  ]
+  "new_ids": []
 }
