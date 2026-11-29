@@ -8615,3 +8615,26 @@ Fireworks 先前引用的模型發布路徑無法讀取，採用實讀的發布�
 ### 資料與發布
 
 由 Git 基準與 JSON 差異計數。保留穩定 ID、首次收錄與政策歷史前綴 3,286 則，追加 4 則。品質改善限於證據支援的資料更正。發布驗收包含本機資料與瀏覽器檢查、同提交 Frontend QA、Pages 及公開資產與卡片。 [GitHub Actions](https://github.com/RichardHan/ai-access-intelligence/actions)
+
+## 2026-11-29 13:30–2026-11-29 13:40 Asia/Taipei｜N=1,281 · R=5 · A=0 · U=1,276 · attempted=0
+
+基準 `f435e5c`，`main` 與 `origin/main` 一致、無開啟 PR，保留未追蹤的 `omp-maintenance-prompt.md`。依規則接管已退出的本機維護鎖。非結案 1,154；複核逾期 5、七日內行動截止 42、已過結構化行動期限 0。高風險 100＝逾期、七日內截止、最新整筆追查失敗、暫時不限量、狀態含 `conflict` 的聯集；逾期∩高風險 5，逾期∩七日內截止 3。跳過上輪標記草稿重疊的五筆逾期。三位 omp `task` 唯讀 scout（DeepSeek Flash GMI，medium）均已結束，主代理重讀採納的官方證據。未登入、送件、領取或付款。
+
+### 決策與逐筆裁決
+
+- `autoclaw-weekly-perk-november-nine-hundred-million-tokens` — 台灣已有帳戶者在 11/29 23:59 前能否確定拿 50M 或 100M？原判不能；替代解釋為全球／中國帳號分流，須有活動對應規則。 [英文公告](https://autoclaw.z.ai/en/blog/news/M11W4/)「50 million Tokens (worth 5,000 credits) — one claim per account」；[中文公告](https://autoclaw.z.ai/cn/blog/news/M11W4/)「100M Tokens（相当于 10,000 积分），每个账号限领一次」；兩版領取與使用同一截止。[英文條款](<https://autoclaw.z.ai/en/privacy/md2html/?favicon=autoglm&md=autoclaw_agreement>) 明列 Z.ai 帳戶，[中文條款](<https://autoclaw.z.ai/cn/privacy/md2html/?favicon=autoglm&md=autoclaw_agreement>) 明列 AutoGLM 統一帳號及實名認證。證實帳戶體系的文件不同，沒有活動對應或台灣入帳證據。已有帳戶可依[積分指南](https://autoclaw.z.ai/en/docs/account/account-and-subscription/)核對 Earned；不把月付／每日登入池套用到週活動。
+- `taiwan-nchc-ai-rap-platform-grant` — 移除無直接支撐的 US$3,000、通用零費用與現行開放。[國網帳務](<https://rap-docs.genai.nchc.org.tw/docs/billing_intro/billing/優惠方案說明/>) 寫「固定新台幣 20,000 元之免費使用額度」、NT$120／張 H100 GPU 小時及約 166.6 小時，未列現行收件。[2026 推廣專案](https://www.digitimes.com.tw/seminar/NCHC_genai/) 的 9/30 是該案截止、NT$200,000 是任務上限，亦不同於 `taiwan-ai-rap-pilot` 的 2025 試營運。更正卡片，未證實供應商減額或停止現行試用。
+- `parallel-mcp-keyless-free-search-fetch-decisions` — [官方 FAQ](https://parallel.ai/mcp.md)「extra calls are rate limited and nothing is billed」；[指南](https://docs.parallel.ai/integrations/mcp/quickstart.md) 明列匿名四個工具與 OAuth/API key 的計費。後者先用適用贈額；[綁卡 US$5](https://parallel.ai/blog/free-tier-parallel) 已有 `parallel-monthly-five-card-allowance`，最多 5,000 次最低價 Search 或與其他 API 共池，不是匿名額度。
+- `loom-classroom-education-seventyfive-off-business-ai` — [教育支援](https://support.atlassian.com/loom/docs/loom-education-discount-verification/)「up to 50% off for general academic use or 75% off for specific classroom use」解釋用途差別，且進階 AI 須 Business + AI，舊免費方案不接受新件。[Atlassian 定價](https://www.atlassian.com/software/loom/pricing) 只明列「collegiate students, graduate students, and teachers」，中小學生及台灣校網仍待核。
+- `appworks-accelerator-aw34` — [主頁](https://appworks.tw/accelerator/)「Cloud and AI credits offered by our partners」沒承諾錄取即發或各供應商另審；[表單](https://8uwiwslakq0.typeform.com/aw34application) 審查是加速器申請。11/29 23:59 首輪，11/30 起至 12/27 23:59 最終輪；[FAQ](https://appworks.tw/accelerator-faq/) 的早送優勢指錄取，不是點數。
+- `ntnu-emi-ai-engineering-math-workshop-2026` — [校方](https://pr.ntnu.edu.tw/chirpy/ntnu_event.php?event=10908) 及[表單](https://forms.gle/68q8EsRqhZwEMpn6A) 證實日期級截止 11/29，表單聚焦高教教師及博士生、11/30 通知；無新席次或後端停收證據，維持核實時間。剛查過的臺大 RTC、Cities Deliver、臺北職訓、中大機器人及台中營隊不重做。
+
+### 下輪交接（按決策價值）
+
+1. `taiwan-nchc-ai-rap-platform-grant`：查 [iService 服務快訊](https://iservice.nchc.org.tw/nchc_service/index.php) 或優惠文件所列國網客服，確認現行收件、適用身分、是否先申購及超額行為。已讀帳務文件和舊案，[RAP FAQ](https://rap.genai.nchc.org.tw/faq) 抽取只回 JS 提示；12/7 或新公告時改用公開瀏覽器查。
+2. AutoClaw 截止後查官方更正、展延或下一期；無展延就將 M11W4 移出每日佇列，勿拿新活動反推舊額度。11/29 晚間查臺師大表單停收；11/30 查 AppWorks 最終輪切換；合作點數等主辦明細或供應商核發條款。沿前輪臺大 RTC、Cities Deliver 的時間核對收件。
+3. Loom 查看 [Classroom 申請入口](https://www.atlassian.com/solutions/survey/classroom-license-request#/) 是否新增台灣校網、中小學生、席次或續約報價；重要資格衝突短期複核。Parallel 改用每月輪替或待匿名工具表或計價更新；匿名 RPM、台灣客戶端、垂直工具計費仍未知。
+4. 台灣學術／開源算力：`amd-aup-ai-hpc-cluster` 暫列本節觀察，不是已結案的 AMD×工研院 MI300X。[AMD 計畫](https://www.amd.com/en/corporate/university-program/ai-hpc-cluster.html) 按季核配、最長一年、11/16–2/15 收件；[指南](https://amdresearch.github.io/hpcfund/introduction.html) 列認可學研機構、非營利研究組織或政府實驗室。尚缺台灣適用、學生能否單獨提案及費用；[AUP 入口](https://account.amd.com/en/member/aup.html) 匿名讀取逾時、渲染無正文，HTTP 替代回 HTTP/2 stream error；12/15 決策通知、入口恢復或官方新證據時追。NVIDIA Academic Grant [明列不收新件](https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program.md)，等重開。元智 H200、Hugging Face GPU Grant 與緯創第三梯已有 ID；RAP 回補既有 ID，均不另立新卡。
+5. 五筆草稿衝突先查是否已有他人交付；協調後優先新竹 11/30、#BuildHybridAI 12/1 06:00、Foundry 12/1 的截止或計費，其次 Data Days、Fireflies。
+
+批次數字依 Git 基準、逐 ID 裁決及最終 JSON 核算：五筆局部複核且有實質更正；另有臺師大本輪無差異，無只刷新日期。保留首次收錄及 3,290 則歷史；未證明可定年日的政策變動，不增事件。發布驗收採 `make check`、`make check-ui`、代表卡片本機與公開瀏覽器核對、同 SHA 的 [Frontend QA 和 Pages](https://github.com/RichardHan/ai-access-intelligence/actions) 與公開資料比對。
