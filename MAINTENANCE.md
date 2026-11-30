@@ -9150,3 +9150,36 @@ R 為 4 筆既有實質局部複核，`verified_at` 搭配核實範圍，不是�
 5. `zenrows-free-monthly-five-k-shared-credits` 月輪替；若 Free FAQ、認領或商店文件改版，先釐清憑證，再核週期。實際台灣帳期由本人看 Billing。
 
 四個既有 ID 實讀（來源嘗試去重）；R 為三筆實質局部複核，整筆核實、整筆追查失敗、僅改日期、新機會／政策／線索均 0。U=N−R，含唯讀一筆；若有整筆失敗也會與 U 重疊。omp `task` 三個唯讀 `scout` 均完成（`litellm/deepseek-flash-gmi:medium`）；主編重開決定性來源，未登入供應商、申請、付款、送件或呼叫用量端點。發布驗收：`make check`、`make check-ui`、Chrome 三卡及「本輪更新」篩選、同 SHA CI／Pages 與公開 JSON。
+
+## 2026-11-30 17:05–17:15 Asia/Taipei｜N=1,293 · R=5 · A=0 · U=1,288 · attempted=0
+
+起始 `main`、`origin/main`、GitHub 主線均為 `78822e2ae7d62fb627efcfcbe65ffbc42bf1484c`，無開放 PR、分支保護或維護鎖。取鎖後保留未追蹤 `omp-maintenance-prompt.md`。流程為推 `origin/main`、Frontend QA、Pages `main:/`。起始 1,075 機會／50 政策／168 線索，歷史 3,307 事件，未結案 1,161，首來源主機 928；機會台灣 Yes／Unknown／No 為 333／718／24。17:05:31 複核已到期 184、七日內截止 41，交集 37；未結案的七日內截止、最新追查失敗、暫時不限量及 `status` 含 `conflict` 聯集 101，與複核到期交集 76、聯集 209，非付款或地區風險普查。以 `nchc|isambard|nairr|eurohpc|nsf.*(gpu|compute)|research.*(gpu|compute)` 粗索引學研算力 7 筆、台灣 Yes 4 筆；探索不需機構採購的學術算力。
+
+### 台灣開發者可以把 HeyGen 免費語音排進 12/1 的工作嗎？
+
+舊卡：「文件列免費至 2026-11-30，未見延期。」暫判不能依賴；替代解釋是 11/24 推廣頁改寫「Free for a limited time」是在延長。辨別證據是模型或端點的新日期、終止公告或具名費率變更，不是免卡字樣。
+
+- [模型](https://developers.heygen.com/docs/models/heygen-voice)、[TTS](https://developers.heygen.com/docs/voices/heygen-voice-speech)及 [11/11 UTC 更新公告](https://heygen.noticeable.news/publications/november-2026-enterprise-api-releases)仍寫「free until November 30, 2026」。[11/24 發布頁](https://www.heygen.com/blog/heygen-voice-turbo)正文改稱限時，描述仍寫「through November 30」，未核台灣帳戶、截止時區、實際到期行為或個別通知，不能寫延長或已轉付費。
+- 「A free request never switches to a paid model」與「model defaults to heygen-voice-1」並不矛盾；前者是顯式免費請求，後者是呼叫端省略。明送付費 Turbo 是另一請求；發布價 US$4／US$15 每百萬字元。[帳務](https://developers.heygen.com/docs/user-profile.md)區分 `wallet.auto_reload`、`subscription`、`usage_based`（選填 `spending_cap_usd`）。零預算遇錯就停，勿省略型號重送；付費先核帳務，HTTP 可用 `X-Request-Id` 核對用量。
+
+### 逐 ID 裁決與探索
+
+| ID | 實讀範圍與行動 |
+|---|---|
+| `heygen-voice-turbo-free-api-until-2026-11-30` | 局部：日期、付費預設、顯式回退及三種帳務；授權仍沿用較早研究。 |
+| `nccu-high-school-ai-entrepreneurship-camp-2026` | [政大公告](https://cicii.nccu.edu.tw/news-66.html) 17:00 截止；短網址經 reader 導至關閉表單，直接 GET 也讀到「表單已不接受回覆」。已非舊登入牆；個別候補與席次只能等通知。 |
+| `taiwan-multi-store-ai-upgrade-tier3-2026` | [商發署 11/2 公告](https://www.aoc.gov.tw/showPublic/807) 17:00 止；[執行規則](https://www.smebiz.org.tw/project-tenacity_case.php)「逾時不予受理」，3 個工作天補正自收到通知起算。申請無斜線入口 301 轉 HTTP；HTTPS 尾斜線讀到登入表，未核後台或經費。 |
+| `neon-open-source-program-cash-and-credits` | [Neon](https://neon.com/programs/open-source)「GitHub Sponsors enabled」是計畫資格，選報額度不豁免。[收款清單](https://docs.github.com/en/sponsors/getting-started-with-github-sponsors/about-github-sponsors#supported-regions-for-github-sponsors)未列台灣。[財務代管](https://docs.github.com/en/sponsors/receiving-sponsorships-through-github-sponsors/using-a-fiscal-host-to-receive-github-sponsors-payouts)另審；[OSC](https://docs.oscollective.org/campaigns-and-partnerships/github-sponsors)限定組織、專案款扣 10%。整體台灣仍 Unknown，不承諾代管或僅額度核准。[一般額度文件](https://neon.com/docs/ai-gateway/prepaid-credits)排除 sponsored 帳戶自助購買，非贊助交付條款。 |
+| `scholarcy-free-summarizer-quota-conflict-watch` | [定價](https://www.scholarcy.com/pricing) 10 份無週期，FAQ 每日 1 份的連結直達寫每日 3 份的[工具頁](https://www.scholarcy.com/article-summarizer)。[公開價目](https://library.scholarcy.com/x/pricing) reader 可讀而 curl 403：7 日、US$9.99/月、US$90/年是 Library；[條款 §§3.2、5.4](https://www.scholarcy.com/scholarcy-library-terms-of-service)須付款方式且未取消扣款，非台灣個案結帳。 |
+
+- **交接觀察，不建卡：** [AMD University Program AI & HPC Cluster](https://www.amd.com/en/corporate/university-program/ai-hpc-cluster.html) 季度審核 node-hours、最長一年；11/16–2/15 收件、3/15 通知、4/1 配置。先審 AUP 再登入投案；不同於既有 AMD 開發者額度或工研院六梯次。未具名台灣學校；額度數及費用未核，非商業用途與效能揭露另看計畫條款。下輪看 AUP 具名台灣確認再裁。
+- **重複／排除：** [iService](https://iservice.nchc.org.tw/nchc_service/nchc_service_qa.php?target=16) 已是 `nchc-iservice-academic-individual-compute`，「購買額度後使用」不是發免費點數。[國網企業徵案](https://www.nchc.org.tw/Active/ActiveView?id=1800&menutype=0&mid=47&sitemenuid=3) 已在 `nchc-gb200-nano4-trial` 來源，9/30 停收，11/30 是入選者使用末日。[116 年 RFI](https://www.nchc.org.tw/Active/ActiveView/2789?mid=47&page=1) 為採購諮詢。探索亦排除 Azure 學研洽詢（未列公開額度與資格）與 PyTorch Cloud Credit Program（為 PyTorch CI 募資）。
+
+### 下次查核（依決策價值）
+
+1. `heygen-voice-turbo-free-api-until-2026-11-30`：12/1 後重開 TTS／模型與更新公告；同一免費 model 是停用、延長還是改價？若只有舊日期，等具名通知或讀者自願提供去識別用量單，不呼叫端點。
+2. `cht-gemini-shorts-contest-2026`、`nthu-its-ai-certification-training-2027`：分別過 18:00、23:59 後讀活動頁、清大 `event/1317` 及公開表單，區分截止與候補；`dahl-inference-100m-signup-tokens` 台北 12/1 05:00 後先查價表再談加值。
+3. `scholarcy-free-summarizer-quota-conflict-watch`：重大衝突日輪替，須具名用量說明或客服明列份數及週期才解決。`neon-open-source-program-cash-and-credits` 月輪替，GitHub 加台灣、Neon 列免 Sponsors 額度或出現已核准代管案再查。
+4. AMD AUP 回官方計畫頁或 `aup@amd.com` 核台灣校籍、實發 node-hours 及採購門檻；國網等 116 年具名學研梯次。政大與多店第三梯退出每日；候補、核定或新徵件才重開。Dify、ZenRows、さっとFAQ、Jenni、酷課雲剛查過，等前輪列出的訊號。
+
+R 是 5 筆實質局部複核（實讀既有 ID 去重為 5）；整筆核實、只改日期及整筆追查失敗皆 0；U=N−R，若有整筆失敗亦屬 U。兩筆既定窗口截止寫入歷史，不是新增政策卡；其餘無可定位新生效日。omp `task` 三位唯讀 `scout` 均回收結果（`litellm/deepseek-flash-gmi:medium`）；未向供應商登入、申請、付款、送件或呼叫用量端點。發布驗收：`make check`、`make check-ui`、五卡與本輪／台灣篩選、同 SHA Frontend QA／Pages 及公開 JSON。

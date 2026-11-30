@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-30T16:12:43+08:00",
-  "scope": "2026-11-30 16:05–2026-11-30 16:12 Asia/Taipei 局部複核 3 筆，新增 0 筆，整筆追查失敗 0 筆，其餘 1,290 筆既有紀錄未完成本輪複核。Dify 保留教育認證不等於續領年繳折扣；ZenRows 商店點數只發一次；さっとFAQ 點數不延長個別試用。",
+  "updated_at": "2026-11-30T17:15:57+08:00",
+  "scope": "2026-11-30 17:05–2026-11-30 17:15 Asia/Taipei 局部複核 5 筆，新增 0 筆，整筆追查失敗 0 筆，其餘 1,288 筆既有紀錄未完成本輪複核。HeyGen Turbo Free 未見延期；政大活動與多店 AI 補助第三梯已停止新申請；Neon 不支援台灣直接收款；Scholarcy 付費試用與免費摘要額度分開。",
   "offers": [
     {
       "id": "taipei-coolai-english-relay-2026",
@@ -5989,7 +5989,7 @@
     {
       "id": "scholarcy-free-summarizer-quota-conflict-watch",
       "title": "Scholarcy免費摘要：官方額度週期衝突待核",
-      "summary": "兩份官方頁面列出三種免費摘要數字：定價方案卡列 10 份但未明示重置週期，同頁 FAQ 列每日 1 份，工具頁列每日 3 份。Scholarcy Library 付費訂閱另有 7 日試用。開通 Library 試用需有效付款方式，到期前未取消會自動扣款。",
+      "summary": "免費 Article Summarizer 仍有三種官方數字：定價卡 10 份未列週期，同頁 FAQ 每日 1 份，連結卻導向列每日 3 份的工具頁；不要把任一數字當保證。Scholarcy Library 是另一項付費訂閱，公開價目為月付 US$9.99 或年付 US$90，7 日試用須有有效付款方式，到期前未取消會扣款。開通前確認個人結帳金額。",
       "record_type": "watchlist",
       "status": "conflicting_official_usage_claims",
       "verification": "Official",
@@ -6013,12 +6013,12 @@
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
-      "verified_at": "2026-11-29T05:07:00+08:00",
+      "verified_at": "2026-11-30T17:09:49+08:00",
       "discovered_at": "2026-11-02T08:08:09+08:00",
       "announcement_at": null,
       "review_cadence": "daily",
-      "next_review_at": "2026-11-30T05:05:00+08:00",
-      "verification_scope": "2026-11-29 台北時間局部複核。核對免費定價卡、FAQ 所連工具及工具頁配額。實際共用池、重置週期與台灣帳務待核。",
+      "next_review_at": "2026-12-01T09:00:00+08:00",
+      "verification_scope": "2026-11-30 台北時間局部複核：免費定價卡、FAQ 工具連結及落地頁、Library 條款與公開美元價目；未核免費配額實際扣抵、個別結帳或台灣付款方式。",
       "eligibility": {
         "service_availability": "依官方來源與服務條件",
         "account_eligibility": "實際帳戶及方案資格未核",
@@ -6030,15 +6030,15 @@
       "unknowns": [
         "10 份的週期及免費工具實際共用池",
         "三項公開描述哪一個對應實際免費額度",
-        "免費版登入條件、Library 試用後金額及台灣付款資格",
+        "免費工具登入條件、個別結帳幣別／稅費與台灣付款資格",
         "適用法律與監管未核"
       ],
       "sources": [
         {
           "url": "https://www.scholarcy.com/pricing",
           "scope": "定價卡、FAQ 所連工具與 Library 試用",
-          "evidence": "方案卡列免費 10 份，FAQ 列每日 1 份。FAQ 的 Article Summarizer 連結導向列每日 3 份的官方工具頁。Library 試用列 7 天。｜較早紀錄：免費方案卡列 US$0 與 10 份，未標重置週期。同頁 FAQ 列每日 1 份，並另列付費 Library 7 日試用。",
-          "accessed_at": "2026-11-29T05:07:00+08:00"
+          "evidence": "免費卡「Limit of 10 summaries」，無重置週期；FAQ「up to 1 summary per day」直接連至導向列每日 3 份的工具頁。另一張 Monthly plan 卡寫「1 week free trial, then you'll be billed each month」。較早紀錄（11/29）：同樣是 10／1／3，非實測。",
+          "accessed_at": "2026-11-30T17:09:49+08:00"
         },
         {
           "url": "https://library.scholarcy.com/try?import=true&ref_page=pricing&ref_loc=main&ref_cta=as_tryFree",
@@ -6058,12 +6058,19 @@
           "scope": "Library 試用付款、取消、續訂及退款",
           "evidence": "§3.2(c) 要求有效付款方式。§5.2–5.4 列試用期內可取消，否則期滿扣款並自動續訂。§7.3 列付費後取消仍可用至當期末。第 8 節 說明除法律要求外，訂閱費原則不退。",
           "accessed_at": "2026-11-25T12:09:24+08:00"
+        },
+        {
+          "url": "https://library.scholarcy.com/x/pricing",
+          "label": "Scholarcy Library 公開價目資料",
+          "scope": "美元價目及試用天數，不是免費摘要配額",
+          "evidence": "trialPeriod 為 7；monthlyPrice 為 9.99 USD、annualPrice 為 90 USD。不證明台灣個別結帳價格或稅費。",
+          "accessed_at": "2026-11-30T17:09:49+08:00"
         }
       ],
       "priority_score": null,
       "priority_tier": null,
       "priority_note": "非機會紀錄（政策/待覆核），未評級",
-      "cost_note": "定價頁列免費 Article Summarizer 為 US$0。另列 Scholarcy Library 付費訂閱 7 日試用。Library 條款要求有效付款方式，台灣適用方式及試用後金額待核。",
+      "cost_note": "Article Summarizer 定價 US$0。Scholarcy Library 公開價目月付 US$9.99、年付 US$90，需有效付款方式；不要為了釐清免費份數而進入訂閱結帳。若要試用，先確認試用截止、幣別／稅費與到期扣款。",
       "cancellation": "Library 試用期間可免費取消，未取消者期滿扣款並自動續訂。付費期間取消後仍可用至當期結束。官方退款政策列除依法須退外，訂閱費原則不退。",
       "quota_note": "定價卡列 10 份，重置週期未公布。定價 FAQ 列每日 1 份，所連免費工具會導向列每日 3 份的官方工具頁。實際免費上限與週期待核。"
     },
@@ -73960,7 +73967,7 @@
     {
       "id": "heygen-voice-turbo-free-api-until-2026-11-30",
       "title": "HeyGen Voice Turbo Free：TTS 需明確選免費型號，文件列至 11/30",
-      "summary": "原型測試須明確指定 heygen-voice-1-turbo-free：免卡、免 API 點數餘額；HTTP 與 WebSocket 若省略 model，預設是付費的 heygen-voice-1。免費請求不會自動換到付費型號，不代表帳戶不會自動儲值。文件列免費至 2026-11-30，未見延期。Free 方案輸出不可交付客戶；買 API 點數不等於升級輸出授權。",
+      "summary": "HeyGen 文件仍只列 Turbo Free 免費至 11/30，未見延期或截止時區。零預算原型須明確送 heygen-voice-1-turbo-free，失敗時不要省略 model 重送：HTTP 與 WebSocket 省略即選付費標準型號。若要不中斷，先人工核准付費型號、核對錢包自動儲值或用量型帳務上限；免費請求不會自動轉成付費。Free 方案輸出不可交付客戶。",
       "record_type": "opportunity",
       "status": "active_verified",
       "verification": "Official",
@@ -73987,14 +73994,14 @@
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
-      "verified_at": "2026-11-29T15:09:52+08:00",
+      "verified_at": "2026-11-30T17:08:29+08:00",
       "discovered_at": "2026-11-08T13:20:00+08:00",
       "announcement_at": "2026-10-21",
       "review_cadence": "daily",
-      "next_review_at": "2026-11-30T02:00:00+08:00",
-      "verification_scope": "2026-11-29 台北時間局部複核：HTTP／WebSocket model 預設、API 點數與自動儲值、公開定價、截止日期與 Free 方案輸出授權；未核台灣帳戶、精確截止或到期後行為。",
-      "usable_duration": "TTS 與模型文件列免費至 2026-11-30。11/24 更新的發布頁正文寫限時免費，頁面描述仍寫 11/30，不能當成延期。未見精確時刻或時區。",
-      "cancellation": "送出免費型號的請求不會自動轉付費；錢包的 auto_reload 另計。若不接受支出，先核對錢包設定，不讓程式在免費請求失敗時改送付費型號。",
+      "next_review_at": "2026-11-30T23:00:00+08:00",
+      "verification_scope": "2026-11-30 台北時間局部複核：TTS 與模型文件、發布頁與更新公告、HTTP／WebSocket 預設、付費請求及帳務型態。未核台灣帳戶、個別通知、精確截止或實際切換；授權沿用較早條款查核。",
+      "usable_duration": "TTS、模型文件及 11/11 UTC 更新公告均列免費至 2026-11-30。11/24 更新的發布頁正文寫限時免費，描述仍寫 11/30，不代表延期。未公布時刻或時區，勿當成台北午夜切換。",
+      "cancellation": "免費請求不會自動改用付費模型。零預算先禁止程式在失敗後省略 model 或重送付費請求。若獲准付費，依 billing_type 核對：預付 wallet 查 auto_reload（啟用、門檻、金額）；usage_based 查選填 spending_cap_usd（不假設已設）。HTTP 成功請求可用 X-Request-Id 對照用量。",
       "cost_note": "指定免費型號免卡、免 API 點數餘額；省略 model 或明確選付費 Turbo 都要計費。公開發布頁每 100 萬字元：付費 Turbo US$4，預設 HeyGen Voice US$15。API 點數另買，帳務說明列 2026 年 2 月起不提供每月免費 API 點數。",
       "access_risk": "共用容量可能隨時回429；無SLA、無TTFA保證；professional clone不可用；zh-HK 等區域標籤會被拒，須送基底碼 zh。商用授權已被主條款排除：ToS §4「License to your Content (For Users in the Free Plan)」逐字「you are granted a limited, non-exclusive, non-transferable, revocable license to your User Output solely for personal, non-commercial, and internal evaluation purposes」，並明列「may not be sold, sublicensed, redistributed, monetized, or used in connection with commercial activities, advertising, client work, revenue-generating product or any other services」。Voice 補充條款只說不擴大 Free 方案權利，適用者就是主條款 §4；要商用須付費方案。",
       "eligibility": {
@@ -74008,7 +74015,7 @@
       "unknowns": [
         "台灣帳號、IP 與付款資格（官方文件與條款均未列國別限制，僅一般出口管制，無正面列名）",
         "文件提到 socket 超過「free quota」會以 1008 關閉，但未公布該配額數值",
-        "2026-11-30 後是否改為付費或延長",
+        "11/30 後會停用、延長、改價或另有遷移流程；公開文件未載，也未核個別通知。",
         "免費層輸入資料保留與訓練條款",
         "只買 API 點數但未升級帳戶時的商用授權；交付前須確認適用協議。",
         "11/30 免費結束的精確時刻與時區"
@@ -74085,8 +74092,8 @@
         {
           "url": "https://developers.heygen.com/docs/voices/heygen-voice-speech",
           "scope": "免費日期、HTTP／WebSocket 預設與付費回退",
-          "evidence": "「HeyGen Voice Turbo Free is free until November 30, 2026」；「model defaults to heygen-voice-1」；「Requests to the default model or paid Turbo are still charged」；「A free request never switches to a paid model.」HTTP 與 WebSocket 都預設標準型號。較早紀錄（2026-11-29T02:07:24+08:00）：每位工作區成員每端點預設每分鐘 30 次，另受共享容量限制。",
-          "accessed_at": "2026-11-29T15:07:13+08:00"
+          "evidence": "「HeyGen Voice Turbo Free is free until November 30, 2026」；「model defaults to heygen-voice-1」；「A free request never switches to a paid model」；用付費 Turbo 要「send a new request」。成功的 HTTP 請求可用 X-Request-Id 對照用量。較早紀錄（11/29）：每端點每位工作區成員預設每分鐘 30 次，另受共享容量限制。",
+          "accessed_at": "2026-11-30T17:08:29+08:00"
         },
         {
           "url": "https://www.heygen.com/blog/heygen-voice-turbo",
@@ -74097,8 +74104,8 @@
         {
           "url": "https://developers.heygen.com/docs/user-profile.md",
           "scope": "API 錢包自動儲值與訂閱分流",
-          "evidence": "wallet 是「prepaid balance, typically for API key auth」；「wallet.auto_reload settings (enabled, threshold_usd, amount_usd)」。subscription 為不同帳務類型。",
-          "accessed_at": "2026-11-29T15:09:52+08:00"
+          "evidence": "wallet 是「prepaid balance, typically for API key auth」，列 wallet.auto_reload 的 enabled、threshold_usd、amount_usd。usage_based 是「metered billing with an optional spending cap」，另有 spending_cap_usd；subscription 為第三種。",
+          "accessed_at": "2026-11-30T17:08:29+08:00"
         }
       ],
       "priority_score": 22.1,
@@ -85591,10 +85598,10 @@
     },
     {
       "id": "taiwan-multi-store-ai-upgrade-tier3-2026",
-      "title": "商業服務業多店 AI 補助：第 3 梯至 11/30 17:00，計畫書須雙格式",
+      "title": "商業服務業多店 AI 補助：第 3 梯已截止，補正不等於延長申請",
       "summary": "商業發展署第 3 梯公告至 2026-11-30 17:00，每案上限 NT$300 萬且不得超過總經費 50%。送件須附至少半數預定受輔導店家清冊，時間依申請平台後台認定。經費用罄可公告提前截止。已讀公開登入頁，實際送件狀態與剩餘經費待確認。 首期須通過期中審查並補正，尾款須完成驗收、每店使用滿三個月且逐月留存紀錄。 提案方須提出受國際經貿變動影響的證明，新帳號須先驗工商憑證。",
       "record_type": "opportunity",
-      "status": "application_based",
+      "status": "applications_closed",
       "verification": "Official",
       "legal_status": "not_verified",
       "categories": [
@@ -85623,7 +85630,7 @@
       "usable_duration": "第3梯受理 2026-11-02 至 2026-11-30 17:00（經費用罄得提前截止）；計畫期程以 8 個月為原則，自核定公告日起執行。",
       "access_risk": "補助款不得高於自籌款，自籌款不得高於實收資本額。計畫書須有 Word 或 ODF 加 PDF 各一份；同一案件已獲其他政府補助不得再申報，送出不得自行改撤。3 個工作天補正是接到資格文件通知後，不是交件寬限。通過初審後，未在通知期限內繳 PowerPoint 與 PDF 簡報會取消會議審查資格；入選後逾期未簽約會取消入選。",
       "eligibility": {
-        "service_availability": "台灣境內商業服務業；公告日 2026-11-02，第3梯受理至 115/11/30 17:00，經費用罄得公告提前截止或不辦理後續梯次。",
+        "service_availability": "第 3 梯新案受理至 2026-11-30 17:00（台北），公告期限已過。已送件者以通知為準，未公布下一梯受理日。",
         "account_eligibility": "須為依法公司／商業／有限合夥登記，或無上述登記而有稅籍登記之營利事業，且營業狀況非歇業／停業；資訊服務業（J582／J62／J63）與硬體設備業者可為合作廠商成員，不得擔任提案業者。 提案業者須受國際經貿局勢變動直接或間接影響，並附證明。最近一年度企業淨值須為正值，且不得為銀行拒絕往來戶或有退票紀錄。",
         "billing_country": "補助款撥入提案業者帳戶。申請年度始設立且無營所稅結算申報書者，須知列可用國稅局核章的最近一期 401 或 403 報表。公開申請費待核。",
         "identity_residency": "限台灣登記之營利事業；排除陸資來臺投資事業、外國營利事業在臺分公司與本國企業分公司。",
@@ -85631,7 +85638,7 @@
         "taiwan_note": "Yes（限台灣登記且符合行業之營利事業；個人、非營利組織與外商在臺分公司不符，資服業只能當合作廠商）。"
       },
       "unknowns": [
-        "第3梯剩餘經費與是否提前截止（官方僅稱經費用罄得公告提前截止）",
+        "第 3 梯剩餘經費、是否曾提前停收及登入後呈現；下梯有無另案公告",
         "核定金額級距與評分結果",
         "「中國大陸廠牌資通產品或服務」的認定清單未逐項列出",
         "自籌款、顧問與提案書、20–50 家店家媒合之實際成本",
@@ -85654,8 +85661,8 @@
         {
           "url": "https://www.smebiz.org.tw/project-tenacity_case.php",
           "scope": "執行單位：當梯同案排他、替代財稅文件、檔案格式及審查失格",
-          "evidence": "官方執行單位列「就本補助案件，未曾獲其他政府計畫或其他法令規定之補助者」「財政部國稅局核章之最近一期401或403報表」及「提案計畫書WORD(或ODF)及PDF電子檔各1份」；另分列簡報和簽約逾期失格。第三梯須知正文同。",
-          "accessed_at": "2026-11-30T02:08:29+08:00"
+          "evidence": "第三梯至 115 年 11 月 30 日下午 5 時；「上傳時間依前述網站後台時間認定，逾時不予受理」。3 個工作天補正從收到通知起算。較早紀錄（11/30 02:08）：同案不得重複政府補助、401／403 替代文件及 Word（或 ODF）與 PDF 兩份提案。",
+          "accessed_at": "2026-11-30T17:09:41+08:00"
         },
         {
           "url": "https://www.smebiz.org.tw/apply_aicase",
@@ -85685,21 +85692,21 @@
         {
           "url": "https://www.aoc.gov.tw/showPublic/807",
           "scope": "商發署第 3 梯徵件時點與線上申請",
-          "evidence": "官方公告列 11/30 17:00 截止，須於受理期間將資料上傳計畫申請平台。網頁抽取回 403，直接公開 GET 可讀。",
-          "accessed_at": "2026-11-29T02:07:34+08:00"
+          "evidence": "11/2 公告：「第3梯次自公告日起至115年11月30日（一）下午5時止」，須於公告受理期間上傳。較早紀錄（11/29）：原截止相同。",
+          "accessed_at": "2026-11-30T17:09:41+08:00"
         }
       ],
-      "source_access_notes": "當梯 PDF 的網頁擷取未能解碼，匿名 GET 200 後可抽取正文。公告正文可讀，另一路直取回 403。申請入口核對至公開登入頁。",
-      "review_cadence": "daily",
-      "verified_at": "2026-11-30T02:08:29+08:00",
+      "source_access_notes": "公告及執行單位規則可讀。無斜線入口 HTTPS 回 301 指至 HTTP；改讀 HTTPS 尾斜線入口，取到統編、密碼及驗證碼的登入頁，未登入、未核後台。",
+      "review_cadence": "monthly_or_new_signal",
+      "verified_at": "2026-11-30T17:09:49+08:00",
       "discovered_at": "2026-11-10T12:33:00+08:00",
       "announcement_at": "2026-11-02",
       "deadline_at": "2026-11-30T17:00:00+08:00",
-      "next_review_at": "2026-11-30T16:30:00+08:00",
-      "verification_scope": "2026-11-30 台北時間局部複核：第 3 梯公告期限、當梯須知的同案排他、送件格式、財稅替代文件及審查失格；未核實際剩餘經費、提前停收及登入後送件。",
-      "priority_score": 18.3,
-      "priority_tier": "S",
-      "priority_note": "官方來源·申請審核制·費用未知·台灣Yes·時間未知·有資格門檻",
+      "next_review_at": "2026-12-30T09:00:00+08:00",
+      "verification_scope": "2026-11-30 台北時間局部複核：第三梯官方受理期已過，逾時不受理與通知後補正分開；入口止於登入頁。未核提前停收、剩餘經費或個案審查。",
+      "priority_score": 15.6,
+      "priority_tier": "D",
+      "priority_note": "官方來源·新申請已截止·費用未知·台灣Yes·時間未知·有資格門檻",
       "expires_at": null,
       "cost_note": "申請費未獲公開資料明列。須知的契約範本將首期撥付上限列為核定補助款的 50%；先通過期中審查並補正佐證，尾款扣除首期已付金額，依驗收及實際支出核撥。"
     },
@@ -87257,7 +87264,7 @@
       "savings_usd": null,
       "valuation_scenario": null,
       "limited_confirmed": true,
-      "verification_scope": "2026-11-11 02:18–02:21 實讀 neon.com/programs/open-source（Last updated 2026-10-23）：每年至少 US$200,000 現金池、GitHub Sponsors 每月支付、6 個月一期且不自動續約、可選 US$5,000 Neon＋US$5,000 AI Gateway 額度、三項資格、回報條件（單處標示贊助）。未申請、未讀申請表；未核每月金額級距、GitHub Sponsors 對台灣維護者的收款支援。",
+      "verification_scope": "2026-11-30 台北時間局部複核：Neon 申請清單、現金與選配額度、GitHub Sponsors 收款地區及財務代管。個案核准與額度交付待核。",
       "discovered_at": "2026-11-11T02:21:00+08:00",
       "announcement_at": null,
       "review_cadence": "monthly",
@@ -87265,27 +87272,27 @@
       "usable_duration": "6 個月一期，期滿重新審核；現金按月撥付。",
       "cancellation": "無訂閱、無費用；贊助期滿不自動續約，需重新審核。",
       "cost_note": "申請與贊助皆免費；現金金額由 Neon 審查決定，Neon 與 AI Gateway 額度為可選附加，AI Gateway 本身需預付額度（此處由贊助覆蓋）。",
-      "access_risk": "名額與金額由 Neon 單方審查決定，未公布級距與通過率；現金撥款走 GitHub Sponsors，台灣維護者能否完成收款檔案未經確認。需維持贊助標示整個期程，專案易主時要主動告知。Neon 未承諾續約。",
+      "access_risk": "台灣不在 GitHub Sponsors 直接收款清單；財務代管需另審，並非個人收款保證。未見只申請 AI Gateway 點數即可免 Sponsors 的途徑。核給金額、續約與代管個案均不保證。",
       "id": "neon-open-source-program-cash-and-credits",
-      "title": "Neon 開源維護者方案：每月現金贊助6個月，可另選最高US$5,000×2額度",
+      "title": "Neon 開源贊助：台灣無直接收款，選配 AI Gateway 額度仍需 Sponsors",
       "summary": "Neon 每年至少投入 US$200,000 現金池，透過 GitHub Sponsors 每月支付獲選的開源維護者，單期 6 個月、期滿重新審核且不自動續約；受贊助專案可另選最多 US$5,000 Neon 額度與最多 US$5,000 Neon AI Gateway 額度（可選、不影響現金）。資格三項：以 OSI 認可授權公開的 repo、近期有 release／commit／issue 處理、repo 或其維護者已啟用 GitHub Sponsors。不要求使用 Neon 或 Postgres、不要求獨家，只需在 README／官網／文件／sponsors 頁擇一標示「Sponsored by Neon」並維持整個期程。每月金額由 Neon 依專案熱門度、獨特性與活躍度審查決定，未公布級距。",
       "status": "application_based",
       "taiwan": "Unknown",
       "usage_type": "Monthly cash sponsorship + optional credits",
       "quota_classification": "HIGH BUT LIMITED",
-      "verified_at": "2026-11-11T02:21:00+08:00",
+      "verified_at": "2026-11-30T17:10:21+08:00",
       "eligibility": {
-        "service_availability": "全球線上申請；頁面未列國別限制。",
+        "service_availability": "有公開線上入口；贊助與選配額度須符合 Neon 計畫清單，與一般 AI Gateway 服務的地區條件不同。",
         "account_eligibility": "需有符合條件的公開開源專案（OSI 授權、近期活躍）與已啟用的 GitHub Sponsors 檔案。",
-        "billing_country": "未公布；現金透過 GitHub Sponsors 撥付，受 GitHub 支援的收款國家清單限制（本輪未核）。",
-        "identity_residency": "未公布。",
+        "billing_country": "GitHub Sponsors 直接收款須位於支援地區；台灣未列名。個人銀行戶地區須與居住地相符。財務代管須另符合 GitHub 與代管機構條件。",
+        "identity_residency": "GitHub Sponsors 個人收款要求居住於支援地區；組織須在支援地區合法營運。代管個案另核。",
         "terms_restrictions": "需在單一指定位置長期標示 Neon 贊助並維持整期；不要求獨家、產品背書或授權變更；期滿不自動續約。",
-        "taiwan_note": "無明文排除台灣，但撥款走 GitHub Sponsors，台灣能否開通收款未經官方頁證實，標 Unknown。"
+        "taiwan_note": "Unknown：僅台灣居住／營運且無合格 Sponsors 檔案，不符合所列申請條件。有合格財務代管的 GitHub 組織能否獲 Neon 核准待確認。"
       },
       "unknowns": [
         "每月贊助金額級距",
         "Neon／AI Gateway 額度的核給條件與上限",
-        "GitHub Sponsors 對台灣維護者的收款支援",
+        "特定台灣專案能否透過合格財務代管取得活躍 Sponsors 檔案並通過 Neon 審查",
         "審核時間",
         "法律與監管未核"
       ],
@@ -87293,8 +87300,26 @@
         {
           "url": "https://neon.com/programs/open-source",
           "scope": "計畫規模、6 個月期程、可選額度、資格清單、回報條件與續約規則",
-          "evidence": "「Neon commits a minimum of $200,000 a year to cash sponsorships for open source maintainers, paid monthly through GitHub Sponsors.」；「Neon sponsors your project through GitHub Sponsors with a fixed monthly amount for a six-month term」；「up to $5,000 in Neon credits and up to $5,000 in Neon AI Gateway credits」；資格「1. A public open source repository … 3. GitHub Sponsors enabled」；「Sponsorships don't renew automatically.」",
-          "accessed_time_range": "2026-11-11T02:18:00+08:00/2026-11-11T02:20:00+08:00"
+          "evidence": "2026-10-23 版。清單第 3 項「GitHub Sponsors enabled」；「The credits are optional and don't affect the cash sponsorship」不代表資格豁免，後文仍由 Neon 決定「with cash sponsorship, Neon credits, or both」。較早紀錄（11/11）：現金年池至少 US$200,000、兩類額度各最多 US$5,000。",
+          "accessed_time_range": "2026-11-30T17:08:28+08:00/2026-11-30T17:08:29+08:00"
+        },
+        {
+          "url": "https://docs.github.com/en/sponsors/getting-started-with-github-sponsors/about-github-sponsors#supported-regions-for-github-sponsors",
+          "scope": "收款地區及候補",
+          "evidence": "「you must reside in a supported region to receive funds」。名單沒有 Taiwan；不支援地區可登記候補，與付款贊助他人無地區限制不同。",
+          "accessed_at": "2026-11-30T17:09:50+08:00"
+        },
+        {
+          "url": "https://docs.github.com/en/sponsors/receiving-sponsorships-through-github-sponsors/using-a-fiscal-host-to-receive-github-sponsors-payouts",
+          "scope": "財務代管流程",
+          "evidence": "可選「via a fiscal host that you already work with」，須提供代管專案檔案 URL 供 GitHub 核對，不是免審。",
+          "accessed_at": "2026-11-30T17:10:21+08:00"
+        },
+        {
+          "url": "https://docs.oscollective.org/campaigns-and-partnerships/github-sponsors",
+          "scope": "Open Source Collective 代管條件",
+          "evidence": "要求 GitHub 組織承載 repo 及使用 OSC 的 Collective；GitHub staff 仍會審核。款項入專案餘額並扣 10% 管理費，不是個人直接收款。",
+          "accessed_at": "2026-11-30T17:10:21+08:00"
         }
       ],
       "priority_score": 15.6,
@@ -100920,10 +100945,10 @@
     },
     {
       "id": "nccu-high-school-ai-entrepreneurship-camp-2026",
-      "title": "政大高中職免費 AI 工作坊與創新創業營，11/30 17:00 截止",
+      "title": "政大高中職免費 AI 工作坊與創新創業營：新報名已截止",
       "record_type": "opportunity",
-      "summary": "政大產創總中心對全國高中職在學學生提供兩場免費線上 AI 工作坊及一場政大實體探索營。12/2、12/9、12/19 各場可分報，每場 80 人，依完成報名順序保留名額。三場全程出席可得 10 小時學習證明。11/30 17:00 前須填表並上傳兩份同意文件，未滿 18 歲須由法定代理人簽署。 公告連出的報名表須登入 Google 帳戶才能查看。",
-      "status": "conditional",
+      "summary": "政大兩場免費 AI 工作坊及實體探索營於 11/30 17:00 截止，公告連出的表單已不接受回覆。已報名者留意信箱；候補遞補由主辦另行通知，未見公開候補補登。12/2、12/9、12/19 三場均完整出席才有 10 小時學習證明。",
+      "status": "applications_closed",
       "verification": "Official",
       "legal_status": "not_verified",
       "categories": [
@@ -100949,13 +100974,13 @@
       "usage_type": "兩場線上 AI 工作坊與一場實體營",
       "usable_duration": "2026/12/2、12/9 19:30–20:30 線上，12/19 08:30–17:30 於政大研創大樓。 線上課程連結在各場活動前寄到報名信箱。",
       "cancellation": "候補遞補由主辦另行通知，個別取消流程未核。",
-      "access_risk": "現行入口以 10/19 主辦公告為準，Google 表單要求登入，實際收件及席次待查。線上課程連結在各場前寄至報名信箱。活動窗口為政大創新育成中心，電話 02-29393091 分機 67080 或 69348，電郵 iic.nccu@gmail.com。線上出席須開鏡頭，主辦將錄影並規劃公開上架。",
+      "access_risk": "報名表已關閉；錄取及候補由主辦通知。線上連結在各場前寄至報名信箱。政大創新育成中心 02-29393091 分機 67080 或 69348，iic.nccu@gmail.com。線上出席須開鏡頭，主辦將錄影並規劃公開上架。",
       "announcement_at": "2026-10-19",
       "discovered_at": "2026-11-24T03:09:12+08:00",
       "deadline_at": "2026-11-30T17:00:00+08:00",
       "expires_at": null,
       "eligibility": {
-        "service_availability": "主辦公告列線上報名、兩場線上課及一場臺北實體營，依完成報名順序保留名額。 報名表須登入 Google 帳戶才能查看。",
+        "service_availability": "兩場線上課及一場臺北實體營；新報名已截止，候補對象是已報名而超出名額者，由主辦另行通知。",
         "account_eligibility": "全國高中職在學學生，可分場報名。每位報名者須上傳參與同意暨切結書及個資同意書。",
         "billing_country": "活動全程免費。實體交通等自理支出未估。",
         "identity_residency": "主辦規則適用全國高中職在學學生。未滿 18 歲須由法定代理人依文件規定簽署。",
@@ -100964,7 +100989,6 @@
       },
       "unknowns": [
         "剩餘席次及個別候補結果",
-        "實際登入後表單狀態",
         "適用法律與監管限制未核實",
         "主辦尚未公布線上課程連結的精確寄發時點。"
       ],
@@ -101007,18 +101031,25 @@
         },
         {
           "url": "https://cicii.nccu.edu.tw/news-66.html",
-          "scope": "主辦公告的資格、費用、時程與候補",
-          "evidence": "10/19 公告列高中職在學生免費，各場可分報，三場全程可獲 10 小時學習證明；11/30 17:00 截止。依完成報名順序保留名額。",
-          "accessed_at": "2026-11-29T02:09:08+08:00"
+          "scope": "主辦公告的截止與候補",
+          "evidence": "10/19 公告「報名期間：即日起至115年11月30日(一)17:00止」及「候補遞補結果由主辦單位另行通知」，未列第二個候補登記入口。較早紀錄（11/29）：全程免費、各場可分報。",
+          "accessed_at": "2026-11-30T17:08:29+08:00"
+        },
+        {
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSeUyNcnuTrHdbUiB215VEc7wwY_FX5RK4Sgxzv5nAdn61P5Cg/closedform",
+          "label": "政大主辦報名表（截止後）",
+          "scope": "公開收件狀態，不是個人候補結果",
+          "evidence": "由主辦公告短網址導向。公開頁逐字「表單已不接受回覆」，取代先前只看見 Google 登入牆的觀察；未登入或送件。",
+          "accessed_at": "2026-11-30T17:08:29+08:00"
         }
       ],
-      "priority_score": 19.6,
-      "priority_tier": "S",
-      "priority_note": "官方來源·需符合條件·免費·台灣Yes·時間未知·有資格門檻",
-      "verified_at": "2026-11-29T02:09:08+08:00",
-      "review_cadence": "daily",
-      "next_review_at": "2026-11-30T02:00:00+08:00",
-      "verification_scope": "2026-11-29 台北時間局部複核。核對校方的免費、在學學生資格、11/30 17:00 截止及各場可分報。原公告表單匿名回 401，實際收件、席次及候補待核。",
+      "priority_score": 16.9,
+      "priority_tier": "D",
+      "priority_note": "官方來源·新申請已截止·免費·台灣Yes·時間未知·有資格門檻",
+      "verified_at": "2026-11-30T17:08:29+08:00",
+      "review_cadence": "on_new_signal",
+      "next_review_at": null,
+      "verification_scope": "2026-11-30 台北時間局部複核：17:00 公告期限已過，公開報名表明示停止收件，候補由主辦另行通知。未核個別席次、遞補及通知寄送。",
       "last_review_attempt_at": "2026-11-25T09:08:24+08:00",
       "last_review_attempt_reason": "本次追查公開收件新訊號。主辦表單 HTTP 401 並要求 Google 登入；政大公告維持 11/30 17:00，沒有公布登入後受理、剩餘席次或候補現況。"
     },
@@ -108462,24 +108493,28 @@
       ]
     }
   ],
-  "latest_research_at": "2026-11-30T16:12:43+08:00",
+  "latest_research_at": "2026-11-30T17:15:57+08:00",
   "last_research_run": {
-    "started_at": "2026-11-30T16:05:32+08:00",
-    "completed_at": "2026-11-30T16:12:43+08:00",
+    "started_at": "2026-11-30T17:05:31+08:00",
+    "completed_at": "2026-11-30T17:15:57+08:00",
     "reviewed_ids": [
-      "dify-education-200-total",
-      "satfaq-free-trial-hybrid-ai-two-thousand-points",
-      "zenrows-free-monthly-five-k-shared-credits"
+      "heygen-voice-turbo-free-api-until-2026-11-30",
+      "nccu-high-school-ai-entrepreneurship-camp-2026",
+      "taiwan-multi-store-ai-upgrade-tier3-2026",
+      "neon-open-source-program-cash-and-credits",
+      "scholarcy-free-summarizer-quota-conflict-watch"
     ],
     "new_ids": [],
     "attempted_failed_ids": [],
-    "unreviewed_existing_count": 1290
+    "unreviewed_existing_count": 1288
   },
-  "generated_at": "2026-11-30T16:12:43+08:00",
+  "generated_at": "2026-11-30T17:15:57+08:00",
   "reviewed_ids": [
-    "dify-education-200-total",
-    "satfaq-free-trial-hybrid-ai-two-thousand-points",
-    "zenrows-free-monthly-five-k-shared-credits"
+    "heygen-voice-turbo-free-api-until-2026-11-30",
+    "nccu-high-school-ai-entrepreneurship-camp-2026",
+    "taiwan-multi-store-ai-upgrade-tier3-2026",
+    "neon-open-source-program-cash-and-credits",
+    "scholarcy-free-summarizer-quota-conflict-watch"
   ],
   "attempted_failed_ids": [],
   "new_ids": []
