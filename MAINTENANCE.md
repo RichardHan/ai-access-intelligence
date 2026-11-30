@@ -9077,3 +9077,39 @@ R 是發布的 2 筆既有局部核實，`verified_at` 搭配核實範圍；U=N�
 3. 按原時點查 HeyGen、Fireworks、Simons、Kiroween；中華電信加碼到期後核主方案與期滿費用。遠傳 VIP 等新版具名條款才重開。
 
 R 為 3 筆實質局部複核，`verified_at` 搭配核實範圍；整筆核實、僅改日期、A、整筆追查失敗均 0。U=N−R，含 3 筆唯讀；探索去重或失效不計。沒有可定位的政策變動，保留既有歷史。三位 omp `task` 唯讀 scout（工具回報 `litellm/deepseek-flash-gmi:medium`）均已完成。主編重開三筆決定性證據，未註冊、付款、送件或呼叫服務。驗收以 `make check`、`make check-ui`、三張卡與本輪更新、同 SHA CI／Pages 及公開資料為準。
+
+## 2026-11-30 15:05–15:14 Asia/Taipei｜N=1,292 · R=4 · A=1 · U=1,288 · attempted=0
+
+起始 `main`、`origin/main`、遠端主線均為 `a522a7af930301bc75fa4dbd1fd6bfd6c9e073aa`（`RichardHan/ai-access-intelligence`）；無開放 PR、主線保護或適用規則。既有流程推 `main`、跑 Frontend QA、Pages 從 `main:/` 發布。起始無鎖，寫前依鎖規則取鎖並核四檔雜湊；保留未追蹤 `omp-maintenance-prompt.md`。起始 1,161 筆未結案、3,305 則歷史、927 個首來源主機；機會台灣 Yes／Unknown／No＝332／718／24。以佇列狀態及台北 15:05:30 為準，排程到期 181、七日內截止 42，交集 36；非到期風險集合（七日截止、最新整筆失敗 1、暫時不限量 2、`status` 含 `conflict` 60 的聯集）103，與排程到期交集 76；沿用前輪把排程逾期也算入的聯集口徑則為 208、交集 181。不是全庫付款或地區風險普查。ID 前綴粗索引：Google／Gemini 39、AWS／Amazon 19、OpenAI／ChatGPT 15、Datadog 2、Jenni 1；學生經學校取得工具的條件比課程活動少見，選為探索缺口。
+
+### 主問題：Jenni Free 的 5 次能否和 3 次相加？
+
+台灣學術作者規劃用 Free 修改論文時，要知道是 5 次共用，還是可安排 5 則 Chat 加 3 次 Edit。舊卡並列「共用 5 次」及「一次性 3 次編輯和 5 次對話」。暫按較保守的共用口徑，替代解釋是文件的功能分列仍為帳戶真實扣抵。能分辨兩者的是明定共用組成的官方 FAQ，以及本人帳戶 Usage 是否真的共用。
+
+[現行定價 FAQ](https://jenni.ai/pricing)（也用匿名 GET 核原始頁）逐字「AI Chat, AI Edit and Ask Jenni share one allowance of AI requests: 5 on Free, 500 a month on Plus and unlimited on Pro」。[計費文件](https://docs.jenni.ai/docs/account/plans-and-billing/)仍寫「AI edits | 3 (one-time)」及「AI chat messages | 5 (one-time)」；[Chat 文件](https://docs.jenni.ai/docs/ai-tools/ai-chat/)的「5 messages total」沒有說另享 Edit 池，且 Chat 本身也能改段落。[官方定價存檔](https://web.archive.org/web/20261116205138/https://jenni.ai/pricing)在 11/16 20:51:38 UTC 仍分列，repo 11/25 已記共用字樣。只定位文案差異，不證政策生效日、Free 共用池是否重置或帳戶遷移，保留官方衝突。先按共用 5 次規劃，在 Settings > Usage 核本人帳戶；需付費只用一個月則確認 Monthly（介面預設 Annual），續費與取消看桌面 Billing。
+
+[Reviews 文件](https://docs.jenni.ai/docs/ai-tools/reviews/)「On Free and Plus, you can open 3 suggestions in each document」指隨寫隨審，不是每份文件可跑 3 次手動 Reviews；手動依計費文件一次性 3 次。Free 補全每日 10 次，計費與疑難排解具體列 Pacific Time 午夜；補全功能頁泛稱按帳期重置，不套用至 Free。猜測的 `/ai-edit/` 路由回 404，同站索引找到 `/ai-editing/`，正文無額度表；以已讀不同角色來源為證，不把單一路由 404 算整筆失敗。
+
+### 裁決與探索
+
+| ID | 裁決與範圍 |
+|---|---|
+| `jenni-free-daily-ten-autocomplete-lifetime-workflows` | 局部發布。共用規劃、手動／隨寫審查與預設付款週期；台灣帳戶與付費未核。 |
+| `datadog-agent-observability-free-forty-k-spans` | 局部發布。產品頁未變，但主編找到[全品項定價 Agent Observability FAQ](https://www.datadoghq.com/pricing/?product=llm-observability)「up to 40K LLM spans per month … no credit card required」；Pro 的 US$160 為年約、逐月 US$200、隨用隨付 US$240。舊卡的月量、免卡未知改為官方確認；非推論額度，未核 Free 超量、切月與台灣區域。兩條猜測的專屬計費路徑 404，通用 Billing 不證此產品的 Free 切月。只在本機看開發追蹤可另看 [Lapdog](https://docs.datadoghq.com/llm_observability/lapdog?tab=homebrewmacos)；它不需 Datadog 帳戶，但不是雲端額度，也不免上游模型費。不另收錄，等有必要獨立核支援與資料保留時重開。 |
+| `moda-civil-service-ai-agent-seminar-2026` | 局部發布。[簡章](https://www.guanshan.gov.tw/files/Ilpwto7SAEqBQLh8qJDtynsaIeYItUInwxEqrxGT.pdf)「11月30日下午3時止」且不收現場報名；[表單](https://gov.tw/wqZ)仍可讀欄位，[訓用平臺](https://training.moda.gov.tw/News)首屏未見展延。改 `applications_closed`，只記既定報名事件，不判活動取消或驗後端停收。已報等 12/4 前通知。 |
+| `watchlist-moe-adaptive-learning-ai-tutor` | 局部發布；去重到既有觀察 ID。文字讀取只有 HTML 外殼，scout 的 AJAX 路徑回 404；主編用 Playwright/Chrome 渲染[因材網公告](https://adl.edu.tw/HomePage/news-detail/?Id=296)讀到「2026-11-18 17:15:22」及兩項各供學生、教師的工具；[操作手冊](https://drive.google.com/uc?export=download&id=1bxTBKtdeu199anh7U5erBo2-J5yw3dcW)「測驗過程中，無法使用e度」、教師指派「指定班級或個別學生」且可看對話。平台學生／一般會員入口不證各模式權限，不升格為可領免費方案；教育部摺頁的師培聯盟「AI 家教／助教」也不是這條使用路徑。 |
+| `taipei-coolai-english-relay-2026` | 新機會，縮到具名「英語接力跑」，不沿用 worker 提出的全平台免費及功能承諾。[酷課雲公告](https://cooc.tp.edu.tw/news/637)明列北市公私立國小、國中、高中職與市校園單一身分驗證學生帳號；實施計畫排除「家長綁定帳號」，台北 12/28 12:00 後不能訂閱、作答。教育局新聞稿明列 AI 口說及 96 包，非個人配額；未核登入後費用、語音資料或國立學校個案。不重複 `taipei-kuai-ai-school-grant-batch2-115`（已截止的校方補助）或[另期 Hahow 活動](https://cooc.tp.edu.tw/news/647)。 |
+| `nccu-high-school-ai-entrepreneurship-camp-2026` | 唯讀：仍在[主辦 17:00 截止](https://cicii.nccu.edu.tw/news-66.html)前，現行短址導 Google 登入牆；簡章印的是另一登入受限表單，不是新申請入口。未驗名額、後端或延期，不刷新。 |
+| `ntnu-smart-rainforest-ai-teaching-workshops-2026` | 唯讀：[校方正文](https://pr.ntnu.edu.tw/chirpy/ntnu_event.php?event=10927)限臺師大校內教師與助教；表單學校欄可填不擴張資格；表單可讀不證已受理或有席位。不刷新。 |
+| `simons-math-ai-institutes-2027` | 唯讀：[申請指引](https://www.simonsfoundation.org/funding/targeted-grants-to-mathai-institutes-2027/how-to-apply/)仍列三年預算與簽署官送件，原卡兩年／三年差異未解。台北 12/2 01:00 前致信 `mps@simonsfoundation.org` 核填法；未進 SAM。 |
+
+新探索另排除 [Microsoft × ISAC](https://news.microsoft.com/source/asia/2026/10/27/microft-taiwan-partners-with-isac?lang=zh-hant) 在本輪高中職範圍內的收錄：worker 實讀主辦寫「全國大專校院」及 A3、A5、Copilot，不是高中版本。Intel AI for Youth 舊台灣教材無當期官方梯次，等 Intel 或國教署有 2026/27 具名招募才重開。前輪緯創、Dahl、農業部、HeyGen 近期已充分核到的欄位無新訊號不重刷。
+
+### 下次查核（依決策價值）
+
+1. `jenni-free-daily-ten-autocomplete-lifetime-workflows`：有重大官方衝突，每日看新訊號。請找明列共用池扣抵、週期及適用帳戶的 Billing 更新、客服具名答覆或讀者自願提供的去識別 Settings > Usage；較早價格存檔只能排文案時序。若不一致，問舊戶與新戶是否採相同規則。
+2. `nccu-high-school-ai-entrepreneurship-camp-2026` 17:00 後看政大公告與候補；`cht-gemini-shorts-contest-2026` 18:00、`nthu-its-ai-certification-training-2027` 23:59 後才核展延或停收。`heygen-voice-turbo-free-api-until-2026-11-30` 隔日讀 TTS 文件和 API 定價；`dahl-inference-100m-signup-tokens` 台北 12/1 05:00 後才核標準價與兩種付款路徑。Simons 至截止續看預算指引。
+3. `taipei-coolai-english-relay-2026` 在活動期內看官方 news/637 或 `@cooc` 是否補國立學校／帳號限制；遇到登入問題先問學校資訊組。`watchlist-moe-adaptive-learning-ai-tutor` 12/10 或操作手冊／校方出現明列年級、帳號、費用、用量或對話保存的新規則時，從 Id=296 與帳號申請頁回查；不用靜態首頁重試。若有授權不符個案，先分清一般學伴與指定任務。
+4. `datadog-agent-observability-free-forty-k-spans` 月輪替，若出現 Free 40K 超量具體說明，優先查 Agent Observability FAQ 或 Billing Plan & Usage 的具名 Free 方案；未證上限行為前勿接全量生產。`moda-civil-service-ai-agent-seminar-2026` 退出每日；等 12/4 訓用平臺錄取公告、展延或下梯次才查。
+
+R 為 4 筆既有實質局部複核，`verified_at` 搭配核實範圍，不是整筆核實；A=1 是新機會；U=N−R 含 3 筆唯讀，與整筆失敗（本輪 0）可重疊。實際查 7 筆既有 ID，來源交叉嘗試去重；整筆核實及僅改維護日期皆 0。僅數發部既定截止新增一則歷史；其餘是文案、首次找到官方證據或新收錄，不填政策生效日。三位 omp `task` 唯讀 scout 均完成（工具回報 `litellm/deepseek-flash-gmi:medium`）；主編重開決定性來源，未登入供應商、申請、付款、送件或呼叫模型。驗收：`make check`、`make check-ui`、五張本輪卡與已截止篩選、同 SHA CI／Pages、公開 JSON 核對。
