@@ -9206,3 +9206,24 @@ R 是 5 筆實質局部複核（實讀既有 ID 去重為 5）；整筆核實、
 4. AMD AUP 會員表單待公開恢復，或官方聯絡 `aup@amd.com` 書面確認台灣校域、提案資格和 node-hours 說明，再決定建卡。比較頁另對 `amd-developer-credits` 所涉 Developer Cloud 列初次 25 小時／約 US$50／10 天；下次輪替對照第三方入口與專案條款，勿套到 AUP 或 Fireworks。一般穩定案月輪替；結束案只依新訊號。
 
 既有實讀 ID 去重為 4；R 僅含有本輪可發表證據及明列範圍的 2 筆實質局部複核。另 2 筆留交接、屬 U；整筆核實、只改日期、整筆失敗皆 0。U=N−R，整筆失敗若有亦屬 U；新增歷史 1 條不是新增政策卡。omp `task` 三位唯讀 `scout`（`litellm/deepseek-flash-gmi:medium`）皆回收，未向供應商登入、申請、送件、付款或呼叫用量。發布驗收：`make check`、`make check-ui`、兩卡及本輪／台灣篩選、同 SHA Frontend QA／Pages 與公開 JSON。
+
+## 2026-11-30 19:05–19:10 Asia/Taipei｜N=1,293 · R=4 · A=0 · U=1,289 · attempted=0
+
+起始 `main`／`6ac8a63be9d044796ab6aa573918a60c0d6fde04` 與 `origin/main` 同步；無開放 PR 或主線規則。既有未追蹤 `omp-maintenance-prompt.md` 不納入。本輪按 README 取得寫入鎖、沿既有 main → Frontend QA／Pages 流程。起始歷史 3,310 條；`tools/queue.py` 口徑為 1,158 筆非歷史狀態、185 筆複核日已到、41 筆七日內到期。高風險代理條件為七日內硬期限、`terms_conflict`、`REGION-LOCKED`、暫時不限量，或費用／取消／風險／資格文字明列自動扣款、加值或續費：去重 312 筆，與複核日已到重疊 80 筆。選到期且即將結束的新竹、到期的 Blaxel 帳務衝突，輪替補最久未核一批中的 Scaleway；新機會探索聚焦台灣開源維護者（現有多為通用免費層、學生或新創路徑，不能套用）。上一輪 OpenAI、Gemini Shorts、AMD 與當日已充分核過的 Fireworks、清大不重讀。
+
+### 零預算台灣開發者能否靠 Blaxel 起始贈額突破免費沙箱配額？
+
+舊卡「定價列按量計費、最高 US$200 贈額，Tier 0 免費上限 10 個沙箱」。預判是贈額只抵費；另一解釋是同在錢包，餘額也計入升級。辨別證據是官方 Quotas 如何定義可計加值，而非產品頁的「最高」。
+
+- `blaxel-starting-credit-payment-bonus`： [Quotas](https://docs.blaxel.ai/Security/Quotas) 明列「Promotional credits do not unlock tiers」，只計過去 30 天實付加值，贈額與既有結餘仍可抵基礎設施用量。[定價](https://blaxel.ai/pricing) Tier 0／1／2 列並行 10／50／200；後兩層對應 US$20／US$50 加值，不是另收固定月費。[排錯](https://docs.blaxel.ai/knowledge-base/troubleshooting/sandbox-limits-and-quota-exceeded-errors) 明列 Tier 0 一般須加付款方式並升 Tier 1 才能申請提額；支援例外不保證。零預算先按 Tier 0 規劃，啟動工作前核帳戶實得點數、Quotas 與 Auto top-up。[產品頁](https://blaxel.ai/platform/batch-jobs)「Up to $200 in credits, no credit card required」未保證足額；[2025-12-03 文章](https://blaxel.ai/blog/stop-paying-for-idle-how-we-built-per-second-metering-for-blaxel-sandboxes) 把起始總額達 $200 放在加付款方式或首購後。未見撤回、具名免卡實得額或台灣帳務證據。配額是首次找到決定性證據，生效日未知，不追加政策變更事件。
+- `hsinchu-city-ai-youth-digital-tool-subsidy-2026`：[市府 1323](https://dgservice.hccg.gov.tw/serviceNotice.do?rule=guest&id=1323) reader 與直接 GET 均讀到「停止受理申請」「剩餘補助經費 $0(0.0%)」「目前非開放日期或時段」。11:08 曾列 NT$8,488。[青年中心計畫頁](https://youthhsinchu.hccg.gov.tw/youth/app/artwebsite?id=64&module=artwebsite&serno=null) 仍列 11/30 或額滿／用罄；平台日曆另列至 11/29，不能定位生效日或證明停收原因。改 `applications_closed`、保留計畫日期精度及已送案件補正；案號、草稿或例外問 03-522-0557。
+- `scaleway-startup-stage-vouchers`：[兌券文件](https://www.scaleway.com/en/docs/billing/how-to/redeem-voucher-code/) 要求「A valid payment method added to your account」，按各券 Incl.／Excl. 判定；Elastic Metal 承諾費與網域費固定排除。開戶 €100 券不是三階段新創券。計畫主頁的「Pick any item」不足以保證 GPU 或 Generative APIs 抵扣。無日期 Admission v1.0 §2 明確排除 consumer status，但現行主頁的公開 form metadata 未連回該 PDF，不據此寫成現行條款已定，亦不從 EU 資料中心推論資格。台灣公司在啟動 GPU／API 前應請計畫窗口確認實發券、SKU 與付款方式；非政策事件。
+- `sourcegraph-cody-free-retired`：維持個人方案 `closed` 並退出輪替；2025 年個人停止公告不影響當時企業。[2026-11-09 公告](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence) 另說「Cody will reach end of life on January 31, 2027.」未列鐘點；現有企業用戶應向客戶團隊盤點 IDE、API 遷移，不把 Deep Search／MCP 當完整替代。以上不是 2025 個人退役日期變更。
+
+### 探索、去重及下一入口
+
+- `codex-oss-six-months` 為重複，只核公開入口與另審條款，不刷新既有時間；六個月 ChatGPT Pro、API credits、Codex Security 不保證同時授予。台灣一般服務支援不證特定福利。JetBrains 最接近新機會，但[官方計費 FAQ](https://sales.jetbrains.com/hc/en-gb/articles/16544922728466) 明列免費 OSS 授權不含 AI credits；一般 AI Free 與學生包已建卡。除非此 FAQ 改列免費 OSS 權益，或出現對應 AI Free 啟用說明，不為免費 IDE 另建 AI 卡。
+- Augment OSS 留交接觀察：11/30 實讀 `/opensource` 轉首頁、`/blog/augment-is-free-for-open-source` 轉定價；後者列 US$20／US$100／Enterprise。沒有現行具名 OSS 指南或入口，不能證明仍收，也不能定停辦日；不同於既有 `augment-code-trial-thirty-thousand-credits`。出現 sitemap 或官方支援的具名申請入口才重開；不要以搜尋快取刷新核實時間。
+- 依讀者決策價值：① `heygen-voice-turbo-free-api-until-2026-11-30` 跨原列日期後讀模型與更新公告，查具名免費 model 延長、停用或改價；不能只憑舊日期判收費。`dahl-inference-100m-signup-tokens` 等台北 12/1 05:00 後比價表與新戶額度。② `blaxel-starting-credit-payment-bonus` 重大帳務衝突日輪替；等官方帳務或 [支援](https://docs.blaxel.ai/Community) 明列無卡入帳、效期、付款加碼、台灣帳戶，或讀者自願提供去識別入帳資料，再修金額；配額文件已足，不需重找。③ `nthu-its-ai-certification-training-2027` 過 23:59 後看 `event/1317` 與 `regi/1317` 是否延期；Fireworks 等 12/1 16:00 後查教材與價格表區分 SFT、其他訓練及評估，不跑工作。④ `scaleway-startup-stage-vouchers` 月輪替，取得官方新創窗 `startup-program@scaleway.com` 所指的現行條款與實發券 Incl.／Excl. 才裁 GPU／API 或台灣資格。新竹停收低頻，等市府發布手動例外、補件或新梯次；Cody 只等遷移公告或新訊號。
+
+既有實讀 ID 去重 5（四筆實質局部複核、一筆重複）；探索去重比對的其他卡不計複核。整筆成功、整筆失敗、只改日期皆 0；U=N−R，瀏覽但未入批次及整筆失敗皆屬 U。新增歷史 2 條不是新增政策卡。主 session `openai-codex/gpt-6.2-sol`；omp `task` 三位唯讀 `scout`（`litellm/deepseek-flash-gmi:medium`）均完成，不沿用 worker 無法取得的精確查閱時刻。未向供應商登入、送件、付款或呼叫用量。發布驗收：`make check`、`make check-ui`、四卡與本輪／台灣篩選、同 SHA Frontend QA／Pages 及公開 JSON。
