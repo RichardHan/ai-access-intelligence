@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-30T07:35:10+08:00",
-  "scope": "2026-11-30 07:30–2026-11-30 07:35 Asia/Taipei 局部複核 3 筆，新增 0 筆，整筆追查失敗 0 筆，其餘 1,286 筆既有紀錄未完成本輪複核。釐清 Couchbase 新創套件入口、臺北研發補助擔保及 Velork 免費層帳務衝突。",
+  "updated_at": "2026-11-30T08:11:06+08:00",
+  "scope": "2026-11-30 08:05–2026-11-30 08:11 Asia/Taipei 局部複核 1 筆，新增 0 筆，整筆追查失敗 0 筆，其餘 1,288 筆既有紀錄未完成本輪複核。釐清 Oracle Ampere A1 常態免費上限、試用到期回收與台灣試用資格的區別。",
   "offers": [
     {
       "id": "ideas-hatch-domestic-ic-board-free-trial",
@@ -51990,8 +51990,8 @@
     },
     {
       "id": "oracle-cloud-free-tier-300",
-      "title": "Oracle Cloud Free Tier：US$300試用＋Always Free服務",
-      "summary": "Oracle Cloud Free Tier含US$300、最多30天供合格OCI服務使用；一般試用未升級可保留Always Free，但部分特殊試用例外。需卡驗身、拒收預付/虛擬/單次卡，每人一帳。升PAYG後超出免費量按量計費且不能降回。US$300僅限部分國家，台灣個案未核。",
+      "title": "Oracle Cloud Free Tier：Ampere A1 常態免費按 2 OCPU／12 GB 規劃",
+      "summary": "OCI Always Free 的 Ampere A1 是 Arm CPU，不是 GPU 或模型 API 額度。現行技術文件列每月 1,500 OCPU 小時、9,000 GB 小時（每租戶合計約 2 OCPU／12 GB 持續使用），限 home region；韓國行銷頁仍列舊額度 3,000／18,000，不宜以其估算。US$300／最多 30 天的試用是另一項福利，僅限選定國家，台灣帳單地址的資格未核。",
       "categories": [
         "FREE",
         "HIGH-QUOTA",
@@ -52012,35 +52012,35 @@
         "Other"
       ],
       "verification": "Official",
-      "usage_type": "Fixed credits",
+      "usage_type": "常態 Arm CPU 月額度；另有符合資格者一次性試用 credit",
       "quota_classification": "HIGH BUT LIMITED",
       "limited_confirmed": true,
       "usable_benefit_usd": null,
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
-      "cancellation": "一般試用不升PAYG可保留Always Free；部分特殊試用例外。試用付費資源及資料可能永久回收；升級付費後不能降回免費帳戶。",
-      "usable_duration": "US$300最多30天或抵用額耗盡；Always Free服務無固定期限但受各服務限制/容量條件。",
-      "access_risk": "US$300只在特定國家開放，Taiwan未逐國確認；需可驗證信用/簽帳卡且可能暫時授權；30天閒置可被停權。",
-      "verified_at": "2026-11-15T08:15:00+08:00",
+      "cancellation": "一般試用不升級可保留 Always Free；部分特殊試用例外。試用結束前應將所有 A1 合計降至 2 OCPU／12 GB 內並備份；超限時所有既有 A1 執行個體可能停用並於 30 日後刪除，並非只回收超額部分。升級 PAYG 不可降回免費帳戶。",
+      "usable_duration": "US$300 最多 30 天或抵用額耗盡；Always Free 無固定期限，仍受月額度、容量及閒置回收規則限制。",
+      "access_risk": "需要可驗證的信用卡或符合條件的簽帳卡，可能有暫時授權；PAYG 可配置的服務上限不等於免費抵用，超過 Always Free 另計費。先核對 home region 的 A1 容量及 Always Free-eligible 標示。",
+      "verified_at": "2026-11-30T08:11:06+08:00",
       "discovered_at": "2026-10-25T01:50:39+08:00",
       "announcement_at": null,
-      "previous_limit": null,
+      "previous_limit": "A1 常態免費每月 3,000 OCPU 小時、18,000 GB 小時；2021 公告為 4 OCPU／24 GB。",
       "review_cadence": "monthly",
       "next_review_at": "2026-12-15T08:00:00+08:00",
       "priority": "watch",
       "eligibility": {
-        "service_availability": "Oracle Cloud Free Tier在OCI商業雲可用地區提供；台灣無Oracle商業區域，需選附近home region；US$300僅選定國家。",
+        "service_availability": "A1 免費額度適用 VM.Standard.A1.Flex，限租戶的 home region；Always Free 租戶 1–2 台合計 2 OCPU／12 GB。韓國北部（春川）不能配置免費 A1；home region 建立後不能變更。免費標示不保證有容量。",
         "account_eligibility": "每人限一個Free Trial或Always Free帳戶；提交真實有效聯絡/帳單資料；需信用卡或類信用卡簽帳卡驗證，不接受PIN簽帳卡、虛擬、單次或預付卡。",
-        "billing_country": "官方台灣Free Tier頁存在，但未確認台灣是否在US$300選定國家名單；Taiwan status Unknown。",
+        "billing_country": "FAQ 只列 US$300 適用選定國家；原台灣 Free Tier 入口目前轉一般雲端合約 PDF，不能證明台灣帳單地址可取得試用額度。",
         "identity_residency": "一人一帳，帳戶資料須真實、有效並經卡片驗證；閒置30日可能停用。",
-        "terms_restrictions": "一人一帳，不可多開；試用付費資源/資料可永久回收，超額Ampere A1可能停用並30日後刪除；升級PAYG不能降回免費帳戶。服務受Always Free容量限制，附近region不表示台灣有region。",
-        "taiwan_note": "Oracle有台灣繁中方案頁，但資料中心/雲端區域無台灣；需選鄰近home region。US$300只限指定國家，台灣的信用額度資格未核。"
+        "terms_restrictions": "一人一帳，不可多開。一般試用到期先確認全部 A1 資源合計在免費規格內；試用付費資源及資料可能永久回收。閒置 Always Free 執行個體也可能回收。升級 PAYG 後，Always Free 內的合格用量仍免費，超額按量。",
+        "taiwan_note": "台灣帳單國別、可選 home region、免費 A1 的即時容量與 US$300 入帳是不同條件。新戶先確認可選且有 A1 的 home region，再確認試用資格及帳戶的實際上限。"
       },
       "unknowns": [
-        "US$300 credit的選定國家清單未明列Taiwan",
-        "可選OCI home region與本帳號容量供應依註冊流程/容量而異",
-        "各AI服務與Always Free資源的精確月限額、成本及回收規則需按服務文件確認"
+        "台灣真實帳單資料能否完成新戶註冊、是否會核發 US$300，未以帳戶核實",
+        "註冊時可選的 home region 及其 A1 即時容量因帳戶與容量而異",
+        "Oracle 已公告縮減 A1 免費額度，但未在公開公告內列明實際生效日或個別租戶過渡條件"
       ],
       "sources": [
         {
@@ -52052,9 +52052,10 @@
         },
         {
           "url": "https://www.oracle.com/tw/cloud/free/",
-          "label": "Oracle Taiwan官方頁",
-          "scope": "台灣地區Free Tier資訊存在；不證明US$300資格",
-          "evidence": "官方提供台灣語系Free Tier頁，但US$300選定國家條件另待確認。"
+          "label": "Oracle Taiwan Free Tier 原入口",
+          "scope": "台灣舊行銷入口目前轉向一般合約，非試用資格證據",
+          "evidence": "2026-11-30 重開後轉到 Cloud Services Agreement PDF，未列 US$300 領取國家。較早紀錄：曾可讀到台灣語系 Free Tier 行銷頁，但也未確認台灣試用資格。",
+          "accessed_at": "2026-11-30T08:06:56+08:00"
         },
         {
           "url": "https://www.oracle.com/cloud/public-cloud-regions/",
@@ -52064,14 +52065,49 @@
         },
         {
           "url": "https://www.oracle.com/cloud/free/faq/",
-          "label": "Oracle Free Tier官方FAQ本輪複核",
-          "scope": "試用資源回收、A1停用及升級不可逆；台灣US$300資格未核",
-          "evidence": "2026-10-26 11:46–11:47 Asia/Taipei實讀：US$300最多30日、一人一帳；試用付費資料可能永久回收，超額A1停用後30日刪除，升級PAYG不可降回免費帳戶。",
-          "accessed_time_range": "2026-10-26T11:46:00+08:00–2026-10-26T11:47:00+08:00"
+          "label": "Oracle Free Tier FAQ",
+          "scope": "試用國別、卡片驗證、超限 A1 回收與升級不可逆",
+          "evidence": "逐字「The US$300 cloud credit is available in select countries and valid for up to 30 days.」FAQ 分開列 Free Tier、按量付費與信用卡暫時授權。一般試用後超出 Always Free 規格者「all existing Ampere A1 instances are disabled and then deleted after 30 days unless you upgrade to a paid account.」保留 2026-10-26 觀察：試用付費資料可能永久回收，升級 PAYG 不可降回免費帳戶。",
+          "accessed_at": "2026-11-30T08:06:56+08:00"
+        },
+        {
+          "url": "https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm#compute",
+          "label": "OCI Always Free Resources · Compute",
+          "scope": "A1 免費月額度、shape、home region 與容量",
+          "evidence": "「All tenancies get the first 1,500 OCPU hours and 9,000 GB hours per month for free」限 VM.Standard.A1.Flex；「For Always Free tenancies, this is equivalent to 2 OCPUs and 12 GB of memory.」只在 home region，春川例外；out of host capacity 表示當下無可用容量。",
+          "accessed_at": "2026-11-30T08:06:56+08:00"
+        },
+        {
+          "url": "https://community.oracle.com/CustomerConnect/discussion/970310/oci-always-free-updated-ampere-a1-compute-allocation",
+          "label": "Oracle 官方公告 · Updated Ampere A1 Compute Allocation",
+          "scope": "確認額度縮減，不把公告當生效日",
+          "evidence": "Oracle 人員公告頁顯示 2026-07-21 發布、2026-08-24 編輯，未標時區。內文「has updated the Always Free allocation」，明列「2 OCPUs total」「12 GB total」、限 home region 且不含 South Korea North (Chuncheon)。未注明生效日。",
+          "accessed_at": "2026-11-30T08:07:18+08:00"
+        },
+        {
+          "url": "https://www.oracle.com/kr/cloud/free/",
+          "label": "Oracle 韓國 Free Tier 行銷頁",
+          "scope": "仍顯示較高 Always Free A1 舊額度的反證",
+          "evidence": "逐字「매월 3,000 OCPU 시간과 18,000 기가바이트-시간 제공」，另列 24GB。同頁另列 30 日試用，故 3,000／18,000 不是試用規格；未見韓國另有免費 A1 例外的適用條文。",
+          "accessed_at": "2026-11-30T08:06:56+08:00"
+        },
+        {
+          "url": "https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier.htm",
+          "label": "OCI Free Tier 技術文件 · 試用期滿",
+          "scope": "試用結束前須以租戶合計確認 CPU 和記憶體",
+          "evidence": "「ensure that you have no more than 2 OCPUs and 12 GB of memory in total across all the OCI Ampere A1 Compute instances in your tenancy.」試用點數開出的付費資源不升級會回收。",
+          "accessed_at": "2026-11-30T08:11:06+08:00"
+        },
+        {
+          "url": "https://docs.oracle.com/en-us/iaas/Content/Identity/regions/managingregions.htm#Home",
+          "label": "OCI Managing Regions · Home Region",
+          "scope": "建立後不能更改 home region",
+          "evidence": "「You can't make changes after your tenancy is provisioned.」官方建議不確定者先向業務確認後再建立帳號。",
+          "accessed_at": "2026-11-30T08:07:12+08:00"
         }
       ],
       "record_type": "opportunity",
-      "verification_scope": "2026-11-15 複核：本次僅核Free Tier FAQ及台灣頁所列事項；未核完整合約、台灣個案或法律。",
+      "verification_scope": "2026-11-30 Asia/Taipei 局部複核 A1 常態免費每月額度、不同官方頁面差異、home region、試用到期處置與付款界線；未登入核台灣個案、立即可用容量或所有 OCI 服務。",
       "vpn_research": {
         "status": "not_verified",
         "additional_cost_usd": null,
@@ -107924,24 +107960,20 @@
       ]
     }
   ],
-  "latest_research_at": "2026-11-30T07:35:10+08:00",
+  "latest_research_at": "2026-11-30T08:11:06+08:00",
   "last_research_run": {
-    "started_at": "2026-11-30T07:30:32+08:00",
-    "completed_at": "2026-11-30T07:35:10+08:00",
+    "started_at": "2026-11-30T08:05:28+08:00",
+    "completed_at": "2026-11-30T08:11:06+08:00",
     "reviewed_ids": [
-      "couchbase-activate-starter-kit-current-availability-watch",
-      "taipei-industry-incentive-ai-rd-batch2-2026",
-      "velork-hobby-free-two-thousand-credits"
+      "oracle-cloud-free-tier-300"
     ],
     "new_ids": [],
     "attempted_failed_ids": [],
-    "unreviewed_existing_count": 1286
+    "unreviewed_existing_count": 1288
   },
-  "generated_at": "2026-11-30T07:35:10+08:00",
+  "generated_at": "2026-11-30T08:11:06+08:00",
   "reviewed_ids": [
-    "couchbase-activate-starter-kit-current-availability-watch",
-    "taipei-industry-incentive-ai-rd-batch2-2026",
-    "velork-hobby-free-two-thousand-credits"
+    "oracle-cloud-free-tier-300"
   ],
   "attempted_failed_ids": [],
   "new_ids": []

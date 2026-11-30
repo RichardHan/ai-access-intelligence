@@ -8912,3 +8912,28 @@ R 為三筆實質局部複核；整筆核實、只改日期與首次收錄均 0�
 4. `oracle-cloud-free-tier-300`：按月輪替；若台灣帳戶 console 有 `Always Free-eligible` 規格或官方公告分新舊租戶，提前核 2／4 OCPU 差異、home region 容量與韓國頁是否舊版。Arm Accelerator 只在當期具名條款或收件證據出現時再查。
 
 R 為三筆有實質更新的局部複核；整筆成功、只改日期、A、整筆失敗均 0。U=N−R，含清大只讀；若有 attempted，為去重後整筆失敗計入 U。保留 `discovered_at`；新找到來源、入口差異或配額衝突不等於定位生效日，政策歷史不變。使用 omp `task` 三組唯讀 scout（`litellm/deepseek-flash-gmi:medium`）均完成；主編重開決定性官方來源。未登入供應商、送件或付款。發布驗收：`make check`、`make check-ui`、局部卡片與本輪篩選、同 SHA Frontend QA／Pages、公開 JSON 和卡片。
+
+## 2026-11-30 08:05–08:11 Asia/Taipei｜N=1,289 · R=1 · A=0 · U=1,288 · attempted=0
+
+起始 08:05:28，唯一工作樹 `main`、`origin/main` 與遠端 `55cfea95835b9159f6d822b0f64d5f9de9f15c80` 一致；未保護主線、無 PR，Pages 讀 `main:/`。開始無鎖，寫前取鎖並核四檔雜湊。保留使用者未追蹤 `omp-maintenance-prompt.md`。起始 1,160 筆非結案、3,300 則歷史、925 個首來源主機。依 queue 的非結案及台北精度：複核到期 77、七日內截止 42（交集 26）、已過結構化期限未結案 0。高風險為前兩項＋最新整筆追查失敗 1、暫時不限量 2、狀態含 `conflict` 58 的去重聯集 133，其中複核到期 77。此為佇列口徑；沒有完整結構化的自動扣款標記，不能把 133 解讀為所有付款風險。
+
+### 主問題與裁決
+
+台灣獨立開發者做常駐 CPU 推論原型，能否把新 OCI 帳戶的 4 OCPU／24 GB 算作 Always Free？舊卡稱「一般試用未升級可保留 Always Free」但沒列 A1 門檻，也說「US$300 僅限部分國家，台灣個案未核」。研究前按 2／12 保守估；另一解釋是韓國或舊租戶仍有 4／24，或 2／12 只是預設配置而非免費計費界線。最能區分的是 shape 級免費用量文件、具日期的改額公告和試用期滿處置，而非可配置規格表。
+
+- `oracle-cloud-free-tier-300`（實質局部）：「the first 1,500 OCPU hours and 9,000 GB hours per month for free」，[技術文件](https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm#compute)明指 VM.Standard.A1.Flex；Always Free 租戶合計 2 OCPU／12 GB。[Oracle 2021-05-25 發布文](https://blogs.oracle.com/cloud-infrastructure/arm-based-cloud-computing-is-the-next-big-thing-introducing-arm-on-oracle-cloud-infrastructure)原寫「4 cores and 24 GB of RAM … as part of our Always Free tier」，[韓國行銷頁](https://www.oracle.com/kr/cloud/free/)還寫「매월 3,000 OCPU 시간과 18,000 기가바이트-시간 제공」。[Oracle 更新公告](https://community.oracle.com/CustomerConnect/discussion/970310/oci-always-free-updated-ampere-a1-compute-allocation)顯示 2026-07-21 發布、08-24 編輯，明說「has updated」並列 2／12；不是單純預設配置，也未見韓國或舊戶例外。只保留公告日期精度；社群帳戶提到 08-18，但不是 Oracle 官方生效證明。早期發布文的猜測 URL 遇 403／404，從 Oracle Blog 正式文章入口取得原文。
+- [試用期滿文件](https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier.htm)「no more than 2 OCPUs and 12 GB of memory in total」，不是每台；超限而不升級，所有既有 A1 可停用、30 日後刪除。先縮到合計上限並備份。[服務上限](https://docs.oracle.com/en-us/iaas/Content/General/service-limits/default.htm#Compute_Instances)的 PAYG／Trial 16 OCPU／96 GB 是配置界線，不是免費額度。Arm CPU 不等於 GPU／模型 API。[Home region 文件](https://docs.oracle.com/en-us/iaas/Content/Identity/regions/managingregions.htm#Home)明說建立後不能更換；免費 A1 限 home region、不含春川且無容量保證。原 `/tw/cloud/free/` 轉一般合約 PDF，[FAQ](https://www.oracle.com/cloud/free/faq/)仍寫「available in select countries」；台灣資格保留 Unknown，未核帳戶與實際入帳。
+
+### 只讀與探索去向
+
+- `heygen-voice-turbo-free-api-until-2026-11-30`：[TTS](https://developers.heygen.com/docs/voices/heygen-voice-speech)仍寫 11/30，無時區或延期；明選 `heygen-voice-1-turbo-free`，省略走付費預設。`cht-gemini-shorts-contest-2026` [規則](https://www.cht.com.tw/home/campaign/gemini_youtubeshorts/index.html)仍 18:00、已滿 18 歲及本國籍；可見表單不等於受理。`nccu-high-school-ai-entrepreneurship-camp-2026` [公告](https://cicii.nccu.edu.tw/news-66.html)仍 17:00、高中職在學、Google 登入牆，未核名額。`satfaq-free-trial-hybrid-ai-two-thousand-points` [促銷](https://www.satfaq.jp/news/20261102/)及[試用](https://www.satfaq.jp/contract/trial/step1/)仍列 2,000 點與審核；未查到日本限定或自動轉付費條款。四筆未改也不刷新。
+- 台灣無障礙／公益語音缺口：ElevenLabs 非營利機構 Pro、Azure 非營利額度、Speechmatics 新戶及新創皆已有卡，不把既有計畫新用途拆成新卡。[ElevenLabs Healthcare](https://elevenlabs.io/impact-healthcare)與[申請指南](https://elevenlabs.io/blog/expanding-access-patients-and-clinicians-can-now-apply-directly-on-the-elevenlabs-website)證實另一分支：永久失聲／語音改變者可申請可續的五年 Pro、臨床人員可申請一年只作示範，不可在自己帳戶替病患建聲音。指南列 Global 的 `11Labs - UCL` 與診斷後備入口，未直接確認台灣個案、所需文件或續期條件。非既有機構方案，且 ElevenReader 的美國資格不可互引；留交接觀察，不加行動卡。待 UCL 或官方就台灣居住、文件和適用診斷具名確認再收錄。Discovery 達時限停止，回收途中的來源線索，主編親開兩頁。
+
+### 下次查核（依決策價值）
+
+1. HeyGen 日期跨日後讀 TTS、模型頁、正式變更公告，核免費型號是否移除、改價或延期；台北 12/1 06:00 後核 Firebase 賽事狀態；Cloudflare 新創及 Foundry 在 12/1 前後按前輪指定入口看條款與出帳。
+2. CHT 18:00、政大 17:00、臺大 RTC 12:00、臺北研發及清大跨日後，看各官方促銷／單堂頁或表單是否公告延長；登記頁仍可開不等於收件。已結案退出每日，等展延或下一梯訊號。
+3. Oracle：以 Oracle Sales／Cloud Support 的具名台灣答覆，或去識別的真實帳戶試用入帳、home region 及 [Limits, Quotas and Usage](https://docs.oracle.com/en-us/iaas/Content/General/service-limits/view-tenancy.htm) 為觸發；分開證明能註冊、能配置、US$300 入帳與超額帳單。等官方通知補實際生效日，保留原 12/15 輪替；韓國頁如更正可提前註記。
+4. SATFAQ：待活動／試用條款改版或 `support@satfaq.jp` 書面解釋，再判是否自動轉付費、是否接受台灣組織，不以無日本限定字句推論可領。Couchbase、Velork、WaveNet、Tripo 等近期已查，按上輪具體證據觸發，不重刷。
+
+R＝一筆有實質變更的局部複核，整筆核實與只改日期均 0；A＝0，U=N−R（含四筆只讀），attempted 僅計既有 ID 整筆查不到、若有屬 U。保留原 ID、`discovered_at`、舊來源與歷史；僅新增一則可證實的歷史額度變動，並將生效日留空。omp `task` 三組唯讀 scout；Risk／Conflict 確認模型 `litellm/deepseek-flash-gmi:medium`，Discovery 未回傳可確認模型。未登入供應商、申請或付款。發布驗收：`make check`、`make check-ui`、Oracle 卡與「本輪更新」、同 SHA Frontend QA／Pages，及公開 JSON／卡片對照。
