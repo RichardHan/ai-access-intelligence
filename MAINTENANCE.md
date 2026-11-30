@@ -9113,3 +9113,40 @@ R 為 3 筆實質局部複核，`verified_at` 搭配核實範圍；整筆核實�
 4. `datadog-agent-observability-free-forty-k-spans` 月輪替，若出現 Free 40K 超量具體說明，優先查 Agent Observability FAQ 或 Billing Plan & Usage 的具名 Free 方案；未證上限行為前勿接全量生產。`moda-civil-service-ai-agent-seminar-2026` 退出每日；等 12/4 訓用平臺錄取公告、展延或下梯次才查。
 
 R 為 4 筆既有實質局部複核，`verified_at` 搭配核實範圍，不是整筆核實；A=1 是新機會；U=N−R 含 3 筆唯讀，與整筆失敗（本輪 0）可重疊。實際查 7 筆既有 ID，來源交叉嘗試去重；整筆核實及僅改維護日期皆 0。僅數發部既定截止新增一則歷史；其餘是文案、首次找到官方證據或新收錄，不填政策生效日。三位 omp `task` 唯讀 scout 均完成（工具回報 `litellm/deepseek-flash-gmi:medium`）；主編重開決定性來源，未登入供應商、申請、付款、送件或呼叫模型。驗收：`make check`、`make check-ui`、五張本輪卡與已截止篩選、同 SHA CI／Pages、公開 JSON 核對。
+
+## 2026-11-30 16:05–16:12 Asia/Taipei｜N=1,293 · R=3 · A=0 · U=1,290 · attempted=0
+
+起始本機 `main`、`origin/main`、GitHub 主線同為 `32abcd26551a866541a0d66be697ea5083e1145f`，無開放 PR、主線保護或活躍鎖；取鎖後確認無重疊修改，保留未追蹤 `omp-maintenance-prompt.md`。既有流程推 `origin/main`，Frontend QA 檢查，Pages 從 `main:/` 發布。全庫機會 1,075／政策 50／線索 168，未結案 1,161，歷史 3,306，首來源主機 928；機會台灣 Yes／Unknown／No＝333／718／24。16:05:32 複核到期 181；七日內截止 42，與到期交集 36。沿用上輪，高風險為未結案的七日內截止、最新整筆追查失敗、暫時不限量及 `status` 含 `conflict` 的聯集 103，與到期交集 75、聯集 209；非付款或地區風險全庫普查。ID 粗索引的開源／維護者 18 筆只 2 筆台灣 Yes，探索具名可抵 AI 用量的補助。
+
+### 台灣畢業生保留 Dify 校信箱，能否再領一年教育折扣？
+
+舊卡：「教育頁與訂閱文件對畢業後資格仍不一致。」暫判原信箱不保證續領；替代解釋是較新的教育頁意在放寬續費，須有明指下一年折扣或舊戶例外的帳務證據。
+
+- [教育 FAQ](https://www.dify.ai/education)：「you may keep your existing Education Verified status」，限原信箱有效、未改且仍綁同帳號，沒有承諾續折扣。[帳務 FAQ](https://docs.dify.ai/en/cloud/use-dify/workspace/subscription-management#dify-for-education)：「remains valid until it expires」「Annual re-verification … requires current enrollment or employment」「doesn't renew automatically」。日文帳務是自註的自動翻譯；舊教育文件路徑轉到現行帳務 FAQ。釐清兩頁適用範圍、改 `conditional`：先按工作區到期回 Sandbox 規劃，不保證後端或歷史帳戶實際結果。
+- [2026-07-21 UTC 存檔](https://web.archive.org/web/20260721010642/https://dify.ai/education)「exclusive 50% coupon」與 [11-04 UTC 存檔](https://web.archive.org/web/20261104061858/https://dify.ai/education)「subscription fee waiver … only to the Yearly Professional plan」證明公開文案不同，10/26 repo 已知全免，非本輪生效。補一則觀察到的歷史，`effective_at` 留空，不推定舊戶遷移。6/30 一般條款 §§3.1.5、3.3.5 不能取代具名教育 FAQ。
+- 工作區擁有人或管理員到 Settings > Billing 核效期；結帳選 Yearly 且確認折扣，Monthly 收全額。教育 200 點是內建模型一次性額度，非一般付費 Professional 每月 5,000。[模型文件](https://docs.dify.ai/en/cloud/use-dify/workspace/model-providers.md)：「bills to your own account with that provider」；Usage Priority 選 AI credits 時，耗盡可由自備金鑰接手供應商計費。台灣校域、留卡和到期後超過 Sandbox 限制的處置未核。
+
+### 其他逐 ID 裁決
+
+| ID | 結果與行動 |
+|---|---|
+| `dify-education-200-total` | 局部發布：認證、續期、工作區和模型計費；非個別校域或結帳驗證。 |
+| `satfaq-free-trial-hybrid-ai-two-thousand-points` | 局部發布：[試用公告 11/02](https://www.satfaq.jp/news/20261102/)「キャンペーン有効化時～トライアル終了日」，3/31 是啟用窗口不是個人期限；「30日間のお試し」在申請按鈕。[既有 Basic 以上公告 9/18](https://www.satfaq.jp/news/20260918_2/)為 12/31、僅租戶契約者可啟用。兩支未另簽則刪除點數及混合機器人。[9/18 更新](https://www.satfaq.jp/news/20260918_1/)列「月額80,000円」及「従量課金も別途」。正式契約頁初讀外殼，Jina 整文讀到試用戶可另簽新約，不能證明底座試用絕不自動轉付費。 |
+| `zenrows-free-monthly-five-k-shared-credits` | 局部發布：[帳戶定價](https://www.zenrows.com/pricing.md)及[商店 FAQ](https://docs.zenrows.com/first-steps/agentic-payments.md)分開「5,000/month」與「5,000, once」，商店僅 Fetch／Extract、憑證不互用。不另增卡。[認領文件](https://docs.zenrows.com/authentication.md)明定未認領僅首期；[錯誤表](https://docs.zenrows.com/api-error-codes.md)區分耗盡 AUTH004 與未認領到期 AUTH005。Free 無自動加購；[計費文件](https://docs.zenrows.com/first-steps/pricing.md)把它列為付費選項；[條款](https://www.zenrows.com/legal/terms.md)另規定付費取消。未核台灣個人帳務。 |
+| `shift-asia-prototype-twenty-companies` | 唯讀：[官方 FAQ](https://shiftasia.com/ja/ai-driven-development-free-trial/)仍稱合意範圍才免費、可因募集情況關閉；公告 8/20 的 20 家是總額，未公布所剩或台灣受理。洽詢不是核准，不刷新。 |
+
+### 新機會探索
+
+- AWS Cloud Credits for Open Source：交接觀察，不另增卡。[公告](https://aws.amazon.com/blogs/opensource/aws-cloud-credits-for-open-source-projects-affirming-our-commitment/)列 OSI 授權、非單一供應商主導或 VC 資助、公開電郵送件、12 月不發放。[附件](https://opensourcecreditsapplicationform.s3.us-east-2.amazonaws.com/AWS+Open+Source+Credits+Application+Form.xlsx)寫「A renewal application is necessary」、一年期，僅供指定專案。[促銷條款 §1](https://aws.amazon.com/awscredits/)限核定服務，未授權 Marketplace 不抵。未列 Bedrock／推論 SKU、台灣帳單資格或 2026 受理；不是研究、新戶或新創額度。猜測路徑 `/opensource/credits/` 404，不代表停辦。
+- [GitHub Secure Open Source Fund](https://github.com/open-source/github-secure-open-source-fund)列入選 US$10,000 Azure credits，但要「Be located in one of the regions supported by GitHub Sponsors」；[收款地區](https://docs.github.com/en/sponsors/getting-started-with-github-sponsors/about-github-sponsors#supported-regions-for-github-sponsors)未列台灣，排除僅位於台灣的申請者。熱門開源 Copilot Pro 已有 `github-copilot-free-teachers-maintainers`，不因出口清單未排台灣就改 Yes；Neon 的現金與選配點數待重開原計畫判定。
+- [Microsoft Azure 開源額度](https://opensource.microsoft.com/azure-credits/)：「The application form is not currently open」，產品團隊關係核給並非直接申請，不因舊公告在線收錄。Linux Foundation LFX／OpenSSF 資助不是個人模型額度，等待具名 SKU 訊號。零新增。
+
+### 下次查核（依決策價值）
+
+1. `dify-education-200-total`：每日看教育 FAQ／Billing 是否明列原信箱仍可用者的年度例外；有 Dify 具名答覆或讀者自願提供去識別 Billing 時，核台灣校域、個別到期、實發折扣及是否留卡。不必重讀已比對存檔。
+2. `nccu-high-school-ai-entrepreneurship-camp-2026` 17:00 後核政大候補；`cht-gemini-shorts-contest-2026` 18:00、`nthu-its-ai-certification-training-2027` 23:59 後查展延；`heygen-voice-turbo-free-api-until-2026-11-30` 隔日核 TTS 與計費，`dahl-inference-100m-signup-tokens` 台北 12/1 05:00 後核標準價。Jenni、Datadog、酷課雲剛核，等各自條款訊號。
+3. AWS 開源（未收錄）下次從原附件與 `awsopensourcecredits@amazon.com` 查有無台灣帳單與具名推論 SKU，分開原生 Bedrock 與 Marketplace；12 月不發放不是停收。GitHub 基金等 Sponsors 新地區或資格變更；`neon-open-source-program-cash-and-credits` 重開 `neon.com/programs/open-source`，逐項核 Sponsors 是否同時限制現金與選配點數。
+4. `satfaq-free-trial-hybrid-ai-two-thousand-points` 活動期每日看兩則公告有無展延；底座 FAQ／核准通知明載付款或轉換才定案。`shift-asia-prototype-twenty-companies` 以洽詢頁候補、停止受理或新增國別為觸發，不用頁仍在推論有名額。
+5. `zenrows-free-monthly-five-k-shared-credits` 月輪替；若 Free FAQ、認領或商店文件改版，先釐清憑證，再核週期。實際台灣帳期由本人看 Billing。
+
+四個既有 ID 實讀（來源嘗試去重）；R 為三筆實質局部複核，整筆核實、整筆追查失敗、僅改日期、新機會／政策／線索均 0。U=N−R，含唯讀一筆；若有整筆失敗也會與 U 重疊。omp `task` 三個唯讀 `scout` 均完成（`litellm/deepseek-flash-gmi:medium`）；主編重開決定性來源，未登入供應商、申請、付款、送件或呼叫用量端點。發布驗收：`make check`、`make check-ui`、Chrome 三卡及「本輪更新」篩選、同 SHA CI／Pages 與公開 JSON。
