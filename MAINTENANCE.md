@@ -8937,3 +8937,25 @@ R 為三筆有實質更新的局部複核；整筆成功、只改日期、A、�
 4. SATFAQ：待活動／試用條款改版或 `support@satfaq.jp` 書面解釋，再判是否自動轉付費、是否接受台灣組織，不以無日本限定字句推論可領。Couchbase、Velork、WaveNet、Tripo 等近期已查，按上輪具體證據觸發，不重刷。
 
 R＝一筆有實質變更的局部複核，整筆核實與只改日期均 0；A＝0，U=N−R（含四筆只讀），attempted 僅計既有 ID 整筆查不到、若有屬 U。保留原 ID、`discovered_at`、舊來源與歷史；僅新增一則可證實的歷史額度變動，並將生效日留空。omp `task` 三組唯讀 scout；Risk／Conflict 確認模型 `litellm/deepseek-flash-gmi:medium`，Discovery 未回傳可確認模型。未登入供應商、申請或付款。發布驗收：`make check`、`make check-ui`、Oracle 卡與「本輪更新」、同 SHA Frontend QA／Pages，及公開 JSON／卡片對照。
+
+## 2026-11-30 09:05–09:09 Asia/Taipei｜N=1,289 · R=2 · A=0 · U=1,287 · attempted=0
+
+起始 09:05:30，唯一工作樹 `main`、`origin/main` 與遠端 `d2f6cfeaf23b2582c9a610413738fad1c7f2537f` 一致，未保護主線、無開放 PR、Pages 讀 `main:/`。保留未追蹤的 `omp-maintenance-prompt.md`，寫前比對四檔雜湊並取鎖。起始 1,160 筆非結案、3,301 則歷史、925 個首來源主機。依 queue 台北時間口徑，複核到期 146、七日內截止 42（交集 29），已過結構化期限但未結案 0。高風險＝前兩項、最新整筆失敗 1、暫時不限量 2、狀態含 `conflict` 58 的去重聯集 187，與複核到期交集 146。沒有結構化的全庫扣款風險標記。Oracle、Couchbase、Velork 與已回查的當日限時案件，不在缺少新訊號時重刷。
+
+### 主問題與裁決
+
+桃園中小企業正在決定是否先買 AI 工具，能否把 NT$30 萬當作可回收支出？舊卡只寫「每家最高 NT$30 萬，資格審查後再書面評選」及「期末驗收及提供發票後申請撥款」。暫判為評選上限、非既定補助成數；另一解釋是申請附件或契約另定成數、費用項目或採購時點。核對同梯徵件、預算格式與說明會公告，不借用其他縣市補助。
+
+- `taoyuan-sme-smart-manufacturing-ai-grant-2026`（實質局部）：[11/12 申請須知](https://edb.tycg.gov.tw/News_Content.aspx?n=3749&s=1972566)「每案補助款依評選結果核定金額為準」，期末驗收通過才通知提供「當期發票憑證（電子或紙本統一發票）」，未達成效可減價且市府款項延遲時可暫緩撥付。附件三第 11 頁「總經費規劃範例僅供參考」，例示含稅 NT$640,500，不構成固定比例、稅可核銷或費用白名單；第 3 頁聲明 9「未有相同或類似計畫重複提出政府機關其他計畫補助申請之情形」。與臺灣資服業者合作是優先項，不是必要資格；不得採購或使用中國廠牌資通訊產品或服務是明列限制。起始日可為 2027/1/22、最遲 5/31 結束，獲選後仍須修正計畫及簽約；不是簽約前先付會被採認的證據。符合桃園稅籍／工廠及財務條件的企業可先詢價、備件、估全案現金流；先向工研院確認核銷資格再下單。
+- `kiroween-2026-hackathon-4000-credits`（實質局部）：舊卡把 48 個工作小時用於「審核及發放」；[規則](https://kiroween.devpost.com/rules)確有該概括寫法，但[點數專頁](https://kiroween.devpost.com/details/credit-info)分列「We review your request within 48 business hours」與「within 3 business days of completing your ID check」，[表單](https://docs.google.com/forms/d/e/1FAIpQLSftsMeJiN3UlSplnFlQ84hHFGEW9v-eQvAs5FdTJU6zfwNrog/viewform)為「first-come, first-served basis while supplies last」及驗證通過後「next batch」。台北 12/2 04:00 前送點數申請不保證趕得上台北 12/5 06:00 交件；無贈額也可按規則交件，不需為參賽而做領點驗證。兌換是 12/4 PT（未列時刻），點擊前確認登入帳戶，不可轉移。表單說限作品、專頁說賽後餘額可繼續使用，勿當一般用途保證。[付費帳務](https://kiro.dev/docs/billing/related-questions/#which-countries-or-regions-are-supported-for-paid-plans)限個人 social login／AWS Builder ID 帳單地址，名單未列台灣；AWS 企業結算是另一途徑。[加購](https://kiro.dev/docs/billing/add-on-credits/)付費方案主動購買才立即收費，Free 不能買。未核台灣證件、模型、實際入帳或付款，不推論台灣參賽受排除。
+
+### 只讀、探索與下次查核
+
+- `perplexity-watch`（只讀）：兩個官方 Help Center 的 .md 仍分別列 `3/day` 和「five Pro Searches per day」，都在 Free 層；主編實讀兩份官方頁存檔，頁面修改日分別 11/19、08/29，僅能排序頁面，不能定位額度變更或排除後端按帳戶分流。worker 另遇官方索引 403、鏡像索引 404，但單篇可讀，不算整筆失敗。不改原卡；待官方支援具名答覆或去識別台灣 Free 用量頁再查。同類重大衝突按日看訊號，不重開已通過的相同頁面。
+- `shift-asia-prototype-twenty-companies`（只讀）：[活動 FAQ](https://shiftasia.com/ja/ai-driven-development-free-trial/)「ヒアリングで対象として合意したトライアル範囲は無償です」，表單仍要求公司信箱。與舊卡一致；沒有台灣企業承接、名額或 IP／正式開發條款的直接證據。一般按月輪替，有承辦具名答覆或表單停收再提前。
+- 探索新北、臺中、高雄企業導入途徑，按主辦、年度、補助機制及入口對照既有中央製造業工具補助、桃園與新北工作坊，未把它們混為一案。最接近的新北 `WATCHLIST` 僅留交接：[市府](https://www.economic.ntpc.gov.tw/Custom/AITransformation)115 年企業徵選 10/2 已截止，當期各負擔 50%、封頂含稅 NT$40,000；不是桃園比例。待[官方媒合站](https://ntpc-ai.ntpc.gov.tw/)或市府 116 年供應商／企業徵件公開，核比例、可購方案與受理後再收錄。臺中企業智造學院屬舊訓練，SBIR 屬研發；[高雄 SBIR](https://kh-sbir.kcg.gov.tw/)已到 115 年核定名單階段，亞灣線索屬成果而非當期公開採購補助。只在 116 年具名導入條款或新收件入口出現時再查。另排除已過 4/20 17:00 的[大南方擴散案](https://www.sme.gov.tw/article-tw-2814-14400)及已過 3/10 17:00 的[中央診斷梯次](https://www.sme.gov.tw/article-tw-2814-14180)。
+
+1. 桃園：問工研院（`sophie.hsu@itri.org.tw`，02-2543-2538 #737）或查[12/10、12/17 說明會](https://edb.tycg.gov.tw/News_Content.aspx?n=3749&s=1999029)投影片、契約及核銷清單。具體核 1/22 後但簽約前的採購／開票、海外 SaaS／API 是否能以非本地統一發票報帳、跨期月租及自籌比例。12/10 活動後回查，契約或官方答覆先公開則提前，臨近截止轉每日。
+2. Kiroween：按日查[點數專頁](https://kiroween.devpost.com/details/credit-info)、表單與 `credits@devpost.com` 的具名公告，優先核停收、兌換精確鐘點、驗證寄碼與剩餘點數用途。12/2 04:00 後若無延期，關閉新額度申請但不提前宣告賽事及已兌換額度終止。沿前輪時點查 HeyGen、Firebase、Cloudflare、Foundry、臺大 RTC 等，不重刷已核。
+
+R 為兩筆實質局部複核；整筆核實、只改日期、A、整筆追查失敗均 0。U=N−R，含兩筆只讀；attempted 為既有 ID 去重後的整筆失敗，若有屬 U。保留 ID、`discovered_at`、舊證據和政策歷史；首次看見說明差異不是政策生效。omp `task` 三組唯讀 scout（`litellm/deepseek-flash-gmi:medium`）均完成，主編親讀決定性來源。未登入供應商、送件或付款。發布驗收：`make check`、`make check-ui`、兩卡和本輪篩選、同 SHA Frontend QA／Pages 及公開資料與卡片。
