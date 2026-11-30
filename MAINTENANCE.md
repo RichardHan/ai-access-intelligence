@@ -9390,3 +9390,27 @@ R 為 10 個已實質更新的局部複核 ID，整筆核實、整筆追查失�
 下一輪優先：`fireworks-glimmer-sft` 在台北 12/1 16:00 後對讀 [SFT cookbook](https://docs.fireworks.ai/fine-tuning/training-api/cookbook/muse-glimmer.md) 與[標準價](https://fireworks.ai/pricing)。本輪預讀載「jobs started before `2026-12-01T00:00:00-08:00`」、評估另計；待核跨窗任務與新啟動是否分流，不啟動工作。限時每日查；Firebase 一般方案按月，競賽結案只在重開、下一梯或評審條件改變時追查。
 
 正式佇列 5 個既有 ID：1 筆實質局部複核入 R、4 筆只留交接；另有 Fireworks 預讀與算力去重。A 指新 ID，不含追加 1 條歷史；U=N−R，含只留交接及整筆失敗（本輪無）；整筆核實、僅刷新日期與移除均 0。主 `openai-codex/gpt-6.2-sol` 用 `read`、`web_search`；omp `task` 三位唯讀 `scout`（回傳 `litellm/deepseek-flash-gmi:medium`）均有結果、沒有仍執行分支。未登入、送件、付款或呼叫推論／訓練。驗收：`make check`、`make check-ui`、本輪卡及快捷篩選、同 SHA CI／Pages、公開資料與畫面。
+
+## 2026-12-01 07:05–07:11 Asia/Taipei｜N=1,295 · R=1 · A=1 · U=1,294 · attempted=0
+
+起始 `main`／`837283fd00817daac9f6caa69831eae8407d94bc`＝`origin/main`（`RichardHan/ai-access-intelligence`）；無開放 PR、分支保護或 ruleset，沿用主線推送觸發 Frontend QA、Pages 從根目錄發布。起始無鎖，寫入前取得；保留未追蹤 `omp-maintenance-prompt.md`。`tools/queue.py` 與 JSON 索引：1,295 張卡、3,327 條歷史／1,232 ID；排除結案後 1,148 筆，`next_review_at` 到期 185、七日內硬期限 30、已過硬期限 0。高風險代理 213、到複核日交集 72：聯集七日內截止、`status` 含 conflict、暫時不限量、REGION-LOCKED，及摘要／費用／資格提及自動扣款、續約、加值或儲值（含英語同義）；文字代理不是全面付款風險分類。開發者 view 723、教育 162、非營利 5；明填 provider 僅 19 筆，首來源 hostname 僅作覆蓋代理（NSTC 22、AWS 17、Kaggle 16）。Firebase 計費、Dahl 儲值、Kapwing 上限與台大工作坊剛核過所列範圍；Fireworks 上輪已預讀，不能在截止前冒稱截止後實況。
+
+### 台灣 Slack／Teams 團隊不給卡，能不能用 Viktor 起始點數？
+
+舊卡：「產品頁宣傳免卡，定價與客服文件皆列部分工作區解鎖前須由管理員驗卡。」預判有解鎖門檻；替代解釋是驗卡只用於首次購買，或只有額外點數需要驗卡。分辨證據為安裝文件、免費額度解鎖與用罄的帳務文件。
+
+- `viktor-free-hundred-credit-workspace`：[產品頁](https://viktor.com/me) 仍寫「No credit card required」；[定價 FAQ](https://viktor.com/pricing) 則寫「Some accounts confirm a card with a $1 check first.」[驗卡客服](https://viktor.com/help/category/credits/starter-credits-and-card-check) 寫「before the starter credits unlock or before buying a first plan」，排除只在首次購買驗卡；「The hold is not a purchase, and no plan starts.」[安裝文件](https://viktor.com/docs/getting-started/md) 說註冊與 setup wizard 無方案門檻，Slack／Teams 初裝仍需管理員。[用罄文件](https://viktor.com/docs/running-out-of-credits) 列「Unlock {credits} credits」或「Verify card」，不證有保證免驗卡的前置額度；Starter 不支援加值或自動加值，自動升級需要有效訂閱。嚴格免卡團隊先由管理員核 Billing & Credits 的可用餘額與提示，不以最高 40,000 點或成功安裝作保證。[方案文件](https://viktor.com/docs/plans-and-credits/md) 說部分工作區最小付費案 US$100/月，不能一律以定價表的 US$50 編預算。台灣資格、驗卡觸發與卡種仍未知；保留官方說法差異。未證政策改變，不追加歷史事件。
+- `viktor-nonprofit-monthly-fifteen-percent`：新收錄既有付費折扣，不是 Free 贈點或競賽改名。[非營利頁](https://viktor.com/for/nonprofits)「the equivalent in your country」「Credit top-ups stay at the standard rate」；[公開表單](https://tally.so/r/QKaBZ1) 可填本國慈善登記號、組織網域信箱、工作區信箱。國別是文字欄，不證台灣法人可核；[一般條款](https://viktor.com/legal/general-terms) §1.3、§11.2–11.3 的正式刷卡及續約與 Free 驗卡不同。審核前先核文件、方案價與付款，不把 85 折套到加值。歷史只記首次收錄，無已知生效日。
+
+### 只留交接、去重與候選
+
+- `advantech-yuntech-robotics-one-day-workshop-2026`：[主辦頁](https://www.accupass.com/event/2610160551252898232440) 仍列 12/3 10:00–17:30、免費審核及確認信。reader／原始 HTML 讀到正文，原始票務按鈕仍載入，Chrome 等「報名」逾時；不把開放文案或兩名設備贊助名額當作可報席位。待主辦明示關表、發確認信或活動結束。
+- `ntpc-digital-academy-wugu-generative-ai-2026`：[五股詳頁](https://ezlearn.ntpc.gov.tw/courses/detail/22358) 仍「尚未公布錄取名單」；主編 Chrome 看見「立即報名」可操作，未送件，不證 25 人名額有剩。[總覽](https://ezlearn.ntpc.gov.tw/courses?college=5&page=1&perPages=12) 仍列 12/6 00:00，不是新店同名課；[一般規則](https://ezlearn.ntpc.gov.tw/latestNew/detail/131) 有有限現場遞補，不等於旁聽。每日到截止、公告或名單改變時再查。
+- `shift-asia-prototype-twenty-companies`：[日文諮詢頁](https://shiftasia.com/ja/ai-driven-development-free-trial/)「20社限定で受付中」指活動總名額；worker 讀[英文頁](https://shiftasia.com/ai-driven-development-testing-free-trial-campaign/)「a handful of companies at a time」是同時承做量，不證不同地區或矛盾。台灣及剩額未知；待結案、表單關閉或具名跨境資格再更新。
+- `gdg-devfest-changhua-2026`：[活動頁](https://gdg.community.dev/events/details/google-gdg-changhua-presents-devfest-changhua-2026/) 仍 50 RSVP；worker 讀內嵌票務 `available:0`、`waitlist_enabled:false`，活動結束值非獨立售票截止。Facebook 登入牆，替代查活動和章節無新訊號；維持暫停，待釋位、候補公告或 12/6 結束。
+- `claude-nonprofits`／`openai-nonprofit-standard-discount` 已涵蓋席位折扣；不能套用模型 API，Claude 較低價 Access 不適用台灣總部。`google-workspace-nonprofit-free-ai` [比較表](https://www.google.com/nonprofits/workspace/compare/) 明列 Business Standard US$3.50／人月須一年承諾，月繳 US$4.20；同一驗證管道不另開卡。待查 [AI 功能分欄](https://support.google.com/nonprofits/answer/15503706?hl=en) 及 Vids 過期註腳、台灣實際帳單。Ad Grants／Maps 非 AI 額度；Cloud 非營利頁 404 不證計畫不存在。
+- Zoho、Hootsuite 留交接觀察、不建卡。[科技濃湯 Zoho](https://www.techsouptaiwan.org/node/10184) 證 US$5,000 等值錢包抵一半費用，待 [Zoho 計畫](https://www.zoho.com/nonprofits/) 或 Zia SKU 公布方案與額外費用。Hootsuite [官方申請](https://www.hootsuite.com/pages/landing/non-profit-discount-application-techsoup) 與[科技濃湯商品](https://www.techsouptaiwan.org/content/hootsuite-nonprofits) 為最高 60%，待確認折扣方案含 OwlyWriter 及台灣適用；worker 試主活動兩路徑皆 404，但申請頁可讀。
+
+下一輪優先：① `fireworks-glimmer-sft` 台北 12/1 16:00 後對讀 [cookbook](https://docs.fireworks.ai/fine-tuning/training-api/cookbook/muse-glimmer.md) 與[定價](https://fireworks.ai/pricing)，分辨跨窗續跑、新啟動與評估帳務，不啟動任務。② Viktor 重大驗卡歧異每日追蹤，以官方客服修訂或去識別的台灣頁面回報區分解鎖、首次購買及卡種；無新訊號不重讀產品頁。③ 非營利折扣按月；如有具名台灣法人證件、帳單改版或價目差異才提早複核。④ 限時課程查公開票種或錄取名單；結案後待下一梯或重開。
+
+5 個既有 ID 讀過公開證據，R=1 實質局部複核、4 筆僅留交接，整筆核實、整筆追查失敗、僅改日期、移除皆 0。U=N−R，含只留交接及整筆失敗；A=1 新機會，不含 1 條首次收錄歷史。主 `openai-codex/gpt-6.2-sol` 使用 `read`、公開 HTTP GET 及 Playwright；omp `task` 三位唯讀 `scout`（`litellm/deepseek-flash-gmi:medium`，只有日期）均完成，證據時間用主編實讀。無登入、送件、付款或使用服務。發布門檻：`make check`、`make check-ui`、本輪兩卡與免費／台灣篩選、同 SHA CI／Pages 與公開資料及畫面。
