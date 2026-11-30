@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-30T17:15:57+08:00",
-  "scope": "2026-11-30 17:05–2026-11-30 17:15 Asia/Taipei 局部複核 5 筆，新增 0 筆，整筆追查失敗 0 筆，其餘 1,288 筆既有紀錄未完成本輪複核。HeyGen Turbo Free 未見延期；政大活動與多店 AI 補助第三梯已停止新申請；Neon 不支援台灣直接收款；Scholarcy 付費試用與免費摘要額度分開。",
+  "updated_at": "2026-11-30T18:14:58+08:00",
+  "scope": "2026-11-30 18:05–2026-11-30 18:14 Asia/Taipei 局部複核 2 筆，新增 0 筆，整筆追查失敗 0 筆，其餘 1,291 筆既有紀錄未完成本輪複核。OpenAI 資料共享贈額應以跨線整筆計費估算，支出硬上限也非即時；中華電信 Gemini Shorts 已停止新送件。",
   "offers": [
     {
       "id": "taipei-coolai-english-relay-2026",
@@ -77284,10 +77284,10 @@
       ],
       "setup_cost_usd": null,
       "recurring_cost_usd": 0,
-      "cost_note": "一般新 API 預付帳戶首購最低 US$5，預設 US$10，預設開啟自動加值。回饋需正餘額。官方另列累計購買門檻 Build US$5、Launch US$100、Grow US$500。超額可能按整筆請求收費。",
+      "cost_note": "一般新 API 預付帳戶首購最低 US$5，預設 US$10，自動加值預設開啟；贈額仍需正餘額。Build／Launch／Grow 的 US$5／100／500 是用量層級累計購買門檻，不保證贈額。關閉自動加值或設定加值上限只限制買點數；預付餘額用完仍可能因處理延遲而成負值。組織／專案須開啟 Enforce a hard limit 才會在達月度支出上限後擋請求，執行有延遲；僅設通知不會停流量。零超額預算應按模型群組先保留輸入及輸出額度，不確定就停。",
       "setup_cost_basis": "單筆活動的固定設定費未公布。一般新 API 預付系統的最低購買額為 US$5。",
       "effort_minutes_max": 15,
-      "effort_basis": "分析者估計：組織擁有者在 Data Controls 開啟共享並確認是否出現資格提示",
+      "effort_basis": "分析者估計：組織擁有者先在 Data Controls 確認資格提示，再決定是否只對選定專案開啟共享",
       "taiwan": "Yes",
       "regions": [
         "Global"
@@ -77312,7 +77312,7 @@
         "taiwan_note": "條件式 Yes：官方支援國家清單列名 Taiwan，購買與使用不在封鎖清單；但每日免費 token 是「組織是否符合資格」而非國別資格，須登入自己的 Data Controls 頁確認是否出現提示。"
       },
       "unknowns": [
-        "超額行為是否隨請求、模型、組織或功能而異",
+        "官方未解釋 750K＋500K 範例的請求切分或與逐筆規則如何相容；未核實際帳單及支出硬上限與贈額超額的先後。",
         "台灣組織是否顯示回饋資格",
         "個別模型的實際速率限制",
         "共享對個別組織的隱私與合約要求",
@@ -77323,12 +77323,12 @@
         "additional_cost_usd": null,
         "eligibility_note": "換 IP 不授予組織資格或優惠；未操作跨區或 VPN。"
       },
-      "verified_at": "2026-11-29T04:09:13+08:00",
+      "verified_at": "2026-11-30T18:11:27+08:00",
       "discovered_at": "2026-11-09T04:05:00+08:00",
       "announcement_at": null,
       "review_cadence": "daily",
-      "next_review_at": "2026-11-30T04:09:13+08:00",
-      "verification_scope": "2026-11-29 台北時間局部複核。核對自願資料共享、額度及超額同節兩種口徑，並確認 Usage Dashboard 的公開辨識方式。組織資格及實際帳單待核。",
+      "next_review_at": "2026-12-01T18:11:27+08:00",
+      "verification_scope": "2026-11-30 台北時間局部複核：核對共享贈額同節兩個超額例子、Usage Dashboard 顯示、預付自動加值及月度支出上限。台灣 API 支援已見官方清單；未核個別組織資格、硬上限與贈額超額的先後或實際帳單。",
       "sources": [
         {
           "url": "https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai",
@@ -77340,13 +77340,13 @@
           "url": "https://developers.openai.com/api/docs/supported-countries",
           "scope": "API 支援地區",
           "evidence": "官方支援清單列 Taiwan。組織是否符合共享回饋資格須另外核對。 較早紀錄（2026-11-09T04:14:00+08:00）：清單逐字列「Taiwan」；「Accessing or offering access to our services outside of the countries and territories listed below may result in your account being blocked or suspended.」",
-          "accessed_at": "2026-11-24T08:08:00+08:00"
+          "accessed_at": "2026-11-30T18:11:27+08:00"
         },
         {
           "url": "https://help.openai.com/en/articles/8264644-setting-up-and-managing-prepaid-api-billing",
-          "scope": "新 API 帳戶一般預付最低額、預設自動加值",
-          "evidence": "新 API 帳戶採預付。一般首購最低 US$5，預設 US$10，自動加值預設開啟，若有免費點數先扣免費餘額。",
-          "accessed_at": "2026-11-24T08:08:00+08:00"
+          "scope": "新 API 帳戶預付最低額、自動加值與用完後的負餘額",
+          "evidence": "「A recharge limit is not an API usage limit.」與「Do not rely on the prepaid balance as an instantaneous spending cutoff.」餘額用完後處理延遲可留下負餘額。較早紀錄（2026-11-24T08:08:00+08:00）：新帳戶一般首購最低 US$5、預設 US$10，自動加值預設開啟；若有免費點數先扣免費餘額。",
+          "accessed_at": "2026-11-30T18:06:54+08:00"
         },
         {
           "url": "https://developers.openai.com/api/docs/guides/rate-limits",
@@ -77356,15 +77356,21 @@
         },
         {
           "url": "https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai",
-          "scope": "合格組織的公開用量核對方式及超額說明",
-          "evidence": "官方列在 Chat Completions 用量依 service tier 分組，辨識 data sharing incentive tier，並同時納入輸入及輸出；免費點數計入用量，費用分頁不將其列為成本。超額節仍同時有僅超出部分及整筆請求計費示例。｜較早紀錄：FAQ 區分自願分享用於基礎模型改進的機制，以及少數未調整留存且非業務管理客戶的安全分類器訓練及評測用途。後者無須選擇加入基礎模型訓練。",
-          "accessed_at": "2026-11-29T04:09:13+08:00"
+          "scope": "每日贈額按請求的操作規則、同節簡算及用量辨識",
+          "evidence": "「If a single request would make your daily total exceed the token quota, that entire request is billed at normal rates.」表例累計 975K 再送 30K 是「Billed (entire 30k)」。同節另舉 750K＋500K 說「you’d be billed for 250k tokens as overage」，未說明請求切分或適用不同服務層。較早紀錄（2026-11-29T04:09:13+08:00）：Chat Completions 可依 service tier 分組看 data sharing incentive tier，輸出及輸入皆算；免費點數不列費用。自願分享與少數未調整留存且非業務管理客戶的安全分類器訓練及評測用途不同。",
+          "accessed_at": "2026-11-30T18:06:54+08:00"
+        },
+        {
+          "url": "https://developers.openai.com/api/docs/guides/spend-limits",
+          "scope": "組織／專案月度支出硬上限與執行延遲",
+          "evidence": "「Spend alerts do not enforce a cap.」開啟 Enforce a hard limit 後達已記帳金額的適用請求回 429；「Enforcement is not instantaneous, so recorded spend can slightly exceed the configured amount.」不是零超額承諾。",
+          "accessed_at": "2026-11-30T18:09:22+08:00"
         }
       ],
       "priority_score": 23.4,
       "priority_tier": "S",
       "priority_note": "官方來源·官方條款有差異·費用未知·台灣Yes·≤15分鐘·有資格門檻",
-      "summary": "合格組織開啟 API 輸入及輸出共享後，Launch／Grow 每日兩組各 100 萬／1,000 萬 tokens，Build 各 25 萬／250 萬，00:00 UTC 重置，僅限共享專案及指定模型。須有正餘額和組織資格提示。官方同節對超額列出兩種算法，跨過門檻的該筆請求有整筆計費風險。"
+      "summary": "合格組織開啟 API 輸入及輸出共享後，Launch／Grow 每日兩組各 100 萬／1,000 萬 tokens，Build 各 25 萬／250 萬，00:00 UTC（台北 08:00）重置。須有正餘額與組織資格提示，僅限共享專案及指定模型。低預算請按跨線整筆計費估算：官方逐筆規則與表例支持整筆收費；同節另有只列差額的簡算，未說明請求切分。"
     },
     {
       "id": "viktor-free-hundred-credit-workspace",
@@ -88157,7 +88163,7 @@
     },
     {
       "id": "cht-gemini-shorts-contest-2026",
-      "title": "中華電信 Gemini Shorts：11/30 18:00 前以不公開連結送件，未要求付費方案",
+      "title": "中華電信 Gemini Shorts：新送件已截止，已送件者須等通知再公開",
       "summary": "中華電信主辦的 Shorts 創作競賽，活動期間 2026-11-04 12:00 至 12-23，作品徵件至 2026-11-30 18:00。限報名時已年滿 18 歲且具中華民國國籍之自然人。作品須使用至少一種 Google AI 生成工具，並保留提示詞和生成歷程。旗艦大獎 1 名總值 NT$82,149。最佳觀看獎：金獎 Pixel 11 Pro Fold 1 名、銀獎 Pixel 11 Pro XL 2 名、銅獎 Pixel 11 Pro 2 名，以 2026-12-14 14:00 公開累積觀看數排名。第三週抽獎名單已公布，第四週預定 2026-12-04 14:00 公告。中獎總價值超過 NT$20,001 的境內居住者，活動辦法寫須先扣繳 10%。這是獎品競賽，不是模型額度。 旗艦大獎先取公開觀看數前 30 名作品，再由評審加權選出；同一參賽者兼得資格時，以旗艦大獎優先。",
       "categories": [
         "VALUE-DEAL",
@@ -88182,19 +88188,19 @@
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
-      "cancellation": "審核前以不公開（Unlisted）送件並勿散布連結；審核通過後須將同一作品改為公開。通過後不得替換、重傳、刪除或改回非公開。",
-      "usable_duration": "2026-11-04 12:00 至 2026-11-30 18:00 為表單送件窗口；收到通知才把同一作品改公開，辦法未列審核須在送件截止前完成。最佳觀看獎與旗艦大獎於 2026-12-14 14:00 停止統計觀看數，2026-12-23 14:00 公告。",
+      "cancellation": "已停止新送件；已送件且未通過審核者維持不公開，收到通過通知才把同一作品改公開。通過後不得替換、重傳、刪除或改回非公開。",
+      "usable_duration": "原送件窗口為 2026-11-04 12:00 至 2026-11-30 18:00，已結束，不是整檔競賽結束。最佳觀看獎與旗艦大獎於 2026-12-14 14:00 停止統計觀看數，預定 2026-12-23 14:00 公告。得獎者須在收到通知後 3 週內辦妥領獎，逾期或資料不全視同放棄。",
       "access_risk": "限「報名時已年滿 18 歲且具有中華民國國籍之自然人」，非本國籍者不符；每人最多 3 件作品、週週抽僅能中 1 次；獎項不得折現或轉讓；中獎價值超過 NT$20,001 需先扣繳 10% 機會中獎稅（非境內居住者 20%）。未使用指定圖樣、比例或 Hashtag 即不符資格。 報名前先以不公開連結送審，通知通過後再將同一作品改公開。通過後不得替換、重傳、刪除或改為非公開。 公開登錄表含圖形驗證碼，並提示「登記後不可更改」。送出前須核對資料與作品連結。",
-      "verified_at": "2026-11-29T17:08:29+08:00",
-      "verification_scope": "2026-11-29 局部複核：比對正式辦法、報名入口與 11/04 新聞稿的送件、公開順序及付費方案要求。未送件，未驗免費層生成能力或個案查驗。",
+      "verified_at": "2026-11-30T18:06:54+08:00",
+      "verification_scope": "2026-11-30 台北時間局部複核：截止後讀主辦辦法與公開送件入口，確認停止新送件、審核後公開、評獎及領獎時間；未填查詢欄位，未核個別收件或審核。",
       "discovered_at": "2026-11-11T07:25:00+08:00",
       "announcement_at": "2026-11-04",
       "previous_limit": "未收錄",
-      "review_cadence": "daily",
-      "next_review_at": "2026-11-30T02:00:00+08:00",
+      "review_cadence": "on_new_signal",
+      "next_review_at": null,
       "deadline_at": "2026-11-30T18:00:00+08:00",
       "eligibility": {
-        "service_availability": "全台活動，報名與作品上傳皆線上（活動網站＋本人 YouTube 帳號）；主辦單位為中華電信，執行單位李奧貝納。",
+        "service_availability": "中華電信主辦、李奧貝納執行的台灣活動；公開入口已停止新送件，只保留回活動首頁及查詢登記資料的連結。",
         "account_eligibility": "限報名時已滿 18 歲且具中華民國國籍之自然人；每人最多 3 件作品，每件須分別報名並通過審核；報名需姓名、電話、身分證後四碼、Email 與作品連結。",
         "billing_country": "免費參加，無報名費；使用 Google AI 工具的費用依該工具方案（例如 Gemini 免費層或訂閱）另行計算。",
         "identity_residency": "須具中華民國國籍並以本人真實資料報名，領獎時身分證資料須與報名一致；非本國籍不符資格。",
@@ -88202,7 +88208,7 @@
         "taiwan_note": "Yes：限具中華民國國籍者，台灣使用者為主要適用對象；外籍人士不符。"
       },
       "unknowns": [
-        "公開登錄欄位可讀；未證實後端收件、審核時數、末日送件能否趕上最後一週抽獎。",
+        "公開結束頁列查詢登記入口；未核查詢結果、審核時數及個別送件能否列入第四週抽獎。",
         "辦法未要求付費方案；台灣免費 Gemini 帳戶的生成能力、只用 Google AI 生靜態素材再搭配其他工具的個案審核待核。",
         "觀看數統計是否計入 Shorts 以外的播放來源"
       ],
@@ -88237,10 +88243,10 @@
         },
         {
           "url": "https://festival.cht.com.tw/gemini",
-          "label": "中華電信報名入口",
-          "scope": "官方活動平台公開入口",
-          "evidence": "主辦活動連到中華電信活動平台，公開入口可達。未填資料、啟動驗證或送件。",
-          "accessed_at": "2026-11-25T01:10:41+08:00"
+          "label": "中華電信報名入口（新送件關閉）",
+          "scope": "18:00 截止後官方送件入口",
+          "evidence": "入口導至 https://pdpn.cht.com.tw/app/festival/gemini/End.html，顯示「本活動已結束，感謝您!」，只提供「回活動首頁」及「查詢登記資料」。較早紀錄（2026-11-25T01:10:41+08:00）：公開入口可達；未填資料、啟動驗證或送件。",
+          "accessed_at": "2026-11-30T18:06:54+08:00"
         },
         {
           "url": "https://festival.cht.com.tw/assets/GeminiYT-CE9PblT4.js",
@@ -88259,9 +88265,9 @@
         },
         {
           "url": "https://www.cht.com.tw/home/campaign/gemini_youtubeshorts/index.html",
-          "scope": "正式辦法對送件、工具及評獎的規定",
-          "evidence": "「應使用至少一種Google AI生成工具製作影片」並保留生成歷程；「勾選授權同意即完成送件」；之後收到通知才把同一支作品改公開。徵件至 11/30 18:00，無付費方案或截止前須核准明文。02:06 所核：12/14 14:00 統計公開觀看數，前 30 名進旗艦評審，兩獎不得由同一人獲得。",
-          "accessed_at": "2026-11-29T17:08:29+08:00"
+          "scope": "正式辦法的送件截止、審核後公開、評獎與領獎",
+          "evidence": "「作品徵件」至 2026/11/30 18:00；「收到通知後，將報名的同一支作品改為『公開（Public）』」。12/14 14:00 統計公開觀看數、12/23 14:00 預定公告；「得獎者應於收到通知後 3 週內完成領獎手續」。較早紀錄（2026-11-29T17:08:29+08:00）：須使用至少一種 Google AI 生成工具並保留歷程；無付費方案或截止前須核准明文。取觀看數前 30 名入旗艦評審，兩獎不得由同一人獲得。",
+          "accessed_at": "2026-11-30T18:06:54+08:00"
         },
         {
           "url": "https://www.cht.com.tw/zh-tw/home/cht/messages/2026/1104-1520",
@@ -88271,16 +88277,16 @@
         }
       ],
       "record_type": "opportunity",
-      "status": "active",
+      "status": "applications_closed",
       "legal_status": "not_verified",
       "vpn_research": {
         "status": "not_verified",
         "additional_cost_usd": null,
         "eligibility_note": "國籍條件為活動規則，換 IP 不改變國籍；不建議任何規避。"
       },
-      "priority_score": 22.0,
-      "priority_tier": "S",
-      "priority_note": "官方來源·方案仍列示·免費·台灣Yes·較費工/未知·有資格門檻"
+      "priority_score": 16.6,
+      "priority_tier": "D",
+      "priority_note": "官方來源·新申請已截止·免費·台灣Yes·較費工/未知·有資格門檻"
     },
     {
       "id": "boson-ai-free-trial-credit-ten",
@@ -108493,28 +108499,22 @@
       ]
     }
   ],
-  "latest_research_at": "2026-11-30T17:15:57+08:00",
+  "latest_research_at": "2026-11-30T18:14:58+08:00",
   "last_research_run": {
-    "started_at": "2026-11-30T17:05:31+08:00",
-    "completed_at": "2026-11-30T17:15:57+08:00",
+    "started_at": "2026-11-30T18:05:32+08:00",
+    "completed_at": "2026-11-30T18:14:58+08:00",
     "reviewed_ids": [
-      "heygen-voice-turbo-free-api-until-2026-11-30",
-      "nccu-high-school-ai-entrepreneurship-camp-2026",
-      "taiwan-multi-store-ai-upgrade-tier3-2026",
-      "neon-open-source-program-cash-and-credits",
-      "scholarcy-free-summarizer-quota-conflict-watch"
+      "openai-api-data-sharing-daily-complimentary-tokens",
+      "cht-gemini-shorts-contest-2026"
     ],
     "new_ids": [],
     "attempted_failed_ids": [],
-    "unreviewed_existing_count": 1288
+    "unreviewed_existing_count": 1291
   },
-  "generated_at": "2026-11-30T17:15:57+08:00",
+  "generated_at": "2026-11-30T18:14:58+08:00",
   "reviewed_ids": [
-    "heygen-voice-turbo-free-api-until-2026-11-30",
-    "nccu-high-school-ai-entrepreneurship-camp-2026",
-    "taiwan-multi-store-ai-upgrade-tier3-2026",
-    "neon-open-source-program-cash-and-credits",
-    "scholarcy-free-summarizer-quota-conflict-watch"
+    "openai-api-data-sharing-daily-complimentary-tokens",
+    "cht-gemini-shorts-contest-2026"
   ],
   "attempted_failed_ids": [],
   "new_ids": []

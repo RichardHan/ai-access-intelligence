@@ -9183,3 +9183,26 @@ R 為 4 筆既有實質局部複核，`verified_at` 搭配核實範圍，不是�
 4. AMD AUP 回官方計畫頁或 `aup@amd.com` 核台灣校籍、實發 node-hours 及採購門檻；國網等 116 年具名學研梯次。政大與多店第三梯退出每日；候補、核定或新徵件才重開。Dify、ZenRows、さっとFAQ、Jenni、酷課雲剛查過，等前輪列出的訊號。
 
 R 是 5 筆實質局部複核（實讀既有 ID 去重為 5）；整筆核實、只改日期及整筆追查失敗皆 0；U=N−R，若有整筆失敗亦屬 U。兩筆既定窗口截止寫入歷史，不是新增政策卡；其餘無可定位新生效日。omp `task` 三位唯讀 `scout` 均回收結果（`litellm/deepseek-flash-gmi:medium`）；未向供應商登入、申請、付款、送件或呼叫用量端點。發布驗收：`make check`、`make check-ui`、五卡與本輪／台灣篩選、同 SHA Frontend QA／Pages 及公開 JSON。
+
+## 2026-11-30 18:05–18:14 Asia/Taipei｜N=1,293 · R=2 · A=0 · U=1,291 · attempted=0
+
+基準 `main`／`a38159d5df8cafe046ff13741743f9e05065f162` 與 `origin/main` 同步，無開放 PR 或主線規則；既有未追蹤 `omp-maintenance-prompt.md` 留原樣。起始 3,309 條歷史；依佇列口徑 1,159 筆非歷史狀態中有 182 筆複核日已到。高風險代理條件為 7 日內硬期限、`terms_conflict`、暫時不限量、`REGION-LOCKED`，或成本／取消／風險文字明列自動扣款、加值或續費：去重 230 筆，與複核日已到重疊 74 筆。採到期的兩筆本地活動、兩筆支付衝突與學研算力入口；上一輪五卡不重讀，HeyGen 等期限後訊號。
+
+### 台灣 API 組織能否按「只付差額」編列 OpenAI 資料共享推論預算？
+
+舊卡：「官方同節對超額列出兩種算法，跨過門檻的該筆請求有整筆計費風險。」預判按整筆；另一解釋是差額範例屬不同方案／服務層。辨別證據為能指明計費粒度與適用範圍的官方帳務文字。
+
+- `openai-api-data-sharing-daily-complimentary-tokens`：局部。[共享回饋](https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai)同節寫「you’d be billed for 250k tokens as overage」，未寫 500K 是單次還是多次；逐筆規則明列「that entire request is billed at normal rates」，表例 975K＋30K 寫「Billed (entire 30k)」。兩例同節同額度組，未見不同服務層的依據；文件也說贈額用量會因請求大小而未達整個額度。保留衝突，按整筆估算，不自稱知道實際帳單或官方曾改算法。台灣支援 API 不等於有贈額；組織擁有者先在 Data Controls 找資格提示，核共享權限及正餘額，不共享敏感、機密或專有資料。
+- [預付](https://help.openai.com/en/articles/8264644-setting-up-and-managing-prepaid-api-billing)：「A recharge limit is not an API usage limit.」用盡餘額可能延遲停用而留下負值。[支出限制](https://developers.openai.com/api/docs/guides/spend-limits)：「Enforcement is not instantaneous」；開啟 Enforce a hard limit 才會在達已記帳門檻後回 429，通知與加值上限不會攔請求。零超額預算應在呼叫端事先保留輸入、輸出與並行請求的額度，不確定就停。未核硬上限與贈額超額的先後，未定位文件改版生效日。
+- `cht-gemini-shorts-contest-2026`：局部。11/30 18:00 是[辦法](https://www.cht.com.tw/home/campaign/gemini_youtubeshorts/index.html)的徵件截止；[原入口](https://festival.cht.com.tw/gemini)導向[結束頁](https://pdpn.cht.com.tw/app/festival/gemini/End.html)寫「本活動已結束，感謝您!」，只留回首頁與查詢登記。`active` → `applications_closed` 並記歷史，不解讀成 12/14 統計或 12/23 公告取消。已送件等審核通過才公開同片，不重傳或改回不公開；個別收件未核。退出每日，待公告新訊號。
+- `nthu-its-ai-certification-training-2027`：[校方活動頁](https://ccd.nthu.edu.tw/event/1317)仍列 11/30 23:59、25 名、課程與首考免收費但錄取須繳 NT$3,000 保證金，退還須通過認證並完成出席等規定；未見新條件或核到剩餘名額。不動卡片。`stackone-starter-monthly-thousand-credit-terms-conflict`：[附表 §5.2](https://www.stackone.com/terms/service-consumption-schedule/)的 US$0.003／次續用須有有效付款資料；[公告](https://www.stackone.com/changelog/plan-limit-alerts/)只說「when calls stop」顯示暫停，未斷言所有無卡 Starter 必停或已綁卡必續用。定價與契約命名的差別不足以證明適用新舊戶；不動卡片。
+
+### 探索、去重與追查順序
+
+- **AMD AUP 學研算力：留交接觀察，不建卡。** [會員資格](https://www.amd.com/en/corporate/university-program/enroll.html)限全球大學／研究機構教師與研究者，需正式學術信箱；[比較表](https://www.amd.com/en/developer/resources/cloud-access.html)列「Free (with approval)」，不是自助額度。[計畫](https://www.amd.com/en/corporate/university-program/ai-hpc-cluster.html)列 11/16–2/15 收件、3/15 通知、4/1 配置、最長一年。[條款 v2](https://www.amd.com/content/dam/amd/en/documents/legal/hpc-research-cluster-terms-of-use.pdf) §§3、10 限核准的非商業研究，不得公開硬軟體效能分析或存放個資；額度／效期以 Award Email 為準，先用完或先到期即終止。會員表單 reader 逾時／渲染無正文，18:13 curl HTTP/2 INTERNAL_ERROR；未核台灣學校網域／機構表單，沒有固定實發量。不同於 `amd-developer-credits`、`amd-itri-mi300x-open-compute-2026-watch` 和付費 `nchc-iservice-academic-individual-compute`，不併卡。
+1. `heygen-voice-turbo-free-api-until-2026-11-30`：跨過來源原列日期後先重讀 TTS 模型及更新公告，找具名免費 model 停用、延長或改價；只見舊日期不宣稱轉收費。`dahl-inference-100m-signup-tokens` 台北 12/1 05:00 後查價表，區分儲值促銷與新戶贈額。
+2. `nthu-its-ai-certification-training-2027`：11/30 23:59 過後讀 `event/1317` 與 `regi/1317`，核延期或僅校方遞補；登入牆不能當入件證據。
+3. OpenAI／StackOne 保留重大衝突每日排程：OpenAI 等 Help Center 補充請求切分、具名客服書面解釋或去識別 Usage＋Costs 對照；StackOne 等具名 Starter 訂單、官方 Gateway 計量條款或有卡／無卡流程。
+4. AMD AUP 會員表單待公開恢復，或官方聯絡 `aup@amd.com` 書面確認台灣校域、提案資格和 node-hours 說明，再決定建卡。比較頁另對 `amd-developer-credits` 所涉 Developer Cloud 列初次 25 小時／約 US$50／10 天；下次輪替對照第三方入口與專案條款，勿套到 AUP 或 Fireworks。一般穩定案月輪替；結束案只依新訊號。
+
+既有實讀 ID 去重為 4；R 僅含有本輪可發表證據及明列範圍的 2 筆實質局部複核。另 2 筆留交接、屬 U；整筆核實、只改日期、整筆失敗皆 0。U=N−R，整筆失敗若有亦屬 U；新增歷史 1 條不是新增政策卡。omp `task` 三位唯讀 `scout`（`litellm/deepseek-flash-gmi:medium`）皆回收，未向供應商登入、申請、送件、付款或呼叫用量。發布驗收：`make check`、`make check-ui`、兩卡及本輪／台灣篩選、同 SHA Frontend QA／Pages 與公開 JSON。
