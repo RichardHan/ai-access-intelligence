@@ -9369,3 +9369,24 @@ R 為 10 個已實質更新的局部複核 ID，整筆核實、整筆追查失�
 3. `ntu-google-ai-cross-disciplinary-workshop-2026`／`cjcu-google-ai-creative-workshop-2026`：活動有效時每日核表單關閉／主辦索引改標；額滿後只有候補、重開或下一梯次值得改。一般開放權重月輪替，等發行或授權修訂；已截止紀錄待新訊號。
 
 佇列實讀 5 個既有 ID，3 筆實質局部複核入 R，2 筆只留交接；整筆核實、整筆追查失敗、僅改日期和移除各 0。U=N−R，含只留交接及整筆失敗（本輪無）。A=1 新機會；2 條歷史（1 筆已公布的價格切換與 1 筆首次收錄）不算新政策卡。主 `openai-codex/gpt-6.2-sol` 使用 `read`、`web_search` 與 HTTP GET；omp `task` 三位唯讀 `scout`（`litellm/deepseek-flash-gmi:medium`）均結束，worker 只取得日期，發布證據按主編時鐘。未向供應商登入、送件、付款或啟用服務。驗收入口：`make check`、`make check-ui`、本輪四卡及台灣篩選、同 SHA Frontend QA／Pages 和公開資料對照。
+
+## 2026-12-01 06:05–06:11 Asia/Taipei｜N=1,295 · R=1 · A=0 · U=1,294 · attempted=0
+
+起始 `main`／`26c0f78c615b4ff595e29510b5898a3aba7d220a`＝`origin/main`（`RichardHan/ai-access-intelligence`），無開放 PR、分支保護或主線規則；起始 CI／Pages 成功，主線發布至 Pages 根目錄。起始無鎖、寫前取得；保留未追蹤 `omp-maintenance-prompt.md`。索引 1,295 筆、3,326 條歷史（1,232 個 ID）。排除結案後 1,149 筆：186 筆到複核日、30 筆未來七日內截止，另 1 筆過硬期限仍可行動。高風險代理 354、到複核日交集 83：七日內截止、官方衝突、暫時不限量、地區限定，或文案明列自動扣款、續訂或加值；口徑與前輪不同。開發者 view 723、教育 162、非營利 5；1,276 筆未填 provider。Dahl、台大工作坊、Kapwing 剛核過所列主張，跳過。
+
+### 台灣開發者還能從 #BuildHybridAI 交件或拿高階配額嗎？不參賽能否免卡做原型？
+
+原卡：「台灣年滿 20 歲且符合規章者，仍可在 12/1 06:00（台北）前用免費層交 #BuildHybridAI 作品，不必申請進階模型配額。」預判交件與選用配額均已截止，但 Spark 不受影響。替代解釋是仍可補交，或免卡路徑依賴競賽配額。以截止後主辦狀態、表單及非賽事計費文件區分。
+
+- `google-buildhybridai-2026-firebase-ai-logic`：[Devpost](https://firebasehybridaihackathon.devpost.com/) 頁首「This hackathon has ended」優於正文殘留「Start free」；[規章](https://firebasehybridaihackathon.devpost.com/rules) 與 [FAQ](https://firebasehybridaihackathon.devpost.com/details/faqs) 的 11/30 14:00 PT＝台北 12/1 06:00。[配額表單](https://forms.gle/uPcDhaYW3iVo2AYw5)「This form is now closed」，末輪為 11/25 10:00 PT，與交件不同；首輪各來源時刻有差異，不用來推論末輪。已交件者仍須保持作品可供評審免費測試至台北 12/17 06:00；規章 §7 書面允許的有限修改並非補交窗口。台灣居住者滿 20 歲只是歷史資格。`active`→`applications_closed`，按公布截止寫歷史，非 Firebase 政策改變。
+- [Firebase 一般計費](https://firebase.google.com/docs/ai-logic/pricing)：「without having to provide a payment method」，Spark 不連 Cloud Billing。[模型表](https://firebase.google.com/docs/ai-logic/models)：Gemini 3.8 Flash「billing not required」；Nano Banana 2.1「billing required」。[Gemini API 地區](https://aistudio.google.com/docs/available-regions) 列 Taiwan，不證所有 Firebase 功能。用自己的 Spark 專案做原型，先核模型、配額、裝置和 App Check；Blaze 的 Gemini Developer API 按量計費，多數專案須預付。未核個別帳戶／作品、出帳與台灣獎金稅務。
+
+### 只留交接、探索去重
+
+- `tairoa-kpmg-ai-robotics-forum-2026`：[TAIROA](https://www.tairoa.org.tw/activity/act_detail.aspx?column_id=17749&column_type_id=5) 與[工研院](https://college.itri.org.tw/edm/D3/010/29/index.html) 均列免費、每企業兩名、12/2 只列日期且可額滿早關。[表單](https://itricollege.surveycake.biz/s/6RV8O) 初次無正文，文字替代讀到公司欄及「送出」，不證餘位或受理。`ai-easy-learn-12-1-agent-intro-2026` 的 [ACCUPASS](https://www.accupass.com/event/2611220448431990581999) 仍列 12/1 20:00 開場，不證有票。下次只在截止／開場、額滿、表單關閉或下一梯新訊號重查。
+- `together-research-invite-grants`：[計畫頁](https://www.together.ai/research-credits-program-request) 稱「invite-only」，公開入口不證台灣核准；[帳務](https://docs.together.ai/docs/billing-credits) 要首購 US$15 才能建立 API key，贈點不抵，客服仍寫 US$5。待具名授予文件補開通豁免、台灣資格與 SKU；無新訊號按月。`stackone-starter-monthly-thousand-credit-terms-conflict`：[附表 §5](https://www.stackone.com/terms/service-consumption-schedule/) 每月 1,000 Action Calls，超額 US$0.003／次且需付款資料；[定價](https://www.stackone.com/pricing/) 則每席 1,000 credits，專案數 1 對 2。重要付款衝突等 Starter 專屬條款或去識別帳單區分有卡／無卡。
+- 台灣校園算力零新增：`nchc-iservice-academic-individual-compute` 教師推薦後付費；`nchc-teaching-free-compute` 是教師／研究人員教學用，非學生自由領 GPU；H200 校級優惠為既有付費案。`amd-itri-mi300x-open-compute-2026-watch` 六梯次已停止收件，最後一梯的使用期非申請期，等 ITRI／AITA 新公告。`taiwan-nchc-ai-rap-platform-grant` 的[平台 FAQ](https://rap.genai.nchc.org.tw/) 仍指向 iService 申購，未證 NT$20,000 現行受理；待具身分、窗口、額度的官方條款再改既有卡。
+
+下一輪優先：`fireworks-glimmer-sft` 在台北 12/1 16:00 後對讀 [SFT cookbook](https://docs.fireworks.ai/fine-tuning/training-api/cookbook/muse-glimmer.md) 與[標準價](https://fireworks.ai/pricing)。本輪預讀載「jobs started before `2026-12-01T00:00:00-08:00`」、評估另計；待核跨窗任務與新啟動是否分流，不啟動工作。限時每日查；Firebase 一般方案按月，競賽結案只在重開、下一梯或評審條件改變時追查。
+
+正式佇列 5 個既有 ID：1 筆實質局部複核入 R、4 筆只留交接；另有 Fireworks 預讀與算力去重。A 指新 ID，不含追加 1 條歷史；U=N−R，含只留交接及整筆失敗（本輪無）；整筆核實、僅刷新日期與移除均 0。主 `openai-codex/gpt-6.2-sol` 用 `read`、`web_search`；omp `task` 三位唯讀 `scout`（回傳 `litellm/deepseek-flash-gmi:medium`）均有結果、沒有仍執行分支。未登入、送件、付款或呼叫推論／訓練。驗收：`make check`、`make check-ui`、本輪卡及快捷篩選、同 SHA CI／Pages、公開資料與畫面。
