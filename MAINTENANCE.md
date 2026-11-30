@@ -9006,3 +9006,29 @@ R 為 4 筆實質局部複核；整筆核實、僅更新維護日期、A、attem
 3. `taiwan-nchc-ai-rap-platform-grant`：12/7 或有具名新梯次時開 [AI RAP](https://rap.genai.nchc.org.tw/) 與 iService，確認是否仍可申領 NT$20,000、對象與到期，既有 ID 不另建。一般 iService／中正算力按月輪替；前者詢 iService 個人帳務、後者在資訊處釋出範例或承辦具名答覆時查跨校證明及容量。Jenni 只在帳戶扣抵或官方統一說法出現時重讀。
 
 R 為兩筆實質局部複核；整筆核實、只改日期與整筆失敗皆 0。A 為兩項機會、無新增政策卡或觀察線索；U=N−R，包含兩筆只讀，整筆失敗若有亦屬 U。3 組 omp `task` 唯讀 scout（`litellm/deepseek-flash-gmi:medium`）均已完成；主編重開決定性來源，未登入供應商、註冊、送件或付款。發布驗收以 `make check`、`make check-ui`、四張卡和本輪更新篩選、同 SHA Frontend QA／Pages 及公開資料實際內容為準。
+
+## 2026-11-30 12:05–12:08 Asia/Taipei｜N=1,291 · R=3 · A=0 · U=1,288 · attempted=0
+
+`main`、`origin/main` 和遠端起始同為 `5b6f60b2e1393071519964ab6df118c042d901df`；無開放 PR、無主線保護／規則，Pages 從 `main:/` 發布。起始無鎖，寫前取鎖並核四檔雜湊；保留未追蹤 `omp-maintenance-prompt.md`。起始 1,162 筆未結案、3,302 則歷史、926 個首來源主機；台灣 Yes 機會 332、Unknown 717、No 24。複核到期 182、七日內截止 43（交集 37）；高風險＝前兩集合、最近整筆失敗 1、暫時不限量 2、`status` 含 `conflict` 58 的聯集 206，與到期交集 182；其中 78 筆另具非到期風險。Vizard、Loom、Oracle、Fireworks 無新證據不重刷。
+
+起初問台灣開發者能否把 HeyGen 免卡帶進 TTS 整合，替代解釋是發布正文省略日期代表延期；[TTS 文件](https://developers.heygen.com/docs/voices/heygen-voice-speech)仍「free until November 30, 2026」，[發布 FAQ](https://www.heygen.com/blog/heygen-voice-turbo)只承諾顯式免費型號免卡，免費請求不轉付費，省略 model 則用有償預設。未核台灣帳戶、時區、期滿行為，未見展延，不刷新。
+
+主問題改採有新證據的付款決策：台灣用戶選購 Perplexity Pro 或 Max 年繳時，仍應把舊卡的 Max 48、Pro 72 小時分開嗎？暫判是不同方案，替代解釋是 Max 文件已修訂。主編以讀取器與匿名 GET 實讀 [Max FAQ](https://perplexity-help-center.mintlify.app/help-center/en/articles/11680686-perplexity-max.md)「24 hours for monthly subscriptions and 72 hours for annual subscriptions」，與 [Pro Refunds](https://perplexity-help-center.mintlify.app/help-center/en/articles/10354288-refunds.md)一致；不採 worker 未重讀 Max 的推論。11/30 是首次見到差異，非生效日；不得推定回溯。Max 年繳只供網頁新訂，網頁 Pro 升級僅月繳，改從行動 App 升級會另開訂閱。先核通路及週期，已付款須儘快依原通路提出。
+
+| ID | 本輪裁決 | 實讀範圍與限制 |
+|---|---|---|
+| `perplexity-watch` | published_partial | Max／Pro 退款窗口；免費版 3/day（比較表）與 five/day（帳戶文）仍在，不當保證配額。未重試先前 403 的 pricing。 |
+| `azure-nonprofit-annual-two-k` | published_partial | [非營利 FAQ](https://www.microsoft.com/en-us/nonprofits/faq)只限 Microsoft 發布，[Sponsorship](https://azure.microsoft.com/en-us/pricing/offers/ms-azr-0036p/)排除 Marketplace，[Foundry 文件](https://learn.microsoft.com/en-us/azure/foundry-classic/concepts/foundry-models-overview)另列 Azure 直接計量；不保證具名 SKU。[科技濃湯台灣](https://www.techsouptaiwan.org/cloud_services)記 2023 年 10 月前後 US$3,500／2,000，未核舊約過渡。 |
+| `ntu-rtc-local-ai-multimodal-workshop-2026` | published_partial | [單堂公告](https://www.dlc.ntu.edu.tw/2026/11/13/local-ai-workshop-05/)仍「11/30 日(一) 中午12:00 截止」；12:07 時[表單](https://forms.gle/4uaiyRFharpH9EwG9)可讀欄位不等於延期或受理。只記報名窗口事件。 |
+| `heygen-voice-turbo-free-api-until-2026-11-30` | readonly | 日期、HTTP／WebSocket 顯式模型、預設及錢包界線未變。 |
+| `cht-gemini-shorts-contest-2026` | readonly | [辦法](https://www.cht.com.tw/home/campaign/gemini_youtubeshorts/index.html)仍 18:00 前送不公開連結，未見延期或驗證後端。 |
+| `hsinchu-city-ai-youth-digital-tool-subsidy-2026` | readonly | [1323](https://dgservice.hccg.gov.tw/serviceNotice.do?rule=guest&id=1323)仍 NT$8,488，未核後端。已購才核文件及受理。 |
+| `nthu-its-ai-certification-training-2027` | readonly | [校方 1317](https://ccd.nthu.edu.tw/event/1317)仍 23:59、首考免付及附條件 NT$3,000 保證金。 |
+| `satfaq-free-trial-hybrid-ai-two-thousand-points` | readonly | [step2](https://www.satfaq.jp/contract/trial/step2/)明寫 30 日；試用戶至 2027-03-31、Basic+ 至 2026-12-31。step1 靜態正文／存檔缺欄位、raw 受工具攔截；另份契約表地址電話必填不能用於判定試用資格。 |
+| `openai-nonprofit-standard-discount` | readonly | [OpenAI FAQ](https://help.openai.com/en/articles/9359041-openai-for-nonprofits)只作對照：Standard 席折扣非 API 點數，未核台灣組織。 |
+
+探索台灣非營利推論途徑：Azure 重複，帳務證據併既有 ID；Google Workspace/Gemini 重複 `google-workspace-nonprofit-free-ai`，US$250/月是 Maps，不是 Gemini API／Vertex 額度；科技濃湯是協助入口，已有 `aws-nonprofit-techsoup-budget-tiers`。初始域 DNS 失敗後換 `techsouptaiwan.org` 成功。等具名 SKU、GCP 生成式 AI 額度或在地目錄新項才重開。
+
+下次依序：① HeyGen 跨日讀 TTS、模型頁與 API 定價 FAQ，辨別延期、停用或另計；不從行銷頁、429 或模型名仍在推定。中華電信 18:00、新竹 1323 及清大 1317 於各自期限屆滿後以原入口查停收或展延。② Perplexity 免費 3/5 次按日等具名公告或去識別台灣帳戶額度證據；Max 等有日期的政策或原通路帳單。③ Azure 按月或具名 SKU 出現時，以成本管理或 Microsoft 書面確認贊助訂閱的部署 SKU；不代部署。SATFAQ 等 Basic+ 接近期限或可唯讀渲染免費 step1；臺大第五堂只等展延、候補或新梯次公告。
+
+R 為三筆實質局部複核，`verified_at` 搭配 `verification_scope`，不是整筆核實；整筆、只改維護日期及整筆失敗皆 0。U=N−R，包含只讀及（若有）整筆失敗；來源去重到 ID。三位 omp `task` scout（`litellm/deepseek-flash-gmi:medium`）已完成；以主編實讀及實際台北時間為準。未登入供應商、送件、付款或呼叫模型。驗收以 `make check`、`make check-ui`、三張卡及同 SHA CI／Pages 與公開資料為準。
