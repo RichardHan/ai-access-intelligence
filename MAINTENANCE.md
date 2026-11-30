@@ -9313,3 +9313,30 @@ R 為 10 個已實質更新的局部複核 ID，整筆核實、整筆追查失�
 3. `stackone-starter-monthly-thousand-credit-terms-conflict` 等 Starter 專屬付款 FAQ／附表修訂或去識別帳單；缺有卡與未加卡對照。`cloudflare-workers-ai-free` 月輪替，等 Unified Billing 明列預付是否先用日池或台灣付款；`cloudflare-students` 等具名地區更新。已失效活動不進每日輪替。
 
 佇列實讀 4 個既有 ID，2 條實質局部複核入 R、2 條僅留交接；整筆核實、僅改日期與整筆失敗皆 0。A=1 項機會、不含 3 條新增歷史；U=N−R，含只留交接者，若有整筆失敗亦屬 U，與 R／A 不重疊。探索及重複比對不列既有複核。主 `openai-codex/gpt-6.2-sol`，omp `task` 三位唯讀 `scout`（`litellm/deepseek-flash-gmi:medium`）均完成；主用 `read`、`web_search`、`curl` 重開來源。未向供應商登入、送件、付款或呼叫服務 API。驗收：`make check`、`make check-ui`、本輪三卡及免費／台灣篩選、同 SHA Frontend QA／Pages 與公開 JSON／卡片。
+
+## 2026-12-01 04:05–04:10 Asia/Taipei｜N=1,294 · R=2 · A=0 · U=1,292 · attempted=0
+
+起始 `main`／`4d77c48e2e7ffa2c9041cece03dd6dd110141daf` 等於 `origin/main`（`RichardHan/ai-access-intelligence`），無開放 PR、無分支保護；main → Frontend QA 與 Pages 根目錄，起始 SHA 兩者成功。起始無鎖，取得後才寫，保留未追蹤的 `omp-maintenance-prompt.md`。索引 1,294 筆與 3,324 條歷史（1,230 個 ID）；佇列排除結案後 1,148 筆，複核已到 185、七日內公開截止 31。高風險代理 362，與複核到期交集 84：七日內截止、status 含 `conflict`、暫時不限量、地區限定，或摘要／付款／資格／取消等欄命中自動扣款、續訂或加值。開發者 view 722、教育 162、非營利 5（ID／標題關鍵詞有 39 筆）；1,275 筆沒填 provider，不拿該欄硬算供應商缺口。Cloudflare、Mistral、遠傳近期已查，不重讀。
+
+### 台灣受合作基金支持的新創，能把 Replit 的 US$25K 與每月 US$100 加總並按一年排部署預算嗎？
+
+原卡稱「較廣 Partner Network 的福利卡另列新帳戶一年 Pro、每月 US$100 點數」，暫定不能加總且六／十二個月未解；替代解釋是 FAQ 只描述另一類額度或梯次。能區分的證據是具名 Select 授予條款，或寫明金額、起點與到期日的核准資料。
+
+- `replit-startup-partner-credits-pro`：[官方新創頁](https://replit.com/startups)的[公開福利卡](https://replit-startups.replit.app/api/static/assets/index-DyRKSDLm.js)寫「Two tiers. Two offers.」「Your fund decides which offer applies.」US$25K 與「6-month validity」在 Select 卡，「$100 monthly credits」在 Partner Network 免費 Pro 卡。既有 Core／Pro 的 FAQ 是「equivalent credits instead of a free trial」，不證既有戶每月實領 US$100 或兩層疊加。FAQ 的「Credits are valid for 12 months from the date of approval」未限定另一類額度；[付費 top-up](https://docs.replit.com/billing/managing-spend)也是六個月，但 Select 卡本身就寫六個月，不能用 top-up 規則消除矛盾。公開資產內的操作提示不是申請者條款，不採作個案效期或等值金額的依據。
+- [Pro 條款 §F.2](https://replit.com/pro-agreement)（2026-10-09 版）列超額向關聯付款方式自動扣款，不證贈送期滿轉付費或必綁卡。團隊先用公司信箱向基金／Replit 確認路徑、書面效期與金額，再排部署預算；使用前核對 Usage 超額上限、Billing 自動加值與 Pro 是否續費。`terms_conflict`、台灣 `Unknown` 保留。沒有可定位的生效日。
+- `microsoft-365-nonprofit-business-basic-300-free-copilot-chat`：探索發現對應既有卡。[台灣非營利定價](https://www.microsoft.com/zh-tw/microsoft-365/business/nonprofit-plans-and-pricing)確認「最多 300 個免費使用者」，個別組織資格及實給席次不保證；Standard／Premium 分別 NT$115／NT$175 每人每月、年付未稅。台灣腳註「使用 Agent 需要擁有 Azure 訂閱，並按計量付費」；[Microsoft Learn](https://learn.microsoft.com/en-us/copilot/plan/copilot-overview)另區分公開網站／指令的宣告式 Agent 與「Access to custom or other agents is pay-as-you-go only」。合資格機構可先試免費 Chat，手動提供文件；要用組織資料 Agent 先查 Azure 計費政策；完整 Office Copilot 另購，不以美元價代替台灣報價。屬首次釐清範圍，不推定政策變動。
+
+### 只留交接、探索去重
+
+- `taipei-industry-incentive-ai-rd-batch2-2026`：[市府 507 公告](https://www.industry-incentive.taipei/news_detail/507)寫 11/30 截止前送臨時表單，[表單](https://www.surveycake.com/s/YXRab)寫「最晚於115年12月1日中午12:00前」回原系統補傳。只限 11/30 系統異常且已按期填表者；非新件延期。公告首頁最新仍是 507；卡已有警示，12:00 後只查新的市府通知或去識別受理回覆。
+- `ai-easy-learn-12-1-agent-intro-2026`、`advantech-yuntech-robotics-one-day-workshop-2026`：[講座](https://www.accupass.com/event/2611220448431990581999) 12/1 20:00、[工作坊](https://www.accupass.com/event/2610160551252898232440) 12/3 10:00 都是開場，不是報名截止；研華以確認信為準。04:07 直取 403，04:09 以 Chrome 開到活動正文，未見足以確認收件／停收的票種；不以 `registerable:false` 或後端快照推定停收與餘位。只記局部查閱；等公開票種變更、額滿訊息或活動結束再查。
+- `runway-referral-two-paid-months`：[官方推薦說明](https://help.runwayml.com/hc/en-us/articles/45681304402707-How-do-I-use-referral-codes)仍寫「both remain subscribed to a paid plan for at least 2 months」才各得 1,000 credits；一般 ToS 未取代。月輪替，等推薦點到期明文或去識別台灣結帳條件。
+- 非營利另兩項重複：[Google](https://support.google.com/nonprofits/answer/16345471?hl=en) 的 Gemini app、NotebookLM 對應 `google-workspace-nonprofit-free-ai`，不是付費 Workspace 側欄；[Canva](https://www.canva.com/nonprofits/) 的免費 Pro 一團隊最多 50 人對應 `canva-nonprofit-ai-free`，不是 AI 不限量。04:09 `/help/ai-access/` 顯示 Unsupported client；非營利首頁只證產品，不證 AI 用量。待說明頁更版可讀或公開計畫專屬配額再查。
+
+### 下一輪按決策價值
+
+1. `dahl-inference-100m-signup-tokens`：台北 12/1 05:00 儲值折扣過後，比定價、帳戶指南與條款，分別核 US$0.01→US$0.02／百萬 tokens、一次性 1 億新戶 tokens、台灣刷卡。`fireworks-glimmer-sft` 同日 16:00 後比公告與當期訓練價目。
+2. `replit-startup-partner-credits-pro`、`cloudflare-startup-tier3`：每日追公開重大衝突；前者等具名 Select 條款／去識別核准信的金額、效期及超額，後者接上輪的具年份 FAQ、批次核准信及首張發票 SKU；一般條款和既有 FAQ 已查。
+3. `microsoft-365-nonprofit-business-basic-300-free-copilot-chat`：月輪替，等台灣非營利價目公布附加元件報價、區域 SKU 或讀者自願提供去識別管理中心／席次資料。已結案活動不進每日佇列；臨時補正與重開新件是不同觸發。
+
+正式複核佇列實讀 6 個既有 ID：2 筆實質局部複核入 R、4 筆只留交接；U=N−R，含只留交接與整筆失敗（本輪無）；A 為新 ID，不與 R／U 重疊。探索去重未入佇列者不計 R。整筆核實、僅改日期、移除、新增歷史皆 0。主 `openai-codex/gpt-6.2-sol` 使用 `read`、`web_search`、`curl`、Chrome；omp `task` 兩位唯讀 `scout`（`litellm/deepseek-flash-gmi:medium`）完成，非營利分支達時限終止、回收已讀來源由主重開裁決，該分支模型未確認。未向供應商登入、申請、取票、付款或啟用服務。發布驗收入口：`make check`、`make check-ui`、代表卡與本輪／台灣篩選、同 SHA CI／Pages、公開 JSON 和卡片。
