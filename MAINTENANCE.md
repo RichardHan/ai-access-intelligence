@@ -9032,3 +9032,23 @@ R 為兩筆實質局部複核；整筆核實、只改日期與整筆失敗皆 0�
 下次依序：① HeyGen 跨日讀 TTS、模型頁與 API 定價 FAQ，辨別延期、停用或另計；不從行銷頁、429 或模型名仍在推定。中華電信 18:00、新竹 1323 及清大 1317 於各自期限屆滿後以原入口查停收或展延。② Perplexity 免費 3/5 次按日等具名公告或去識別台灣帳戶額度證據；Max 等有日期的政策或原通路帳單。③ Azure 按月或具名 SKU 出現時，以成本管理或 Microsoft 書面確認贊助訂閱的部署 SKU；不代部署。SATFAQ 等 Basic+ 接近期限或可唯讀渲染免費 step1；臺大第五堂只等展延、候補或新梯次公告。
 
 R 為三筆實質局部複核，`verified_at` 搭配 `verification_scope`，不是整筆核實；整筆、只改維護日期及整筆失敗皆 0。U=N−R，包含只讀及（若有）整筆失敗；來源去重到 ID。三位 omp `task` scout（`litellm/deepseek-flash-gmi:medium`）已完成；以主編實讀及實際台北時間為準。未登入供應商、送件、付款或呼叫模型。驗收以 `make check`、`make check-ui`、三張卡及同 SHA CI／Pages 與公開資料為準。
+
+## 2026-11-30 13:05–13:08 Asia/Taipei｜N=1,291 · R=2 · A=1 · U=1,289 · attempted=0
+
+`main`、`origin/main`、遠端 `main` 起始同為 `79ec5bc1a380c7ad0992078665543eb7da79a575`；無開放 PR、主線保護或適用規則；Pages 從 `main:/` 發布。寫前依規則取鎖並比對四檔雜湊與 HEAD；未追蹤 `omp-maintenance-prompt.md` 不納入。起始 1,161 筆未結案、3,303 則歷史、926 個首來源主機；機會中台灣 Yes 332、Unknown 717、No 24。排程到期 182、七日內截止 42，交集 37。高風險是上述兩組與最近整筆失敗 1、暫時不限量 2、官方衝突狀態 58 的聯集 206，與到期交集 182；另具非到期類風險 101。近期 Perplexity、Azure 非營利、臺大第五堂不重讀；HeyGen、中華電信及清大保留到各自期限觸發。
+
+**主問題：** 未完成 Cities Deliver 首輪的台灣公立大學或組織，能否在台北 11/30 12:59 後開帳戶或改走第二輪？舊卡列 `application_based` 及首輪時間。暫判按既定時間截止；另一解釋是入口在線代表展延、滾動收件或次輪可另投。主編截止後實讀[申請入口](https://citiesdeliver.rockefellerfoundation.org/)「due at 11:59pm ET on November 29, 2026」、[主辦時程](https://www.rockefellerfoundation.org/cities-deliver-ai-solutions-for-public-services/)與[正式條款](https://www.rockefellerfoundation.org/wp-content/uploads/2026/10/Cities-Deliver-AI-Solutions-for-Public-Services-Terms-and-Conditions-Final.pdf) §3.A「submission … by invitation only」；[註冊頁](https://citiesdeliver.rockefellerfoundation.org/profile.asp)仍有欄位，但未見公布展延，無從判斷登入後行為。判為既定首輪截止，非新政策或全案終止。已送首輪者留意 12 月面試通知；獲邀者依邀請期限，未另列才用美東 2027-03-01 23:59（台北次日 12:59）。公立大學例外不是台灣個案核准。§3.C 正式信函／MOU 屬次輪，不是補首輪的入口。
+
+| ID | 裁決與範圍 |
+|---|---|
+| `cities-deliver-rockefeller-openai-2026` | 局部發布：改 `applications_closed`，保留台灣 Unknown、次輪及歷史；事件記官方美東時點。 |
+| `callmissed-free-1000-credits-payment-verification` | 局部發布：[定價](https://www.callmissed.com/pricing)「New accounts start with 1,000 credits」非免卡 API；[條款 §5–6](https://www.callmissed.com/terms)「may charge … (₹1) to verify a card」及「A negative balance is an amount you owe us」；[開發文件](https://docs.callmissed.com/docs/pricing)明寫影像需付費，定價表卻列 Free 每月 50；不保證權限。保留 Conditional/Unknown；補足舊卡，未定位差異生效日，不另寫政策事件。 |
+| `google-ai-professional-certificate-tw-pro-3mo` | 唯讀：[台灣頁](https://grow.google/intl/zh-TW_tw/ai-professional/) 2027-01-01 與[直連條款](https://one.google.com/offer/terms-and-conditions/google-career-certificates?g1_landing_page=0) 2026-11-06 都是兌換期限，不是不同階段；三個月自兌換日起算，期滿前不取消會扣款。保留衝突、不重刷。 |
+| `shift-asia-prototype-twenty-companies` | 唯讀：[詢問入口](https://shiftasia.com/ja/ai-driven-development-free-trial/)「20社限定で受付中」只是公告容量，無剩餘數或台灣承接承諾；免費僅雙方同意的試作。 |
+| `simons-math-ai-institutes-2027` | 新收錄：[徵件](https://www.simonsfoundation.org/funding/targeted-grants-to-mathai-institutes-2027/)「established U.S. and foreign … institutes and research centers」須有據點，非一般校內實驗室；最高 US$500,000 含 20% 間接費、兩年。[申請指引](https://www.simonsfoundation.org/funding/targeted-grants-to-mathai-institutes-2027/how-to-apply/)要求簽署官送件且不收逾期，預算卻稱「three-year budget」。台北 12/2 01:00 截止；台灣個案、SAM 與算力費科目未核。 |
+
+探索台灣校園／公益算力與機構補助：國網 `nchc-university-ai-compute-discount-2026` 的「徵求中」標題和至 2027/6 的使用期不是新梯次，申請書收件至 10/31；`nstc-engineering-photonic-ai-datacenter-grant-116` 重複，是硬體／電源研究經費，不是 GPU 點數；[AWS Imagine](https://aws.amazon.com/government-education/nonprofits/aws-imagine-grant-program/) 重複 `aws-imagine-grant-ai-pathfinder-watch`，2026 已關、排除大專院校且未列台灣總部。需算力而非現金的台灣學研團隊可看 `wistron-compute-donation-third-cohort-2027h1`：[專頁](https://garageplus.asia/wistronpower)及[正式公告](https://drive.google.com/uc?export=download&id=1q17gsL6QTFpoManip0ZDO9cb9VB_RKbv)列台北 12/13 23:59、非教學、依案核配 H100；公告列教授或研究員為 PI，網頁 FAQ 說教授，研究員須先確認。不是 Cities Deliver 現金的等價替代，不另收錄。
+
+下輪按決策價值：① `simons-math-ai-institutes-2027` 至 12/2 01:00 每日查申請指引是否更正兩年／三年、主辦有無澄清，再依公開期限收尾；無澄清不猜 SAM 欄位。② `heygen-voice-turbo-free-api-until-2026-11-30` 期限過後查 TTS 文件與 API 帳務頁，確認顯式免費模型停用、展延或改扣錢包。③ `callmissed-free-1000-credits-payment-verification` 查官方計費或去識別台灣卡授權及 Free 模型清單，核 ₹1 是否解除與影像權限；如有書面訊號提早。④ `cities-deliver-rockefeller-openai-2026` 只在展延、新徵件或受邀次輪公布新預算指引時重開；Google 等官方兩頁同步或可驗證的台灣兌換條款。⑤ 緯創在收件期內查新版公告／學研入口的研究員 PI 資格；SHIFT 等公開容量／台灣承接新訊號，穩定案例按月輪替。
+
+R 是發布的 2 筆既有局部核實，`verified_at` 搭配核實範圍；U=N−R，含 6 筆只讀既有 ID；A=1 是新機會。整筆成功、整筆追查失敗、只改維護日期皆 0；多入口按 ID 去重。三位唯讀 omp `task` scout 使用 `litellm/deepseek-flash-gmi:medium`，均已完成；scout 無時鐘，採主編台北時間。未登入供應商、申請、付款或送出表單。發布驗收以 `make check`、`make check-ui`、三張案件卡片、同 SHA CI/Pages 及公開 JSON 為準。
