@@ -9052,3 +9052,28 @@ R 為三筆實質局部複核，`verified_at` 搭配 `verification_scope`，不�
 下輪按決策價值：① `simons-math-ai-institutes-2027` 至 12/2 01:00 每日查申請指引是否更正兩年／三年、主辦有無澄清，再依公開期限收尾；無澄清不猜 SAM 欄位。② `heygen-voice-turbo-free-api-until-2026-11-30` 期限過後查 TTS 文件與 API 帳務頁，確認顯式免費模型停用、展延或改扣錢包。③ `callmissed-free-1000-credits-payment-verification` 查官方計費或去識別台灣卡授權及 Free 模型清單，核 ₹1 是否解除與影像權限；如有書面訊號提早。④ `cities-deliver-rockefeller-openai-2026` 只在展延、新徵件或受邀次輪公布新預算指引時重開；Google 等官方兩頁同步或可驗證的台灣兌換條款。⑤ 緯創在收件期內查新版公告／學研入口的研究員 PI 資格；SHIFT 等公開容量／台灣承接新訊號，穩定案例按月輪替。
 
 R 是發布的 2 筆既有局部核實，`verified_at` 搭配核實範圍；U=N−R，含 6 筆只讀既有 ID；A=1 是新機會。整筆成功、整筆追查失敗、只改維護日期皆 0；多入口按 ID 去重。三位唯讀 omp `task` scout 使用 `litellm/deepseek-flash-gmi:medium`，均已完成；scout 無時鐘，採主編台北時間。未登入供應商、申請、付款或送出表單。發布驗收以 `make check`、`make check-ui`、三張案件卡片、同 SHA CI/Pages 及公開 JSON 為準。
+
+## 2026-11-30 14:05–14:10 Asia/Taipei｜N=1,292 · R=3 · A=0 · U=1,289 · attempted=0
+
+起始 `main`、`origin/main` 和遠端 `main` 同為 `0b4ba941e8156aaaa048e66c7ef118e3b21dba14`，未保護、無適用規則或開放 PR，Pages 讀 `main:/`。寫前取鎖、比對四檔雜湊；保留未追蹤 `omp-maintenance-prompt.md`。起始 1,161 筆未結案、3,305 則歷史、927 個首來源主機；機會台灣 Yes 332、Unknown 718、No 24。排程到期 182、七日內截止 43，交集 37。高風險＝前兩集合加最新整筆失敗、暫時不限量、官方衝突的聯集 207，與到期交集 182（另具非到期風險 77），不是全庫付款或地區風險普查。Cities Deliver、CallMissed、Vizard、HeyGen 近期已充分核對的欄位無新訊號不重刷。
+
+### 主問題與裁決
+
+台灣學研團隊在選緯創第三屆 H100 提案主持人，非教授研究員能否以本人職稱送件？舊卡直接說「主持人為教授／研究員」，暫判正式公告准許；另一解釋是 FAQ 代表實際收件門檻，或只針對研究生／博士生作答。能分辨的是同梯公告、表單要求或主辦具名澄清。
+
+- `wistron-compute-donation-third-cohort-2027h1`：[第三屆公告](https://drive.google.com/uc?export=download&id=1q17gsL6QTFpoManip0ZDO9cb9VB_RKbv)第 2 頁列中研院及「計畫主持人必須為教授或研究員」；[Garage+](https://garageplus.asia/wistronpower)資格欄同，但 FAQ Q1 說「『學研機構』專案主持人須由教授擔任」，[英文 FAQ](https://garageplus.asia/en/wistronpower)寫「Only professors」。公告第 8 頁說未盡事宜以網站公告為據。官網 I、II 屆名單各有中研院助理研究員，僅證往屆。[學研表單](https://twepoch.org/WPCA301)至 Google 登入牆，匿名 GET 只見外殼；11/25 說明會入口已截止。先向 `wen@epoch.org.tw`（02-2511-2678 #10）核職稱、機構及佐證；台北 12/13 23:59 截止。5,000 是最低申請時數，不保證獲配；初始 PVC 上限 1 TB，平台模型須自付。首次把官方衝突寫進卡片，未證政策更動。
+
+### 其他已查與去向
+
+- `dahl-inference-100m-signup-tokens`：最久未核 API 輪替。[帳戶指南](https://inference.dahl.global/docs/tokens)仍只寫「crypto via NOWPayments」，11/24 修訂的[定價 v1.3](https://inference.dahl.global/pricing)列刷卡 US$5 起、加密貨幣 US$10 起，[條款 v2.2 §8](https://inference.dahl.global/terms)說「Card payments are processed by Creem」，但依訂單結帳頁。11/24 是文件版次，11/30 首次觀察，未證上線日或台灣卡。促銷截止 11/30 21:00 UTC（台北 12/1 05:00），回每百萬 tokens US$0.02，不等於贈額終止。
+- `moa-agri-ai-module-diffusion-116`：最久未核申請案。[公告](https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=hot&id=10343)合列三種申請人，[手冊](https://www.moa.gov.tw/redirect_files.php?id=62021)表 1 把單一／套組限技服業者，農企業與農民團體可投整廠型。套組至少 3 項不被至少 2 項官網列表技術取代；總經費 100 萬的手冊例說「實際申請輔導經費應低於 50 萬元」，固定資產不可編。新登錄腳註 12/31，表單有「申請中」，但文件清單要求有效公文，正文另列 12/7；不視為展延。
+- `ai-easy-learn-12-1-agent-intro-2026` 唯讀：[ACCUPASS](https://www.accupass.com/event/2611220448431990581999) NT$0、下一步啟用但須登入，未核出票、餘票或停收。`viktor-free-hundred-credit-workspace` 唯讀：[驗卡文件](https://viktor.com/help/category/credits/starter-credits-and-card-check)「The hold is not a purchase, and no plan starts」，正式付款卡規範不等於驗卡卡種。`kapwing-free-ten-ai-credits` 唯讀：[上傳指南](https://www.kapwing.com/help/upload/)說專案上傳也進素材庫，並寫 Free 250 MB；入口不同仍不能解釋定價 2 GB。三筆不刷新，分別等公開票況、具名台灣卡驗證或可查證的 Free 上傳結果。
+- 電信探索零新增：中華電信 Google AI Plus 重複 `cht-google-ai-plus-first-year-free-2026`，11/30 加碼不等於全案截止。台灣大哥大 Perplexity Pro [舊公告](https://corp.taiwanmobile.com/press-release/news/press_20250328_148547.html)是 2025 年，worker 讀活動入口回 404；留觀察，不以 404 判終止，等官方新兌換或 app 新券條款。遠傳 [VIP 條款](https://www.fetnet.net/content/cbu/tw/promotion/Digital-Service/payment/chatgpt/vip-step-android/st1.model.json)只涵蓋 2025/9/1–12/31，第 4 個月恢復原價，排除，不與一般 5G 折抵混用。遠傳 [Google AI Plus 三個月](https://www.fetnet.net/content/cbu/tw/lifecircle/tech/2026/06/aiphone.html)限指定方案，[入口](https://fetnet.tw/oAr609)找不到頁面，[Google One 專頁](https://www.fetnet.net/content/cbu/tw/digital-services/OTT/google-one.html)只證月租戶代收；等現行資費頁寫明身分、兌換、期滿價與取消才重開。
+
+### 下次查核（依決策價值）
+
+1. 緯創第三屆：受理期間每日看新訊號，等 Garage+ 正式更正、公開說明會答覆或承辦對中研院與大學各職稱的書面答覆；不把往屆入選當本屆保證。
+2. 農業部：12/7 前查修訂手冊，向 `hitech@moa.gov.tw`／02-23124007 核新登錄技服可否在 12/15 前先寄、12/31 前補公文，及套組第三項能否不在列表。Dahl 台北 12/1 05:00 後查標準定價及指南同步；台灣卡等具名客服、支援清單或去識別結帳畫面；穩定後回月輪替。
+3. 按原時點查 HeyGen、Fireworks、Simons、Kiroween；中華電信加碼到期後核主方案與期滿費用。遠傳 VIP 等新版具名條款才重開。
+
+R 為 3 筆實質局部複核，`verified_at` 搭配核實範圍；整筆核實、僅改日期、A、整筆追查失敗均 0。U=N−R，含 3 筆唯讀；探索去重或失效不計。沒有可定位的政策變動，保留既有歷史。三位 omp `task` 唯讀 scout（工具回報 `litellm/deepseek-flash-gmi:medium`）均已完成。主編重開三筆決定性證據，未註冊、付款、送件或呼叫服務。驗收以 `make check`、`make check-ui`、三張卡與本輪更新、同 SHA CI／Pages 及公開資料為準。
