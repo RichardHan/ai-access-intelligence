@@ -1,8 +1,92 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-01T04:10:39+08:00",
-  "scope": "2026-12-01 04:05–2026-12-01 04:10 Asia/Taipei 局部複核 2 筆，新增 0 筆，整筆追查失敗 0 筆，其餘 1,292 筆既有紀錄未完成本輪複核。Replit 新創兩路徑的額度勿加總；微軟非營利免費 Chat 不等於組織資料 Agent 免費。",
+  "updated_at": "2026-12-01T05:09:53+08:00",
+  "scope": "2026-12-01 05:05–2026-12-01 05:09 Asia/Taipei 局部複核 3 筆，新增 1 筆，整筆追查失敗 0 筆，其餘 1,291 筆既有紀錄未完成本輪複核。Dahl 儲值回標準價，新戶贈額仍列；數產署四語辨識權重可自架，不是免費託管 API。",
   "offers": [
+    {
+      "id": "tw-taiwan-tongues-asr-ce-open-weights",
+      "title": "數產署 Taiwan Tongues ASR CE｜國台客英公開權重，自架語音辨識",
+      "summary": "數位產業署公開國語、台語、客語、英語的 Taiwan Tongues ASR CE 權重，由台灣大哥大執行與維護。CTranslate2 版供推論，另有 Transformers 權重供微調。TRAIL-M v0.1 不收權重授權費，僅載入未修改模型不要求應用程式開源；散布修改或衍生權重須依 TRAIL-M 公開，且授權將 API／遠端存取納入散布定義。這是自架方案，不是免費託管 API。",
+      "record_type": "opportunity",
+      "status": "active",
+      "verification": "Official",
+      "legal_status": "not_verified",
+      "categories": [
+        "FREE"
+      ],
+      "views": [
+        "free",
+        "developer"
+      ],
+      "taiwan": "Yes",
+      "regions": [
+        "Global"
+      ],
+      "setup_cost_usd": 0,
+      "recurring_cost_usd": 0,
+      "setup_cost_basis": "零元指下載與權重授權，非設備、算力、儲存或維運費用。",
+      "usage_type": "公開權重、自架語音辨識",
+      "quota_classification": "NO FIXED CAP PUBLISHED",
+      "quota_classification_note": "無供應商配額；吞吐取決於自備資源，不是無限量託管服務。",
+      "benefit_cost_ratio": null,
+      "usable_benefit_usd": null,
+      "savings_usd": null,
+      "valuation_scenario": null,
+      "effort_minutes_max": null,
+      "access_risk": "純推論版權重約 3.09 GB。官方 README 的 GPU 推論建議為 VRAM 10 GB 以上，另列 CPU 方案；不作硬性最低要求或延遲保證。語音資料須有適當處理權限。",
+      "eligibility": {
+        "service_availability": "公開權重與自架程式；未見在此方案提供的託管推論額度。",
+        "account_eligibility": "純推論版公開且非 gated；未下載或執行。",
+        "billing_country": "權重授權免費；自備硬體或另付雲端算力成本。",
+        "identity_residency": "權重條款授予全球使用權，未列學籍或所在地門檻。",
+        "terms_restrictions": "TRAIL-M v0.1 §II 與附件 A 適用。散布須附授權、修改標示與使用限制；向第三方提供模型 API 前先核散布義務，不能把此授權當 Apache 2.0。",
+        "taiwan_note": "Yes：台灣開發者可從公開發行頁取得權重，自備算力並遵守授權。"
+      },
+      "unknowns": [
+        "未實測辨識品質、混語輸出、硬體用量或部署延遲。",
+        "商用部署對個別資料、第三方 API 散布及輸出標示的責任須按用途另核。"
+      ],
+      "discovered_at": "2026-12-01T05:07:13+08:00",
+      "verified_at": "2026-12-01T05:08:23+08:00",
+      "review_cadence": "monthly",
+      "next_review_at": "2027-01-01",
+      "verification_scope": "2026-12-01 台北時間查模型卡、檔案清單、維護方 README 與權重授權：分辨權重版本、取得、費用與衍生模型散布。未下載、未部署、未做法律或效能驗證。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/adi-gov-tw/Taiwan-Tongues-ASR-CE-v1.0",
+          "scope": "公開純推論權重與語種",
+          "evidence": "「純推論模型 (Inference-only Model)」；格式 CTranslate2 / faster-whisper，基礎模型 openai/whisper-large-v2；語言 zh、nan、hak、en。模型 API metadata：private=false、gated=false。",
+          "accessed_at": "2026-12-01T05:07:45+08:00"
+        },
+        {
+          "url": "https://huggingface.co/adi-gov-tw/Taiwan-Tongues-ASR-CE-v1.0/tree/main",
+          "scope": "可取得的權重檔案",
+          "evidence": "官方發行目錄列 model.bin 3.09 GB、config.json、tokenizer.json 與 LICENSE。",
+          "accessed_at": "2026-12-01T05:07:45+08:00"
+        },
+        {
+          "url": "https://huggingface.co/adi-gov-tw/Taiwan-Tongues-ASR-CE-pretrained-v1.0",
+          "scope": "另版微調權重",
+          "evidence": "「採用 Hugging Face transformers 原生權重格式（model.safetensors）」，可繼續微調。",
+          "accessed_at": "2026-12-01T05:07:45+08:00"
+        },
+        {
+          "url": "https://huggingface.co/adi-gov-tw/Taiwan-Tongues-ASR-CE-v1.0/raw/main/LICENSE",
+          "scope": "權重授權 §I–II、散布與用途限制",
+          "evidence": "Version 0.1, September 30, 2025；「Worldwide, free, irrevocable rights to use, modify, distribute」；分發衍生模型「must release them under TRAIL-M, with accessible weights or code」；Distribution 含「download, API, remote access」；僅載入未修改權重的應用「need not be open-sourced」。附件 A 另列用途與透明度限制。",
+          "accessed_at": "2026-12-01T05:07:58+08:00"
+        },
+        {
+          "url": "https://github.com/adi-gov-tw/Taiwan-Tongues-ASR-CE",
+          "scope": "計畫、維護方、自架及硬體建議",
+          "evidence": "數位產業署「114年數位產業跨域軟體基盤系統建置案」成果，由台灣大哥大執行與維護；README 列 FastAPI 自架及 CPU／GPU 建議規格。",
+          "accessed_at": "2026-12-01T05:07:13+08:00"
+        }
+      ],
+      "priority_score": 23.5,
+      "priority_tier": "S",
+      "priority_note": "官方來源·方案仍列示·免費·台灣Yes·時間未知"
+    },
     {
       "id": "fetnet-year-end-ai-plus-one-year-raffle-2026",
       "title": "遠傳訂閱趣：12 月新訂並扣款，抽 Google AI Plus 一年折抵",
@@ -11814,7 +11898,7 @@
     {
       "id": "kapwing-free-ten-ai-credits",
       "title": "Kapwing Free｜定價與說明中心列一次性 10 點",
-      "summary": "Free 定價列 US$0 及 10 點。9/10 說明中心列一次性 10 點，9/1 發布紀錄曾列 50 點。定價卡列有浮水印的匯出不限次，比較表另列每月影片匯出 30 分鐘、單片 4 分鐘及 720p。定價列單檔 2 GB、工作區 5 GB，儲存政策分別列單檔 250 MB、工作區 2 GB。",
+      "summary": "現行定價與點數說明均列 Free 一次性 10 點；9/1 發布紀錄的 50 點不要當成新戶現行額度。免費匯出仍有浮水印：定價列單片 4 分鐘、每月共 30 分鐘及 720p，訂閱 FAQ 卻列單片 1 分鐘。定價列單檔 2 GB、工作區 5 GB；素材庫政策列單檔 250 MB、工作區 2 GB。",
       "record_type": "opportunity",
       "status": "terms_conflict",
       "verification": "Official",
@@ -11837,12 +11921,12 @@
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
-      "verified_at": "2026-11-29T04:09:13+08:00",
+      "verified_at": "2026-12-01T05:09:21+08:00",
       "discovered_at": "2026-10-31T18:11+08:00",
       "announcement_at": null,
       "review_cadence": "daily",
-      "next_review_at": "2026-11-30T04:09:13+08:00",
-      "verification_scope": "2026-11-29 台北時間局部複核。核對免費點數說明與儲存政策所適用的素材庫，與現行定價的不同數值並列。歷史帳戶、帳戶實際限制、綁卡待核。",
+      "next_review_at": "2026-12-02T05:09:21+08:00",
+      "verification_scope": "2026-12-01 台北時間局部複核：定價、點數說明、訂閱 FAQ 及素材庫政策的免費點數、單片匯出與上傳容量。帳戶實施值、歷史用戶及綁卡未核。",
       "eligibility": {
         "service_availability": "官方列免費方案，個案可用性未實測。",
         "account_eligibility": "依服務商帳戶及方案條件；未操作註冊。",
@@ -11852,7 +11936,7 @@
         "taiwan_note": "台灣資格未核，不等於不可用。"
       },
       "cancellation": "現行說明中心列 Free 10 點為一次性額度，超額行為待核。",
-      "access_risk": "定價和素材庫政策列出不同的單檔及工作區容量。依素材庫政策，超出工作區容量會無法新增素材，直到清出空間或升級。實際帳戶上限待核。",
+      "access_risk": "交付前先看實際工作區的上傳與匯出限制。未驗證前按較保守的單片 1 分鐘、單檔 250 MB、素材庫 2 GB 規劃；這不是已實測的硬上限。素材庫超額會擋新增素材。",
       "unknowns": [
         "9/1 發布紀錄的 50 點是否仍適用於部分既有帳戶",
         "匯出次數、每月匯出分鐘、單檔上傳及工作區儲存的實際執行",
@@ -11894,6 +11978,13 @@
           "scope": "Media Library 免費限制與超額行為",
           "evidence": "素材庫政策列工作區 2 GB、單檔 250 MB。超過工作區上限時暫停新增素材，騰出空間或升級後恢復。｜較早紀錄：6/2 更新的儲存政策列 Free 每工作區 2 GB、單檔 250 MB，並稱 6/16 起執行儲存上限。",
           "accessed_at": "2026-11-29T04:08:42+08:00"
+        },
+        {
+          "url": "https://www.kapwing.com/help/subscription-faq/",
+          "label": "Kapwing 定價與訂閱 FAQ",
+          "scope": "另一份免費匯出、單檔大小與一次性點數說法",
+          "evidence": "Last updated Sep 10, 2026。Free Plan workspaces 的「exporting time limit is 1 minute」，單檔「no larger than 250MB」，且「Free users get 10 credits lifetime」。同一 Free 方案，未列不同帳號或地區。",
+          "accessed_at": "2026-12-01T05:09:21+08:00"
         }
       ],
       "priority_score": 15.8,
@@ -96330,7 +96421,7 @@
     {
       "id": "dahl-inference-100m-signup-tokens",
       "title": "Dahl Inference：新戶 1 億 tokens，7 天無請求失效；定價另列刷卡儲值",
-      "summary": "Dahl Inference（FROMZERO OÜ）API 新戶一次贈 1 億 tokens，須分配給 API key；未付費帳戶連續 7 天無請求即失去贈額。帳戶指南只寫加密貨幣，11/24 版定價與條款另列 Creem 刷卡，起購 US$5，台灣結帳未核。儲值促銷每百萬 tokens US$0.01 至台北 2026-12-01 05:00，標準價 US$0.02；此期限不是贈額截止。",
+      "summary": "台北 2026-12-01 05:00 後新開立的 Dahl Inference 儲值回到每百萬 tokens US$0.02；促銷期內已開立的訂單即使稍後入帳仍按促銷價。這不是新戶贈額的截止：帳戶指南仍列一次贈 1 億 tokens，須分配給 API key；從未付費儲值的帳戶連續 7 天無請求即失效。台灣帳戶實得及刷卡未核。",
       "record_type": "opportunity",
       "status": "terms_conflict",
       "categories": [
@@ -96358,13 +96449,13 @@
       "valuation_scenario": null,
       "cancellation": "定價列無訂閱或循環收費；條款未單獨授權自動續訂或加值，若提供須另行明確同意。",
       "usable_duration": "一次贈額；從未付費儲值的帳戶連續 7 天無請求即失效。API 或聊天請求不論結果皆重計；已付費儲值帳戶不受此失效規則約束。",
-      "access_risk": "先看本人結帳頁，不保證每筆訂單或所在地都支援刷卡。按促銷期內開立儲值付款判價，並非先註冊就鎖價。免費點數不宜作長期備援。",
-      "verified_at": "2026-11-30T14:09:19+08:00",
+      "access_risk": "試用先確認帳戶池實發量、模型與失效日；不要把贈額當長期備援。準備付款時核對結帳的訂單金額、tokens 與可付款方式：定價及條款列 Creem 刷卡，但帳戶指南仍只列加密貨幣。",
+      "verified_at": "2026-12-01T05:08:23+08:00",
       "discovered_at": "2026-11-16T15:05:00+08:00",
       "announcement_at": null,
       "deadline_at": null,
       "review_cadence": "daily",
-      "next_review_at": "2026-12-01T05:05:00+08:00",
+      "next_review_at": "2026-12-02T05:08:23+08:00",
       "eligibility": {
         "service_availability": "API 於官網公開，未列可用國家或排除清單；未以台灣 IP 實呼。",
         "account_eligibility": "須註冊帳號；條款要求年滿 18 歲並遵守制裁與出口管制法規；未載企業或學籍限制。",
@@ -96384,24 +96475,24 @@
         {
           "url": "https://inference.dahl.global/docs/tokens",
           "scope": "註冊贈額、失效規則與儲值方式",
-          "evidence": "2026-11-16 15:20 主 agent 實讀（HTTP 200）：「New account: 100 million tokens as a gift at signup. They burn after 7 days without a request; accounts that have topped up keep everything.」「New account key: 0 until you allocate.」「Top up (account): crypto via NOWPayments.」",
-          "accessed_at": "2026-11-30T14:09:19+08:00"
+          "evidence": "「New account: 100 million tokens as a gift at signup. They burn after 7 days without a request; accounts that have topped up keep everything.」「New account key: 0 until you allocate.」「Top up (account): crypto via NOWPayments.」12/1 05:00 後重讀仍列上述規則，未列贈額申領截止；11/16 已見同一說法。",
+          "accessed_at": "2026-12-01T05:08:11+08:00"
         },
         {
           "url": "https://inference.dahl.global/terms",
           "scope": "條款 v2.2 §7–8：刷卡、訂單付款方式及贈額計時",
           "evidence": "Last updated 24 November 2026；§8「Card payments are processed by Creem」與「using a method offered at checkout for the relevant order」；贈額 7 天依「any request … through the API or the chat and whatever its result」重計。較早 v2.0（2026-09-08）已列七天失效及保留變更權。",
-          "accessed_at": "2026-11-30T14:09:19+08:00"
+          "accessed_at": "2026-12-01T05:08:23+08:00"
         },
         {
           "url": "https://inference.dahl.global/pricing",
           "scope": "定價 v1.3：卡片與加密貨幣套裝、標準價與促銷",
-          "evidence": "Last updated 24 November 2026；Card packages $5/$10/$25/$50，crypto $10/$25/$50/$100；標準「$0.02 per 1 million inference tokens」。促銷「until 30 November 2026, 21:00 UTC」，期間開立付款即適用，即使較晚入帳。現無訂閱或循環收費。",
-          "accessed_at": "2026-11-30T14:09:19+08:00"
+          "evidence": "Last updated 24 November 2026；促銷「until 30 November 2026, 21:00 UTC」；「After the promotion the rate returns to $0.02 per 1 million tokens.」早於截止開立的儲值仍按促銷價。12/1 截止後重讀仍列刷卡 US$5 起（約 2.5 億 tokens）、加密貨幣 US$10 起，無訂閱或循環收費。促銷段仍在，不代表延長。",
+          "accessed_at": "2026-12-01T05:08:09+08:00"
         }
       ],
       "legal_status": "not_verified",
-      "verification_scope": "2026-11-30 台北時間局部複核定價 v1.3、條款 v2.2 與指南：兩種付款、促銷、贈額失效及自動加值授權。未核台灣帳戶。",
+      "verification_scope": "2026-12-01 台北時間 05:00 後局部複核：定價 v1.3 的新開訂單標準價及既有訂單例外、帳戶指南贈額、條款 v2.2 §8 失效及結帳方式。未核台灣新戶實發額、模型範圍或結帳。",
       "priority_score": 19.4,
       "priority_tier": "A",
       "priority_note": "官方來源·官方條款有差異·免費·台灣未標記·≤15分鐘·有資格門檻"
@@ -102429,10 +102520,10 @@
       "announcement_at": "2026-11-12",
       "discovered_at": "2026-11-24T10:11:18+08:00",
       "review_cadence": "daily",
-      "next_review_at": "2026-11-30T04:08:57+08:00",
+      "next_review_at": "2026-12-02T05:08:24+08:00",
       "usable_duration": "2026-12-10 09:30–12:30，臺大校總區共同教學館 1 樓 103 未來教室，中文實體課。",
       "cost_note": "主辦課頁列免費，自備筆電及 Google 帳號。",
-      "access_risk": "主辦課頁、表單與 AI 資訊網活動卡列共同教學館，AI 資訊網內文一處另寫綜合教學館。錄取通知在課頁中英文、資訊網與表單有 12/2、12/5、12/7 三種寫法。",
+      "access_risk": "主辦課頁與表單均列共同教學館 103、錄取於 12/7 前通知；先前的 12/2、12/5 口徑未在現行入口重現。AI 資訊網中文內文仍寫綜合教學館，出發前以錄取信確認地點。",
       "eligibility": {
         "service_availability": "臺大校總區實體班。第五堂可單獨報名，主辦列課程與 Google 合作。",
         "account_eligibility": "表單列臺大教師、大學部、研究生、職員／助理及其他；校外個案受理待核。須自備 Google 帳號，校方帳號優先，個人帳號也可。",
@@ -102444,16 +102535,16 @@
       "unknowns": [
         "校外人士能否錄取",
         "總席次、剩餘名額與個案錄取",
-        "通知日期和地點文字的最終更正",
+        "AI 資訊網中文內文的地點差異與個別錄取信內容",
         "課程以外的付費帳戶與用量"
       ],
-      "verification_scope": "2026-11-29 台北時間局部複核。核對臺大英文公告的額滿提前關表、名義截止、地點與通知日。先前公告的地點文字與通知差異仍列為缺口，容量及個案錄取待核。",
+      "verification_scope": "2026-12-01 台北時間局部複核：主辦課頁、公開表單與中英文資訊網的截止、通知及地點。表單第一頁未顯示停收，名額、後續受理及校外錄取仍未核。",
       "sources": [
         {
           "url": "https://www.dlc.ntu.edu.tw/2026/11/15/google-ai-05/",
           "scope": "第五堂主辦公告、費用、目的和截止",
-          "evidence": "2026-11-15 公告列免費，12/4 12:00 截止，12/10 09:30–12:30 在共同教學館 103，自備筆電與 Google 帳戶。中英文通知日期不同。",
-          "accessed_at": "2026-11-24T10:11:18+08:00",
+          "evidence": "公告仍列免費、12/4 12:00 截止，12/10 09:30–12:30 在共同教學館 103，自備筆電與 Google 帳號。中英文均列 12/7 前通知，英文星期誤植；較早查閱曾見通知日不同。",
+          "accessed_at": "2026-12-01T05:08:24+08:00",
           "label": "臺大教發中心主辦課頁"
         },
         {
@@ -102477,7 +102568,7 @@
           "evidence": "列 12/4 12:00 截止，達容量則提前關表，12/7 前通知成功報名者，地點為共同教學館 103。"
         }
       ],
-      "verified_at": "2026-11-29T04:08:57+08:00",
+      "verified_at": "2026-12-01T05:08:24+08:00",
       "verification": "Official",
       "legal_status": "not_verified",
       "record_type": "opportunity",
@@ -108735,23 +108826,29 @@
       ]
     }
   ],
-  "latest_research_at": "2026-12-01T04:10:39+08:00",
+  "latest_research_at": "2026-12-01T05:09:53+08:00",
   "last_research_run": {
-    "started_at": "2026-12-01T04:05:44+08:00",
-    "completed_at": "2026-12-01T04:10:39+08:00",
+    "started_at": "2026-12-01T05:05:44+08:00",
+    "completed_at": "2026-12-01T05:09:53+08:00",
     "reviewed_ids": [
-      "replit-startup-partner-credits-pro",
-      "microsoft-365-nonprofit-business-basic-300-free-copilot-chat"
+      "dahl-inference-100m-signup-tokens",
+      "ntu-google-ai-cross-disciplinary-workshop-2026",
+      "kapwing-free-ten-ai-credits"
     ],
-    "new_ids": [],
+    "new_ids": [
+      "tw-taiwan-tongues-asr-ce-open-weights"
+    ],
     "attempted_failed_ids": [],
-    "unreviewed_existing_count": 1292
+    "unreviewed_existing_count": 1291
   },
-  "generated_at": "2026-12-01T04:10:39+08:00",
+  "generated_at": "2026-12-01T05:09:53+08:00",
   "reviewed_ids": [
-    "replit-startup-partner-credits-pro",
-    "microsoft-365-nonprofit-business-basic-300-free-copilot-chat"
+    "dahl-inference-100m-signup-tokens",
+    "ntu-google-ai-cross-disciplinary-workshop-2026",
+    "kapwing-free-ten-ai-credits"
   ],
   "attempted_failed_ids": [],
-  "new_ids": []
+  "new_ids": [
+    "tw-taiwan-tongues-asr-ce-open-weights"
+  ]
 }

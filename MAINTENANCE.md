@@ -9340,3 +9340,32 @@ R 為 10 個已實質更新的局部複核 ID，整筆核實、整筆追查失�
 3. `microsoft-365-nonprofit-business-basic-300-free-copilot-chat`：月輪替，等台灣非營利價目公布附加元件報價、區域 SKU 或讀者自願提供去識別管理中心／席次資料。已結案活動不進每日佇列；臨時補正與重開新件是不同觸發。
 
 正式複核佇列實讀 6 個既有 ID：2 筆實質局部複核入 R、4 筆只留交接；U=N−R，含只留交接與整筆失敗（本輪無）；A 為新 ID，不與 R／U 重疊。探索去重未入佇列者不計 R。整筆核實、僅改日期、移除、新增歷史皆 0。主 `openai-codex/gpt-6.2-sol` 使用 `read`、`web_search`、`curl`、Chrome；omp `task` 兩位唯讀 `scout`（`litellm/deepseek-flash-gmi:medium`）完成，非營利分支達時限終止、回收已讀來源由主重開裁決，該分支模型未確認。未向供應商登入、申請、取票、付款或啟用服務。發布驗收入口：`make check`、`make check-ui`、代表卡與本輪／台灣篩選、同 SHA CI／Pages、公開 JSON 和卡片。
+
+## 2026-12-01 05:05–05:09 Asia/Taipei｜N=1,294 · R=3 · A=1 · U=1,291 · attempted=0
+
+起始 `main`／`61d46ae449785bdb5d7e59f7600a12b8569d3635`，等於 `origin/main`（`RichardHan/ai-access-intelligence`）；無開放 PR、分支保護或主線規則，起始 Frontend QA／Pages 成功。起始無維護鎖，寫入前取得；保留未追蹤 `omp-maintenance-prompt.md`。主線發布至根目錄 Pages。索引 1,294 筆、3,324 條歷史（1,230 個 ID）。佇列排除結案後 1,148 筆，其中 187 筆複核已到、31 筆七日內截止。高風險代理 224、與複核已到交集 79：七日內截止、官方衝突、暫時不限量、地區限定，或摘要／成本／存取風險／資格等欄明列自動扣款、續訂或加值；只用明確的自動付款詞，與前輪較寬口徑不可直接比。教育 view 162、開發者 722，但全庫只 6 筆命中「台語」，因此探索本地語音權重，而非再掃通用 API。Replit、Microsoft 非營利、Cloudflare 和 Mistral 近期已核，不為改日期重讀。
+
+### 台灣個人開發者在 05:00 後，還能按 Dahl 新戶贈額做原型嗎？
+
+舊卡：「儲值促銷每百萬 tokens US$0.01 至台北 2026-12-01 05:00，標準價 US$0.02；此期限不是贈額截止。」預判新戶贈額與付費截止分離；替代是同一檔活動也在 05:00 撤下贈額。分辨證據為截止後的定價、帳戶指南與促銷適用對象。
+
+- `dahl-inference-100m-signup-tokens`：[定價 v1.3](https://inference.dahl.global/pricing) 明列「A top-up opened during the promotion is credited at the promotion rate, even if the payment arrives after it ends」及「After the promotion the rate returns to $0.02 per 1 million tokens」。截止為 2026-11-30 21:00 UTC；切換只作用於新開儲值，促銷段仍在線不是延長。公開價格切換記歷史，不宣稱實際出帳已驗。
+- [帳戶指南](https://inference.dahl.global/docs/tokens) 仍列「New account: 100 million tokens as a gift at signup」及「New account key: 0 until you allocate」。[條款 §8](https://inference.dahl.global/terms) 列「Free tokens expire after 7 consecutive days without a request」，只限未曾付費儲值等免費情境，並保留改規則的權利。先核帳戶實發、模型與失效日；刷卡前看訂單是否提供 Creem（定價 US$5 起），因指南仍只列 NOWPayments，「Payment is made using a method offered at checkout for the relevant order」。台灣不判 Yes；不保證刷卡、實領或模型。05:07 Python 直取遇 403，reader 有完整正文、curl 重取 Dahl 關鍵文字成功，未算整筆失敗。
+
+### 既有案例與探索裁決
+
+- `ntu-google-ai-cross-disciplinary-workshop-2026`：[主辦課頁](https://www.dlc.ntu.edu.tw/2026/11/15/google-ai-05/) 與[公開表單](https://docs.google.com/forms/d/e/1FAIpQLSeYhoF_VrOPaVa69_mmDUi8ok8X_FgmijRGnQdVq6H9Au97iA/viewform) 都列共同教學館 103、12/7 前通知，課頁英文星期誤植不改日期。12/2／12/5 未在現行入口重現，告知讀者依錄取信核地點；中文資訊網內文仍列綜合教學館。名義 12/4 12:00、額滿提前關表；表單顯示「繼續」不證名額。Python 直取課頁 403，reader 與 curl 皆取到內容。未定位改文時點，不寫成新政策。
+- `kapwing-free-ten-ai-credits`：[點數說明](https://www.kapwing.com/help/how-do-kapwing-credits-work/) 為「10 credits lifetime」；舊 50 點不能作新戶預期。[9/10 訂閱 FAQ](https://www.kapwing.com/help/subscription-faq/) 明列「exporting time limit is 1 minute for users in Free Plan workspaces」，[定價](https://www.kapwing.com/pricing) 卻是 4 分鐘，另有每月 30 分鐘。兩份都稱 Free，未見地區、梯次或帳戶解釋；工作區容量另有 5 GB／2 GB、單檔 2 GB／250 MB 差異。交付前看帳戶實值，暫按較小上限規劃；未核站內執行，不推政策改期。
+- `cjcu-google-ai-creative-workshop-2026`：[單場頁](https://eweb.cjcu.edu.tw/act/act.aspx?id=20322) 由 54 筆報名變 53，仍 48/48 核准；[索引](https://eweb.cjcu.edu.tw/act/ActiveList.aspx?siteid=B2800) 也額滿。退一筆報名不等於空出一席；12/10 名義期限不是現行受理。候補及考照費未核，不動卡片。
+- `alibaba-ai-catalyst-split-cloud-token`：[AI Catalyst](https://www.alibabacloud.com/en/startup/ai) 的 4–5 工作日是通知成功申請者；[Startup Catalyst](https://www.alibabacloud.com/en/startup/cloudcreditredemption) 的 5–7 是內部審核，不能合併或宣告矛盾。[Cloud Credits 契約](https://www.alibabacloud.com/startup/terms-and-conditions) 不是 2B tokens 的 SKU 或效期；[新加坡新戶配額](https://www.alibabacloud.com/help/en/model-studio/new-free-quota) 是另一條路，通常每模型 1M／90 天，非 Catalyst 替代證據。不改卡；等具名核准文件明列 API 抵用、地區、效期與是否疊加。
+- `tw-taiwan-tongues-asr-ce-open-weights`：**新增**，非本日發布。[數產署純推論權重](https://huggingface.co/adi-gov-tw/Taiwan-Tongues-ASR-CE-v1.0) 可公開取得，另有 [Transformers 微調版](https://huggingface.co/adi-gov-tw/Taiwan-Tongues-ASR-CE-pretrained-v1.0)。[TRAIL-M §II](https://huggingface.co/adi-gov-tw/Taiwan-Tongues-ASR-CE-v1.0/raw/main/LICENSE) 「must release them under TRAIL-M, with accessible weights or code」適用分發衍生模型；只載入原版有連接例外。權重與授權不同於 Breeze ASR，且不是 TAIDE 文字模型或 Hakka 語料卡。未下載權重、未跑推論。
+- **觀察**：臺南大學 [v0.5 權重](https://huggingface.co/NUTN-KWS/Whisper-Taiwanese-model-v0.5) 明列 CC BY-NC 4.0；[展示](https://kws.oaselab.org/taigitong/) 首頁 v0.9.5a、同意書 v0.9.8 且記錄上傳音檔，可做模型微調參考。靜態未給正文、文字替代讀到同意書；不接受或上傳。等新版權重與獨立授權、使用路徑一致再評估，勿套用舊版授權。Breeze ASR 已收；BreezyVoice 26 不等於 ASR，worker 讀權重入口 401，未證公開下載；等官方模型組織出具權重、授權再查。
+- **去重**：雅婷 ASR [定價與入口](https://developer.yating.tw/pricing) 追到既有 `yating-tts-payg-twd-1000-credit` 的開發者平台，不與 `yating-studio-basic-free-monthly-120-minutes` 混合。費率另列，未見贈點可抵 ASR 的逐字條款；等 SKU 與抵用順序再改既有卡，不為同一新戶入口再建卡。
+
+### 下一輪按決策價值
+
+1. `fireworks-glimmer-sft`：台北 12/1 16:00 之後重開 [SFT cookbook](https://docs.fireworks.ai/fine-tuning/training-api/cookbook/muse-glimmer.md) 與[標準價](https://fireworks.ai/pricing)，查免費窗後新啟動與窗內已啟動的訓練是否分流，以及前後評估是否仍另計；不啟動任務。
+2. `dahl-inference-100m-signup-tokens`／`kapwing-free-ten-ai-credits`：重大付款／額度矛盾每日查到具名文件修訂或去識別的主動回報。Dahl 先比帳戶指南的付款方法、台灣訂單與發票；Kapwing 找同一 Free 工作區匯出提示、素材庫容量及版本。未核前不宣稱 4 分鐘或 2 GB 單檔一定可用。
+3. `ntu-google-ai-cross-disciplinary-workshop-2026`／`cjcu-google-ai-creative-workshop-2026`：活動有效時每日核表單關閉／主辦索引改標；額滿後只有候補、重開或下一梯次值得改。一般開放權重月輪替，等發行或授權修訂；已截止紀錄待新訊號。
+
+佇列實讀 5 個既有 ID，3 筆實質局部複核入 R，2 筆只留交接；整筆核實、整筆追查失敗、僅改日期和移除各 0。U=N−R，含只留交接及整筆失敗（本輪無）。A=1 新機會；2 條歷史（1 筆已公布的價格切換與 1 筆首次收錄）不算新政策卡。主 `openai-codex/gpt-6.2-sol` 使用 `read`、`web_search` 與 HTTP GET；omp `task` 三位唯讀 `scout`（`litellm/deepseek-flash-gmi:medium`）均結束，worker 只取得日期，發布證據按主編時鐘。未向供應商登入、送件、付款或啟用服務。驗收入口：`make check`、`make check-ui`、本輪四卡及台灣篩選、同 SHA Frontend QA／Pages 和公開資料對照。
