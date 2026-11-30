@@ -9286,3 +9286,30 @@ R 為 10 個已實質更新的局部複核 ID，整筆核實、整筆追查失�
 後續按價值：① `cloudflare-startup-tier3` 查[新創 FAQ](https://www.cloudflare.com/startups/)「Effective Dec 1 and for all incoming startups」與 [Workers AI 價目](https://developers.cloudflare.com/workers-ai/platform/pricing/)；缺年份、批次、既有戶抵用及首次出帳，等具日期條款或去識別帳務。② `mistral-free-api-policy` 日追具名舊戶例外或客服改字；另兩筆月輪替，查 [Subscription](https://admin.mistral.ai/subscription) 實得 API allowance、[教育支援](https://help.mistral.ai/)校域與教師同價，只採公開或讀者自願提供的去識別資料。③ `dahl-inference-100m-signup-tokens` 等台北 12/1 05:00、`fireworks-glimmer-sft` 等 16:00 後比價表及公告；臺北產業案等補正到期或新公告；結束案等新訊號。
 
 佇列實讀 6 個去重既有 ID，3 筆實質局部複核入批、3 筆只留交接；探索去重不計 R。整筆核實、整筆失敗、只改日期、新卡、新增歷史皆 0；U=N−R，整筆失敗若有屬 U，與 R／A 不重疊。主 `openai-codex/gpt-6.2-sol`；omp `task` 三位唯讀 `scout`（`litellm/deepseek-flash-gmi:medium`）完成。未向供應商登入、申請、付款或呼叫 API。驗收：`make check`、`make check-ui`、三卡和本輪／免費篩選、同 SHA Frontend QA／Pages、公開 JSON 與代表卡片。
+
+## 2026-12-01 03:05–03:12 Asia/Taipei｜N=1,293 · R=2 · A=1 · U=1,291 · attempted=0
+
+起始 `main`／`4858081383a6c9abaeb23cd23874ba48294ca65e` 等於 `origin/main`，遠端 `RichardHan/ai-access-intelligence`，無開放 PR、主線未受保護；起始無鎖、由本輪獨占後才寫。保留未追蹤 `omp-maintenance-prompt.md`。正式流程 main → Frontend QA 與根目錄 GitHub Pages，起始 SHA 兩者成功。索引 `offers` 1,293 筆與歷史 3,321 條（1,230 個 ID）；佇列排除結案後 1,147 筆，複核日已到 184、七日內公開截止 31。高風險代理 343 筆：七日內截止、官方說法衝突、暫時不限量、`REGION-LOCKED`，或費用／資格／取消等文案明列自動扣款、續訂或加值；與 184 筆相交 78。跳過近期已足夠的 Mistral 三卡、HeyGen、Kiro 與 Google 限時活動；Dahl、Fireworks 等各自截止有新訊號再查。
+
+### 台灣自籌的新創現在能把 Cloudflare Tier 3 的 US$10,000 編進 Workers AI 預算嗎？
+
+原卡已說「新創 FAQ 寫自『Dec 1』起新加入者不能抵 Workers AI」，暫定應把推論自付獨立編列。反例是舊條款仍覆蓋較早核准批次、合作通道或台灣；最能分辨的是具日期的產品條款、核准信與第一張跨期帳單的 SKU 抵扣。
+
+- `cloudflare-startup-tier3`：[新版 FAQ](https://www.cloudflare.com/startups/)「Effective Dec 1 and for all incoming startups: Workers AI is not covered by credits」；對既有戶只寫「until Dec 1」，Tier 3 為 US$2,500。新版內嵌條款仍列跨層 US$50,000，但亦「subject to product-specific usage limitations」；另一排除表沒列 Workers AI。[繁中舊頁](https://www.cloudflare.com/zh-tw/forstartups/)仍是四級、最高 US$250,000 與「50,000 美元的額度來購買任何 Workers AI 服務」；[2025-04-11 舊公告](https://blog.cloudflare.com/expanding-cloudflares-startup-program/)吻合四級，繁中可讀不是台灣新梯次特例。保留 `terms_conflict`，不要編列抵用；不把「Dec 1」推定年份寫成生效日。`last_review_attempt_at=2026-12-01T03:08:27+08:00` 僅指 [Apply now 落地](https://www.cloudflare.com/lp/startups)：reader 403、內建渲染 404、curl 403；不證停辦，不覆寫整筆失敗欄位。
+- [Gateway 設定](https://developers.cloudflare.com/ai-gateway/configuration/manage-gateway/)「Standard billing … at the end of each billing cycle」；[Unified Billing](https://developers.cloudflare.com/ai-gateway/features/unified-billing/)「deduct from your prepaid credit balance in real time」另收 5% 購點費，不是新創額度轉入。[帳務指南](https://developers.cloudflare.com/billing/understand/how-billing-works/)「All billing dates use UTC」不定位新創切換。已核准戶先核 Billing → Billable Usage、發票用量期間、Workers AI 抵扣和應付額。另據 [2026-11-18 公告](https://developers.cloudflare.com/changelog/post/2026-11-18-hyperdrive-planetscale-startup-program/)補 Tier 3 的 PlanetScale 最高 US$2,500、超額另收；不是推論補助，也不加發額度。
+- `cloudflare-workers-ai-free`：[價目](https://developers.cloudflare.com/workers-ai/platform/pricing/)「10,000 Neurons per day at no charge」、UTC 00:00 重置、Workers Free 超額失敗；[11/12 上架公告](https://developers.cloudflare.com/changelog/post/2026-11-12-inkling-2-small-workers-ai/)「requires the Workers Paid plan or prepaid AI Gateway credits」。日量未用完也不解鎖指定付費模型。[Clairic 公告](https://blog.cloudflare.com/open-clairic/)明列一般 Clairic 12/1 由 US$0.10 回到 US$0.24／百萬輸入 tokens，Flash 不變。未知生效鐘點。三個有日期的公開變動寫歷史；不重複寫新創 Dec 1 事件。
+
+### 其他裁決與新機會
+
+- `cloudflare-students` 只核地區資格：[方案頁](https://www.cloudflare.com/students/)仍限定美國學生及已驗證 `.edu` 帳單信箱，境外校域只能候補，期滿預設回 Free。未見台灣具名擴大，不刷新卡。
+- `stackone-starter-monthly-thousand-credit-terms-conflict` 核[定價](https://www.stackone.com/pricing/)、[附表 §5.2](https://www.stackone.com/terms/service-consumption-schedule/)及[API 文件](https://docs.stackone.com/platform-api/rate-limiting)：後者補了 `429 quota_exceeded` 與「No Retry-After header」，只描述組織用罄，不能消除「US$0.003 每次超額」條款或解答 Starter 有卡／無卡差異；見此錯誤不應按一般速率 429 重試。卡維持衝突，不刷新。
+- `fetnet-year-end-ai-plus-one-year-raffle-2026`：[遠傳活動辦法](https://www.fetnet.net/content/cbu/tw/promotion/Digital-Service/payment/ott/index.html)要求新訂「以電信帳單代收完成扣款」；指定服務有 10/1–11/30 回溯期。只抽 10 名，得獎後 AI 月租先扣、次期或次次期折，每月最高 NT$165、連續 12 期，仍須 Google One 資格。訂閱趣版位相符。不是 `fetnet-5g-599-bill-credit-ai-subscriptions-2026-watch` 的通用折抵或 `cht-google-ai-plus-first-year-free-2026` 的綁約福利；收錄為有條件機會，不標免費。
+- 未入庫：[遠傳 AI Pro 商品頁](https://www.fetnet.net/content/cbu/tw/digital-services/OTT/google-one.html)回前端殼，未確認月租、首月名額與續訂；留交接觀察。[遠傳挺新鮮人](https://www.fetnet.net/content/cbu/tw/lifecircle/tech/2026/06/aiphone.html)是 6 月的三月 AI Plus，連出的活動頁「找不到您的頁面」，不證續辦或終止。[台灣大 Perplexity](https://corp.taiwanmobile.com/press-release/news/press_20250328_148547.html)只證 2025 首次公告，舊活動頁 404；搜尋片段未作截止證據，未核 App 的券。等具日期的現行條款或官方 App 公開公告。
+
+### 下輪追查順序
+
+1. `cloudflare-startup-tier3`（每日）：等 `/startups/` 具年份與批次定義的改版、新創團隊書面答覆，或讀者自願提供去識別核准信與首張跨期帳單；需區分送件／核准／入帳及最後抵扣。一般帳務及舊繁中已查；申請頁僅在 CTA 改版或 403／404 解除時重試。
+2. `fetnet-year-end-ai-plus-one-year-raffle-2026`（有效時每日）：活動辦法改版、12/31 參加期結束、2027-01-20 前得獎公告及 1/31 訂閱截止各為觸發。若遠傳 AI Pro 商品入口恢復，分案確認首月與續訂。
+3. `stackone-starter-monthly-thousand-credit-terms-conflict` 等 Starter 專屬付款 FAQ／附表修訂或去識別帳單；缺有卡與未加卡對照。`cloudflare-workers-ai-free` 月輪替，等 Unified Billing 明列預付是否先用日池或台灣付款；`cloudflare-students` 等具名地區更新。已失效活動不進每日輪替。
+
+佇列實讀 4 個既有 ID，2 條實質局部複核入 R、2 條僅留交接；整筆核實、僅改日期與整筆失敗皆 0。A=1 項機會、不含 3 條新增歷史；U=N−R，含只留交接者，若有整筆失敗亦屬 U，與 R／A 不重疊。探索及重複比對不列既有複核。主 `openai-codex/gpt-6.2-sol`，omp `task` 三位唯讀 `scout`（`litellm/deepseek-flash-gmi:medium`）均完成；主用 `read`、`web_search`、`curl` 重開來源。未向供應商登入、送件、付款或呼叫服務 API。驗收：`make check`、`make check-ui`、本輪三卡及免費／台灣篩選、同 SHA Frontend QA／Pages 與公開 JSON／卡片。
