@@ -8959,3 +8959,26 @@ R＝一筆有實質變更的局部複核，整筆核實與只改日期均 0；A�
 2. Kiroween：按日查[點數專頁](https://kiroween.devpost.com/details/credit-info)、表單與 `credits@devpost.com` 的具名公告，優先核停收、兌換精確鐘點、驗證寄碼與剩餘點數用途。12/2 04:00 後若無延期，關閉新額度申請但不提前宣告賽事及已兌換額度終止。沿前輪時點查 HeyGen、Firebase、Cloudflare、Foundry、臺大 RTC 等，不重刷已核。
 
 R 為兩筆實質局部複核；整筆核實、只改日期、A、整筆追查失敗均 0。U=N−R，含兩筆只讀；attempted 為既有 ID 去重後的整筆失敗，若有屬 U。保留 ID、`discovered_at`、舊證據和政策歷史；首次看見說明差異不是政策生效。omp `task` 三組唯讀 scout（`litellm/deepseek-flash-gmi:medium`）均完成，主編親讀決定性來源。未登入供應商、送件或付款。發布驗收：`make check`、`make check-ui`、兩卡和本輪篩選、同 SHA Frontend QA／Pages 及公開資料與卡片。
+
+## 2026-11-30 10:05–10:10 Asia/Taipei｜N=1,289 · R=4 · A=0 · U=1,285 · attempted=0
+
+起始 10:05:30，唯一工作樹 `main`、`origin/main` 與遠端 `f945bea291137db30d8ed701ab6e15d2ec2532e3` 一致；無開放 PR、主線未保護、Pages 讀 `main:/`。保留未追蹤 `omp-maintenance-prompt.md`，寫前取鎖並核四檔雜湊。起始 3,301 則歷史、1,160 筆非結案、925 個首來源主機；台灣 Yes 機會 330、Unknown 717。複核到期 162、七日內截止 42（交集 33）、結構化期限已過但未結案 0。高風險為前述集合加上最新整筆失敗 1、暫時不限量 2、狀態含 `conflict` 58 的去重聯集 195，與複核到期交集 162；不是全庫付款風險枚舉。
+
+### 主問題與裁決
+
+台灣影片創作者想把兩個月的免費處理額度留給同一批素材，Vizard Free 的 60 點能否跨月累積？舊卡並列「上傳分鐘每月更新及結轉」和「定價表 Free 欄寫未用點數不結轉」，另直接寫「Free 含 Clipping API」。研究前先按不結轉估算；另一解釋是舊帳戶、上傳分鐘或付費帳期的適用範圍不同。能區分的是 Free 專屬文件或重置前後帳戶明細。
+
+- `vizard-free-monthly-sixty-video-credits`：[主定價](https://vizard.ai/pricing)渲染 DOM 的「Unused credit rollover」Free 欄為 `alt="Not included"`，Creator、Business 各「2 months」。[Agent 專頁](https://agent.vizard.ai/pricing)同時有「60 credits every month」「Stops when credits run out」及「Your first 60 credits are free」，排除只給一次的讀法，不證明另送第二池。[2025-01-28 說明](https://help.vizard.ai/en/articles/8767574-how-does-the-pricing-plan-work)在新戶原為 Free 後仍寫「will accumulate to the next month」；[升降級說明](https://help.vizard.ai/en/articles/10441977-how-to-upgrade-or-downgrade-your-plan)寫「All customers」，上下文是付費帳單與月繳／年繳 2／13 個月。按 Free 不結轉規劃，保留 `terms_conflict`。[剪輯計量](https://help.vizard.ai/en/articles/12017624-how-credits-are-used-for-ai-processing)「1 credit = 1 minute of video processed」只對剪輯或轉錄，不是 60 支影片或 Agent 分鐘。主定價列 Free Clipping API 與 1/min、10/hour；[API 文件](https://docs.vizard.ai/docs/pricing)寫「included in all paid plans」並只列 Creator／Business。不能把速率當作免費 API key 可用的證據。未採納 X 貼文費率提案：Free 比較表未列 X，無證據會從 Free 60 點扣。
+- `moea-aimfg-ai-learning-platform-free-courses-115`：Chrome 看見原[登入](https://eii.nat.gov.tw/aimfg/ai_learning/login?c=14960866) 200、「會員登入」「前往註冊」，[目錄](https://eii.nat.gov.tw/aimfg/course/online/list)與個別明細可讀。短註冊路徑 Chrome `ERR_CONNECTION_RESET`，改用[實際 `/aimfg/` 路徑](https://eii.nat.gov.tw/aimfg/ai_learning/register)回 200；首屏個資告知列「公司/單位名稱、職稱」，未勾選同意。義守大學教務處轉知同一 `c=14960866`，寫「全程免費」「10題選擇題」；原永安公布欄回 404，worker 另報五股鏡像 404。首次觀察入口可讀，恢復日期未知。保留 `needs_verification`／Taiwan Unknown，不從首屏推論無任職者可開通。
+- `aocai-youth-ai-training-2026`：[中華科技大學](https://netideatw.github.io/cust-ai-marketing/)第一梯「115/11/30 17:00，額滿提前截止」，第二梯「116/02/22 17:00，額滿提前截止」，各 33 名、班頁列 264 小時；[商發署](https://serv.gcis.nat.gov.tw/AOCAI/courses/youth)同兩班各列 240 小時。第二梯是第一梯未趕上的選項，不是全案延期。清華／中華大學是另班；worker 文字未找到 12/2，主編讀 `?Lang=zh-tw` 原始 HTML 仍有「2026年12月2日前以郵寄掛號方式寄出」，保留適用梯次缺口。未把單梯截止寫成全案 `deadline_at`。
+- `loom-classroom-education-seventyfive-off-business-ai`：[教育驗證](https://support.atlassian.com/loom/docs/loom-education-discount-verification/)明引 Classroom request，個別教師用學校信箱走此路徑，Academic 是機構路徑。可按「特定課堂用途 75%／一般學術用途最高 50%」詢價，不當成台灣保證折扣；授權 FAQ 只讀到標題、未讀到折扣正文，保留舊摘錄。[功能文件](https://support.atlassian.com/loom/docs/loom-ai-features/)明說自動標題各層都有，14 天完整 AI 試用則「This trial is not provided to Education plans.」
+
+### 探索與下一輪
+
+以台灣開源維護者＋開發助理或推論額度＋申請入口為缺口。GitHub Copilot OSS 已在 `github-copilot-free-teachers-maintainers`；Codex、Claude OSS、Inference.net、Hanzo、fal 與 Hugging Face 也各有入口。GitLab 開源不同於 `gitlab-education-ai-credit-exclusion`，但不當作新 AI 福利：[申請頁](https://about.gitlab.com/solutions/open-source/join/)列合資格專案 Ultimate、按計畫係數計的 50,000 CI compute minutes，並寫 Community 訂閱不能購買 Duo Agent Platform Credits；[帳務文件](https://docs.gitlab.com/subscriptions/gitlab_credits/)也排除 Community 的 included credits。Duo Pro／Enterprise 加購是另一機制，未證開源授權可附掛，僅留交接觀察；具名社群條款或官方書面答覆改變才再查。零新增。
+
+1. 限時：中華科大 11/30 17:00 後重開校方表單及商發署總覽，確認第一梯停收或延期，第二梯保留。12/2 清華寄件前向承辦確認適用梯次、是否含當日及完整地址。HeyGen、Firebase、Cloudflare、Foundry 按前輪指定時點回查；Kiroween 12/2 04:00 前每日看停收，桃園留 12/10 說明會或契約先公布。
+2. Vizard：重大衝突按日等定價、API 文件或支援新訊號。最能分辨的是去識別台灣 Free 帳戶重置前後餘額及 API key 開通條件，或官方就 Free 新舊戶、時區及點池的具名回答。無新證據不刷新。
+3. 產發署：向轉知承辦（04-22421717 #210／`paulina@tcca.org.tw`）查無任職者能否註冊、統編是否必填、哪些課可免費取證；等正式註冊說明或 12/7 短期回查。Loom：台灣 Goodstack、授權 FAQ 與含稅報價未解，待官方 FAQ 或具名報價，再回月輪替。Oracle、Couchbase、Velork 無新訊號不重刷。
+
+R 為 4 筆實質局部複核；整筆核實、僅更新維護日期、A、attempted 均 0。U=N−R；若有整筆失敗則屬 U，單一來源失敗但該 ID 有局部證據不算 attempted。保留 `discovered_at` 與政策歷史，未定位政策生效日。三組 omp `task` 唯讀 scout（`litellm/deepseek-flash-gmi:medium`）均完成；主編重開決定性官方來源，未登入供應商、註冊、送件或付款。發布驗收以 `make check`、`make check-ui`、本輪卡片、同 SHA Frontend QA／Pages 及公開內容為準。
