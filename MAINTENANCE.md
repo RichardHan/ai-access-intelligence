@@ -9227,3 +9227,39 @@ R 是 5 筆實質局部複核（實讀既有 ID 去重為 5）；整筆核實、
 - 依讀者決策價值：① `heygen-voice-turbo-free-api-until-2026-11-30` 跨原列日期後讀模型與更新公告，查具名免費 model 延長、停用或改價；不能只憑舊日期判收費。`dahl-inference-100m-signup-tokens` 等台北 12/1 05:00 後比價表與新戶額度。② `blaxel-starting-credit-payment-bonus` 重大帳務衝突日輪替；等官方帳務或 [支援](https://docs.blaxel.ai/Community) 明列無卡入帳、效期、付款加碼、台灣帳戶，或讀者自願提供去識別入帳資料，再修金額；配額文件已足，不需重找。③ `nthu-its-ai-certification-training-2027` 過 23:59 後看 `event/1317` 與 `regi/1317` 是否延期；Fireworks 等 12/1 16:00 後查教材與價格表區分 SFT、其他訓練及評估，不跑工作。④ `scaleway-startup-stage-vouchers` 月輪替，取得官方新創窗 `startup-program@scaleway.com` 所指的現行條款與實發券 Incl.／Excl. 才裁 GPU／API 或台灣資格。新竹停收低頻，等市府發布手動例外、補件或新梯次；Cody 只等遷移公告或新訊號。
 
 既有實讀 ID 去重 5（四筆實質局部複核、一筆重複）；探索去重比對的其他卡不計複核。整筆成功、整筆失敗、只改日期皆 0；U=N−R，瀏覽但未入批次及整筆失敗皆屬 U。新增歷史 2 條不是新增政策卡。主 session `openai-codex/gpt-6.2-sol`；omp `task` 三位唯讀 `scout`（`litellm/deepseek-flash-gmi:medium`）均完成，不沿用 worker 無法取得的精確查閱時刻。未向供應商登入、送件、付款或呼叫用量。發布驗收：`make check`、`make check-ui`、四卡與本輪／台灣篩選、同 SHA Frontend QA／Pages 及公開 JSON。
+
+## 2026-12-01 01:05–2026-12-01 01:12 Asia/Taipei｜N=1,293 · R=10 · A=0 · U=1,283 · attempted=0
+
+起始 `main`／`1d51bbfd6085c5615855ca98ecccbf23097f9e69` 與 `origin/main` 同步、無開放 PR、主線不受保護。未追蹤 `omp-maintenance-prompt.md` 保留；寫入前取得 repo 鎖，依 main → Frontend QA／Pages 發布。起始 3,312 條歷史、1,157 筆非歷史狀態；189 筆 `next_review_at` 已到、31 筆七日內硬期限。高風險代理條件（七日內硬期限、兩種官方衝突狀態、暫時不限量、REGION-LOCKED、費用／風險／資格等欄位明列自動扣款／續訂／加值）去重 204，與已到複核日交集 73。另外有 10 個仍在行動區但已跨過已記錄截止點的 ID，本輪優先處理；熱門但沒有新訊號者不另湊數。上一輪 Blaxel、新竹、Scaleway、Cody，以及已充分複核的 OpenAI、Gemini Shorts 不重查。
+
+### 台灣零預算開發者還能依賴 HeyGen Turbo Free 嗎？
+
+研究前：舊卡寫「文件仍只列 Turbo Free 免費至 11/30」，並保留可行動狀態。預判原窗不可依賴；另一解釋是 11/24 的限時免卡文案或仍保留的免費模型名暗示延續。能翻案的是具名新日期、停用公告、費率說明或帳戶通知，非留存範例。
+
+- [模型](https://developers.heygen.com/docs/models/heygen-voice)、[TTS](https://developers.heygen.com/docs/voices/heygen-voice-speech)仍寫「free until November 30, 2026」；[發布頁](https://www.heygen.com/blog/heygen-voice-turbo)正文「Free for a limited time」，描述仍是「through November 30」；[changelog](https://developers.heygen.com/docs/changelog)仍有 Turbo Free 功能介紹，但未見具名延長、停用或新費率。裁為 `expired_unverified`，退出可行動區；沒有證據證明端點哪時切換、是否仍接受請求，或會扣費，故不新增政策事件。TTS 的「A free request never switches to a paid model」不適用於呼叫端省略 model；省略是付費 `heygen-voice-1`。零預算先停依賴與付費回退；付費前核台灣帳戶、錢包自動儲值／用量支出上限及商用授權。
+- [臺北市公告 #507](https://www.industry-incentive.taipei/news_detail/507)是 11/30 系統擁塞的備援，不是延長新收件。截止前送出者核對「成功接收通知信」；[市府直連表單](https://www.surveycake.com/s/YXRab)渲染實讀「最晚於115年12月1日中午12:00前」回原系統補標準程序與文件。靜態只回外殼、文字備援與 Chrome 正文一致，均未送件。原截止鐘點和個案逾期處理未知。
+
+### 逐 ID 裁決、探索及後續
+
+| ID | 局部查核與行動界線 |
+|---|---|
+| `heygen-voice-turbo-free-api-until-2026-11-30` | 原公告日期、續行證據、付費預設；實際 API、個別用量及台灣帳戶待核。 |
+| `taipei-industry-incentive-ai-rd-batch2-2026` | 新件截止、臨時申請人 12/1 12:00 補正；沒有按期備援收件信或錯過補正先向產發局確認，不新送臨時表。 |
+| `cyleague-cyber-navi-trial` | [公告](https://www.cyleague.jp/topics/20260930_1/)限 11/30 前完成程序；按期法人可跨月、期滿不自動付費。按鈕不是延期；reader、渲染與 Chrome 403，未核一般試用現行收件或台灣法人欄位。 |
+| `nthu-its-ai-certification-training-2027` | [校方](https://ccd.nthu.edu.tw/event/1317)列 11/30 23:59；`regi/1317` 是登入。先前已報者等郵件、一般正取按通知繳 NT$3,000；個別備取未核。 |
+| `fgu-three-good-ai-innovation-contest-2026` | [流程](https://3goodai.fgu.edu.tw/)區分 11/30 收件與 12/1–15 評選；已送實作保持連結有效。未核登入後受理、截止鐘點。 |
+| `nextwave-ai-legaltech-hackathon-2026` | [主辦首頁](https://aiscuclub.github.io/nextweave2026/)明示截止，[原表](https://docs.google.com/forms/d/1pV3JRWR1VF0grXSnMURSD6RUXyooklGbZhrUU8SW9fA/viewform)明示不收回覆；已送隊伍核回信與 12/2 入選。 |
+| `tw-moe-aicup-2026-vlm-solar-inspection` | [延長公告](https://www.aidea-web.tw/topic/3c8ec48b-0dff-4b14-9b5e-d91bbb98c699?lang=zh)的 11/30 及舊表 11/16 都已過，登入不證收件；既有隊伍可在 12/4 23:59:59 前按規提交，最後一次有效提交用於 Private；實質獎勵只適用全隊在學組。 |
+| `alibaba-model-studio-token-plan-personal-new-user-discount` | [總覽](https://www.alibabacloud.com/help/en/model-studio/token-plan-personal-overview)促銷截止，行銷仍顯示首月價；結帳導登入。新買按實價；舊戶在訂閱管理核續費並按需取消，不能當持續五折。 |
+| `ncu-k12-ai-literacy-conference-2026` | [主辦表單](https://docs.google.com/forms/d/e/1FAIpQLSeKFT-GCc7lxLlTZid7LDFiMMS5BUxB81xz9KkZv6DY-H_wBA/viewform)載期限已過、仍顯示「繼續」；逾期及現場收件未核，先向主辦確認。80 名按序錄取與公文 100 人的關係未解；各案以錄取通知為準。 |
+| `nknu-youth-ai-edge-computing-2026-01` | [班表](https://ttms.etraining.gov.tw/eYVTR/YipClassApply/Detail?UUID=8A6D893F2E594ED7A7DC6329F9A36689)列 11/30 止、12/1 甄試、12/2 報到。共用表單與校方招生頁不證補招；問承辦，不直接假定可用。 |
+
+台灣學研算力探索：以主辦網域、計畫名、福利及申請入口去重。① [NVIDIA Academic Grant](https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/)「currently not accepting new applications」；舊 CFP 與 Apply Now 不足以翻案。與 Taipei-1、Inception、DLI 不同；排除現行機會，留交接觀察，等官方具日期 CFP、可送件入口及台灣所在機構資格。② [Google TRC](https://sites.research.google/trc/about/)是 `google-tpu-research-cloud-free-quota`，舊 `/trc/apply/` 404 不推論計畫終止，以現行 FAQ／意願表判斷；不重刷。③ Google Cloud Research Credits 是 `google-cloud-research-credits`，不是 TRC 或僅美國的 GPAR；不再建卡。台灣 AMD AUP 等前輪指定的校域、node-hours 與採購條件，不重走。
+
+依決策價值追查：
+1. `taipei-industry-incentive-ai-rd-batch2-2026`：補正期限後查 #507 或新公告是否有延時／例外；原系統僅登入，未有公開個案收執。不把備援表單能開啟當新收件。
+2. `heygen-voice-turbo-free-api-until-2026-11-30`：等超過各合理來源日期邊界後讀模型、TTS、更新紀錄，找同一 model 停用、延長或收費；若仍只有舊文，需官方具名通知或讀者自願提供去識別用量。不呼叫端點。`dahl-inference-100m-signup-tokens` 等台北 12/1 05:00、Fireworks SFT 等 16:00 後才到下一查證點。
+3. `alibaba-model-studio-token-plan-personal-new-user-discount`：若活動頁更改或讀者提供去識別首期與續費資訊，核對結帳；勿推測新時段價格或台灣資格。CyLeague 需發布一般試用條款或活動重開，403 不證地區封鎖。
+4. `tw-moe-aicup-2026-vlm-solar-inspection` 12/4 前依賽事公告查既有隊伍結果受理；`ncu-k12-ai-literacy-conference-2026` 只在新通知／現場報名消息出現時查；`nknu-youth-ai-edge-computing-2026-01` 等正式補招；NextWave／佛大等入選或獲獎時點。穩定案按月，限時與重大衝突每日，已停收者退出一般每日佇列。
+
+R 為 10 個已實質更新的局部複核 ID，整筆核實、整筆追查失敗、僅刷新日期各 0。既有實讀去重 10，候選去重不列 R。CyLeague 的單一來源失敗與局部 R 重疊，不列整筆 attempted；U=N−R，整筆失敗若有仍屬 U。新增歷史 9 條是既有卡的已公布窗口屆滿／備援紀錄，不是新增政策卡，未知實際生效時間不填。主 session `openai-codex/gpt-6.2-sol`；omp `task` 三位唯讀 `scout`（`litellm/deepseek-flash-gmi:medium`）均完成。未登入供應商、送件、付款或呼叫業務 API。驗收為 `make check`、`make check-ui`、本輪卡及行動篩選，同 SHA 的 Frontend QA／Pages 與公開資料內容。
