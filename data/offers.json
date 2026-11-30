@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-01T01:12:57+08:00",
-  "scope": "2026-12-01 01:05–2026-12-01 01:12 Asia/Taipei 局部複核 10 筆，新增 0 筆，整筆追查失敗 0 筆，其餘 1,283 筆既有紀錄未完成本輪複核。HeyGen Turbo Free 的公布日期已過、後續未核；臺北 AI 研發補助僅限已按期送臨時表單者補正。",
+  "updated_at": "2026-12-01T02:10:05+08:00",
+  "scope": "2026-12-01 02:05–2026-12-01 02:10 Asia/Taipei 局部複核 3 筆，新增 0 筆，整筆追查失敗 0 筆，其餘 1,290 筆既有紀錄未完成本輪複核。Mistral Free mode 可建 API key，但不含模型 API 用量；付費 Education 的獨立 API 月用量未公布。",
   "offers": [
     {
       "id": "taipei-coolai-english-relay-2026",
@@ -28466,42 +28466,38 @@
     },
     {
       "id": "mistral-free-api-policy",
-      "title": "Mistral API Free mode：組織共用限額，預付不升級",
-      "summary": "官方文檔與客服中心對 Free mode 是否涵蓋 API 存取仍存在實質衝突：docs.mistral.ai 明確記載『Free mode includes a monthly usage budget for trying Vibe and Studio. It doesn't include API access. Creating API keys and using the API require billing activation and pay-as-you-go』；然而 help.mistral.ai（2026-08-12）仍記載 Free mode 享有原型評估用的 API 頻率限制，並可於 Free mode 下建立 API key。兩處權威文件均確認：1. API rate limits 與支出上限均於組織（Organization）層級跨 Workspace 共享；2. 預先儲值（Prepaid credits）無法提升 Tier 或放寬速率限制，Tier 升級純粹以實際消耗產生的累計已開帳金額（cumulative billed amount）為準。",
+      "title": "Mistral Free mode：可建立 key，但不含模型 API 用量",
+      "summary": "Free mode 可在 Studio 建 API key，但官方列明模型呼叫會收到 HTTP 402（代碼 2314），除非啟用有預付額度的按量計費，或改用含 API 用量的 Pro、Education、Team。免費 Vibe／Studio 月用量不是 API 贈額。2026-08-12 客服文仍寫有低限額供原型測試，但不能從建 key 推論可免費呼叫模型。",
       "categories": [
-        "FREE",
-        "EASY-EFFORT"
+        "QUALIFICATION"
       ],
       "views": [
-        "free",
         "developer"
       ],
-      "setup_cost_usd": 0,
-      "recurring_cost_usd": 0,
-      "effort_minutes_max": 20,
-      "effort_basis": "分析者估計，已具資格且不含候補等待",
+      "setup_cost_usd": null,
+      "recurring_cost_usd": null,
+      "effort_minutes_max": null,
       "taiwan": "Unknown",
       "regions": [],
       "verification": "Official",
-      "usage_type": null,
-      "quota_classification": "HIGH BUT LIMITED",
-      "limited_confirmed": true,
+      "usage_type": "模型 API 存取政策，非免費額度",
+      "quota_classification": "UNKNOWN",
       "usable_benefit_usd": null,
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
       "cancellation": null,
       "usable_duration": null,
-      "access_risk": "資格、容量、條款與政策可能改變",
-      "verified_at": "2026-11-23T01:15:00+08:00",
+      "access_risk": "零預算不要把 Studio key 當免費模型 API。按量計費先查餘額、支出上限及自動加值；若啟用自動加值，低於門檻會扣款，短暫負額也可能入帳。",
+      "verified_at": "2026-12-01T02:07:59+08:00",
       "discovered_at": "2026-10-23T14:02:00+08:00",
       "announcement_at": null,
       "previous_limit": null,
-      "review_cadence": "weekly",
-      "next_review_at": "2026-11-30T09:00:00+08:00",
+      "review_cadence": "daily",
+      "next_review_at": "2026-12-02T09:00:00+08:00",
       "priority": "watch",
       "eligibility": {
-        "service_availability": "官方文件：Free mode不含API存取，建立API key與呼叫API需billing activation與pay-as-you-go；官方客服文：Free mode為預設、有最低限額供評估與原型，並提及在Free mode建立的API key。兩頁衝突並存，未登入核對Admin Panel Limits頁。",
+        "service_availability": "Free 能建 key，無模型 API 用量；客服文列速率上限跨工作區共用，儲值不升速率層級。",
         "account_eligibility": "個人資格未知",
         "billing_country": "未知",
         "identity_residency": "未知",
@@ -28509,10 +28505,9 @@
         "taiwan_note": "Unknown；完整帳戶與條款條件未核"
       },
       "unknowns": [
-        "免費模式是否仍可直接呼叫API（官方文件與客服文衝突）",
-        "各模型免費數值",
-        "帳戶可用模型",
-        "台灣資格"
+        "客服文低限額是否涉及舊戶；無具名例外，未實際呼叫 API",
+        "2026-12-01 首次見現行文件明列 402（2314），生效日未知",
+        "台灣帳務、最低預付及個別速率上限未核"
       ],
       "sources": [
         {
@@ -28520,14 +28515,26 @@
           "label": "官方API限額說明",
           "scope": "免費用途、限額、付費tier",
           "evidence": "2026-11-16 02:12 實讀（頁面日期 2026-08-12）：限額在organization層級跨workspace；Free mode（預設）有最低限額、供評估與原型；「For API automation, use a pay-as-you-go API key created in the console on Free mode or with pay-as-you-go」；Tier 4為over €500/$500 billed，「Higher limits」為over €2,000/$2,000後聯絡support；預付credits不提高tier。",
-          "accessed_at": "2026-11-23T01:15:00+08:00"
+          "accessed_time_range": "2026-12-01T02:06:00+08:00/2026-12-01T02:07:17+08:00"
         },
         {
           "url": "https://docs.mistral.ai/admin/billing-usage/usage-limits",
           "label": "官方使用限額文件",
-          "scope": "Free mode是否含API、每月使用量、組織及工作區支出上限",
-          "evidence": "2026-11-16 02:13 實讀：「Free mode includes a monthly usage budget for trying Vibe and Studio. It doesn't include API access. Creating API keys and using the API require billing activation and pay-as-you-go.」與客服文「在Free mode建立的API key」直接衝突；組織與workspace可設支出上限。",
-          "accessed_at": "2026-11-23T01:15:00+08:00"
+          "scope": "建 key、模型呼叫與開通條件",
+          "evidence": "「In Free mode, you can create API keys」；「Model requests made with them, such as chat completions, fail with HTTP status 402 (code 2314) until you enable pay-as-you-go with prepaid credits, or move to a plan that includes API usage: Pro, Education, or Team.」較早紀錄（2026-11-23）：同頁曾稱「Creating API keys and using the API require billing activation and pay-as-you-go.」",
+          "accessed_time_range": "2026-12-01T02:06:00+08:00/2026-12-01T02:07:17+08:00"
+        },
+        {
+          "url": "https://docs.mistral.ai/admin/billing-usage/subscriptions",
+          "scope": "API 月用量與 Vibe／Studio 分開",
+          "evidence": "「Pro, Education, and Team plans include both Vibe & Studio usage and API usage, as two separate monthly allowances. Free mode includes only Vibe & Studio usage」",
+          "accessed_time_range": "2026-12-01T02:07:17+08:00/2026-12-01T02:07:26+08:00"
+        },
+        {
+          "url": "https://docs.mistral.ai/admin/billing-usage/billing",
+          "scope": "預付與自動扣款",
+          "evidence": "「Credits pay for pay-as-you-go usage, and you need them to enable pay-as-you-go.」可購買或兌禮物碼；啟用自動加值後低於門檻會扣款，延遲計量造成的負額可能進下期帳單。",
+          "accessed_time_range": "2026-12-01T02:07:17+08:00/2026-12-01T02:07:26+08:00"
         }
       ],
       "record_type": "policy",
@@ -28541,12 +28548,12 @@
       "priority_tier": null,
       "priority_note": "非機會紀錄（政策/待覆核），未評級",
       "legal_status": "not_verified",
-      "verification_scope": "2026-11-23 01:15 交叉核對 docs.mistral.ai 與 help.mistral.ai，確認 Free mode 不含 API 存取與說明中心提供基礎額度之矛盾持續，預付儲值不提升 Tier。"
+      "verification_scope": "2026-12-01 局部複核官方限額、帳務及客服：建 key、模型呼叫 402（2314）、獨立 API 月用量與加值。未核實際請求、台灣帳務或舊戶例外。"
     },
     {
       "id": "mistral-education-unresolved",
-      "title": "Mistral 教育 Pro：學生 US$5.99/月（卡片切換後即此價），含每月 API credits",
-      "summary": "官方定價頁 Pro 卡片有學生切換（#education）：切換後價格由 US$14.99 變為 US$5.99／月（未稅），與 FAQ「Is there a discount for students? 已驗證學生 US$5.99／月（原 US$14.99）」一致，先前「靜態頁 US$14.99 與 FAQ US$5.99 誰才算」的疑問已解——$14.99 是一般 Pro、$5.99 是切換後的學生價。卡片並列明學生方案附每月 API credits，但同一張卡片同時存在「US$25.5／月」與「US$15／月」兩行 credits，頁面未寫哪一行屬於學生價（命中測試顯示學生檢視時顯示 US$15 那一行，非官方文字，故不當結論）。資格：已驗證高教學生、未曾使用 Vibe 或 Le Chat、最長 12 個月；申請需學校網域信箱，學生證或在學證明不能替代。",
+      "title": "Mistral Education：學生 US$5.99／月，另含 API 月用量",
+      "summary": "定價 FAQ 列已驗證學生 US$5.99／月（一般 Pro US$14.99，未稅）。Education 的 API 月用量與 Vibe／Studio 分開；現行公開定價未見較早的 US$15 或 US$25.5，不能把兩者當作實發額。訂閱前核台灣校域、實際月用量、結帳價及按量計費設定。",
       "categories": [
         "LOW-COST",
         "QUALIFICATION"
@@ -28567,9 +28574,9 @@
       "savings_usd": null,
       "valuation_scenario": null,
       "cancellation": "非EEA消費者條款：按週期自動續費至取消；可由帳戶設定或Help Center取消，除法律要求外不退款。優惠期後實際價格未核。",
-      "usable_duration": "官方Education plan卡片最多12個月；US$5.99 FAQ優惠是否適用相同期間待確認",
-      "access_risk": "資格、學校域名支援、使用歷史限制及方案可用性可能變更",
-      "verified_at": "2026-11-11T07:16:00+08:00",
+      "usable_duration": "較早定價卡曾列最長 12 個月；現行期間未核。",
+      "access_risk": "不要以舊點數金額估價。啟用按量計費後，超出 API 月用量會動用預付額度；自動加值另由組織設定。",
+      "verified_at": "2026-12-01T02:08:26+08:00",
       "discovered_at": "2026-10-23T14:02:00+08:00",
       "announcement_at": null,
       "previous_limit": null,
@@ -28577,19 +28584,18 @@
       "next_review_at": "2026-12-11T09:00:00+08:00",
       "priority": "watch",
       "eligibility": {
-        "service_availability": "Mistral Pro教育折扣；官方Pricing稱已驗證學生US$5.99/月（一般US$14.99），Education plan卡片稱最多12個月。",
-        "account_eligibility": "官方Help說學生與教師教育折扣需教育機構發出的機構email；可新建帳號或將既有帳戶改成機構email，學生證/在學證明不能替代。Pricing Education card另限認證高教學生且未使用過Vibe/Le Chat，適用方案範圍需確認。",
+        "service_availability": "付費 Education 有獨立 API 月用量；定價 FAQ 列已驗證學生 US$5.99／月。",
+        "account_eligibility": "合格學生與教師須驗證機構電郵；可新開或更改既有帳戶電郵，學生證不能替代。較早卡片曾限高教學生且未用過 Vibe／Le Chat，現行適用範圍未核。",
         "billing_country": "官方Pricing顯示USD學生價US$5.99/月，稅額另計；台灣實際幣別/付款方式與價格未核。",
         "identity_residency": "以機構email驗證；官方未列國籍/居住地限制，但台灣學校網域是否受支援需確認。",
         "terms_restrictions": "須機構email；非EEA條款禁止共用、轉售或多帳規避限制，訂閱自動續費至取消。學校網域未識別可向客服要求審查；教育卡片新用戶限制與既有帳戶流程的關係未核。",
         "taiwan_note": "目前無官方明確台灣資格清單；持台灣學校機構email仍須Mistral識別該網域並完成驗證，故台灣標Unknown。"
       },
       "unknowns": [
-        "學生價對應哪一行 API credits（同卡並列 US$25.5 與 US$15，頁面未寫）",
-        "API credits 是否每月重置、超額計費方式",
-        "教師是否同樣適用（Help 寫教師可申請，卡片條件寫 verified students）",
-        "台灣學校網域能否通過驗證、結帳幣別與稅額",
-        "12 個月期滿後的自動續約或轉一般價方式"
+        "實際 API 月用量、計量及剩額是否可結轉",
+        "教師是否享同價及權益",
+        "台灣校域、結帳幣別與稅額",
+        "較早最長 12 個月及使用歷史限制是否仍適用、期滿價格"
       ],
       "sources": [
         {
@@ -28600,9 +28606,9 @@
         },
         {
           "url": "https://help.mistral.ai/en/articles/698530-i-m-a-student-or-a-teacher-am-i-eligible-for-a-discount",
-          "scope": "教育方案資格、機構 email 驗證與入口（2026-11-10 重讀）",
+          "scope": "教育方案資格、機構 email 驗證與入口（2026-08-12 版）",
           "evidence": "「The Education plan is the Pro plan with a discount for eligible students and teachers.」；可用新帳號或把既有帳號改成機構 email；「Student IDs, enrollment certificates, confirmation letters, or other documents are not accepted as a substitute for a verified institutional email address.」；入口 https://chat.mistral.ai/upgrade/student。 較早紀錄：教育機構電郵驗證｜學生與教師需機構email；無法識別的學校網域可聯繫客服審查，學生證不能替代。",
-          "accessed_at": "2026-11-10T01:11:25+08:00"
+          "accessed_time_range": "2026-12-01T02:07:26+08:00/2026-12-01T02:07:37+08:00"
         },
         {
           "url": "https://mistral.ai/sitemap-0.xml",
@@ -28612,13 +28618,19 @@
         },
         {
           "url": "https://mistral.ai/pricing/",
-          "scope": "學生切換後價格、12 個月上限、卡片上的 API credits 兩行與 FAQ 學生價（2026-11-11 07:08–07:16 渲染後實讀）",
-          "evidence": "渲染後點擊學生切換（#education checkbox）：Pro 卡片價格 US$14.99 → US$5.99；卡片註記逐字「Valid for a maximum of 12 months for verified students at accredited higher institutions and if you haven't used Vibe (or Le Chat) before. Price not inclusive of taxes.」；功能列同時含「$25.5 /mo in API credits.」與「$15 /mo in API credits.」；FAQ「Verified students can get Mistral Pro for $5.99 / month (normally $14.99).」",
-          "accessed_at": "2026-11-11T07:16:00+08:00"
+          "scope": "學生 FAQ 價與渲染後卡片",
+          "evidence": "「Verified students can get Mistral Pro for $5.99 / month (normally $14.99).」Chrome 操作學生控制後未見舊金額。較早紀錄（2026-11-11）：同卡曾列「$25.5 /mo in API credits.」「$15 /mo in API credits.」及高教驗證、未用過 Vibe／Le Chat、最長 12 個月。",
+          "accessed_time_range": "2026-12-01T02:07:37+08:00/2026-12-01T02:08:26+08:00"
+        },
+        {
+          "url": "https://docs.mistral.ai/admin/billing-usage/subscriptions",
+          "scope": "Education 的 API 月用量與超額",
+          "evidence": "「as two separate monthly allowances」；第三方 API 工具計入，超額開啟 PAYG 則扣預付額度，未開啟可能暫停至下期。未列 Education 金額。",
+          "accessed_time_range": "2026-12-01T02:07:17+08:00/2026-12-01T02:07:26+08:00"
         }
       ],
       "record_type": "opportunity",
-      "verification_scope": "2026-11-11 07:08–07:16（Asia/Taipei）以無頭 Chromium 實讀 mistral.ai/pricing/（渲染後）：勾選頁面 #education 學生切換，Pro 卡片價格元素由 US$14.99 變為 US$5.99，並出現「Valid for a maximum of 12 months for verified students at accredited higher institutions and if you haven't used Vibe (or Le Chat) before」；同一卡片列「$25.5 /mo in API credits」與「$15 /mo in API credits」兩行，未標示對應關係；FAQ 逐字「Verified students can get Mistral Pro for $5.99 / month (normally $14.99)」。未核：台灣學校網域驗證、結帳頁最終價格與稅、credits 重置與超額規則、教師適用性（Help 頁本輪未重讀）。",
+      "verification_scope": "2026-12-01 局部複核定價 FAQ、Chrome 學生控制、Education Help 與 Subscription：學生價、電郵驗證、API 月用量及超額。未核期間、數額、台灣資格或帳單。",
       "vpn_research": {
         "status": "not_verified",
         "additional_cost_usd": null,
@@ -28628,11 +28640,11 @@
       "priority_score": 15.1,
       "priority_tier": "C",
       "priority_note": "官方來源·需符合條件·零設定費·台灣未標記·≤20分鐘·有資格門檻",
-      "setup_cost_basis": "無設定費（不必一次付清）；US$5.99／月是學生訂閱價，未含稅；卡片切換前顯示一般 Pro 的 US$14.99。",
+      "setup_cost_basis": "未見另收設定費；定價 FAQ 學生價 US$5.99／月，不含稅。",
       "model_cost_usd": null,
       "legal_status": "not_verified",
-      "quota_details": "Pro 卡片列每月 API credits（同卡兩行：US$25.5／月、US$15／月；頁面未標示學生價適用哪一行）。學生價 US$5.99／月、最長 12 個月；一般 Pro US$14.99／月。credits 是否每月重置、超額如何計費未載。",
-      "cost_note": "US$5.99／人／月（學生切換價，未稅；一般 Pro US$14.99）＋每月 API credits；最長 12 個月且限未用過 Vibe／Le Chat 的已驗證高教學生；稅額另計，年繳價未載。"
+      "quota_details": "Education 有獨立 API 月用量，第三方工具計入；公開文件未列數量。用盡後依組織按量計費設定。",
+      "cost_note": "已驗證學生 US$5.99／月，一般 Pro US$14.99／月，未稅。台灣實際結帳、教師同價及期滿價格未核。"
     },
     {
       "id": "lovable-student",
@@ -50667,7 +50679,7 @@
     {
       "id": "mistral-vibe-free",
       "title": "Mistral Vibe 免費版：網頁、手機與有限程式開發工作階段",
-      "summary": "Mistral Vibe Free 仍列示（US$0）：可用網頁與行動版、訊息與網路搜尋有限、coding sessions 有限、基本影像生成與編輯、100+ connectors；限額表另列 Task scheduling「Up to 5」、Libraries and document upload「Limited」。FAQ 逐字確認 Free 提供對 Vibe 的有限存取（含最新模型、chat、search、creation 與終端機 Vibe for code），並可使用 Mistral Studio。免費方案沒有公布具體訊息數、coding session 數或重置週期，頁面也未寫免信用卡；官方頁未列任何國家限制，台灣個別可用性未核。另列 Education 方案：頁面預設顯示 US$14.99／月，切換學生身分後為 US$5.99／月（限已驗證高教學生、未曾使用 Vibe 或 Le Chat、最長 12 個月），屬付費方案。",
+      "summary": "Mistral Vibe Free 可用網頁、手機與有限程式開發工作階段；定價 FAQ 也列 Free 可進 Studio。試用介面與呼叫模型 API 不同：Free 能建 Studio key，但未啟用按量計費或使用含 API 方案時，模型請求會返回 402（2314）。台灣帳戶或手機商店可用性未核。",
       "categories": [
         "FREE",
         "EASY-EFFORT"
@@ -50692,7 +50704,7 @@
       "cancellation": "免費方案無月租費用，可隨時停止使用或於後台刪除帳號",
       "usable_duration": "免費方案，未核永久保證",
       "access_risk": "免費方案高峰期可能面臨排隊或速度調控；Canvas 與進階 Agent 工具設有每日用量上限",
-      "verified_at": "2026-11-11T07:16:00+08:00",
+      "verified_at": "2026-12-01T02:08:26+08:00",
       "discovered_at": "2026-10-24T22:40:00+08:00",
       "announcement_at": null,
       "previous_limit": null,
@@ -50700,7 +50712,7 @@
       "next_review_at": "2026-12-11T09:00:00+08:00",
       "priority": "watch",
       "eligibility": {
-        "service_availability": "Free包含web/mobile，手機特定台灣商店上架未核",
+        "service_availability": "Free 含有限 Vibe／Studio 用量，不含模型 API 用量；台灣手機商店上架未核。",
         "account_eligibility": "至少13歲，未成年依法需監護人同意；準確資料、個人單一帳戶",
         "billing_country": "免費無已確認付款要求；付費按billing country計稅",
         "identity_residency": "條款列制裁地區限制；不以未列排除推論台灣註冊資格",
@@ -50710,8 +50722,7 @@
       "unknowns": [
         "訊息、網路搜尋與coding sessions的具體數字與重置週期",
         "免費方案是否明文免信用卡",
-        "台灣手機商店上架與電話驗證",
-        "Education方案與Free的API credits歸屬：Pro卡片並列US$25.5與US$15/mo兩行，學生檢視時顯示哪一行無官方文字說明"
+        "台灣手機商店上架與電話驗證"
       ],
       "sources": [
         {
@@ -50725,6 +50736,12 @@
           "scope": "Education 方案價格（預設 US$14.99／學生切換 US$5.99）與 Pro 卡片 API credits 兩行（2026-11-11 07:19 渲染後實讀）",
           "evidence": "渲染後勾選學生切換：#education 勾選後 Pro 卡片價格元素顯示 $5.99，取消勾選回 $14.99；卡片註記「Valid for a maximum of 12 months for verified students at accredited higher institutions…」。Free 方案文字本輪未重讀。",
           "accessed_at": "2026-11-11T07:16:00+08:00"
+        },
+        {
+          "url": "https://docs.mistral.ai/admin/billing-usage/usage-limits",
+          "scope": "Free 的介面用量不是 API 額度",
+          "evidence": "「Free mode includes a monthly allowance for trying Vibe and Studio, but no API usage.」可建 Studio key；模型請求返回 402（2314），除非啟用按量計費或使用含 API 方案。",
+          "accessed_time_range": "2026-12-01T02:06:00+08:00/2026-12-01T02:07:17+08:00"
         }
       ],
       "record_type": "opportunity",
@@ -50738,7 +50755,7 @@
       "priority_score": 22.1,
       "priority_tier": "A",
       "priority_note": "官方來源·方案仍列示·免費·台灣未標記·≤10分鐘",
-      "verification_scope": "2026-11-11 07:08–07:16 以無頭 Chromium 重讀 mistral.ai/pricing/：僅複核 Education 方案價格（切換學生身分後 US$5.99，預設 US$14.99）與 Pro 卡片上的兩行 API credits。Free 方案的功能與限額文字沿用 2026-11-10 04:27 的讀值，本輪未重新逐字核對；未登入、未在台灣商店下載 App、未驗證電話。"
+      "verification_scope": "2026-12-01 局部複核定價 FAQ 與管理文件：Free 可試用 Vibe 和 Studio，但不含模型 API 用量。未核功能數字、台灣電話或商店。"
     },
     {
       "id": "supermaven-sunset-policy",
@@ -108572,38 +108589,24 @@
       ]
     }
   ],
-  "latest_research_at": "2026-12-01T01:12:57+08:00",
+  "latest_research_at": "2026-12-01T02:10:05+08:00",
   "last_research_run": {
-    "started_at": "2026-12-01T01:05:44+08:00",
-    "completed_at": "2026-12-01T01:12:57+08:00",
+    "started_at": "2026-12-01T02:05:45+08:00",
+    "completed_at": "2026-12-01T02:10:05+08:00",
     "reviewed_ids": [
-      "heygen-voice-turbo-free-api-until-2026-11-30",
-      "taipei-industry-incentive-ai-rd-batch2-2026",
-      "cyleague-cyber-navi-trial",
-      "nthu-its-ai-certification-training-2027",
-      "fgu-three-good-ai-innovation-contest-2026",
-      "nextwave-ai-legaltech-hackathon-2026",
-      "tw-moe-aicup-2026-vlm-solar-inspection",
-      "alibaba-model-studio-token-plan-personal-new-user-discount",
-      "ncu-k12-ai-literacy-conference-2026",
-      "nknu-youth-ai-edge-computing-2026-01"
+      "mistral-free-api-policy",
+      "mistral-education-unresolved",
+      "mistral-vibe-free"
     ],
     "new_ids": [],
     "attempted_failed_ids": [],
-    "unreviewed_existing_count": 1283
+    "unreviewed_existing_count": 1290
   },
-  "generated_at": "2026-12-01T01:12:57+08:00",
+  "generated_at": "2026-12-01T02:10:05+08:00",
   "reviewed_ids": [
-    "heygen-voice-turbo-free-api-until-2026-11-30",
-    "taipei-industry-incentive-ai-rd-batch2-2026",
-    "cyleague-cyber-navi-trial",
-    "nthu-its-ai-certification-training-2027",
-    "fgu-three-good-ai-innovation-contest-2026",
-    "nextwave-ai-legaltech-hackathon-2026",
-    "tw-moe-aicup-2026-vlm-solar-inspection",
-    "alibaba-model-studio-token-plan-personal-new-user-discount",
-    "ncu-k12-ai-literacy-conference-2026",
-    "nknu-youth-ai-edge-computing-2026-01"
+    "mistral-free-api-policy",
+    "mistral-education-unresolved",
+    "mistral-vibe-free"
   ],
   "attempted_failed_ids": [],
   "new_ids": []

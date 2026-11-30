@@ -9263,3 +9263,26 @@ R 是 5 筆實質局部複核（實讀既有 ID 去重為 5）；整筆核實、
 4. `tw-moe-aicup-2026-vlm-solar-inspection` 12/4 前依賽事公告查既有隊伍結果受理；`ncu-k12-ai-literacy-conference-2026` 只在新通知／現場報名消息出現時查；`nknu-youth-ai-edge-computing-2026-01` 等正式補招；NextWave／佛大等入選或獲獎時點。穩定案按月，限時與重大衝突每日，已停收者退出一般每日佇列。
 
 R 為 10 個已實質更新的局部複核 ID，整筆核實、整筆追查失敗、僅刷新日期各 0。既有實讀去重 10，候選去重不列 R。CyLeague 的單一來源失敗與局部 R 重疊，不列整筆 attempted；U=N−R，整筆失敗若有仍屬 U。新增歷史 9 條是既有卡的已公布窗口屆滿／備援紀錄，不是新增政策卡，未知實際生效時間不填。主 session `openai-codex/gpt-6.2-sol`；omp `task` 三位唯讀 `scout`（`litellm/deepseek-flash-gmi:medium`）均完成。未登入供應商、送件、付款或呼叫業務 API。驗收為 `make check`、`make check-ui`、本輪卡及行動篩選，同 SHA 的 Frontend QA／Pages 與公開資料內容。
+
+## 2026-12-01 02:05–02:10 Asia/Taipei｜N=1,293 · R=3 · A=0 · U=1,290 · attempted=0
+
+起始 `main`／`22a590f5e7163a16ba1acce1577e468e567829a0` 與 `origin/main` 同步、無開放 PR、主線未受保護。未追蹤 `omp-maintenance-prompt.md` 不納入。起始無鎖，寫入前取得排他鎖；main → Frontend QA／Pages。歷史 3,321 條；`tools/queue.py` 計 1,147 筆非歷史、184 筆複核日已到、31 筆七日內硬期限。高風險代理（七日內硬期限、兩種官方衝突、暫時不限量、REGION-LOCKED 或費用／資格／取消等文字列自動扣款、續訂或加值）去重 299，與複核日已到重疊 82。到期帳務衝突加三筆限時案例；近期 Blaxel、OpenAI、Google Shorts、清大及上一輪十筆不重查。
+
+### 台灣零預算開發者能用 Mistral Free mode 呼叫模型 API 做原型嗎？
+
+舊卡引「Creating API keys and using the API require billing activation and pay-as-you-go」；客服卻寫 Free 能建 key 且有低限額。預判免費額度限 Vibe／Studio；另一解釋是客服指舊戶或測試方案。以第一筆模型請求的開通條件辨別。
+
+- `mistral-free-api-policy`：[使用限額](https://docs.mistral.ai/admin/billing-usage/usage-limits)「In Free mode, you can create API keys」但模型請求「fail with HTTP status 402 (code 2314)」；[Subscription](https://docs.mistral.ai/admin/billing-usage/subscriptions)指 Free 只含 Vibe／Studio，Pro、Education、Team 有獨立 API 月用量；[Quickstart](https://docs.mistral.ai/getting-started/quickstarts/studio/activate-and-generate-api-key)要「on a plan with API access」。8/12 [客服](https://help.mistral.ai/en/articles/698531-why-am-i-hitting-api-rate-limits-and-how-do-i-increase-them)仍說「limited limits for testing and prototyping」，沒有具名舊戶例外。撤下政策卡的免費標籤；零預算改用 Vibe／Studio。[Billing](https://docs.mistral.ai/admin/billing-usage/billing)指 PAYG 先需餘額（買點或禮物碼），願付款者先核方案、餘額、上限與自動加值。
+- `mistral-education-unresolved`：[定價 FAQ](https://mistral.ai/pricing/)「Verified students can get Mistral Pro for $5.99 / month (normally $14.99).」Chrome 操作學生控制未見舊兩筆額度。[Subscription](https://docs.mistral.ai/admin/billing-usage/subscriptions)列獨立 API 月用量及 PAYG 超額但未列量。[教育客服](https://help.mistral.ai/en/articles/698530-i-m-a-student-or-a-teacher-am-i-eligible-for-a-discount)仍要求機構電郵。公開 `/upgrade/student` reader 及文字備援均止於登入或「We couldn't resume your sign-in」；不登入重試。台灣校域、實際額度、教師同價、最長 12 個月及期滿帳單待查。
+- `mistral-vibe-free`：免費卡同步區分 Vibe／Studio 與 API，不再混入 Education 舊額；未核台灣電話或商店。三卡 `verified_at` 表達最近成功查核，欄位限 `verification_scope`。首次見文件改寫，不知實施日，不新增歷史事件。
+
+### 未改卡、探索與追查
+
+- `google-buildhybridai-2026-firebase-ai-logic`：[規則](https://firebasehybridaihackathon.devpost.com/rules)列台灣至少 20 歲、台北 12/1 06:00 交件，必要工具有免費路徑，末輪選用配額不是交件日。過截止後查主頁及更新有無展延。
+- `kiroween-2026-hackathon-4000-credits`：[點數頁](https://kiroween.devpost.com/details/credit-info)與[表單](https://forms.gle/ykuadfNyNdWdbJfH9)維持台北 12/2 04:00 截止申請；準時送件可在截止後審，Didit 通過才寄碼，餘量未公布、用完即止。兌換日未列鐘點；不領點也可在台北 12/5 06:00 前交件。12/2 04:00 後查 Updates／表單。
+- `ai-easy-learn-12-1-agent-intro-2026`：[ACCUPASS](https://www.accupass.com/event/2611220448431990581999) reader 與渲染正文指購票後由票券進直播；台北 20:00–21:00 是講座時間，非取票截止。替代路由 404 不證停收，餘票未知；有興趣者開講前查票。不動 `deadline_at`。
+- 探索不經 VC 的開源維護者算力：[Commons Fund](https://nlnet.nl/commonsfund/)末輪 2026-06-01 已關，[Restack](https://nlnet.nl/restack/)非改名續辦且原則排除 GenAI（逾百萬活躍真人且直接相關才例外），[CodeSupply](https://nlnet.nl/codesupply/)是供應鏈資料研發，非 API 點數；等 [OIS](https://nlnet.nl/OIS)明示 GenAI／算力徵件。[AI Commons](https://ai-commons.org/) Registry 是溯源非福利，等徵件。[GitHub for Startups](https://github.com/enterprise/startups)與 `github-startup-shared-tenk-credit` 重複，Copilot premium models 不是獨立 API。Featherless、Inference.net 已有 `featherless-sponsorship-open-weight-pilot`、`inference-net-open-source-grants-watch`；Hanzo 同入口為 `hanzo-open-source-research-credit-grants`，比對時 reader HTTP 522、02:09 curl 八秒逾時，未入既有卡複核，不刷新；等官方入口恢復或專屬新公告。
+
+後續按價值：① `cloudflare-startup-tier3` 查[新創 FAQ](https://www.cloudflare.com/startups/)「Effective Dec 1 and for all incoming startups」與 [Workers AI 價目](https://developers.cloudflare.com/workers-ai/platform/pricing/)；缺年份、批次、既有戶抵用及首次出帳，等具日期條款或去識別帳務。② `mistral-free-api-policy` 日追具名舊戶例外或客服改字；另兩筆月輪替，查 [Subscription](https://admin.mistral.ai/subscription) 實得 API allowance、[教育支援](https://help.mistral.ai/)校域與教師同價，只採公開或讀者自願提供的去識別資料。③ `dahl-inference-100m-signup-tokens` 等台北 12/1 05:00、`fireworks-glimmer-sft` 等 16:00 後比價表及公告；臺北產業案等補正到期或新公告；結束案等新訊號。
+
+佇列實讀 6 個去重既有 ID，3 筆實質局部複核入批、3 筆只留交接；探索去重不計 R。整筆核實、整筆失敗、只改日期、新卡、新增歷史皆 0；U=N−R，整筆失敗若有屬 U，與 R／A 不重疊。主 `openai-codex/gpt-6.2-sol`；omp `task` 三位唯讀 `scout`（`litellm/deepseek-flash-gmi:medium`）完成。未向供應商登入、申請、付款或呼叫 API。驗收：`make check`、`make check-ui`、三卡和本輪／免費篩選、同 SHA Frontend QA／Pages、公開 JSON 與代表卡片。
