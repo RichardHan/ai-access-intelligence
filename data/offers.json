@@ -1,8 +1,167 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-30T10:10:03+08:00",
-  "scope": "2026-11-30 10:05–2026-11-30 10:10 Asia/Taipei 局部複核 4 筆，新增 0 筆，整筆追查失敗 0 筆，其餘 1,285 筆既有紀錄未完成本輪複核。Vizard Free 勿預算結轉，剪輯 API 免費資格待確認；產發署線上課可先查目錄與註冊入口。",
+  "updated_at": "2026-11-30T11:12:41+08:00",
+  "scope": "2026-11-30 11:05–2026-11-30 11:12 Asia/Taipei 局部複核 2 筆，新增 2 筆，整筆追查失敗 0 筆，其餘 1,287 筆既有紀錄未完成本輪複核。Fireworks 免費 LoRA SFT 不含同一工作階段的評估採樣；國網中心推薦在學學生可申請付費學術費率，中正大學另有付費跨校算力。",
   "offers": [
+    {
+      "id": "nchc-iservice-academic-individual-compute",
+      "title": "國網中心 iService：經教師推薦的在學學生可申請付費學術算力",
+      "summary": "2026-09-01 起，經教授或教師推薦的在學學生可提出學術計畫，須附蓋章資格審查表，核准後購買額度。晶創26 H200 非保留佇列學術 NT$60／GPU 小時，企業與個人計畫 NT$150；HFS 儲存另計。自由業者與學生也可依研究用途走企業與個人計畫。不是免費 GPU，也不是託管推論 API。",
+      "record_type": "opportunity",
+      "status": "application_based",
+      "verification": "Official",
+      "legal_status": "not_verified",
+      "categories": [
+        "LOW-COST",
+        "QUALIFICATION"
+      ],
+      "views": [
+        "developer",
+        "value"
+      ],
+      "regions": [
+        "Taiwan"
+      ],
+      "taiwan": "Yes",
+      "setup_cost_usd": null,
+      "recurring_cost_usd": null,
+      "effort_minutes_max": null,
+      "quota_classification": "UNKNOWN",
+      "usable_benefit_usd": null,
+      "benefit_cost_ratio": null,
+      "savings_usd": null,
+      "verified_at": "2026-11-30T11:12:41+08:00",
+      "discovered_at": "2026-11-30T11:11:43+08:00",
+      "announcement_at": "2026-08-18",
+      "effective_at": "2026-09-01",
+      "review_cadence": "monthly",
+      "next_review_at": "2026-12-30",
+      "priority_score": 17.1,
+      "priority_tier": "S",
+      "priority_note": "官方來源·申請審核制·費用未知·台灣Yes·時間未知·有資格門檻",
+      "usage_type": "預付後按 GPU 小時及儲存用量計費",
+      "cost_note": "晶創26 非保留佇列：學術／企業與個人 H200 每 GPU 小時 NT$60／NT$150、GB200 NT$100／NT$250；HFS 每 GB 每日 NT$0.035／NT$0.14。NT$30 的 H200 國科會計畫費率不是一般學術價。",
+      "usable_duration": "計畫預設最長一年；剩餘額度可詢客服展延，須重新提交當年度資格審查文件。",
+      "cancellation": "額度超用時不能提交計算工作；計畫期末餘額不得轉入其他計畫且原則不退費。",
+      "access_risk": "非保留佇列需等候，作業可能中斷重排。購買前確認計畫類別、HFS 用量、個人帳務與所需 GPU 配置。",
+      "eligibility": {
+        "service_availability": "在 iService 會員中心 → 計畫管理 → 我的計畫 → 新增計畫。核准並購買額度才可使用。",
+        "account_eligibility": "學術機構人員做非政府或民間委託的學術研究可申請學術計畫；在學學生須有教授／教師推薦及蓋系所或單位章的資格審查表。企業與個人計畫另涵蓋符合研究用途的企業人員、自由業者及學生。",
+        "billing_country": "以新臺幣按計畫類型與用量扣抵。個人申購的付款、發票細節待核。",
+        "identity_residency": "依學術機構關係或企業與個人計畫資格審查，不以台大或特定大學學籍為必要條件。",
+        "terms_restrictions": "非保留佇列不保證即時可用。一般計畫不是以校申請的限期優惠，也不是授課教師申請的免費額度。",
+        "taiwan_note": "Yes：台灣合資格在學學生須備推薦、蓋章審查表並經國網中心核准，不是有學校信箱就自動取得優惠。"
+      },
+      "unknowns": [
+        "個人付款與發票、GPU 即時可用量、等候時間及個別工作相容性未實測。"
+      ],
+      "verification_scope": "2026-11-30 首次局部核實。核對新舊學術資格、公告與施行日、付費申請、非保留佇列與 HFS 費率；未登入、送件或申購。",
+      "sources": [
+        {
+          "url": "https://iservice.nchc.org.tw/nchc_service/nchc_service_qa.php?target=16",
+          "scope": "學術及企業與個人計畫資格、入口與預付",
+          "evidence": "「將經教授／教師推薦之在學學生納入學術計畫使用資格範圍，並適用優惠費率，自2026年9月1日開始實施」；兩類均須「經審核通過後生效，購買額度後使用相關服務」。",
+          "accessed_at": "2026-11-30T11:11:43+08:00"
+        },
+        {
+          "url": "https://iservice.nchc.org.tw/nchc_service/nchc_service_news_content.php?contentId=1101863&type=all_content&newsId=79289",
+          "scope": "公告日期及公告正文入口",
+          "evidence": "頁首標「115年9月1日起iService 學術計畫申請資格及作業流程調整公告」及「2026-08-18 16:05:00」，未標時區；正文在內嵌頁。",
+          "accessed_at": "2026-11-30T11:12:25+08:00"
+        },
+        {
+          "url": "https://iservice.nchc.org.tw/nchc_service/nchc_service_news_content_data.php?contentId=1101863&newsId=79289&type=detail",
+          "scope": "公告正文：既有資格、學生推薦及審查表",
+          "evidence": "「學術計畫原申請資格為隸屬學術機構之在職人員」；「申請時須檢附『學術計畫資格審查表』（加蓋系所或單位章），經審核通過後始得使用服務」。展延須重提當年度資格文件。",
+          "accessed_at": "2026-11-30T11:12:41+08:00"
+        },
+        {
+          "url": "https://iservice.nchc.org.tw/nchc_service/nchc_service_qa.php?target=54",
+          "scope": "晶創26 非保留佇列與高速檔案系統費率",
+          "evidence": "H200 學術 60 元／GPU 小時、企業與個人 150 元；GB200 100／250 元；HFS 學術 0.035 元／GB 日、企業與個人 0.14 元。",
+          "accessed_at": "2026-11-30T11:11:43+08:00"
+        }
+      ]
+    },
+    {
+      "id": "ccu-ai-server-cross-school-compute",
+      "title": "中正大學跨校付費算力：核准後專用 H200 每小時 NT$48 起",
+      "summary": "經核准的跨校使用者可申請中正大學 GPU 容器，專用一張 H200（140 GB）每小時 NT$48，共用 4／8／16 GB 分別每小時 NT$2／3／6。學生不能掛名申請，須由指導教授或計畫主持人送件並列學生為專案成員。不是免費算力；按容器使用時間計費，按月彙整。",
+      "record_type": "opportunity",
+      "status": "application_based",
+      "verification": "Official",
+      "legal_status": "not_verified",
+      "categories": [
+        "LOW-COST",
+        "QUALIFICATION"
+      ],
+      "views": [
+        "developer",
+        "value"
+      ],
+      "regions": [
+        "Taiwan"
+      ],
+      "taiwan": "Yes",
+      "setup_cost_usd": null,
+      "recurring_cost_usd": null,
+      "effort_minutes_max": null,
+      "quota_classification": "UNKNOWN",
+      "usable_benefit_usd": null,
+      "benefit_cost_ratio": null,
+      "savings_usd": null,
+      "verified_at": "2026-11-30T11:12:25+08:00",
+      "discovered_at": "2026-11-30T11:11:43+08:00",
+      "announcement_at": null,
+      "review_cadence": "monthly",
+      "next_review_at": "2026-12-30",
+      "priority_score": 17.1,
+      "priority_tier": "S",
+      "priority_note": "官方來源·申請審核制·費用未知·台灣Yes·時間未知·有資格門檻",
+      "usage_type": "按容器實際使用時數計費，非代管推論 API",
+      "cost_note": "跨校按定價四折、四捨五入到整元；專用一張／兩張 H200 分別 NT$48／96 每小時。二折為校內第一款身分，不可套給跨校使用者；特殊規格另議。",
+      "usable_duration": "專案最長 180 日；單容器共用 72 小時、專用 336 小時。",
+      "cancellation": "申請表有終止申請類型。專案結束前須自行移出或備份資料；未支付的既有費用不因終止而免除。",
+      "access_risk": "專用 GPU 使用率連續三小時為零，系統可回收容器；請預先確認資源和結算。申請表要求原經費來源無法支付時由申請人負清償責任。",
+      "eligibility": {
+        "service_availability": "下載專案申請表，附計畫書或使用說明、帳號權限與保密文件送資訊處。核准後才可建容器。",
+        "account_eligibility": "本案重點為經核准之產學合作或跨校使用者，表單要求附證明。學生只能列專案成員，由指導教授或主持人提出申請。",
+        "billing_country": "以新臺幣按使用時數計費並按月出帳。申請表需填經費來源和帳單收件資料。",
+        "identity_residency": "非中正教職員帳號依審核結果配發。跨校合作證明的接受範圍請先洽資訊處。",
+        "terms_restrictions": "限教學、研究或核准用途；資安、保密與備份責任適用。資源依可用量與審核配置。",
+        "taiwan_note": "Yes：台灣跨校團隊有明列申請類別，須證明、審核；不保證每一位校外個人可申請。"
+      },
+      "unknowns": [
+        "跨校證明的具體格式、實際資源與排隊時間、特殊案報價未核。"
+      ],
+      "verification_scope": "2026-11-30 首次局部核實。核對跨校資格、學生不得掛名、表單、四折、按月出帳及使用期限；未送件，帳戶與容量未實測。",
+      "sources": [
+        {
+          "url": "https://it.ccu.edu.tw/p/426-1009-71.php?Lang=zh-tw",
+          "scope": "公開申請入口、跨校資格與收費表",
+          "evidence": "「學生不得作為申請人」；第四點第二及第三款按定價「4 折」；一張專用 H200（140 GB）NT$48/hr。公告附表單，承辦 cywang@ccu.edu.tw。",
+          "accessed_at": "2026-11-30T11:11:43+08:00"
+        },
+        {
+          "url": "https://it.ccu.edu.tw/var/file/9/1009/img/2290/819674287.pdf",
+          "scope": "115/9/21 行政會議通過的管理辦法第 4 點",
+          "evidence": "第二款「經核准之產學合作或跨校使用者」，不是第一款本校專任教師、研究人員或行政人員。",
+          "accessed_at": "2026-11-30T11:11:43+08:00"
+        },
+        {
+          "url": "https://it.ccu.edu.tw/var/file/9/1009/img/2290/118044611.pdf",
+          "scope": "正式收費及使用要點",
+          "evidence": "「每一專案使用期間最長以一百八十日為限，相關費用依容器實際使用時數計算，並採按月彙整收費」；共用及專用容器分別 72／336 小時。",
+          "accessed_at": "2026-11-30T11:12:25+08:00"
+        },
+        {
+          "url": "https://it.ccu.edu.tw/var/file/9/1009/img/2290/540370567.pdf",
+          "scope": "專案申請表 1.1：證明、帳單及清償條款",
+          "evidence": "跨校類別標「請檢附證明」；「非中正教職員帳號由資訊處依審核結果配發」；原經費來源無法支付時「申請人同意負清償責任」。",
+          "accessed_at": "2026-11-30T11:12:25+08:00"
+        }
+      ]
+    },
     {
       "id": "ideas-hatch-domestic-ic-board-free-trial",
       "title": "ideas Hatch 國產 IC 智造工具包：台灣團隊可申請免費 AI 開發板試用",
@@ -28527,7 +28686,7 @@
     {
       "id": "fireworks-glimmer-sft",
       "title": "Fireworks Muse Glimmer 30B：LoRA SFT限期免費至12/1台北16時前啟動",
-      "summary": "Muse Glimmer 30B 的 LoRA SFT 限期免費、免信用卡，涵蓋台北 2026-12-01 16:00 前由 UI 或 Serverless Training API 啟動的適用工作。評估採樣另計費。模型目錄的優惠說明只列 SFT，促銷公告另列 DPO、RL，SFT starter 排除兩者，另一份同模型 RL 指南標示付費。DPO／RL 的實際免費入口待核，部署、外部推論與全參數訓練亦不在此 SFT 優惠範圍。",
+      "summary": "合資格 Muse Glimmer 30B LoRA SFT 由 UI 或 Serverless Training API 在台北 2026-12-01 16:00 前啟動可免訓練費、免卡。即使在同一訓練工作階段，官方 starter 仍會在訓練前後做另計費評估（預設共 80 個回答）；先查帳戶額度是否適用，別把免卡當成零費用。較廣的公告列免費 DPO／RL，但 SFT 路徑不能援引，實際免費入口待核。",
       "record_type": "opportunity",
       "status": "active",
       "verification": "Official",
@@ -28552,15 +28711,15 @@
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": "公開或合法自有資料做非交易工具選擇分類；未執行，無替代成本證據，不以交易獲利估值。",
-      "cancellation": "促銷SFT免信用卡；推論/評估依標準費率以預付餘額扣款。Fireworks可啟用Auto Reload自動充值；本次未核該帳戶是否開啟或優惠期後處置。",
+      "cancellation": "促銷 SFT 免信用卡。有償用量扣預付額度；餘額歸零且未開 Auto Reload 時一般使用會暫停。Auto Reload 在低餘額自動購點，與月支出上限分開。US$1 starter credit 是另一項福利，不保證台灣帳戶取得或可抵本評估。",
       "usable_duration": "僅2026-12-01T00:00:00-08:00（台灣12/1 16:00）之前啟動的LoRA SFT工作；不含部署或評估採樣。",
-      "access_risk": "官方 SFT starter 在台北 12/1 16:00 後預設拒絕啟動，明確接受付費才會繼續。保護範圍限本範例。評估採樣與 On Demand 部署另計。DPO／RL 有優惠公告與付費範例的差異。",
-      "verified_at": "2026-11-29T06:08:09+08:00",
+      "access_risk": "starter 的逾期保護只看本機計算的促銷時間；不傳 --allow-paid 仍可在期限內產生評估用量。plan 查帳戶識別及列出參數，但促銷標記來自時鐘、不是帳戶優惠或零費用報價。共享池滿也可能無法及時啟動；正式部署另計。",
+      "verified_at": "2026-11-30T11:08:13+08:00",
       "discovered_at": "2026-10-23T15:04:00+08:00",
       "announcement_at": "2026-10-20",
       "previous_limit": null,
       "review_cadence": "daily",
-      "next_review_at": "2026-11-30T06:05:00+08:00",
+      "next_review_at": "2026-12-01T10:00:00+08:00",
       "expires_at": "2026-12-01T16:00:00+08:00",
       "eligibility": {
         "service_availability": "UI Managed SFT與Serverless Training API現行官方文件確認。",
@@ -28576,9 +28735,9 @@
         "預載資料帳戶資格",
         "適用法律與監管限制未核實；符合服務條款不構成法律意見",
         "DPO／RL 的免付費途徑、適用帳戶與實際計費",
-        "促銷後實際帳戶費用"
+        "US$1 starter credit 是否適用於該帳戶的訓練內評估；排隊、續跑及跨截止的後端計費判準未核"
       ],
-      "verification_scope": "2026-11-29 台北時間局部複核。重讀模型目錄、LoRA SFT 教材與促銷公告。確認免費 SFT、精確起跑時限、免卡、評估另計。公告所列 DPO／RL 的免費入口、台灣資格及個別計費待核。",
+      "verification_scope": "2026-11-30 台北時間局部複核：SFT 起跑期限、starter 的本機時間防護、工作階段內評估用量及預付帳務。未核台灣資格、帳戶折抵、DPO／RL 優惠入口或逾期實際出帳。",
       "sources": [
         {
           "url": "https://fireworks.ai/pricing",
@@ -28588,9 +28747,9 @@
         },
         {
           "url": "https://docs.fireworks.ai/fine-tuning/training-api/cookbook/muse-glimmer.md",
-          "scope": "免費 LoRA SFT 任務條件及到期保護",
-          "evidence": "教材列 UI 或 Serverless Training API 免卡，免費適用於 2026/12/1 00:00 UTC-8 前啟動的 LoRA SFT；教材另有防止逾期付費的啟動條件。",
-          "accessed_at": "2026-11-29T06:06:41+08:00"
+          "scope": "免費 LoRA SFT 任務條件、到期保護與工作階段內評估",
+          "evidence": "「In-session evaluation sampling is priced separately at the published per-token rates; the default run samples 80 answers.」免卡 LoRA SFT 須於 2026-12-01T00:00:00-08:00 前啟動；該 starter 逾期須 --allow-paid，不涵蓋 RL、DPO、全參數、部署與訓練外推論。較早紀錄（2026-11-29T06:06:41+08:00）：教材確認免卡 UI／Serverless Training API、起跑門檻及到期保護。",
+          "accessed_at": "2026-11-30T11:06:56+08:00"
         },
         {
           "url": "https://fireworks.ai/blog/train-muse-glimmer-for-free",
@@ -28626,6 +28785,24 @@
           "scope": "現行訓練模型目錄的免費 SFT 範圍",
           "evidence": "模型目錄標示 Muse Glimmer 30B SFT 免費訓練至 2026/11/30。",
           "accessed_at": "2026-11-29T06:08:09+08:00"
+        },
+        {
+          "url": "https://github.com/fw-ai-external/cookbook/blob/3e678c57a8c5e26caa9e368c4407cc3188c73212/training/examples/sft/muse_glimmer_starter.py",
+          "scope": "官方 starter 原始碼：本機時間檢查、評估位置與事後用量",
+          "evidence": "promotion_active 比較本機 UTC 時鐘與截止；plan 用此值標記促銷。Serverless launch 先 evaluate(base) 再訓練，再 evaluate(tuned)，預設同 40 筆留出資料各取樣一次。輸出 prompt 與 sampled tokens，不是正式帳單。",
+          "accessed_at": "2026-11-30T11:08:13+08:00"
+        },
+        {
+          "url": "https://docs.fireworks.ai/faq-new/billing-pricing/how-does-billing-and-credit-usage-work",
+          "scope": "預付餘額、Auto Reload 與月支出上限",
+          "evidence": "「If your balance reaches zero and Auto Reload is not enabled, usage pauses until you add credits」；可設定低餘額自動購點，月支出上限獨立，總支出顯示可落後一天以上。",
+          "accessed_at": "2026-11-30T11:07:14+08:00"
+        },
+        {
+          "url": "https://docs.fireworks.ai/faq-new/billing-pricing/what-happens-when-i-finish-my-1-dollar-credit",
+          "scope": "另行存在的入門額度與免卡用盡處理",
+          "evidence": "FAQ 說 US$1 用完時「Without payment method: Your account will be suspended until you add a payment method」。未明列台灣發放資格或本促銷評估的專屬折抵規則。",
+          "accessed_at": "2026-11-30T11:07:14+08:00"
         }
       ],
       "priority_score": 19.0,
@@ -28638,7 +28815,7 @@
         "additional_cost_usd": null,
         "eligibility_note": "VPN僅是網路情境；不授予身分、居住、門號或帳單資格。未推薦或操作跨區繞限制。"
       },
-      "cost_note": "定價表的標準 Serverless Training 費率（每百萬 tokens）為 prefill US$1.96、cached prefill US$0.39、sample US$4.88、train US$5.86。合資格 SFT 的訓練費在促銷期內豁免；評估取樣另收。範例預設取樣 80 次回答，實際總費依用量。 訓練後的 On Demand 部署按副本運行的 GPU 時間計費。",
+      "cost_note": "Muse Glimmer 30B 標準 Serverless Training 費率（每百萬 tokens）：prefill US$1.96、cached prefill US$0.39、sample US$4.88、train US$5.86。估官方 starter 評估費時，須計評估的輸入及輸出 tokens，不是 80 個回答乘以固定費率。訓練後的 On Demand 部署另按 GPU 運行時間計費。",
       "quota_details": "一般 Serverless Training 每帳戶預設 32 個活躍 run，個別帳戶及基礎模型可另設上限。促銷專屬的訓練額度與併發上限未公布。"
     },
     {
@@ -74245,10 +74422,10 @@
       "legal_status": "not_verified",
       "priority": "watch",
       "discovered_at": "2026-11-08T16:17:50+08:00",
-      "verified_at": "2026-11-30T01:07:14+08:00",
+      "verified_at": "2026-11-30T11:08:13+08:00",
       "record_type": "opportunity",
       "id": "hsinchu-city-ai-youth-digital-tool-subsidy-2026",
-      "title": "新竹市 AI 領航青年數位工具補助：11/30 截止，市府頁列餘額 0.4%",
+      "title": "新竹市 AI 領航青年數位工具補助：11/30 截止，市府頁列餘額 0.1%",
       "usage_type": "AI subscription reimbursement",
       "effort_basis": "分析者估計：備齊身分證、官方收據、臺幣換算與繳款憑證、信用卡末四碼、存摺封面與親筆切結書後線上送件；不含 12 週審核。",
       "cost_note": "先購後核銷。一般青年補助 50%、最高新臺幣 3,000 元；特定對象與語言認證者 90%、最高新臺幣 6,000 元。以臺幣帳單為準。購買期已於 10/31 結束。API、點數、token、預付儲值、集合式平台或代購排除。",
@@ -74258,7 +74435,7 @@
       "status": "limited_availability",
       "deadline_at": "2026-11-30",
       "review_cadence": "daily",
-      "next_review_at": "2026-11-30T09:00:00+08:00",
+      "next_review_at": "2026-11-30T17:00:00+08:00",
       "eligibility": {
         "service_availability": "新竹市數位申辦平台 1323 公開列「線上申辦」，匿名進入轉新竹通登入。未確認登入後是否仍受理、能否取得案號或獲核撥。",
         "account_eligibility": "設籍新竹市、16 歲（含）至 40 歲（含）（民國 74/4/3–99/4/2 出生），自 115/8/14 起適用；一般青年 50%／上限 NT$3,000，特定對象（低收／中低收、獨立負擔家計、身心障礙、原住民、新住民、就業服務法第 24 條第 1 項各款）與文化語言保存者（原住民族語、臺灣台語、客語認證）90%／上限 NT$6,000。版本差異已解開：原計畫 115/4/1 公告訂定（竹市青年字第1150000731號）為18 歲、弱勢僅低收／中低收、總經費 70 萬元；青年發展中心 115/8/14 修正公告加碼 500 萬元、改為 16 歲並擴大 90% 對象，70 萬＋500 萬＝現行頁 570 萬元。勞工及青年處 115/5/8 公告仍是修正前版本、未同步下架。",
@@ -74268,14 +74445,14 @@
         "taiwan_note": "Yes，但限設籍新竹市且符合年齡與購買期間者；與臺北市青年 AI 工具補助為不同計畫，不得互換或重複申請。"
       },
       "unknowns": [
-        "NT$23,896（0.4%）為 11/30 01:07 台北時間公開頁讀值；停收時刻、登入後收件與個案核撥待核。",
+        "NT$8,488（0.1%）是 11/30 11:08 台北時間的公開頁快照；停收時刻、登入後收件與個案核撥待核。",
         "計畫 V4-7 §陸概述「購買後兩個月內」，§捌一與四(七)明載月費 1 個月／年費 2 個月，且月費逾 1 個月不予核撥；若遇邊界日或累積月份，請向 03-522-0557 確認個案。",
         "勞工及青年處 115-05-08 公告仍寫 18–40 歲，與 8/14 修正後的 16–40 歲並存；以 1323 與 V4-7 為現行，舊公告未撤下",
         "審核約 12 週後的撥款時程與稅務列計",
         "申辦頁的購買憑證段列法定代理人，切結書說明另列父母或配偶。個案代付資格需以市府審核為準。"
       ],
-      "summary": "設籍新竹市、16 至 40 歲（含）且在 4/2–10/31 直接向原廠買合資格 AI 訂閱者，若仍在各自的月費 1 個月／年費 2 個月期限內，可先從服務 1323 確認能否送件。11/30 01:07 市府頁列 NT$23,896（0.4%），有入口但不保證仍收或獲補助；最晚 11/30（未公布時刻），額滿或用罄先停。新購、API 額度或預付點數不可核銷。一般補助 50% 上限 NT$3,000，特定對象與語言認證者 90% 上限 NT$6,000。",
-      "verification_scope": "2026-11-30 局部複核：市府 1323 公開餘額、受理期限、入口匿名導向；比對青年中心與 V4-7 §陸／§捌的購買後期限。未登入、未送件，未核即時收件或代理付款個案。",
+      "summary": "設籍新竹市、16 至 40 歲（含）且在 4/2–10/31 直接向原廠買合資格 AI 訂閱者，若仍在月費 1 個月／年費 2 個月期限內，可先從服務 1323 確認能否送件。11/30 11:08 市府頁列 NT$8,488（0.1%），並非保留額度；最晚 11/30（未公布時刻），額滿或用罄先停。新購、API 額度或預付點數不可核銷。一般補助 50% 上限 NT$3,000，特定對象與語言認證者 90% 上限 NT$6,000。",
+      "verification_scope": "2026-11-30 局部複核：市府 1323 公開餘額、受理期限、公開入口及月費 1 個月／年費 2 個月，與青年中心計畫頁對照。未登入、未送件，未核即時收件或個案。",
       "sources": [
         {
           "url": "https://dgservice.hccg.gov.tw/serviceNotice.do?rule=guest&id=1323",
@@ -74333,8 +74510,8 @@
           "url": "https://dgservice.hccg.gov.tw/serviceNotice.do?rule=guest&id=1323",
           "label": "新竹市府服務 1323",
           "scope": "餘額、購買期、收件限制和公開入口",
-          "evidence": "11/30 公開顯示「剩餘補助經費 $23,896(0.4%)」「至115年11月30日、申請額滿或經費用罄止」；購買期至 10/31，月費購後 1 個月／年費 2 個月。線上申辦匿名轉新竹通登入。較早紀錄（11/25 01:10）：NT$24,784（0.4%）；代付段列法定代理人、切結書另列父母或配偶。",
-          "accessed_at": "2026-11-30T01:07:07+08:00"
+          "evidence": "11/30 台北 11:08 顯示「剩餘補助經費 $8,488(0.1%)」、「至115年11月30日、申請額滿或經費用罄止」，仍列線上申辦，未驗登入後收件；購買期至 10/31，月費購後 1 個月／年費 2 個月。較早紀錄（2026-11-30T01:07:07+08:00）：公開頁列 $23,896（0.4%），匿名轉新竹通登入。較早紀錄（11/25 01:10）：NT$24,784（0.4%）；代付段列法定代理人、切結書另列父母或配偶。",
+          "accessed_at": "2026-11-30T11:08:13+08:00"
         }
       ],
       "priority_score": 17.8,
@@ -108029,27 +108206,29 @@
       ]
     }
   ],
-  "latest_research_at": "2026-11-30T10:10:03+08:00",
+  "latest_research_at": "2026-11-30T11:12:41+08:00",
   "last_research_run": {
-    "started_at": "2026-11-30T10:05:30+08:00",
-    "completed_at": "2026-11-30T10:10:03+08:00",
+    "started_at": "2026-11-30T11:05:29+08:00",
+    "completed_at": "2026-11-30T11:12:41+08:00",
     "reviewed_ids": [
-      "vizard-free-monthly-sixty-video-credits",
-      "moea-aimfg-ai-learning-platform-free-courses-115",
-      "aocai-youth-ai-training-2026",
-      "loom-classroom-education-seventyfive-off-business-ai"
+      "fireworks-glimmer-sft",
+      "hsinchu-city-ai-youth-digital-tool-subsidy-2026"
     ],
-    "new_ids": [],
+    "new_ids": [
+      "nchc-iservice-academic-individual-compute",
+      "ccu-ai-server-cross-school-compute"
+    ],
     "attempted_failed_ids": [],
-    "unreviewed_existing_count": 1285
+    "unreviewed_existing_count": 1287
   },
-  "generated_at": "2026-11-30T10:10:03+08:00",
+  "generated_at": "2026-11-30T11:12:41+08:00",
   "reviewed_ids": [
-    "vizard-free-monthly-sixty-video-credits",
-    "moea-aimfg-ai-learning-platform-free-courses-115",
-    "aocai-youth-ai-training-2026",
-    "loom-classroom-education-seventyfive-off-business-ai"
+    "fireworks-glimmer-sft",
+    "hsinchu-city-ai-youth-digital-tool-subsidy-2026"
   ],
   "attempted_failed_ids": [],
-  "new_ids": []
+  "new_ids": [
+    "nchc-iservice-academic-individual-compute",
+    "ccu-ai-server-cross-school-compute"
+  ]
 }

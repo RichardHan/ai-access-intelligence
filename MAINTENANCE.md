@@ -8982,3 +8982,27 @@ R 為兩筆實質局部複核；整筆核實、只改日期、A、整筆追查�
 3. 產發署：向轉知承辦（04-22421717 #210／`paulina@tcca.org.tw`）查無任職者能否註冊、統編是否必填、哪些課可免費取證；等正式註冊說明或 12/7 短期回查。Loom：台灣 Goodstack、授權 FAQ 與含稅報價未解，待官方 FAQ 或具名報價，再回月輪替。Oracle、Couchbase、Velork 無新訊號不重刷。
 
 R 為 4 筆實質局部複核；整筆核實、僅更新維護日期、A、attempted 均 0。U=N−R；若有整筆失敗則屬 U，單一來源失敗但該 ID 有局部證據不算 attempted。保留 `discovered_at` 與政策歷史，未定位政策生效日。三組 omp `task` 唯讀 scout（`litellm/deepseek-flash-gmi:medium`）均完成；主編重開決定性官方來源，未登入供應商、註冊、送件或付款。發布驗收以 `make check`、`make check-ui`、本輪卡片、同 SHA Frontend QA／Pages 及公開內容為準。
+
+## 2026-11-30 11:05–11:12 Asia/Taipei｜N=1,289 · R=2 · A=2 · U=1,287 · attempted=0
+
+基準 11:05:29，`main`、`origin/main` 與遠端同為 `e9b2551c63729fc46deabfcb57c295a11d928a4d`；無開放 PR、未保護主線且無規則、Pages 從 `main:/` 發布。開始無維護鎖；寫前取鎖並核四檔雜湊。保留未追蹤 `omp-maintenance-prompt.md`。起始 1,160 筆未結案、3,301 則歷史、925 個首來源主機；台灣 Yes 機會 330、Unknown 717。依 queue 到期 174、七日內截止 43（交集 35）；高風險為這兩集合、最新整筆失敗 1、暫時不限量 2、官方衝突 58 的聯集 204，與到期交集 174，不是全庫付款或地區風險普查。Vizard、Loom、Oracle 與 09:05 桃園／Kiroween 已充分核對的欄位無新訊號不重讀；既有跨校紀錄多是學分、教學或校內使用，探索可獨立申請的研究算力。
+
+### 主問題與裁決
+
+- `fireworks-glimmer-sft`：台灣個人開發者想在台北 12/1 16:00 前啟動 Muse Glimmer 30B，能否用免卡優惠完成 LoRA SFT 加評估且沒有費用？舊卡說「評估採樣另計費」，暫判免訓練費非全流程免費；其他解釋是同一工作階段的評估可豁免，或用另一筆入門額度扣抵。[教材](https://docs.fireworks.ai/fine-tuning/training-api/cookbook/muse-glimmer.md)明載「In-session evaluation sampling is priced separately」及預設「80 answers」。[官方 starter](https://github.com/fw-ai-external/cookbook/blob/3e678c57a8c5e26caa9e368c4407cc3188c73212/training/examples/sft/muse_glimmer_starter.py)確認先評 base、再訓練、再評 tuned，各取樣同 40 筆；`plan` 的促銷旗標只由本機時鐘算出，`--allow-paid` 只管逾期啟動，不是開關所有費用，輸出用量也不是帳單。應在啟動前估輸入及輸出 tokens 並確認餘額適用。[定價](https://fireworks.ai/pricing)按 prefill／cached prefill／sample 計，[帳務](https://docs.fireworks.ai/faq-new/billing-pricing/how-does-billing-and-credit-usage-work)說低餘額可自動補款，和月支出上限不同；不從 [US$1 FAQ](https://docs.fireworks.ai/faq-new/billing-pricing/what-happens-when-i-finish-my-1-dollar-credit)推定台灣新戶入帳或評估一定可抵。[10/20 公告](https://fireworks.ai/blog/train-muse-glimmer-for-free)稱 SFT、DPO、RL 免費且評估另計；[現行模型目錄](https://docs.fireworks.ai/fine-tuning/models.md)只確認 SFT 促銷，[Serverless RL 範例](https://docs.fireworks.ai/fine-tuning/training-api/serverless.md)是含評估的整個付費 run，不能單憑此拆出 RL 訓練本身價格。免費起跑限 `2026-12-01T00:00:00-08:00` 前；未驗實際帳單、台灣資格、邊界時刻的後端判準。是證據補強、不是新政策。
+- `hsinchu-city-ai-youth-digital-tool-subsidy-2026`：[服務 1323](https://dgservice.hccg.gov.tw/serviceNotice.do?rule=guest&id=1323)台北 11:08 公開頁列「剩餘補助經費 $8,488(0.1%)」，較 01:07 NT$23,896 少 NT$15,408；[青年中心](https://youthhsinchu.hccg.gov.tw/youth/app/artwebsite?id=64&module=artwebsite&serno=null)仍列 11/30 或額滿／用罄，以及月費購後 1 個月、年費 2 個月。公開餘額不代表有保留、後端受理或核撥；已買合資格訂閱且尚在期限者應先確認是否收件，不再新購或儲值補助。只改快照與排程，不改截止精度或記成政策變動。
+
+### 新增、只讀與排除
+
+- `nchc-iservice-academic-individual-compute`：新機會、不是免費。公告外頁的正文未被文字讀取器帶出；原始頁找出官方[內嵌正文](https://iservice.nchc.org.tw/nchc_service/nchc_service_news_content_data.php?contentId=1101863&newsId=79289&type=detail)，明載「原申請資格為隸屬學術機構之在職人員」，加入經教授／教師推薦的在學學生，須蓋系所或單位章。公告 8/18、施行 9/1、收錄 11/30，寫入一則資格歷史。[計畫說明](https://iservice.nchc.org.tw/nchc_service/nchc_service_qa.php?target=16)要求核准後購額，[計價](https://iservice.nchc.org.tw/nchc_service/nchc_service_qa.php?target=54)標晶創26 H200 NRQ 學術 NT$60／GPU 小時、企業與個人 NT$150、HFS 另計。不是 `nchc-teaching-free-compute`（教師課程）或 `nchc-university-ai-compute-discount-2026`（校級限期）。
+- `ccu-ai-server-cross-school-compute`：新機會。[申請頁](https://it.ccu.edu.tw/p/426-1009-71.php?Lang=zh-tw)及管理辦法明列跨校類別；四折的單張 H200 每小時 NT$48，與校內二折不同。學生僅作成員；[表單](https://it.ccu.edu.tw/var/file/9/1009/img/2290/540370567.pdf)要求跨校類別附證明、費用由所列經費支應，經費未撥或核銷未通過等情形由申請人負清償責任。9/21 是辦法通過日，不等於查到首日投入服務；未加政策變動。
+- `ntu-rtc-local-ai-multimodal-workshop-2026`：只讀，[單堂公告](https://www.dlc.ntu.edu.tw/2026/11/13/local-ai-workshop-05/)仍 11/30 12:00；[表單](https://forms.gle/4uaiyRFharpH9EwG9)截止前可讀到他校師生及其他欄位，但沒有後端收件證明，通知日期差異仍在。`jenni-free-daily-ten-autocomplete-lifetime-workflows`：只讀，定價的共用 5 次與計費文件的 3 edits／5 chat 分列仍未解，補全午夜太平洋時間不變。兩筆不刷新。
+- `uedu-cross-university-free-ai-teaching-platform` 重複，沿用課程／校級代付資料，非一般推論 API；TAICA 既有學分方案不當算力。宜大資源入口列的 AMD-ITRI 已有卡、各梯已過收件，等 2027 具名公告。國網高階算力場域案是國內企業、9/30 17:00 已結束收件；一般 iService 與中正卡不承諾能趕上 Fireworks 期限。
+
+### 下次查核（依決策價值）
+
+1. 採日內事件點回查：`ntu-rtc-local-ai-multimodal-workshop-2026` 台北 11/30 12:00 後讀同一份表單與單堂公告，沒有延期便依公告結束申請；`hsinchu-city-ai-youth-digital-tool-subsidy-2026` 查 1323／青年中心是否提前停收，跨日後若無展延退出每日。按前輪時點查中華科大、HeyGen、Firebase、Cloudflare、Foundry、Kiroween，不刷新同一份未改文件。
+2. `fireworks-glimmer-sft`：台北 12/1 16:00 前後核對模型目錄、定價與官方公告有無展延；用官方書面或去識別的台灣帳戶明細確認評估、跨界續跑和 US$1 適用。先查付款 SKU，再查 DPO／RL；日期屆滿不代表有償 API 停用。
+3. `taiwan-nchc-ai-rap-platform-grant`：12/7 或有具名新梯次時開 [AI RAP](https://rap.genai.nchc.org.tw/) 與 iService，確認是否仍可申領 NT$20,000、對象與到期，既有 ID 不另建。一般 iService／中正算力按月輪替；前者詢 iService 個人帳務、後者在資訊處釋出範例或承辦具名答覆時查跨校證明及容量。Jenni 只在帳戶扣抵或官方統一說法出現時重讀。
+
+R 為兩筆實質局部複核；整筆核實、只改日期與整筆失敗皆 0。A 為兩項機會、無新增政策卡或觀察線索；U=N−R，包含兩筆只讀，整筆失敗若有亦屬 U。3 組 omp `task` 唯讀 scout（`litellm/deepseek-flash-gmi:medium`）均已完成；主編重開決定性來源，未登入供應商、註冊、送件或付款。發布驗收以 `make check`、`make check-ui`、四張卡和本輪更新篩選、同 SHA Frontend QA／Pages 及公開資料實際內容為準。
