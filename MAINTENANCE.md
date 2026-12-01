@@ -9443,3 +9443,34 @@ R 為 10 個已實質更新的局部複核 ID，整筆核實、整筆追查失�
 下一輪：① `fireworks-glimmer-sft` 台北 12/1 16:00 後對讀 [cookbook](https://docs.fireworks.ai/fine-tuning/training-api/cookbook/muse-glimmer.md) 與[定價](https://fireworks.ai/pricing)。截止前實讀為 `2026-12-01T00:00:00-08:00` 前啟動、評估另計；找跨窗續跑與新啟動帳務分流，不開工作。② Together 每日留意研究邀請條款或客服書面澄清入帳組織、豁免、台灣資格；StackOne 等具日期的 Gateway 專用條款／公告指明 Starter 達額分流。③ 南大到點查主辦及公開表單；兩課等主辦公告／錄取／回放，結案後等新梯次。④ MiniMax 12/9 查 Usage 或方案比較是否明列免付費帳戶，之後按月；TRC 12/7 或不再超額候補時查；GitHub 待 Sponsors 增台灣、Cloudflare 待列 Workers AI 或更改付款條件。
 
 正式佇列 6 個既有 ID，3 筆實質局部複核、3 筆只留交接；另有 Fireworks 預讀及 TRC 去重。整筆核實、整筆失敗、僅改日期、移除、新卡及新增政策歷史均 0；新證據和卡片釐清不當成已定位的政策變更。U=N−R，包含只留交接，若有整筆失敗亦屬 U；attempted 是 `attempted_failed_ids` 去重數。主 `openai-codex/gpt-6.2-sol` 使用 `read`、`web_search`、公開 HTTP GET；omp `task` 三位唯讀 `scout`（`litellm/deepseek-flash-gmi:medium`，只得日期）均完成。未登入、送件、付款或呼叫供應商服務。驗收：`make check`、`make check-ui`、三卡及本輪／免費／台灣篩選、同 SHA Frontend QA／Pages 與公開資料及卡片。
+
+## 2026-12-01 09:05–09:11 Asia/Taipei｜N=1,296 · R=4 · A=0 · U=1,292 · attempted=0
+
+起始 `main`／`63ea74c612246740fb1f40719b8bbab32c3c607a`＝`origin/main`；無 `AGENTS.md`、開放 PR、主線保護或適用 ruleset。Pages 從 `main` 根目錄發布；前批同 SHA 的 Frontend QA、Pages 均成功。寫前取得維護鎖，保留未追蹤的 `omp-maintenance-prompt.md`。
+
+切片 09:05:44：1,296 筆／3,328 條歷史（1,233 個 ID），非結案 1,149；複核到期 200、七日內硬期限 31、已過硬期限 0。高風險代理 351，與複核到期交集 87：七日內硬期限、衝突狀態、暫時不限量、REGION-LOCKED，或摘要／費用／續費／資格含續約、扣款或加值訊號；可能命中否定句。開發者 view 723、教育 162、非營利 6；provider 只填 19 筆，首來源網域作弱代理（NSTC 22、AWS 17、Kaggle 16）。優先逾期 Qodo、長榮大學，再查兩筆久未輪替案例，探索台灣非營利 AI。Together、MiniMax、南大一般組及 StackOne 早班已查，無新訊號不重讀。
+
+### 主問題：台灣軟體團隊能否憑 FAQ 讓 Qodo 免卡試用審查私有 repo，而不必另確認訓練條款？
+
+舊卡稱「定價 FAQ 與一般條款 §4.4 分別描述審查程式碼及客戶資料用途」，未給出授權前的決策。預判不能做概括保證；替代解釋是 FAQ 對工作區程式碼另有具體約束，或試用另適用商業條款。區分證據是試用方案身分、條款資料定義、企業例外及零保留對象。
+
+- `qodo-fourteen-day-unlimited-trial`（局部發布）：[定價](https://www.qodo.ai/pricing/)「Qodo does not train models on your code. Your code is used only to generate reviews for your team.」[一般條款](https://www.qodo.ai/terms/)（標 2025-02-17）§4.3 含從帳戶擷取的資料，§4.4 授權「to train and improve the Platform’s, the Qodo Models and Services’ performance」。條款也援引定價等規則；公開資料未裁決 FAQ 是否限制試用授權，亦不證實際訓練。
+- [使用文件](https://docs.qodo.ai/pricing-and-usage.md) 稱試用「not a separate plan or tier」，14 天、每日工作區 100 次、00:00 UTC 重置，不等於定價所稱不限。[商業條款](https://www.qodo.ai/business-terms-of-service/)（標 2026-01-07）§4.4 明寫不得訓練，有客戶專屬環境改善及書面微調例外；Enterprise 以上或離線訂單適用，已簽 PoV 另依協議，不能外推免卡自助試用。
+- [安全說明](https://www.qodo.ai/blog/qodo-security-our-commitment-to-data-privacy-and-security/) 限定 OpenAI 零保留為「paying customers」，不證 Qodo 索引、日誌、其他模型或自助試用。[Trust Center](https://trust.qodo.ai/) 公開面未列試用承諾；Privacy Policy 主要管個資。[整合文件](https://docs.qodo.ai/code-review/troubleshooting/review-comments-not-appearing.md) 列「Private repositories require explicit access」；其中 30 次的範例日誌不證上限改變。先取得工作區適用的書面不訓練與留存範圍、內部授權，否則只用獲准的非敏感 repo。台灣帳戶、實際訓練及日限執行未核；未定位政策變動。
+
+### 其他裁決
+
+- `photoroom-sandbox-production-separated`（局部發布）：[定價 FAQ](https://www.photoroom.com/api/pricing) 分列 Image Editing 沙盒與新戶 10 次正式 Remove Background。[Basic](https://docs.photoroom.com/remove-background-api-basic-plan/sandbox-mode.md) 與 [Plus](https://docs.photoroom.com/image-editing-api-plus-plan/sandbox-mode.md) 均寫「1,000 free calls by month to the Image Editing API」及每日 100；不能相加，也不足以證明底層共用計數器。修正舊摘要與來源 scope 過度肯定的說法；App 自助不含 API，Enterprise 錢包例外。台灣、實帳、兩端點實際扣池未知。
+- `scrapingbee-trial-one-thousand-credits`（局部發布）：[定價](https://www.scrapingbee.com/pricing/) 列試用 1,000 credits；[一般條款](https://www.scrapingbee.com/terms-and-conditions/) 正文標 2024-07-15，§6「Use of the API or the Services for personal purposes is strictly forbidden.」§4 代表公司須提供有效 VAT number。Hobby 方案名及免卡註冊均不證純個人用途豁免。§8.a 限期未列天數，期滿寄通知、續用才填帳單；§8.b 付費定期續約，[11/18 指南](https://help.scrapingbee.com/en/article/manual-auto-renew-subscription-1t3adu8/) 另列單戶／團隊達 98% 提前續約，餘 2% 結轉。不是本輪新政策。
+- `adobe-express-nonprofit-annual-250-generative`（重複候選更新原 ID）：[台灣頁](https://www.adobe.com/tw/nonprofits.html) → [專用表單](https://www.adobe.com/nonprofits/apply-express.html)，公開渲染頁 Country 列「Taiwan (Province of China)」。另一 Chrome 路徑元素等待逾時、直接取用回 403；渲染證據只證列台灣，不證可完成提交或通過。[官方條款](https://www.adobe.com/cc-shared/fragments/nonprofits/nonprofit-terms#nonprofit-terms) 接受「officially recognized as a charitable or nonprofit organization in your country」，明列 501(c)(3) 是美國例子，不照抄行銷頁作為台灣要求。Goodstack 逐人核驗、最多 50 席、每月 250 點、一年免卡不自動續；台灣文件採認及個案未知。[TechSoup](https://support.techsoup.org/hc/en-001/articles/46182001418907-Adobe-Express-No-Longer-Available) 稱自 2025-09 停止舊管道、原驗證不沿用；[Adobe Help](https://helpx.adobe.com/buying-programs/non-profit.html) 確認 Express 直申、Creative Cloud 另走合作管道。補記已知月份的事件，台灣選項加入日未知。
+- `cjcu-google-ai-creative-workshop-2026`（只留交接）：[單場](https://eweb.cjcu.edu.tw/act/act.aspx?id=20322) 53 人報名、48 席核准 48，[索引](https://eweb.cjcu.edu.tw/act/ActiveList.aspx?siteid=B2800) 仍額滿，無公開候補入口；12/10 名義期限不表示受理。未為人數快照刷新。`fireworks-glimmer-sft`（預讀）：[cookbook](https://docs.fireworks.ai/fine-tuning/training-api/cookbook/muse-glimmer.md) 仍列 12/1 台北 16:00 前啟動，評估另計；不能提前確認結束或續跑帳務。
+- 新機會探索零新增：Canva 非營利 AI 已是 `canva-nonprofit-ai-free`；Microsoft 免費 Copilot Chat 與另購完整 Copilot 已是 `microsoft-365-nonprofit-business-basic-300-free-copilot-chat`，不將全球美元附加價推給台灣。TechSoup Taiwan 轉介與顧問服務無獨立 AI 優惠；待有具名台灣 SKU、福利與條款再開。Canva 配額改版後對讀 AI help 的 Standard 與各成員月額；Microsoft 早班已查，等台灣非營利附加元件價或正式付款條件。
+
+### 下一輪入口
+
+1. `fireworks-glimmer-sft`：12/1 台北 16:00 後對讀 cookbook 與 [定價](https://fireworks.ai/pricing)，判別逾期新啟動是否回標準費率，以及跨窗續跑、另計評估與帳戶折抵。未跑工作；明確結束後待新促銷。
+2. `qodo-fourteen-day-unlimited-trial`：每日看 [一般條款](https://www.qodo.ai/terms/)／[Trust Center](https://trust.qodo.ai/) 是否新增適用自助試用的書面不訓練、保留例外與日上限公告；不重刷無變動頁。Together／StackOne 的帳務缺口沿用前一則書面條款觸發。
+3. `cjcu-google-ai-creative-workshop-2026`：12/10 前依單場與索引追候補或「報名中」；若無，逾期查結案，下一梯再入日佇列。南大於截止後查普通組表單分流。
+4. `adobe-express-nonprofit-annual-250-generative`、`photoroom-sandbox-production-separated`、`scrapingbee-trial-one-thousand-credits` 按月輪替（2027-01-01）：分別找 [Goodstack](https://help.goodstack.org/) 台灣文件採認、Photoroom 帳戶級沙盒計數器、ScrapingBee 試用到期日與台灣公司稅籍接受條件。不登入試驗；Adobe 主機 403 不算整筆失敗，表單下一步待公開文件或取用改善時再核。
+
+正式逐 ID 研究 6 筆（4 筆實質局部發布、2 筆交接），另 Canva／Microsoft 去重、TechSoup 轉介排除。R 為 `reviewed_ids`，A 為 `new_ids`，attempted 為 `attempted_failed_ids`；三集合互斥，U=N−R，含只留交接、未選及若有的整筆失敗。整筆核實、整筆失敗、僅更新日期、移除和新卡各 0；新增歷史事件 1，不是新政策卡。主 `openai-codex/gpt-6.2-sol` 用 `read`、`web_search`、Playwright／Chrome；omp `task` 三個唯讀 `scout` 實際為 `litellm/deepseek-flash-gmi:medium`，皆完成。未登入供應商、送件、付款或啟用試用。發布依 `make check`、`make check-ui`、四卡互動預覽、同 SHA Frontend QA／Pages 與公開 JSON、畫面核對。
