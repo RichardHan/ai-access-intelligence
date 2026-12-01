@@ -9507,3 +9507,37 @@ R 為 10 個已實質更新的局部複核 ID，整筆核實、整筆追查失�
 5. `nchc-teaching-free-compute` 按月重看 HFS、教學 GPU 與免費額度；校級舊梯及 NVIDIA 等有日期新 CFP 或可讀送件頁。Qodo、Together、StackOne 的書面證據缺口沿用上輪。
 
 逐 ID 七筆：三筆實質局部發布、四筆只留交接。N 取起始 ID；R、A、attempted 各取 `reviewed_ids`、`new_ids`、`attempted_failed_ids`，互斥；U=N−R，含只留交接及若有的整筆失敗。整筆核實、整筆失敗、純日期變更、移除與新卡均 0；歷史新增兩件具日期事件。主 `openai-codex/gpt-6.2-sol` 用 `read`、`web_search`、本機腳本與 Chrome；omp `task` 三位唯讀 `scout`（`litellm/deepseek-flash-gmi:medium`）均完成，worker 查閱精度只到日期。未登入供應商、送件、付款或用額。驗收：`make check`、`make check-ui`、三卡／本輪／台灣篩選、同 SHA Frontend QA／Pages、公開 JSON 與卡片。
+
+## 2026-12-01 11:05–11:10 Asia/Taipei｜N=1,296 · R=5 · A=1 · U=1,291 · attempted=0
+
+起始 `main`／`1d59d8a0b10fce6a6ee102d76d62d74891182a1c` 與 `origin/main` 相同；無 AGENTS.md、開放 PR、主線保護及適用規則；Pages 取 main 根目錄。前一 SHA 的 Frontend QA／Pages 成功。起始無鎖，寫入前已取鎖；唯一起始未追蹤 `omp-maintenance-prompt.md` 保留。
+
+11:05:45 起始切片：1,296 筆、3,331 條歷史／1,233 ID；queue 非結案 1,149、到期 203、七日硬期限 31、已過硬期限 0。以非結案內七日硬期限、狀態含 `conflict`、暫時不限量、`REGION-LOCKED` 或摘要／費用／取消／資格／風險命中「扣款、續約、加值、auto-renew、auto-reload、automatically charged」作粗略高風險篩查義，得 403，與到期交集 92（含否定或規則說明，不等於 403 筆實際會扣款）。首來源網域前三 NSTC 22、AWS 17、Kaggle 16；僅 19 筆填 provider，網域非可靠供應商總數。ID／標題字串 student 50、nonprofit 36、startup 141、compute 29、maintainer 2；本輪補開源維護者取得路徑研究。10:14 班的 DataCamp／AWS／Atlassian 以及較早班的 Qodo、Together、StackOne 和 Adobe 不重刷；Fireworks 只預讀未提前標過期。
+
+### 主問題：台灣 Kiroween 參賽者，現在申請的 4,000 點能不能排入交件計畫？
+
+舊卡：「可在台北 12/2 04:00 前申請……不保證核發」「不要等點數才開工」。預判可依時申請但不可依賴；替代解釋是規則與賽事 FAQ 的「48 business hours」已包含發碼，且通用證件清單等同本活動可驗。分看 §3 地域與身分、§4 額度、實際表單、獨立驗證流程、兌換／交件。
+
+- `kiroween-2026-hackathon-4000-credits`（局部發布）：[正式規則](https://kiroween.devpost.com/rules) §3 排除名單未列台灣、§4 申請至 12/1 12:00 PT（台北 12/2 04:00）。[表單](https://forms.gle/ykuadfNyNdWdbJfH9) 11:07:55 可見提交按鈕，但「not guaranteed … while supplies last」，未送出，也不證後端收件、餘額或地區模型。[FAQ](https://kiroween.devpost.com/details/faqs) 稱「We review requests and send credits within 48 business hours」；[點數專頁](https://kiroween.devpost.com/details/credit-info) 分「within 48 business hours」審查、「within 3 business days of completing your ID check」寄碼，並稱期限前送件可於截止後續審。即使已驗也可能無碼，勿等點才開工；不領點也能按規則於台北 12/5 06:00 前用現有 Kiro 方案交件。12/4 PT 兌換未列時刻，不套用交件鐘點；逾期碼不補，已兌換至台北 2027/1/1 15:59。同 email 的不同登入方式可能是不同帳戶，點兌換連結前先看帳戶。
+- [Devpost 驗證文件](https://help.devpost.com/article/309-verifying-your-id-to-receive-hackathon-credits) 列有效政府相片證件，非英文字母證件優先以護照實印英文拼法，並明說「Passing the check doesn't guarantee a code」。[Didit 台灣覆蓋](https://didit.me/solutions/countries/taiwan/) 11/26 版列護照、身分證、駕照等；[Didit 設定文件](https://help.didit.me/documents-coverage/supported-documents-and-countries) 明示「set per workflow」。一般可讀不等於活動開啟或可通過。首次補得文件，未定位政策改變，不寫事件。
+
+### 其他裁決
+
+- `runway-referral-two-paid-months`（局部發布）：[推薦說明](https://help.runwayml.com/hc/en-us/articles/45681304402707-How-do-I-use-referral-codes) 7 天內付費、雙方至少滿兩月各得 1,000 點；[點數](https://help.runwayml.com/hc/en-us/articles/15124877443219-How-do-credits-work)「Runway credits will never appear in your API credits, and vice versa」，效期表未列推薦點。[定價](https://runway.com/pricing) 預設年繳，文字版使月繳藏起來；Chrome 實點 Monthly 才看見 US$15/月、625 點、`starter-monthly`。舊月價未變，不採 worker「只剩年繳」推測；每人兩月 US$30 未稅仍只適用月繳。台灣過卡、推薦點效期與促銷疊加未知。
+- `runway-black-friday-first-year-2026`（新增，從 Runway 輪替案發現）：[專用條款](https://runway.com/code-terms/bf2-yearly-30off-terms)「30% off the price of the first twelve (12) months」，2026-11-27 00:00 至 12-01 23:59 PT（台北 12/2 15:59 止）；不是推薦獎勵、不適用 API／App Store／Google Play、不可疊加其他促銷。Standard 首年按折後月均 US$8.40 × 12＝US$100.80 未稅；不是逐月扣款。次年按當期標準年費自動續，現行標準等效 US$144/年非承諾下年價格。台灣讀者只在結帳確有折扣、願意付全年且確認續約後購買。條款明載起始日，另寫一件歷史；首次查閱日不是開始日。
+- `alibaba-ai-catalyst-split-cloud-token`（局部發布）：[活動頁](https://www.alibabacloud.com/en/startup/ai)「Up to 2B free Model Studio tokens. Up to $120k cloud credits support. POC coupons.」；[條款 §1.3](https://www.alibabacloud.com/startup/terms-and-conditions)「configured for selected services」或「specifically designed for Alibaba Cloud Business Support」。條款不是可折抵推論的正面清單；4–5 個工作日是成功申請通知，不是實際入帳。台灣新創先確認書面核准的 SKU／模型／區域／效期及抵扣順序，不把上限當發放。個人版已過的五折另案 01:08 已查，不重寫。
+- `huggingface-community-gpu-grant-watch`（探索去重、原卡局部發布）：[硬體文件](https://huggingface.co/docs/hub/spaces-gpus) 指 Space 設定，[官方 Skills](https://github.com/huggingface/skills/blob/main/skills/huggingface-spaces/references/grants.md) 寫「Submit a Community Tab discussion」「Approval can take days」；用完免費名額者可先放免費 Static Space，核准後才切 Gradio，未核兩入口是否等效或帳號能否切。不拿 Space 專屬硬體當 API／CI credits，也不先開付費 GPU。
+- `ai-easy-learn-12-1-agent-intro-2026`（局部發布）：[主辦表](https://www.accupass.com/organizer/detail/2509011403367735561130) 把單場列 Upcoming；[活動頁](https://www.accupass.com/event/2611220448431990581999) 免費、台北 20:00–21:00，Chrome 匿名頁看不到可確認的即時取票控制。不是證實停收，也不沿用「下一步啟用」作現況。21:00 是活動到期，非取票截止。
+- `iii-nvidia-multi-node-agentic-ai-acceleration-2026`（只留交接）：[活動頁](https://event.netmag.tw/2612nv/?source=iiii) Chrome 顯示 12/7 12:00 截止、公司或機構信箱與人工審核；[表單](https://form.jotform.com/263036153367052) 「教授和學生身分請填學校信箱」。與現卡相符，隱藏停收模板不是已截止；未驗實際席次。`fireworks-glimmer-sft`（只預讀）：[cookbook](https://docs.fireworks.ai/fine-tuning/training-api/cookbook/muse-glimmer.md) 仍列台北 12/1 16:00 前啟動與「In-session evaluation sampling is priced separately」；跨窗續跑及延長未證。
+
+開源探索三候選：HF 去重照上；[OpenRouter](https://openrouter.ai/startups) 必須是全職新創並有合作夥伴推薦鍵，與既有 `openrouter-startup-referral-three-five-conflict` 重複，[條款](https://openrouter.ai/startup-program-terms) 的 US$5,000 上界不取代公開頁 US$3,000，非維護者軌。GitHub Secure Open Source Fund 排除（無現有 ID）：[基金](https://github.com/open-source/github-secure-open-source-fund) 與[表單 §35](https://forms.office.com/r/YN3MWEKQ5m) 都要求居住於 Sponsors 地區；[清單](https://docs.github.com/en/sponsors/getting-started-with-github-sponsors/about-github-sponsors) 未列台灣。初次文字入口空，由表單替代渲染讀到聲明。表單可讀不推翻地域限制；這不是 Copilot 維護者個人福利，也不是一般 AI API 點數。不新增 watchlist 卡，重新入列的訊號是 Sponsors 新增 Taiwan 或基金提供具名例外。
+
+### 下一輪入口
+
+1. `fireworks-glimmer-sft`：12/1 16:00 後對讀 [cookbook](https://docs.fireworks.ai/fine-tuning/training-api/cookbook/muse-glimmer.md)、[定價](https://fireworks.ai/pricing) 和 [Serverless 訓練](https://docs.fireworks.ai/fine-tuning/training-api/serverless.md)。分別查逾期新啟動、期限前已起訓但之後完成、評估另外扣費；不開工作。無延期且明確結束後移出日佇列。
+2. `kiroween-2026-hackathon-4000-credits`：台北 12/2 04:00 後對讀 [表單](https://forms.gle/ykuadfNyNdWdbJfH9)、[點數專頁](https://kiroween.devpost.com/details/credit-info)、[公告](https://kiroween.devpost.com/updates)。查停收和逾申請日寄碼是否有補兌鐘點或例外；切開新申請關閉、已申請後續與主賽交件，不查個人身分。
+3. `runway-black-friday-first-year-2026`：台北 12/2 15:59 後查專用條款及實際年繳定價是否仍顯折扣、有無延期；無信號則結案。`ai-easy-learn-12-1-agent-intro-2026` 12/1 21:00 後對讀單場及主辦列表找結案或回放；`iii-nvidia-multi-node-agentic-ai-acceleration-2026` 12/7 截止或提前停收時查活動頁及表單。
+4. `atlassian-nonprofit-annual-twentyfive-ai`：12/2–3 留意 [Rovo 用量](https://support.atlassian.com/rovo/docs/rovo-usage-limits/) 零元席次的超額計費、付款條件與首次帳期；上輪 AWS／DataCamp 等具名文件更新再追。
+5. `alibaba-ai-catalyst-split-cloud-token`、`runway-referral-two-paid-months` 一般按月，前者找核准服務清單、後者等客服點數效期／疊加答覆；`huggingface-community-gpu-grant-watch` 依原下次 12/7 查兩入口是否合併及 Static 轉換有無付費門檻。GitHub／OpenRouter 只在地域或專用維護者入口有新訊號時重查。
+
+正式既有研究 7 ID（5 筆局部實質發布、2 筆交接），新增研究 1 筆，另探索有兩個重複候選（HF 含於 R、OpenRouter 只留交接）、一個排除。R/A/attempted 分別對 `reviewed_ids`、`new_ids`、`attempted_failed_ids`，互斥；U=N−R，含只留交接及若有的整筆失敗。整筆核實、整筆追查失敗、純日期變更與移除各 0；歷史事件新增 1，非政策卡。主 `openai-codex/gpt-6.2-sol` 用 `read`、`web_search`、本機 Python／Playwright Chrome；omp `task` 三位唯讀 `scout` 實際 `litellm/deepseek-flash-gmi:medium`，均完成。未登入供應商、送件、付款或啟用服務。發布證據依同 SHA Frontend QA、Pages 與公開站實際資料及卡片核對。
