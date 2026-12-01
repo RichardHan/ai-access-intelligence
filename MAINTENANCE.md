@@ -9801,3 +9801,31 @@ R 為 10 個已實質更新的局部複核 ID，整筆核實、整筆追查失�
 3. `memobase-free-credit-operation-conflict` 日查具名用量與錯誤說明的新訊號，不重試 401。`google-deep-review-two-free-weekly` 回月輪替；待公開 FAQ 或 `GetUserQuota` 文件連結網頁／API 計數、台灣帳戶及 Web 上傳限制，不為查證登入或開帳務。`taiwan-adi-ai-compute-115` 結案，等新年度梯次。
 
 口徑：R=4 均為有實質變更的局部成功；整筆核實、整筆失敗、僅日期、移除均 0。只交接與探索不計 R，除已修正的 ADI 重複卡。U=N−R，R／A／attempted 互斥；保留 ID、`discovered_at` 與既有歷史，追加 1 筆按原定時程停收事件。主模型 `openai-codex/gpt-6.2-sol`；omp `task` 三位唯讀 `scout`（`litellm/deepseek-flash-gmi:medium`）完成。主編重讀決定性來源，未登入供應商、送件或付款。發布驗收：`make check`、`make check-ui`、代表卡片、同 SHA Frontend QA 與 Pages、公開資料及卡片。無排程。
+
+## 2026-12-02 05:05–05:10 Asia/Taipei｜N=1,299 · R=4 · A=0 · U=1,295 · attempted=0
+
+起始 `main`／`88d7187d0ca0d4edb52dfc983ac0a90b0dde2dfb` 同 `origin/main`，remote 為 `RichardHan/ai-access-intelligence`；保留未追蹤 `omp-maintenance-prompt.md`。無 AGENTS.md、開放 PR 或主線保護／規則；Pages 從 main 根目錄發布。05:06:50 取得獨佔鎖。起始 3,345 歷史事件／1,234 ID；可行動 1,143、複核到期 186、七日內硬期限 24、已過硬期限未結案 0。高風險粗篩 744、與到期交集 113：排除結案，抓七日內或已過硬期限、狀態含 conflict、暫時不限量、限地，或摘要／費用／取消備註／存取／資格含扣款、續訂、續費、超額、綁卡、信用卡、付款方式、auto-renew；含否定句。首來源以國科會 22、AWS 17、Kaggle 16 居前；機會 1,080、政策 50、觀察 169，分類多落在 FREE／QUALIFICATION；台灣開源維護者替專案支付推論費的支持路徑仍少。04:12 批次四筆、Fireworks 登入牆與 Memobase 401 無新訊號不重讀。
+
+**主問題：台灣學員若要為三個月 AI Pro 報讀 Google AI Professional Certificate，能否走還有效的優惠，還是 11/6 已停收？** 開場優先臨近的 Lovable，B 找到 Google 新入口後改以付款決策為主。舊卡稱「依現行條款兌換窗口已結束」；暫判台灣頁只是未同步。要推翻，須有明列不同期間、Taiwan 且由課程直接連結的正式條款。
+
+- [舊版條款](https://one.google.com/offer/terms-and-conditions/google-career-certificates)仍「must be redeemed by November 6, 2026」。舊 URL 原文改寫留在 `official_term_rewritten_same_day`：2026-11-06 Wayback 08:08Z 仍寫 1/1、10:50Z 已寫 11/6，Last updated 未改。
+- [新版條款](https://one.google.com/offer/terms-and-conditions/google-career-certificates-2026)「Last updated: November 9, 2026」「between November 9, 2026 and January 31, 2027」，逐字列「Taiwan」。[Coursera 課程](https://www.coursera.org/google-certificates/google-ai)「3-month no-cost trial of Google AI Pro (terms apply)」直連新版；助學金學員無此福利，FAQ 指 Launch App 由授權夥伴發碼、在 one.google.com 兌換。美加課程 US$49/月不當成台灣報價。
+- [台灣行銷](https://grow.google/intl/zh-TW_tw/ai-professional/)寫 1/1 前但 href 指舊版；[美國行銷](https://grow.google/ai-professional/)也寫 1/1 但 href 指新版。有明確日期的新梯次，不是舊 URL 延期；維持 `terms_conflict`，不設單一倒數，不保證台灣行銷路徑或 1/1 後適用。已有課程權限者從課內核對碼與 Google One 結帳；未報名者先問課程方。三個月自兌換起算，不是免費課程或 API。須合格付款方式，不在期滿前取消會續費；台灣公開 AI Pro 5 TB 標 NT$650/月，實扣未核。
+
+**其他刊登局部複核：**
+
+- `aicollective-taipei-lovable-office-hours-2026`：[Luma](https://luma.com/aic-ta-12-7_main)一對一 19:00–22:00、12 席各 15 分鐘、Standard 免費且須審核，票種未列即時餘位與停收；[ACCUPASS](https://www.accupass.com/event/2610241141411518111327)另場 19:00–21:00 明寫「每位參加者免費獲得 Lovable Pro 方案 1 個月…含 100 Lovable credits」「兌換方式會在 Kickoff 當天說明」。同主持人不等於同一票及福利；Luma 未公布 Pro，不是主辦明示排除每一位 Luma 學員。舊 `12-6` Luma 路徑轉同頁；ACCUPASS 首次註冊連結帶 referral code，不是 Pro 碼。Chrome 未取得即時票況。
+- `gamma-free-credits-taiwan-unverified`：[額度](https://help.gamma.app/en/articles/7834324-how-do-credits-work-in-gamma)仍列新戶 400、Free 不刷新、推薦 200／次。[加購](https://help.gamma.app/en/articles/12466653-how-do-i-purchase-more-credits)「never turned on by default」，管理員在餘額為零啟用即扣，商店帳務不支援；付費方案到期和 cancellation date 的一年起算仍不同。[原生 App](https://help.gamma.app/en/articles/11016450-does-gamma-have-a-mobile-app)限美加，手機網頁是獨立入口，台灣新戶領點未核。
+- `pitotech-taichung-llm-digital-twin-2026-12-07`：主辦表單必填「我同意接收來自皮托科技最新消息與其他通知，並可隨時取消訂閱」；登記信仍待審查，不收現場報名。主編課程文字入口 HTTP 500、worker 繁中替代也 500；主編 05:08:15 前 curl 英文原網址回 200 有「免費」字樣，決定性表單另可讀。保留來源追查時間與原因，不列整筆失敗。
+
+**只交接及探索：** `cjcu-google-ai-creative-workshop-2026` 單場 53 報名、48 核准／48 席，索引仍額滿；不憑 12/10 名義期限或報名數變動認定釋位。`coreweave-distillation-private-preview` [定價](https://coreweave.com/forge-pricing/post-training)只承諾「when used as part of the Model Distillation workflow during Private Preview」，[產品頁](https://coreweave.com/products/coreweave-forge/model-distillation)仍「You pay standard rates」。或為私測與標準費率分流，不推定各帳戶、正式部署或工作流外免費。兩筆不刷新日期。
+
+開源探索：GitHub Copilot Pro 去重 `github-copilot-free-teachers-maintainers`（編碼助理並非專案 API）；Hugging Face 去重 `huggingface-community-gpu-grant-watch`（Space 硬體，12/1 已核；個人 Gradio ZeroGPU 另卡）。[Microsoft OSS Azure credits](https://opensource.microsoft.com/azure-credits/)逐字「The application form is not currently open」，排除，等恢復直接申請。[Cloudflare Project Alexandria](https://www.cloudflare.com/lp/project-alexandria/)僅留本段觀察：需認可開源授權、非營利運作及有效付款方式；Workers／Pages requests、R2 不等於 Workers AI Neurons。[部落格](https://blog.cloudflare.com/expanding-our-support-for-oss-projects-with-project-alexandria)資格用 and/or，申請以現行頁較窄文字為準。等官網明列 Workers AI／AI Gateway、台灣專案帳戶及超額規則再建卡。台灣既有培育和學術算力並非維護者 API 預算；無可刊登新案例。
+
+**下輪依決策價值：**
+
+1. `google-ai-professional-certificate-tw-pro-3mo`：日查台灣 Grow 註腳 href、[課程 FAQ](https://www.coursera.org/google-certificates/google-ai)或具名 Google 支援公告有無釐清台灣領碼、1/1 至 1/31 及截止時區。`runway-black-friday-first-year-2026` 台北 12/2 15:59 後查看[條款](https://runway.com/code-terms/bf2-yearly-30off-terms)有無展延。
+2. `aicollective-taipei-lovable-office-hours-2026` 日查 Luma 停收、ACCUPASS 票況及兌換公告（既有帳號、時限、綁卡續費）；活動過後低頻或待公告。`pitotech-taichung-llm-digital-twin-2026-12-07` 12/3 優先查表單停收、席次、有無不勾通知的登記途徑。`cjcu-google-ai-creative-workshop-2026` 等[索引](https://eweb.cjcu.edu.tw/act/ActiveList.aspx?siteid=B2800)候補／釋位或校方明示考照價。
+3. `gamma-free-credits-taiwan-unverified` 等官方補台灣 App／網頁及「取消日」定義；`coreweave-distillation-private-preview` 等定價 FAQ 或具名私測條款明列工作流、帳戶、部署費率。重大衝突日查新訊號，穩定案回月輪替。Kiroween 點數新申請及 115 年 ADI 結案；Fireworks 等公開帳務文件，不重刷登入牆。
+
+口徑：既有 6 ID，4 筆實質修改的局部成功，2 筆不動、只交接；整筆成功、僅日期、移除、整筆失敗皆 0。R／A／attempted 互斥，U=N−R。保留所有 ID、`discovered_at` 及既有歷史，追加 1 筆定日的新梯次事件。主模型 `openai-codex/gpt-6.2-sol`，三位 omp `task` 唯讀 `scout`（`litellm/deepseek-flash-gmi:medium`）完成；查閱時間以本機為準。使用 `read`、`web_search`、curl／Python HTTP／Chrome，未登入供應商、送件或付款。驗收為 `make check`、`make check-ui`、代表卡片、同 SHA Frontend QA 與 Pages 及公開資料／卡片；無排程。
