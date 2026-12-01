@@ -9414,3 +9414,32 @@ R 為 10 個已實質更新的局部複核 ID，整筆核實、整筆追查失�
 下一輪優先：① `fireworks-glimmer-sft` 台北 12/1 16:00 後對讀 [cookbook](https://docs.fireworks.ai/fine-tuning/training-api/cookbook/muse-glimmer.md) 與[定價](https://fireworks.ai/pricing)，分辨跨窗續跑、新啟動與評估帳務，不啟動任務。② Viktor 重大驗卡歧異每日追蹤，以官方客服修訂或去識別的台灣頁面回報區分解鎖、首次購買及卡種；無新訊號不重讀產品頁。③ 非營利折扣按月；如有具名台灣法人證件、帳單改版或價目差異才提早複核。④ 限時課程查公開票種或錄取名單；結案後待下一梯或重開。
 
 5 個既有 ID 讀過公開證據，R=1 實質局部複核、4 筆僅留交接，整筆核實、整筆追查失敗、僅改日期、移除皆 0。U=N−R，含只留交接及整筆失敗；A=1 新機會，不含 1 條首次收錄歷史。主 `openai-codex/gpt-6.2-sol` 使用 `read`、公開 HTTP GET 及 Playwright；omp `task` 三位唯讀 `scout`（`litellm/deepseek-flash-gmi:medium`，只有日期）均完成，證據時間用主編實讀。無登入、送件、付款或使用服務。發布門檻：`make check`、`make check-ui`、本輪兩卡與免費／台灣篩選、同 SHA CI／Pages 與公開資料及畫面。
+
+## 2026-12-01 08:05–08:10 Asia/Taipei｜N=1,296 · R=3 · A=0 · U=1,293 · attempted=0
+
+起始 `main`／`f274a114dcae4f40e3f5630e7fc2ff106c3726c9`＝`origin/main`（`RichardHan/ai-access-intelligence`）；無 `AGENTS.md`、開放 PR、分支保護或 ruleset，Pages 從主線根目錄發布。寫前取得維護鎖，保留原有未追蹤 `omp-maintenance-prompt.md`。
+
+以 08:05:45 切片：1,296 筆／3,328 條歷史（1,233 個 ID），非結案 1,149、複核到期 188、七日內硬期限 31、已過硬期限 0。高風險代理 305，與複核到期交集 84：七日內截止、狀態含 conflict、暫時不限量、REGION-LOCKED，或摘要／費用／資格命中自動扣款、續約、加值、儲值等中英文訊號。關鍵字亦可能命中否定句。開發者 view 723、教育 162、非營利 6；provider 僅 19 筆有值，首來源網域只作代理（NSTC 22、AWS 17、Kaggle 16）。跳過剛查過的 Viktor、Dahl、Firebase；Fireworks 僅預讀，未過截止。
+
+### Together 台灣學生研究補助：贈額能在首購前解鎖 API 金鑰嗎？
+
+舊卡：「一般帳務文件列組織首購 US$15、後續最低 US$5，免費點數不抵首購。客服 FAQ 只列 US$5 為平台進入門檻。」預判一般新組織仍須首購；替代是 US$5 適用某類帳戶，或受助者由計畫邀請加入已開通專案／有書面豁免。以研究資格、組織帳務、金鑰權限與贈額入帳方式分辨。
+
+- `together-research-invite-grants`：[研究頁](https://www.together.ai/research-credits-program-request) 正文「invite-only」「outside of formal classes」，FAQ 又稱「Anyone with a research idea」。靜態 HTML 有表單容器但無原生欄位，舊 `/forms/` 轉回同頁，`/education` 404；未操作，無法判定誰能送件。[get-credits](https://www.together.ai/get-credits) 明列「Promotion expired」，非研究替代入口。
+- [Credits](https://docs.together.ai/docs/billing-credits)「Free credits on your balance don't count toward this minimum」；一般新組織要買至少 US$15 才能建金鑰，後續最低 US$5。兩篇[客服 FAQ](https://support.together.ai/articles/1862638756-changes-to-free-tier-and-billing-july-2025)／[金鑰指南](https://support.together.ai/articles/4999040689-where-to-find-your-api-key) 仍寫 US$5，後者有「limited free tier」舊措辭，未證適用哪種現行帳戶。[條款](https://www.together.ai/terms-of-service) 標 2026-05-19 更新，§6.1 容許書面約定，未列研究豁免。
+- [組織文件](https://docs.together.ai/docs/organizations.md)「Individual members are not billed separately」；[角色表](https://docs.together.ai/docs/roles-permissions.md) 允許專案 admin/editor 建金鑰。[Projects](https://docs.together.ai/docs/projects.md) 警告外部協作者使用不支援資源可能計到自身組織。獲邀先確認贈額入帳組織、角色、付款人、適用項目與書面豁免；沒有豁免的自建一般新組織按 US$15 規劃。台灣資格、送件、金額及效期未知。證據釐清帳務層級，不證本輪改價。
+
+### 其他實質複核
+
+- `minimax-code-daily-checkin-points`：11/9 Usage 舊證據說可用於「multimodal creation」，現 [Usage](https://code.minimax.io/docs/code/account/usage) 明列「MiniMax Code only (excludes H3 and H3 Image)」。每日 400 點、第 4／7 天各 1,000、整週 4,000、入帳後 30 天仍在。[M Plan FAQ](https://platform.minimax.io/docs/m-plan/faq.md) 另購 Credits 自購買起一年效期，與一般 API 金鑰分流。[國際版 FAQ](https://code.minimax.io/docs/code/help/faq.md) 只證 email／Google／GitHub 登入，不證台灣資格或非訂閱帳戶可領。移除免費標籤，未知費用填 null；先看 Settings > Usage & Models，勿以 H3 影片或圖像需求估算可用點數。排除文字首次於 12/1 08:09 觀察，開始執行日未知。
+- `nutn-national-ai-project-competition-2026`：[主辦頁](https://phpweb4.nutn.edu.tw/ilt/wordpress/?page_id=4308) 11/28 公告「於截止前完成報名並上傳所需文件」列 23:59，流程／FAQ 列 23:59:59，宜提早送。高中職「所有參賽作品均採統一評選」，文件依 FAQ 勾大會專題類、填高中組。職能培力組至少一名勞動部 115 年度職訓隊員，班名含 AI、附證明。一般表單須 Google 登入，不能證明仍受理；[Quantum AI 表單](https://docs.google.com/forms/d/e/1FAIpQLScFanMBS93NdXIkGX2CfPKDHdu1F97ml0euBTvnCXT2CQz4pQ/closedform) 仍「已不接受回覆」，不等於一般組也已停收。
+
+### 只留交接、去重與排除
+
+- `ai-easy-learn-12-1-agent-intro-2026`：[主辦售票頁](https://www.accupass.com/event/2611220448431990581999) 仍列台北 20:00–21:00 免費線上、從票券頁進直播；原始 GET 200 只證正文，公開票務未證剩票或截止，登入後不查。`utaipei-ai-tools-literacy-workshop-2026`：[TMS+](https://tms.utaipei.edu.tw/course/1505) 45 人上限、查閱時顯示剩 22（舊 23）；12/1 是日期級截止，也是第一堂 18:30。[校方公告](https://hesp.utaipei.edu.tw/p/406-1108-135268,r754.php) 限在學學生。名額不證仍受理、確認開課或個人錄取；未改卡片快照。
+- `stackone-starter-monthly-thousand-credit-terms-conflict`：[定價](https://www.stackone.com/pricing/) 不計失敗，[消費附表](https://www.stackone.com/terms/service-consumption-schedule/) §4.1 成敗皆計、§5.2 續用須有付款資料。[Debug & Monitor](https://docs.stackone.com/features/observability/debug-and-monitor.md) 列一般 MCP `429 quota_exceeded` 可能為 caller 或 organization 用罄，未限定免卡 Starter，不裁決超額或專案數。
+- 開源維護者／獨立研究算力：① [GitHub Secure OSS Fund](https://github.com/open-source/github-secure-open-source-fund) 要 [Sponsors 支援地區](https://docs.github.com/en/sponsors/getting-started-with-github-sponsors/about-github-sponsors)，台灣未列，維持排除。另有每專案 US$10,000 分三次現金，和 US$10,000 Azure 額度不同；[2024 公告](https://github.blog/news-insights/company-news/announcing-github-secure-open-source-fund/) 已有現金，非新政策。② [Cloudflare Alexandria](https://www.cloudflare.com/lp/project-alexandria/) 要認可 OSS 授權、非營利運作及付款方式，列 Workers／Pages／R2／Zero Trust，不列 Workers AI，不建推論卡。③ `google-tpu-research-cloud-free-quota` 已收錄，[表單](https://forms.gle/uwWjUewyxZ5okL3W7) 仍「oversubscribed」「potential future placement」；[FAQ](https://sites.research.google/trc/faq/) 列 VM／儲存另計、Vertex 不適用，不另建卡或重刷日期。
+
+下一輪：① `fireworks-glimmer-sft` 台北 12/1 16:00 後對讀 [cookbook](https://docs.fireworks.ai/fine-tuning/training-api/cookbook/muse-glimmer.md) 與[定價](https://fireworks.ai/pricing)。截止前實讀為 `2026-12-01T00:00:00-08:00` 前啟動、評估另計；找跨窗續跑與新啟動帳務分流，不開工作。② Together 每日留意研究邀請條款或客服書面澄清入帳組織、豁免、台灣資格；StackOne 等具日期的 Gateway 專用條款／公告指明 Starter 達額分流。③ 南大到點查主辦及公開表單；兩課等主辦公告／錄取／回放，結案後等新梯次。④ MiniMax 12/9 查 Usage 或方案比較是否明列免付費帳戶，之後按月；TRC 12/7 或不再超額候補時查；GitHub 待 Sponsors 增台灣、Cloudflare 待列 Workers AI 或更改付款條件。
+
+正式佇列 6 個既有 ID，3 筆實質局部複核、3 筆只留交接；另有 Fireworks 預讀及 TRC 去重。整筆核實、整筆失敗、僅改日期、移除、新卡及新增政策歷史均 0；新證據和卡片釐清不當成已定位的政策變更。U=N−R，包含只留交接，若有整筆失敗亦屬 U；attempted 是 `attempted_failed_ids` 去重數。主 `openai-codex/gpt-6.2-sol` 使用 `read`、`web_search`、公開 HTTP GET；omp `task` 三位唯讀 `scout`（`litellm/deepseek-flash-gmi:medium`，只得日期）均完成。未登入、送件、付款或呼叫供應商服務。驗收：`make check`、`make check-ui`、三卡及本輪／免費／台灣篩選、同 SHA Frontend QA／Pages 與公開資料及卡片。
