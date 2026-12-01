@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-01T11:10:34+08:00",
-  "scope": "2026-12-01 11:05–2026-12-01 11:10 Asia/Taipei 局部複核 5 筆，新增 1 筆，整筆追查失敗 0 筆，其餘 1,291 筆既有紀錄未完成本輪複核。Kiroween 可在期限前送點數申請，但證件驗證與發碼不保證趕上交件；Runway 黑五限年繳，不能把折後月均價當月繳。",
+  "updated_at": "2026-12-01T12:10:42+08:00",
+  "scope": "2026-12-01 12:05–2026-12-01 12:10 Asia/Taipei 局部複核 4 筆，新增 0 筆，整筆追查失敗 0 筆，其餘 1,293 筆既有紀錄未完成本輪複核。雲科大工作坊的報名按鈕只證明能到登入頁；台中 TAIROA × KPMG 交流會的表單已額滿。",
   "offers": [
     {
       "id": "runway-black-friday-first-year-2026",
@@ -52830,7 +52830,7 @@
     {
       "id": "azure-free-account-200-30d",
       "title": "Azure Free Account：US$200額度30天，台灣列入可用地區",
-      "summary": "合格新客戶有US$200 credits，註冊後30天內或額度用盡前使用；另有12個月精選及65+永久免費服務。台灣官方清單列入並以NT$計費。需要電話、信用卡或非預付簽帳卡及Microsoft/GitHub帳戶；可能暫時授權保留。30天/額度耗盡後要升級PAYG才能繼續服務；AI服務適用性未逐項核實。",
+      "summary": "台灣合格新客可申請 US$200 Azure 額度，註冊後 30 天內或用完前有效，須提供合格付款卡。不能抵第三方品牌或 Azure Marketplace 費用；Foundry 的 Claude 即使標示 Hosted on Azure，仍走 Marketplace，免費試用訂閱不支援。Azure OpenAI 由 Azure 直售，但個別模型能否用這筆試用額度及能否部署，須分開確認。",
       "categories": [
         "FREE",
         "HIGH-QUOTA",
@@ -52859,13 +52859,13 @@
       "valuation_scenario": null,
       "cancellation": "可隨時取消；已發生費用仍須支付。免費服務需移除消費限制升級PAYG才可在30天/額度用盡後繼續。",
       "usable_duration": "US$200額度註冊後30天內或額度耗盡，以先到者為準；精選免費服務另依官方服務清單期限。",
-      "access_risk": "每名合格客戶限一個免費帳戶；需電話與非預付卡，可能有暫時授權保留；升級後按量計費。",
-      "verified_at": "2026-11-09T16:28:00+08:00",
+      "access_risk": "每名合格客戶限一個免費帳戶，需電話及合格付款卡，可能暫時授權保留。升級後按量計費；Azure 消費上限不是外部服務的全面防扣款機制。部署前確認賣方、訂閱、模型、地區與計費項目，不為測試額度而解除上限。",
+      "verified_at": "2026-12-01T12:10:10+08:00",
       "discovered_at": "2026-10-25T01:50:39+08:00",
       "announcement_at": null,
       "previous_limit": null,
       "review_cadence": "monthly",
-      "next_review_at": "2026-12-09T16:28:00+08:00",
+      "next_review_at": "2026-12-31T12:10:10+08:00",
       "priority": "watch",
       "eligibility": {
         "service_availability": "官方free-account terms明列Taiwan，以NT$ TWD計費；服務費用/區域依產品而異。",
@@ -52876,11 +52876,11 @@
         "taiwan_note": "官方明列Taiwan與TWD，故國別可用性為Yes；個人新客、付款卡驗證及個別Azure AI服務覆蓋仍須符合規則。"
       },
       "unknowns": [
-        "Azure OpenAI/Microsoft Foundry各模型與API是否可由此US$200 credit抵扣，未逐項核實",
+        "Azure OpenAI 等 Azure 直售模型在 MS-AZR-0044P 的逐 SKU 計費項目及部署配額；Azure Prepayment 與新客額度不是同一產品。",
         "台灣個別卡片與身分驗證結果",
-        "US$1授權保留何時由銀行解除"
+        "暫時授權保留的金額與銀行解除時間"
       ],
-      "verification_scope": "2026-11-09 16:28 重讀 Azure free account 條款頁：US$200 於註冊後 30 天內使用、12 個月精選免費服務、每人一個免費帳戶、30 天或額度用盡須移除消費限制升級 PAYG、需電話與非預付信用卡／簽帳卡、暫扣授權、台灣以 TWD 計價列於適用國別，皆逐字可讀。未申請，卡片驗證結果與 Azure OpenAI／Foundry 逐項抵扣範圍未核。",
+      "verification_scope": "2026-12-01 台北時間局部複核 Azure Free Account 國別、US$200／30 天及排除項，對讀 Foundry 計費、Claude 免費試用限制及消費上限。未開戶、部署、啟用付費、驗帳或確認 Azure 直售逐項抵扣。",
       "sources": [
         {
           "url": "https://azure.microsoft.com/en-us/pricing/offers/ms-azr-0044p/",
@@ -52893,6 +52893,24 @@
           "label": "Microsoft Azure官方申請說明",
           "scope": "免費帳戶額度與免費服務摘要",
           "evidence": "2026-10-25官方申請說明列US$200 credit、30天、12個月免費服務與65+永久免費服務。"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/billing-concepts",
+          "scope": "Foundry 賣方及計費管道，不是新客抵扣表",
+          "evidence": "「Foundry Models sold by Azure, including Azure OpenAI」由 Microsoft 直接計費；「Claude models」經「Azure Marketplace, in Claude Consumption Units (CCU)」。新客條款另排除 Marketplace 商品，表內 Azure Prepayment 不是 US$200 新客額度。",
+          "accessed_at": "2026-12-01T12:10:10+08:00"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-claude",
+          "scope": "Claude 部署與免費試用帳戶排除",
+          "evidence": "「must have a paid Azure subscription」；未支援無有效 PAYG 帳務方式的訂閱，例如「student, free trial, or startup credit–based accounts」。Hosted on Azure 仍須接受 Azure Marketplace 條款。",
+          "accessed_at": "2026-12-01T12:08:33+08:00"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/spending-limit",
+          "scope": "消費上限及外部服務另外扣費",
+          "evidence": "「A spending limit doesn't prevent all charges」；外部服務「can incur separate charges even when your spending limit is set」。",
+          "accessed_at": "2026-12-01T12:08:01+08:00"
         }
       ],
       "record_type": "opportunity",
@@ -103310,7 +103328,7 @@
     {
       "id": "tairoa-kpmg-ai-robotics-forum-2026",
       "record_type": "opportunity",
-      "status": "conditional",
+      "status": "applications_closed",
       "verification": "Official",
       "legal_status": "not_verified",
       "taiwan": "Yes",
@@ -103325,17 +103343,17 @@
       "announcement_at": "2026-11-02",
       "expires_at": null,
       "cancellation": null,
-      "review_cadence": "daily",
-      "next_review_at": "2026-11-30T05:05:00+08:00",
+      "review_cadence": "on_new_signal",
+      "next_review_at": null,
       "discovered_at": "2026-11-24T12:09:03+08:00",
-      "verified_at": "2026-11-29T05:08:39+08:00",
+      "verified_at": "2026-12-01T12:07:18+08:00",
       "eligibility": {
         "service_availability": "台中實體交流會。TAIROA 與 KPMG 合辦，工研院與金屬中心參與。",
         "account_eligibility": "每家企業限兩名。表單須填公司名稱、部門或職稱、聯絡資料及協會會員身分，會員身分可選否。",
         "billing_country": "公告列免費參加。",
         "identity_residency": "主辦未列居住地或國籍要求。非企業身分可否報名待核。",
         "terms_restrictions": "額滿提前截止，產業議程與講者以主辦最終公告為準。",
-        "taiwan_note": "Yes：台灣企業可依每家兩人上限線上報名。"
+        "taiwan_note": "台灣企業原適用每家兩人的規則；公開表單已額滿，不再接受新報名。"
       },
       "sources": [
         {
@@ -103354,10 +103372,10 @@
         },
         {
           "url": "https://itricollege.surveycake.biz/s/6RV8O",
-          "scope": "工研院所連活動表單及企業報名欄位",
-          "evidence": "公開表單顯示填寫與送出介面，公司名稱、部門或職稱及協會會員身分必填。會員身分可選否。剩餘名額和送出後受理未核。",
+          "scope": "公開報名表實際收件狀態",
+          "evidence": "匿名 Chrome 實讀：「報名人數已額滿，請洽KPMG張小姐」；無填寫、送出或候補欄。｜較早紀錄：11/25 表單有填寫與送出介面，公司名稱、部門或職稱及協會會員身分必填，會員身分可選否。",
           "label": "交流會公開報名表",
-          "accessed_at": "2026-11-25T12:08:21+08:00"
+          "accessed_at": "2026-12-01T12:07:18+08:00"
         },
         {
           "url": "https://www.tairoa.org.tw/activity/act_list.aspx?column_type_id=5",
@@ -103366,10 +103384,10 @@
           "accessed_at": "2026-11-29T05:08:39+08:00"
         }
       ],
-      "priority_tier": "S",
-      "priority_score": 20.8,
-      "title": "TAIROA × KPMG 台中機器人產業免費交流會｜12/2 截止",
-      "summary": "TAIROA 與 KPMG 12/7 13:00–17:00 在台中裕元花園酒店舉辦機器人與無人載具產業交流，包含 AI 機器人趨勢、應用案例與展位。免費，線上報名至 12/2，額滿提前截止，每家企業最多兩名。",
+      "priority_tier": "D",
+      "priority_score": 18.1,
+      "title": "TAIROA × KPMG 台中機器人產業免費交流會｜表單提前額滿",
+      "summary": "12/7 台中交流會仍列於主辦公告，原訂 12/2 截止或額滿提前停止。表單已明示「報名人數已額滿」，不能再線上報名。活動頁仍有連結，不代表有席次；若要問候補，請洽表單所列 KPMG 聯絡人。",
       "categories": [
         "FREE",
         "QUALIFICATION"
@@ -103384,16 +103402,16 @@
       "quota_classification": "HIGH BUT LIMITED",
       "limited_confirmed": true,
       "usage_type": "一次性實體交流會席次",
-      "quota_details": "每家企業最多兩名，額滿提前結束報名。總名額及剩餘席次未列。",
+      "quota_details": "原規則每家企業最多兩名。公開表單已額滿，未公布總名額或候補席次。",
       "usable_duration": "2026-12-07 13:00–17:00，台中市西屯區裕元花園酒店 4 樓溫莎廣場。",
       "deadline_at": "2026-12-02",
       "unknowns": [
-        "截止日的確切時刻、剩餘席次及個案報名結果",
+        "額滿確切時間、是否會釋位或另開候補未公布",
         "非企業人士是否另有參與途徑"
       ],
-      "verification_scope": "2026-11-29 台北時間局部複核。核對共同主辦、台中場、費用、工研院公開報名連結、企業上限及收件日期。實際收件、剩餘席次與精確截止時刻待核。 另核對協會活動列表的發布日期。",
-      "priority_note": "官方來源·需符合條件·免費·台灣Yes·時間未知·有資格門檻",
-      "access_risk": "工研院活動頁仍提供公開報名連結。每家企業最多兩名，12/2 或額滿停收。即時席次與個案受理以主辦為準。"
+      "verification_scope": "2026-12-01 台北時間局部複核公開表單：首次見額滿，無填寫或送出控制；12/2 或額滿提前截止仍是原規則。未確認人工候補、已報名個案或額滿確切時間。",
+      "priority_note": "官方來源·新申請已截止·免費·台灣Yes·時間未知·有資格門檻",
+      "access_risk": "表單留 KPMG 張小姐 02-8101-6666 分機 23658 或 ollychang@kpmg.com.tw。聯絡不等於已候補或獲席；先取得主辦確認再安排行程。"
     },
     {
       "id": "taoyuan-unemployed-ai-visual-marketing-web-training-2026",
@@ -104845,10 +104863,10 @@
     },
     {
       "id": "advantech-yuntech-robotics-one-day-workshop-2026",
-      "title": "研華 × 雲科大機器人開發一日工作坊｜12/3 免費審核制",
-      "summary": "研華與雲科大在 12/3 10:00–17:30 於雲林斗六辦理機器人工作坊，涵蓋 ROS 2、Isaac Sim 與邊緣 AI 實作。主辦公告免費，須審核並收到確認信。截止、名額及實際收件待查。",
+      "title": "研華 × 雲科大機器人開發一日工作坊｜12/3 收件待核",
+      "summary": "12/3 雲林斗六免費機器人實作，須審核。ACCUPASS 可點「Register Now」，但匿名只到登入頁，不能確認仍有票或仍收件。17:30 是活動結束，不是報名截止；請收到主辦確認信後再安排交通。",
       "record_type": "opportunity",
-      "status": "application_based",
+      "status": "campaign_current_availability_unverified",
       "verification": "Official",
       "legal_status": "not_verified",
       "taiwan": "Yes",
@@ -104859,7 +104877,7 @@
       "deadline_at": null,
       "expires_at": "2026-12-03T17:30:00+08:00",
       "discovered_at": "2026-11-25T02:08:21+08:00",
-      "verified_at": "2026-11-29T04:08:42+08:00",
+      "verified_at": "2026-12-01T12:10:35+08:00",
       "setup_cost_usd": 0,
       "recurring_cost_usd": 0,
       "usable_benefit_usd": null,
@@ -104878,20 +104896,20 @@
         "developer"
       ],
       "review_cadence": "daily",
-      "next_review_at": "2026-11-30T04:08:42+08:00",
+      "next_review_at": "2026-12-02T12:10:35+08:00",
       "sources": [
         {
           "url": "https://www.accupass.com/event/2610160551252898232440",
           "label": "研華與雲科大主辦工作坊頁",
-          "scope": "免費審核及公開按鈕狀態",
-          "evidence": "主辦列免費報名及審核確認信，公開按鈕資料列下一步啟用、NT$0 且須登入。｜較早紀錄：主辦列 12/3 10:00–17:30，09:30 報到，雲科大智慧科技大樓 ST302。免費審核制，以確認信為準。議程涵蓋 ROS 2、Isaac Sim 和邊緣 AI。",
-          "accessed_at": "2026-11-29T04:08:42+08:00"
+          "scope": "免費審核、公開報名按鈕與匿名登入門檻",
+          "evidence": "「費用：免費報名 (審核制)」「並以收到確認信為準」。Chrome 點「Register Now」進登入頁，回跳目標為本場票券；未越過登入。｜較早紀錄：11/29 公開頁資料列下一步啟用、NT$0 且須登入；活動 12/3 10:00–17:30、09:30 報到，ST302，議程含 ROS 2、Isaac Sim 與邊緣 AI。",
+          "accessed_at": "2026-12-01T12:10:35+08:00"
         }
       ],
       "usage_type": "一次性實體機器人與邊緣 AI 實作工作坊",
       "cost_note": "主辦明列活動免費報名並採審核制。",
       "usable_duration": "2026/12/3 09:30 報到，10:00–17:30 舉行。報名截止未載。結束日期為活動時間。",
-      "access_risk": "公開頁顯示 NT$0 且可進入下一步，平台要求登入。出席依主辦的審核確認信。票種、實際受理與剩餘席次待核。",
+      "access_risk": "未收確認信可先問研華 Dennis.Liu@advantech.com.tw 或 07-392-3600 分機 6097 是否仍收件或有候補。匿名登入頁不是報名成功，也未證實停收。",
       "eligibility": {
         "service_availability": "雲林科技大學智慧科技大樓 ST302，實體參加。",
         "account_eligibility": "依活動頁申請，需通過主辦審核。公開正文未列校籍要求。",
@@ -104904,10 +104922,10 @@
         "票種、剩餘席次、報名截止及實際收件",
         "審核標準和個別結果"
       ],
-      "verification_scope": "2026-11-29 台北時間局部複核。核對主辦正文免費審核制、通知及公開下一步的啟用狀態。截止、登入後收件及剩餘席次待核。",
+      "verification_scope": "2026-12-01 台北時間局部複核主辦正文、活動結束及點擊報名後到登入頁；未登入，票種、截止、即時收件和席次未核。先前按鈕狀態不作現況承諾。",
       "priority_score": 19.6,
       "priority_tier": "S",
-      "priority_note": "官方來源·申請審核制·免費·台灣Yes·時間未知·有資格門檻"
+      "priority_note": "官方來源·活動現況待核·免費·台灣Yes·時間未知·有資格門檻"
     },
     {
       "id": "certitraining-ai-video-workflow-webinar-2026-12-29",
@@ -108935,8 +108953,8 @@
     },
     {
       "id": "be-my-eyes-be-my-ai-ios-taiwan-free",
-      "title": "Be My AI：台灣 iOS 免費照片描述，限成年失明或低視能使用者",
-      "summary": "台灣 App Store 免費列出 Be My Eyes 及內建 Be My AI。成年失明或低視能使用者可上傳照片取得描述、追問，或另找真人志工。商店 4+ 是內容分級，不是服務年齡；繁中介面不保證 AI 回答是繁中。須連網；不可用來判斷藥量、過敏原或過馬路。",
+      "title": "Be My AI：台灣 iOS 免費照片描述，Android 可先確認 AI 入口",
+      "summary": "台灣 App Store 明列內建 Be My AI；官方說明也支援 Android，但台灣 Play 商店正文只寫真人志工，未實測當地帳戶的 AI 分頁。限成年失明或低視能使用者；可描述照片及追問，須連網。繁中介面不保證繁中 AI 回答，不用於用藥、過敏或過馬路。",
       "record_type": "opportunity",
       "status": "conditional",
       "verification": "Official",
@@ -108962,46 +108980,52 @@
       "savings_usd": null,
       "benefit_cost_ratio": null,
       "valuation_scenario": null,
-      "verified_at": "2026-11-29T17:07:19+08:00",
+      "verified_at": "2026-12-01T12:09:31+08:00",
       "discovered_at": "2026-11-29T17:06:50+08:00",
       "review_cadence": "monthly",
-      "next_review_at": "2026-12-29T17:00:00+08:00",
+      "next_review_at": "2026-12-31T12:09:31+08:00",
       "priority_score": 20.8,
       "priority_tier": "S",
       "priority_note": "官方來源·需符合條件·免費·台灣Yes·時間未知·有資格門檻",
       "access_risk": "照片及提問送美國處理。隱私政策稱 Be My AI 的輸入與回答不供模型訓練，仍可用於非訓練的服務改善；真人志工通話錄影適用另一套分享規則。不要傳證件、財務、健康資訊或未獲同意的人臉。",
       "eligibility": {
-        "service_availability": "台灣 App Store 免費列內建 Be My AI；iOS／iPadOS 15.0 以上，需有網路。",
+        "service_availability": "台灣 App Store 列免費且內建 Be My AI，iOS／iPadOS 15.0 以上。官方另教 Android 用分享選單開啟 Describe with Be My AI。AI 功能需有網路。",
         "account_eligibility": "須年滿 18 歲且為失明或低視能使用者。註冊蒐集姓名、Email、偏好語言、居住國與時區；可能因安全需 SMS 驗證。",
         "billing_country": "台灣 iOS 商店及官方說明列此功能免費；電信、資料等第三方費用自付。",
         "identity_residency": "台灣商店有下載入口；未實測帳戶啟用與個別驗證。",
         "terms_restrictions": "限消費者功能，不含 Workplace。不得用來替代移動輔具、應急或醫療決策。有意提交他人人臉須取得同意。",
-        "taiwan_note": "Yes：台灣 iOS／iPadOS 商店直接列內建 Be My AI，且有年齡及角色限制；未實測個別帳戶或台灣 Android。"
+        "taiwan_note": "Yes 依台灣 iOS／iPadOS 商店明列功能。Android 可在台灣指向的 Play 頁查機型安裝，再看 App 內有無 Be My AI 分頁；未用台灣帳戶實測。"
       },
       "unknowns": [
         "繁中 AI 輸出覆蓋、固定用量及尖峰限制未核，不能宣稱不限量。",
-        "台灣個別帳戶啟用、SMS 門檻、Android 安裝及 AI 分頁未實測。",
+        "台灣 Android 裝置可否安裝、帳戶啟用、SMS 與 AI 分頁；Play 敘述未直接列 AI 功能。",
         "說明中心列聊天預設封存 30 天且可手動保留；隱私政策另列 inquiries 60 天或合資格刪除請求後 30 天內。不同資料項目及手動保留的後端上限待核。"
       ],
-      "verification_scope": "2026-11-29 實讀台灣 App Store、官方說明、條款與隱私政策，核 iOS 下載、費用、角色、年齡及資料處理。未建帳戶、安裝、上傳或試用。",
+      "verification_scope": "2026-12-01 台北時間局部複核兩商店、Android 操作說明與成年失明／低視能資格。未建帳戶、安裝或試用；隱私沿用 11/29。",
       "sources": [
         {
           "url": "https://apps.apple.com/tw/app/be-my-eyes/id905177575",
           "scope": "台灣 iOS 入口、費用與相容性",
           "evidence": "列「免費」、Be My AI「整合在 Be My Eyes 應用程式」、iOS 15.0 以上、介面含繁體中文、內容分級 4+。",
-          "accessed_at": "2026-11-29T17:07:09+08:00"
+          "accessed_at": "2026-12-01T12:09:31+08:00"
         },
         {
           "url": "https://support.bemyeyes.com/hc/en-us/articles/18133134809105-Using-Be-My-AI",
-          "scope": "AI 功能、費用、網路及聊天封存",
-          "evidence": "「Our current business plan is to keep Be My AI free」「You need an internet connection」「automatically archives your chat history for 30 days」；可用 Keep 延長。照片可追問，不供即時導航。",
-          "accessed_at": "2026-11-29T17:07:09+08:00"
+          "scope": "AI 功能、Android 路徑、費用、連網及聊天封存",
+          "evidence": "2026-07-01 更新：「Be My AI is now available to all iOS, Android and Windows Desktop users」；Android 分享選單「Describe with Be My AI」。｜較早紀錄：「Our current business plan is to keep Be My AI free」「You need an internet connection」「automatically archives your chat history for 30 days」，可用 Keep 延長，照片可追問，不供即時導航。",
+          "accessed_at": "2026-12-01T12:08:52+08:00"
         },
         {
           "url": "https://www.bemyeyes.com/terms-of-service/",
           "scope": "對象、年齡與安全條件",
           "evidence": "新人 2026-02-12 生效、舊帳戶 2026-03-01 生效。「You must be at least 18 years old」「Be My AI allows blind and low-vision users」；不得用於緊急、用藥、過敏或替代移動輔具。",
           "accessed_at": "2026-11-29T17:07:19+08:00"
+        },
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.bemyeyes.bemyeyes&hl=zh_TW&gl=TW",
+          "scope": "台灣指向 Android 商店列名，非個別啟用證明",
+          "evidence": "更新 2026年11月10日，說明「Enables blind to receive live assistance from sighted volunteers」，未描述 Be My AI。3 歲以上是商店內容分級，不替代服務年齡。",
+          "accessed_at": "2026-12-01T12:08:33+08:00"
         },
         {
           "url": "https://www.bemyeyes.com/privacy-policy/",
@@ -109184,33 +109208,27 @@
       ]
     }
   ],
-  "latest_research_at": "2026-12-01T11:10:34+08:00",
+  "latest_research_at": "2026-12-01T12:10:42+08:00",
   "last_research_run": {
-    "started_at": "2026-12-01T11:05:45+08:00",
-    "completed_at": "2026-12-01T11:10:34+08:00",
+    "started_at": "2026-12-01T12:05:44+08:00",
+    "completed_at": "2026-12-01T12:10:42+08:00",
     "reviewed_ids": [
-      "kiroween-2026-hackathon-4000-credits",
-      "runway-referral-two-paid-months",
-      "alibaba-ai-catalyst-split-cloud-token",
-      "huggingface-community-gpu-grant-watch",
-      "ai-easy-learn-12-1-agent-intro-2026"
+      "advantech-yuntech-robotics-one-day-workshop-2026",
+      "tairoa-kpmg-ai-robotics-forum-2026",
+      "azure-free-account-200-30d",
+      "be-my-eyes-be-my-ai-ios-taiwan-free"
     ],
-    "new_ids": [
-      "runway-black-friday-first-year-2026"
-    ],
+    "new_ids": [],
     "attempted_failed_ids": [],
-    "unreviewed_existing_count": 1291
+    "unreviewed_existing_count": 1293
   },
-  "generated_at": "2026-12-01T11:10:34+08:00",
+  "generated_at": "2026-12-01T12:10:42+08:00",
   "reviewed_ids": [
-    "kiroween-2026-hackathon-4000-credits",
-    "runway-referral-two-paid-months",
-    "alibaba-ai-catalyst-split-cloud-token",
-    "huggingface-community-gpu-grant-watch",
-    "ai-easy-learn-12-1-agent-intro-2026"
+    "advantech-yuntech-robotics-one-day-workshop-2026",
+    "tairoa-kpmg-ai-robotics-forum-2026",
+    "azure-free-account-200-30d",
+    "be-my-eyes-be-my-ai-ios-taiwan-free"
   ],
   "attempted_failed_ids": [],
-  "new_ids": [
-    "runway-black-friday-first-year-2026"
-  ]
+  "new_ids": []
 }
