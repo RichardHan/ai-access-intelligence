@@ -9580,3 +9580,27 @@ R 為 10 個已實質更新的局部複核 ID，整筆核實、整筆追查失�
 5. 無 ID 的新住民／原住民線索：[新住民 e 網](https://nit.immigration.gov.tw/)出具 116 年具名 AI 招生、會員 AI 章節權限或授課語言表時再查；[臺北部落大學最新消息](https://www.tbc.cip.gov.tw/taipei/News)或銘傳／桃園原民局發布新梯次再查，舊班不反覆重讀。Azure／Be My AI 等穩定案按原月輪替。
 
 統計口徑：三個既有 ID 均局部核實且有實質卡片更新，整筆核實、整筆失敗、僅維護日期、新增、刪除都是 0；R／A／attempted 分別是三組互斥批次 ID，U=N−R，若有失敗仍含於 U。新增 1 筆觀察到的歷史事件，不是政策卡。本輪實用 omp `task`、`read`、`web_search`、Python／Playwright Chrome；主模型 `openai-codex/gpt-6.2-sol`，三位唯讀 `scout` 均完成，實際 `litellm/deepseek-flash-gmi:medium`。未註冊、登入供應商、送件、付款或啟用。發布以同 SHA Frontend QA、Pages 及公開 JSON 與卡片為證。
+
+## 2026-12-01 14:05–14:11 Asia/Taipei｜N=1,297 · R=3 · A=0 · U=1,294 · attempted=0
+
+起始 14:05:46，`main`／`00adefa277b69bef81e33e5d5e111a1bd65111ab` 等於 `origin/main`；遠端 `https://github.com/RichardHan/ai-access-intelligence.git`。只有 `omp-maintenance-prompt.md` 未追蹤，保留。無 `AGENTS.md`、開放 PR、主線保護與規則。前版 Frontend QA、Pages 成功，Pages 取 main 根目錄。初始無鎖，14:08:53 取鎖。索引 1,297 卡、3,334 歷史／1,234 ID；佇列非結案 1,148、已到複核日 198、七日內硬期限 30、未結案已過硬期限 0。高風險粗篩 495、與到期交集 101：七日硬期限、衝突、暫時不限量、地域限定，或摘要／成本／資格命中扣款、續費、超額、綁卡等；不是實際扣款數。首來源前三為國科會 22、AWS 17、Kaggle 16；ID／標題字面命中 startup 141、student 50、nonprofit 36、compute 29、maintainer 2；圖書館工具入口集中在一張三館共用卡，另有新店單場課，故探索公共圖書館。
+
+**主問題。** 台灣公司能否直接把 SHIFT ASIA 免費 AI 原型排入商案，又不必擔心進入付費開發？舊卡稱「合意試用範圍0元，原型約1–2週；後續正式開發另洽」，但核實範圍由 HTTP 200 斷言「活動持續有效」。暫判只能諮詢；反解釋是另一語系有獨立地域資格、名額或後續條款。對證語系對應、表單與試用／正式開發流程。
+
+- `shift-asia-prototype-twenty-companies`：[8/20 日文公告](https://shiftasia.com/ja/news/ai駆動開発テスト無料トライアルキャンペーン/)「募集社数：限定20社」「限定20社の募集枠が終了するまで」，[日文試用](https://shiftasia.com/ja/ai-driven-development-free-trial/)「ヒアリングで対象として合意したトライアル範囲は無償です」「成果を見てから次を判断」。hreflang 指向[英文試用](https://shiftasia.com/ai-driven-development-testing-free-trial-campaign/)：「Whatever scope we agree on during discovery is provided at no cost」「You decide what happens next」「a handful of companies at a time」。Chrome 14:07:41 見英文表單的公司名、姓名、公司 email 與隱私勾選；英日表單不同但屬同活動語系版本，20 家總上限與同時承接少量企業不必然矛盾。不證共用名額池、空位、台灣承接或後續付款與退出條款。正式開發是後續選項，不是已證自動扣款或契約保證；先書面確認承接台灣、交付及額外支出，不把原型計入確定預算或交期。是舊卡更正及首次讀到英文分支，非政策生效。
+- `ntnu-smart-rainforest-ai-teaching-workshops-2026`：[12/18](https://pr.ntnu.edu.tw/chirpy/ntnu_event.php?event=10927)、[12/21](https://pr.ntnu.edu.tw/chirpy/ntnu_event.php?event=10928)、[12/23](https://pr.ntnu.edu.tw/chirpy/ntnu_event.php?event=10929) 都寫「參加對象：校內教師及助教」及免費。各 Google 表單有送出控制及「學校／機構」「職稱」必填，不證校外可報、錄取、剩額或截止。計畫索引仍是較早場次，不能覆蓋單場公告。
+- `ntpclib-xindian-senior-ai-workshop-2026`：[新北市圖頁](https://atpass.ntpclib.gov.tw/activities/detail?cntId=7747dc459be14a5c8de2fec198b3c400&svcId=8e109e8bb57a4b44b21e31c34db87dba) 14:11:25 Chrome 確認 12/9 AI 場「正取剩1名」「未額滿」「費用資訊 免費」「資格條件 不限」；11/29 同場剩 9 名。12/23 已滿的是另一手作場。12/9 專屬表單有驗證碼，未填或送件，不能保證個別受理。去重後回填；席次快照不是政策事件。
+- `cjcu-google-ai-creative-workshop-2026`（只交接）：[單場](https://eweb.cjcu.edu.tw/act/act.aspx?id=20322) 與[索引](https://eweb.cjcu.edu.tw/act/ActiveList.aspx?siteid=B2800) 仍「額滿」，53 人報名、48 席核准 48 人；12/10 是原報名期限。「報名費用：免費」與「包含證照考照」未回答考照是否另收，無公開候補。
+- `gdg-devfest-changhua-2026`（只交接）：[主辦活動頁](https://gdg.community.dev/events/details/google-gdg-changhua-presents-devfest-changhua-2026/) 顯示 50 RSVP；Chrome 按鈕不可用，公開頁標記 `available:0`、`used:50`、`waitlist_enabled:false`。`sale_end_date_derived_from_event_end:true`，12/6 15:30 不是另定的報名截止。
+
+**探索零新增。** [國資圖啟用公告](https://www.nlpi.edu.tw/Announcement/news?PageType=1&id=9a6bd6f2-6010-4056-8bfa-c87c4d1c1158) 與 `moe-library-aihub-seat-trial-free-paid-ai` 同館、同服務及借閱證入口：共享到館席，不是個人訂閱；臺中市圖實體證文字差異已有，不重啟。永春 12/13 AI 影片與防詐留交接觀察、不建卡：[館方公告](https://reading.tpml.gov.taipei/News_Content.aspx?n=AF0E43EB498C9E89&sms=9D72E82EC16F3E64&s=BC3AF27EF884523F) 明示一般民眾、09:30–12:30、35 名、需線上登記，未寫費用；14:11 查[報名短連結](https://reurl.cc/NOkR6p)，文字替代顯 BeClass 安全驗證，Chrome 「Just a moment...」，未能判收件。35 是總名額，不是剩額。北市圖延吉 AI 理財書展非實作；國資圖 12/19 為生態閱讀，排除。
+
+**下一輪入口，依決策價值排序：**
+
+1. `fireworks-glimmer-sft`：台北 12/1 16:00 後對讀 [cookbook](https://docs.fireworks.ai/fine-tuning/training-api/cookbook/muse-glimmer.md)、[定價](https://fireworks.ai/pricing)、[Serverless 訓練](https://docs.fireworks.ai/fine-tuning/training-api/serverless.md)。前輪已預讀「In-session evaluation sampling is priced separately」；本輪在截點前不重讀。核逾期新啟動、跨窗續跑及評估扣費，不啟動訓練。
+2. `ntpclib-xindian-senior-ai-workshop-2026`：12/2 或收件訊號時重開場次表，看 12/9 是否為 0、候補或停收。`kiroween-2026-hackathon-4000-credits` 台北 12/2 04:00 後查 [點數](https://kiroween.devpost.com/details/credit-info) 與[表單](https://forms.gle/ykuadfNyNdWdbJfH9)；`runway-black-friday-first-year-2026` 台北 12/2 15:59 後查[條款](https://runway.com/code-terms/bf2-yearly-30off-terms)。剛查的條件不在截點前重刷。
+3. `shift-asia-prototype-twenty-companies`：12/8 或任一語系撤下受理宣稱時，看上列英日頁及[官方更新](https://shiftasia.com/ja/news/)；找適用台灣的書面試用／委託條款、庫存或停收公告，否則維持 Unknown。
+4. `ntnu-smart-rainforest-ai-teaching-workshops-2026` 截止前查表單是否關閉及校方是否公布截止、名額、校外例外；活動後無延長移出每日佇列。長榮查主辦是否解除額滿、教資中心是否另列考試費。彰化查具名票種可用量及候補，12/6 後無改期結案。
+5. 永春無 ID 線索：12/2 查公告是否換可讀表單或分館確認費用、證件和收件；障礙未解除不列免費。國資圖 12/24 原排程或 AI 專規更新時，核臺中市圖實體證能否直接訂位；其餘穩定案依原月輪替。上一輪 StackOne、五股與輔大沿原交接觸發。
+
+六個既有 ID 觸及：局部實質發布 3、只交接 2、探索重複比對 1。R/A/attempted 為互斥批次 ID；U=N−R，含未發布與整筆失敗（若有）。整筆核實、整筆失敗、純維護日期、新增、移除及政策歷史事件皆 0。永春入口受阻，不是既有 ID 整筆追查失敗。主模型 `openai-codex/gpt-6.2-sol`；omp `task` 三名唯讀 `scout` 均完成，實際 `litellm/deepseek-flash-gmi:medium`。用 `read`、`web_search`、Python／Playwright Chrome；未登入供應商、送件、付款或啟用。發布以同 SHA Frontend QA、Pages 與公開資料及卡片交叉核對。
