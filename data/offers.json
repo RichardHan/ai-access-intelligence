@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-01T09:11:07+08:00",
-  "scope": "2026-12-01 09:05–2026-12-01 09:11 Asia/Taipei 局部複核 4 筆，新增 0 筆，整筆追查失敗 0 筆，其餘 1,292 筆既有紀錄未完成本輪複核。Qodo 私有 repo 先確認不訓練條款；Photoroom 沙盒額度不可相加；ScrapingBee 試用限專業用途；Adobe Express 非營利表單列台灣。",
+  "updated_at": "2026-12-01T10:14:19+08:00",
+  "scope": "2026-12-01 10:05–2026-12-01 10:14 Asia/Taipei 局部複核 3 筆，新增 0 筆，整筆追查失敗 0 筆，其餘 1,293 筆既有紀錄未完成本輪複核。DataCamp 免費課堂不附 AI Tutor 個人點數；Atlassian 非營利席次與 Rovo 超額分開；AWS 研究額度排除 Free Plan。",
   "offers": [
     {
       "id": "viktor-nonprofit-monthly-fifteen-percent",
@@ -11538,7 +11538,7 @@
     {
       "id": "atlassian-nonprofit-annual-twentyfive-ai",
       "title": "Atlassian非營利：年繳最多25席指定方案免費",
-      "summary": "核准Social Impact License，年繳最多25席Loom Business＋AI及指定Jira、Confluence方案100%折扣；超過25席全部席次依適用折扣收費。Rovo Dev僅五折，AI仍有用量限制。",
+      "summary": "核准 Social Impact License，年繳最多 25 席的指定 Jira、Confluence、Loom Business／Business + AI、Teamwork Collection 方案可免席次費；超過 25 席全部席次依折扣收費。Rovo 超額另計，官方列 2026-12-03 起依用量計費；預設開啟超額付費，請查組織設定。獨立 Rovo Dev 五折與 Code Reviewer 遷移是兩件事。",
       "record_type": "opportunity",
       "status": "application_based",
       "verification": "Official",
@@ -11558,49 +11558,68 @@
         "Taiwan"
       ],
       "usage_type": "AI工具與服務",
-      "quota_classification": "UNKNOWN",
+      "quota_classification": "HIGH BUT LIMITED",
       "limited_confirmed": true,
       "usable_benefit_usd": null,
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
-      "verified_at": "2026-11-09T16:26:00+08:00",
+      "verified_at": "2026-12-01T10:09:23+08:00",
       "discovered_at": "2026-10-31T19:09:40+08:00",
       "announcement_at": null,
-      "review_cadence": "monthly",
-      "next_review_at": "2026-12-09T16:26:00+08:00",
-      "verification_scope": "2026-11-09 16:26 以原始 HTML 內嵌 JSON 重讀 Atlassian 非營利折扣頁：100% off 清單、25 席（年繳）上限、Rovo Dev 50% off、AI 用量以 credit pack 另計、申請需上傳免稅或非營利證明，皆逐字可讀。頁面為客戶端渲染，純文字抽取為空；未提交申請，台灣機構個案與 Rovo credit 實際數量未核。",
+      "review_cadence": "daily",
+      "next_review_at": "2026-12-02T10:09:23+08:00",
+      "verification_scope": "2026-12-01 台北時間局部核對非營利席次折扣、Rovo 組織用量及付款分流、Code Reviewer 日期；未登入查台灣組織帳單或啟用情形。",
       "eligibility": {
         "service_availability": "依官方來源與所述方案限制；未實測。",
-        "account_eligibility": "依摘要所列條件，審核及個人資格未實測。",
+        "account_eligibility": "組織要通過 Goodstack 核驗與 Atlassian 審查；官方排除高教機構，校方另查 Academic 授權。Rovo 啟用須組織管理員使用已驗證企業網域，不能用一般公用信箱網域。",
         "billing_country": "台灣付款、綁卡與帳單條件未核。",
         "identity_residency": "依來源所列資格；個別身分或機構認定未核。",
         "terms_restrictions": "遵循官方資格與服務條款；不得偽造身分或繞過限制。",
         "taiwan_note": "供應商核驗清單列台灣指定非營利類型；仍須符合獨立、非政治等資格並通過核驗。"
       },
-      "cancellation": "續費、取消與退款條件未全面核實；依摘要與來源為準。",
-      "access_risk": "未操作帳戶、申請或付款；個案核准與服務使用須自行確認。",
+      "cancellation": "既有月繳切年繳，100% 折扣於下一次續期套用。獨立 Rovo Dev 不自動取消：只用 Code Reviewer 先等 Jira 開通通知，仍使用 CLI／IDE 先等各自遷移指引。",
+      "access_risk": "到 Usage → Meters → Rovo credits 查付款方式、超額付費與限額。開啟時超額列入下張帳單；關閉或達上限時會暫停計量功能，搜尋與摘要不因額度用罄而停用。",
+      "quota_note": "Social Impact 按方案沿用商業客戶額度、每月組織共用且不結轉。Jira Standard／Premium 每席每月 25／70 credits，Teamwork Collection Standard／Premium 250／700。Code Reviewer、Rovo Chat 和 agents 共用；超額標價每點 US$0.01，不等於台灣非營利帳單報價。",
       "unknowns": [
-        "台灣個案、付款方式及完整條款",
-        "實際額度、使用限制及續費取消細節",
-        "適用法律與監管未核實"
+        "台灣組織的 Rovo meter 預設、付款資料、帳期及實際折後超額價",
+        "獨立 Rovo Dev 最終退場日、CLI／IDE 遷移與各組織 Code Reviewer 開通通知",
+        "台灣個別組織的核驗與完整續費、取消條款"
       ],
       "sources": [
         {
           "url": "https://www.atlassian.com/teams/nonprofits/discount-pricing",
-          "scope": "非營利折扣頁（內容在內嵌 JSON）：100% off 與 25 席上限、Rovo Dev 50% off、credit pack、免稅證明文件",
-          "evidence": "「Atlassian Cloud Subscriptions - 100% off list price」「Teamwork Collection - Standard/Premium up to 25 seats billed annually」「Jira - Standard/Premium up to 25 seats billed annually」「Atlassian Cloud Subscriptions - 50% off list price Rovo Dev」「Please upload your scanned copy of the income tax exemption letter or other proof of your nonprofit status.」；較早紀錄：年繳指定方案、席次門檻與AI折扣",
-          "accessed_at": "2026-11-09T16:26:00+08:00"
+          "scope": "非營利方案：年繳、席次、組織資格、方案折扣及用量",
+          "evidence": "「…for free up to 25 seats billed annually.」「Above 25 seats, you will be charged for each seat with the relevant Social Impact discount.」「Social Impact and Social Impact Global Access License holders receive the same allowances as commercial customers per their plan.」清單列 Rovo (Credit pack) 75% off、Rovo Dev 50% off，排除 Higher Education。較早紀錄：需上傳免稅或其他非營利證明。",
+          "accessed_time_range": "2026-12-01T10:08:03+08:00/2026-12-01T10:08:49+08:00"
         },
         {
           "url": "https://goodstack.org/nonprofit-definitions",
           "scope": "供應商核驗定義列Taiwan Social Association及Public Endowed Foundation；非法律意見",
           "evidence": "供應商核驗定義列Taiwan Social Association及Public Endowed Foundation；非法律意見",
           "accessed_time_range": "2026-10-31T19:05:50+08:00/2026-10-31T19:09:40+08:00"
+        },
+        {
+          "url": "https://support.atlassian.com/rovo/docs/rovo-usage-limits/",
+          "scope": "計費日、預設、組織共池與標價",
+          "evidence": "「On December 3, 2026, pay-as-you-go billing takes effect for Rovo credits.」「Pay as you go is enabled by default」；Jira Standard／Premium 25／70、Teamwork Collection Standard／Premium 250／700 credits per user per month；不結轉、超額標價「$0.01 per Rovo credit」。",
+          "accessed_time_range": "2026-12-01T10:08:49+08:00/2026-12-01T10:09:04+08:00"
+        },
+        {
+          "url": "https://support.atlassian.com/subscriptions-and-billing/docs/manage-pay-as-you-go-usage-for-a-meter/",
+          "scope": "付款資料、帳單及停用超額",
+          "evidence": "「Pay-as-you-go usage is charged on your next invoice at the end of the billing period.」「If no payment details exist at the time of purchase, a billing admin must first enter the payment information to proceed.」",
+          "accessed_time_range": "2026-12-01T10:09:04+08:00/2026-12-01T10:09:23+08:00"
+        },
+        {
+          "url": "https://www.atlassian.com/licensing/rovo-dev",
+          "scope": "Code Reviewer 遷移不等於獨立 Dev 退場",
+          "evidence": "「Code Reviewer will transition to Rovo Credits on December 3, 2026.」「It is not the Rovo Dev end-of-life date.」「the same pool used by other Rovo features such as Rovo Chat and agents.」「Atlassian will not automatically cancel your Rovo Dev subscription.」",
+          "accessed_time_range": "2026-12-01T10:08:03+08:00/2026-12-01T10:08:49+08:00"
         }
       ],
-      "cost_note": "僅核准且年繳不超過25席的指定方案免費；超過門檻全部席次按折扣收費。",
-      "priority_score": 19.1,
+      "cost_note": "指定年繳席次免費不等於 AI 不會計費；超額另看 Rovo meter，獨立 Rovo Dev 也不是免費附送。",
+      "priority_score": 20.3,
       "priority_tier": "S",
       "priority_note": "官方來源·申請審核制·費用未知·台灣Yes·時間未知·有資格門檻"
     },
@@ -14838,7 +14857,7 @@
     {
       "id": "datacamp-classrooms-higher-education-six-months",
       "title": "DataCamp Classrooms：高教教師申請六個月資料及AI課程",
-      "summary": "認可高教機構授課教師可申請免費Classroom，核准後教師及獲邀學生免費六個月，續期需重申請；全球適用，台灣大專仍須個別審核。FAQ排除Tableau及Power BI課程；台灣高中未列支援名單。",
+      "summary": "台灣認可大專的授課教師可用校務信箱及教職頁申請六個月免費 Classroom；核准後按席次邀學生，可安排一般 AI 課程。學習推薦助理及教師端 Ask Ari 不等於 AI Tutor：課堂不附 AI Tutor 個人訂閱點數，不宜把紫標課程列為全班免費必修。台灣高中不在公布名單。",
       "record_type": "opportunity",
       "status": "application_based",
       "verification": "Official",
@@ -14850,7 +14869,7 @@
       "views": [
         "education"
       ],
-      "setup_cost_usd": null,
+      "setup_cost_usd": 0,
       "recurring_cost_usd": 0,
       "effort_minutes_max": null,
       "taiwan": "Yes",
@@ -14864,43 +14883,80 @@
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
-      "verified_at": "2026-11-09T16:24:00+08:00",
+      "verified_at": "2026-12-01T10:14:19+08:00",
       "discovered_at": "2026-10-31T07:13:33+08:00",
       "announcement_at": null,
-      "review_cadence": "monthly",
-      "next_review_at": "2026-12-09T16:24:00+08:00",
+      "review_cadence": "daily",
+      "next_review_at": "2026-12-02T10:14:19+08:00",
       "eligibility": {
         "service_availability": "公開方案；未登入或實測申請。",
-        "account_eligibility": "認可高教機構授課教師可申請免費Classroom，核准後教師及獲邀學生免費六個月，續期需重申請；全球適用，台灣大專仍須個別審核。FAQ排除Tableau及Power BI課程；台灣高中未列支援名單。",
-        "billing_country": "台灣付款及個別帳戶未核。",
+        "account_eligibility": "認可、提供中學或學士學位的機構之授課教師以機構信箱及教職頁申請；學生不可自行建班。客服 FAQ 限核准人數、跨校分班。起始日才開通，六個月後須新申請並重邀。",
+        "billing_country": "Classroom 本身免費；個人付費方案及 AI Tutor 加購不是同一福利。",
         "identity_residency": "個案身分、居住及帳戶資格未核。",
-        "terms_restrictions": "不得以假身分、帳號轉讓或跨區規避資格。",
+        "terms_restrictions": "限教育用途。台灣班宜按官網 17 歲起規劃；未成年先確認家長同意。美國高中例外不可外推。§2.6(b) 排除未升級 Classroom 的個人訂閱點數、加值與促銷點數。",
         "taiwan_note": "全球地區範圍涵蓋台灣，個別機構及申請人仍須審核。"
       },
       "unknowns": [
         "台灣個別學校email domain與教師核准",
-        "課程範圍兩說：行銷頁寫「every piece of curriculum content」，客服 FAQ 另寫排除 Tableau 與 Power BI 課程",
-        "高中教師國家清單兩頁不一致：行銷頁列 8 國（不含新加坡），客服 FAQ 另列 Singapore（本輪未重讀該頁）",
-        "席次及期滿條件"
+        "行銷頁稱全課程並列 Power BI，Classroom 客服 FAQ 排除 Tableau／Power BI；排課前確認具體課名",
+        "個人點數客服表稱 Classroom 可加購，與 §2.6(b) 升級前限制不一致；團隊點數文件未列 Classroom，不能套用一般 Teams 10 點／席",
+        "DataLab 是另一套 AI 助理；Classroom FAQ 證實較高 CPU/RAM，不證師生各自的助理額度或 Premium 席次",
+        "只有客服頁高中名單列 Singapore，兩者都未列 Taiwan；官方頁審查日數也不同"
       ],
       "sources": [
         {
           "url": "https://www.datacamp.com/universities",
           "scope": "行銷頁：六個月、每半年重申請、全球高教資格、高中教師國家清單、學生年齡、審核天數",
           "evidence": "「Re-apply every six months to maintain access.」；「gains free access for an entire semester (six months, then you are allowed to re-apply to maintain access)」；「Undergraduate and postgraduate professors, instructors, lecturers, and assistant professors at accredited higher education institutions worldwide.」；「High school/secondary school teachers in Australia, Belgium, Canada, Czech Republic, France, Poland, Türkiye, UK, and USA.」；「you can invite all of your students aged 17 and up」；「review your application within two-three business days and up to one week during peak times」；較早紀錄：全球認可高教機構授課教師申請，核准後六個月免費；需重申請。",
-          "accessed_at": "2026-11-09T16:24:00+08:00"
+          "accessed_time_range": "2026-12-01T10:06:37+08:00/2026-12-01T10:07:27+08:00"
         },
         {
           "url": "https://support.datacamp.com/en-us/articles/17599022-datacamp-classrooms-frequently-asked-questions",
-          "scope": "課程排除與高中地區",
-          "evidence": "FAQ排除Tableau及Power BI課程；高中地區名單不含台灣；年齡敘述與活動頁有差異。",
-          "accessed_time_range": "2026-10-31T07:07:20+08:00/2026-10-31T07:08:07+08:00"
+          "scope": "席次、起始日、續期、課程排除與 DataLab",
+          "evidence": "「You may invite students up to the number you requested in your DataCamp Classrooms application.」「access to premium content will be granted on the start date of the Organization」「you must apply for a new DataCamp Classroom and invite your students to that one once approved」；「except courses on Tableau and Power BI」；「an upgraded version of DataLab with more CPU and RAM」。審查 3–4 工作日；高中名單含 Singapore、不含 Taiwan。",
+          "accessed_time_range": "2026-12-01T10:06:37+08:00/2026-12-01T10:07:27+08:00"
+        },
+        {
+          "url": "https://www.datacamp.com/terms-of-use#datacamp-plans-and-purchase-terms",
+          "scope": "§2.5–2.6(b)：班級用途及個人 AI Tutor 點數",
+          "evidence": "「Free Plans and Classrooms Plans are not eligible to receive Subscription Credits without first upgrading to a qualifying Individual Plan or to purchase Top-up Credits without first upgrading to an Individual Plan.」另排除未升級使用 Promotional Credits。",
+          "accessed_time_range": "2026-12-01T10:06:37+08:00/2026-12-01T10:07:27+08:00"
+        },
+        {
+          "url": "https://support.datacamp.com/en-us/articles/17598783-ai-tutor-credits-for-premium-subscribers",
+          "scope": "個人點數客服頁，頁面日期 2026-10-15",
+          "evidence": "Donates / Classrooms 列「Credits are not included, but can be purchased and topped up at any time.」後半與 §2.6(b) 不一致，不能當作加購保證。",
+          "accessed_time_range": "2026-12-01T10:07:27+08:00/2026-12-01T10:07:51+08:00"
+        },
+        {
+          "url": "https://support.datacamp.com/en-us/articles/17598774-how-many-credits-does-my-team-have-for-ai-tutor-courses-teams-enterprise",
+          "scope": "一般群組 AI Tutor 小時制，未列 Classroom",
+          "evidence": "Teams 10 credits per seat、Teams (promotional plans) 5 credits per seat；「One credit equals one hour of AI Tutor time.」未說 Classroom 使用哪一列。",
+          "accessed_time_range": "2026-12-01T10:07:27+08:00/2026-12-01T10:07:51+08:00"
+        },
+        {
+          "url": "https://support.datacamp.com/en-us/articles/17598812-new-ai-tutor-ai-engineering-track",
+          "scope": "AI Tutor 課程識別",
+          "evidence": "「available as a paid add-on within our catalog and are marked with a purple ribbon on the course or track page」；部分首堂可試，不保證後續免費。",
+          "accessed_time_range": "2026-12-01T10:07:51+08:00/2026-12-01T10:08:03+08:00"
+        },
+        {
+          "url": "https://support.datacamp.com/en-us/articles/17598761-for-business-get-reports-create-assignments-and-manage-your-group-with-ask-ari",
+          "scope": "Ask Ari 適用群組與管理角色",
+          "evidence": "「Ask Ari is available for Teams, Enterprise, and Classrooms & Donates groups.」限 admin／manager 等權限，未出現時可能尚未開啟，須向客服確認。",
+          "accessed_time_range": "2026-12-01T10:10:50+08:00/2026-12-01T10:14:19+08:00"
+        },
+        {
+          "url": "https://support.datacamp.com/en-us/articles/17598762-finding-learning-suggestions-with-our-ai-assistant",
+          "scope": "學習推薦助理非 AI Tutor",
+          "evidence": "「every DataCamp account includes a built-in AI-powered assistant that provides personalized learning suggestions」；位置為 Learn 頁面。",
+          "accessed_time_range": "2026-12-01T10:10:50+08:00/2026-12-01T10:14:19+08:00"
         }
       ],
-      "priority_score": 20.3,
+      "priority_score": 20.8,
       "priority_tier": "S",
-      "priority_note": "官方來源·申請審核制·費用未知·台灣Yes·時間未知·有資格門檻",
-      "verification_scope": "2026-11-09 16:24 重讀 DataCamp universities 頁：六個月、每半年重申請、全球高教教師資格、高中教師 8 國清單、學生 17 歲以上、美國 13–15 歲需家長書面同意、審核 2–3 個工作日，皆逐字可讀。未提交申請，台灣學校網域與席次上限未核；行銷頁的課程全含與客服 FAQ 的 Tableau／Power BI 排除並列。"
+      "priority_note": "官方來源·申請審核制·免費·台灣Yes·時間未知·有資格門檻",
+      "verification_scope": "2026-12-01 台北時間局部核對免費範圍、師生資格、席次與起始日、學習推薦／Ask Ari／AI Tutor 分流。未測台灣校務網域、個別課程、班級開通或 DataLab AI 助理權限。"
     },
     {
       "id": "yating-studio-basic-free-monthly-120-minutes",
@@ -80489,7 +80545,7 @@
     },
     {
       "id": "aws-cloud-credit-for-research",
-      "title": "AWS Cloud Credit for Research：學生上限US$5,000，教職員不設上限",
+      "title": "AWS Cloud Credit for Research：學生最高 US$5,000，Free Plan 不適用",
       "summary": "AWS 研究用促銷額度：學生申請最高 US$5,000，教職員與研究人員「not capped」，額度為 AWS Promotional Credit（可抵合格 AWS 服務，EC2 僅限 on-demand 與 spot）。資格為認可研究機構的全職教職員、研究人員或研究生／博士生，須用機構核發信箱（.edu、.org 或同等）並先開好 AWS 帳號；不受理「實驗室一般營運經費」的申請，須是有限期間、可公開的科學即服務應用、PoC 基準測試或工作坊。官方稱滾動審查、典型 90–120 天，無法加速。全球可申請，唯一明文排除「greater China region」，未點名台灣。",
       "status": "application_based",
       "categories": [
@@ -80515,16 +80571,16 @@
         "faculty_staff_cap": "官方明寫 not capped（未公布數字）",
         "form": "AWS Promotional Credit"
       },
-      "credit_card_required": "未載明；申請前須先建立 AWS 帳號",
-      "review_cadence": "monthly",
-      "next_review_at": "2026-12-23T19:15:00+08:00",
-      "usable_duration": "官方頁寫額度在方案期間內或額度用盡前有效，但該句在頁面上被截斷，實際期間長度未取得。",
+      "credit_card_required": "AWS 促銷額度兌換頁提示需有效信用卡；台灣帳戶實際驗證未核。",
+      "review_cadence": "daily",
+      "next_review_at": "2026-12-02T10:10:50+08:00",
+      "usable_duration": "申請頁寫套用到帳號起一年或用完為止；促銷條款 §10(b) 寫收到點數碼或 AWS 入帳，取較早者起算一年。依條款及核准通知，不假設晚兌換能延後到期。",
       "cancellation": "非訂閱制，無取消流程；超額使用依 AWS 帳號一般計費。",
-      "cost_note": "申請免費；額度為促銷折抵而非現金，EC2 僅涵蓋 on-demand 與 spot。",
-      "access_risk": "審查期長（典型 90–120 天）且不加速；不補助實驗室一般營運；不得轉讓或轉售。",
+      "cost_note": "申請免費，額度不是現金；不抵預付費，EC2 僅 on-demand／spot。付費帳型的未涵蓋用量及超額會收費。",
+      "access_risk": "官方主頁典型審查 90–120 天、申請頁 30–60 天，兩者均稱滾動審查；主頁明示不加速。排期先按較長區間、核准前不依賴點數。",
       "eligibility": {
         "service_availability": "AWS 全球服務；官方 FAQ 稱鼓勵全球研究者申請，唯一例外為 greater China region。",
-        "account_eligibility": "認可研究機構的全職教職員、全職研究人員、研究生／博士後／博士生；須機構核發信箱並先開 AWS 帳號。",
+        "account_eligibility": "認可研究機構全職教職員、全職研究人員或在讀研究生／博士生；須機構信箱及已有 AWS 帳號。申請頁列 2026-02-16 起 Free Tier 帳號不合格，所連 FAQ 指向 Free Plan 限制，不等於付費帳號的 Always Free 用量一律失格。",
         "billing_country": "未載明付款國別限制；額度套用在申請者自己的 AWS 帳號。",
         "identity_residency": "未列居住地條件；以機構與機構信箱為準。",
         "terms_restrictions": "不受理實驗室一般營運經費；限有限期間專案（公開科學即服務、PoC 基準測試、工作坊）；EC2 僅 on-demand／spot；額度為促銷折抵、非現金。",
@@ -80533,7 +80589,7 @@
       "unknowns": [
         "Bedrock 等 AI 服務是否在允許服務清單（allowed services FAQ 連到通用頁，未取得逐項清單）",
         "教職員獎助的實際金額（官方只寫不設上限）",
-        "額度有效期間（頁面句子被截斷）",
+        "兩頁典型審查期的差異、台灣帳型與付款、核准通知的到期日",
         "台灣機構是否被歸入 greater China 排除範圍"
       ],
       "sources": [
@@ -80541,13 +80597,31 @@
           "url": "https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/",
           "scope": "獎助上限、申請資格、審查時程與用途限制",
           "evidence": "「Student awards will be up to a maximum of $5,000.00. Faculty and Staff awards are not capped.」；「Full-time faculty at an accredited research institution」；「We require applicants provide their official institution-issued email ID (.edu, .org, or equivalent)」；「Typical review cycles are 90 to 120 days.」；「Applications for the general funding of a lab will not be accepted.」；「Amazon EC2 usage supported by AWS Promotional Credit will be for on-demand and spot instances only」。",
-          "accessed_at": "2026-11-23T19:15:00+08:00"
+          "accessed_time_range": "2026-12-01T10:09:40+08:00/2026-12-01T10:10:30+08:00"
         },
         {
           "url": "https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/faqs/",
           "scope": "全球資格與地區排除",
           "evidence": "「The only exception is applications from the greater China region. Currently, we are unable to process applications from this region.」；「Student applications may request up to $5,000.00 in AWS Promotional Credit. Faculty and staff do not have an award cap.」",
-          "accessed_at": "2026-11-23T19:15:00+08:00"
+          "accessed_time_range": "2026-12-01T10:09:40+08:00/2026-12-01T10:10:30+08:00"
+        },
+        {
+          "url": "https://pages.awscloud.com/aws-cloud-credit-for-research.html",
+          "scope": "申請入口：Free Plan 生效日、審查期與效期",
+          "evidence": "「Effective February 16, 2026, Free Tier accounts will be ineligible for promotional credits.」「Typical review cycles are 30 to 60 days」「valid for one year from the time AWS Promotional Credit is applied to the account or until the credit has been fully utilized.」",
+          "accessed_time_range": "2026-12-01T10:09:40+08:00/2026-12-01T10:10:30+08:00"
+        },
+        {
+          "url": "https://aws.amazon.com/free/free-tier-faqs/",
+          "scope": "Free Plan 與付費帳型區隔",
+          "evidence": "「your Free plan is ineligible for other promotional credits or incentive offers」「These limitations are removed by upgrading to a Paid plan.」付費帳型超額或不適用點數的用量會收費。",
+          "accessed_time_range": "2026-12-01T10:09:40+08:00/2026-12-01T10:10:30+08:00"
+        },
+        {
+          "url": "https://aws.amazon.com/awscredits/",
+          "scope": "促銷條款（更新 2026-09-24）：效期、兌換與排除",
+          "evidence": "§1「only to the specific Services designated by your AWS contracting entity」，一般排除 Marketplace、預付費等。§10(b)「expires one year from the earlier of the date you receive the Promotional Credit code or when we deposit the Promotional Credit in your AWS account.」兌換頁提示 valid credit card。",
+          "accessed_time_range": "2026-12-01T10:10:30+08:00/2026-12-01T10:10:50+08:00"
         }
       ],
       "record_type": "opportunity",
@@ -80559,8 +80633,8 @@
       "usable_benefit_usd": null,
       "announcement_at": null,
       "discovered_at": "2026-11-09T13:22:32+08:00",
-      "verified_at": "2026-11-23T19:15:00+08:00",
-      "verification_scope": "2026-11-23 19:15 (Asia/Taipei) 實讀 AWS 官方研究雲點數計畫頁面與 FAQ（HTTP 200）。確認學術研究計畫點數補助申請機制維持。未提交研究提案。",
+      "verified_at": "2026-12-01T10:10:50+08:00",
+      "verification_scope": "2026-12-01 台北時間局部核對計畫、申請、Free Plan、促銷條款，確認帳型排除日、兩頁審查期及效期起算。Allowed services、review process 與 billing FAQ 子頁皆轉到通用政府教育頁；台灣、Bedrock 與實帳仍未核。",
       "priority_score": 16.3,
       "priority_tier": "C",
       "priority_note": "官方來源·申請審核制·免費·台灣未標記·較費工/未知·有資格門檻"
@@ -108997,26 +109071,24 @@
       ]
     }
   ],
-  "latest_research_at": "2026-12-01T09:11:07+08:00",
+  "latest_research_at": "2026-12-01T10:14:19+08:00",
   "last_research_run": {
-    "started_at": "2026-12-01T09:05:44+08:00",
-    "completed_at": "2026-12-01T09:11:07+08:00",
+    "started_at": "2026-12-01T10:05:47+08:00",
+    "completed_at": "2026-12-01T10:14:19+08:00",
     "reviewed_ids": [
-      "qodo-fourteen-day-unlimited-trial",
-      "photoroom-sandbox-production-separated",
-      "scrapingbee-trial-one-thousand-credits",
-      "adobe-express-nonprofit-annual-250-generative"
+      "datacamp-classrooms-higher-education-six-months",
+      "atlassian-nonprofit-annual-twentyfive-ai",
+      "aws-cloud-credit-for-research"
     ],
     "new_ids": [],
     "attempted_failed_ids": [],
-    "unreviewed_existing_count": 1292
+    "unreviewed_existing_count": 1293
   },
-  "generated_at": "2026-12-01T09:11:07+08:00",
+  "generated_at": "2026-12-01T10:14:19+08:00",
   "reviewed_ids": [
-    "qodo-fourteen-day-unlimited-trial",
-    "photoroom-sandbox-production-separated",
-    "scrapingbee-trial-one-thousand-credits",
-    "adobe-express-nonprofit-annual-250-generative"
+    "datacamp-classrooms-higher-education-six-months",
+    "atlassian-nonprofit-annual-twentyfive-ai",
+    "aws-cloud-credit-for-research"
   ],
   "attempted_failed_ids": [],
   "new_ids": []

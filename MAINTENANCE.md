@@ -9474,3 +9474,36 @@ R 為 10 個已實質更新的局部複核 ID，整筆核實、整筆追查失�
 4. `adobe-express-nonprofit-annual-250-generative`、`photoroom-sandbox-production-separated`、`scrapingbee-trial-one-thousand-credits` 按月輪替（2027-01-01）：分別找 [Goodstack](https://help.goodstack.org/) 台灣文件採認、Photoroom 帳戶級沙盒計數器、ScrapingBee 試用到期日與台灣公司稅籍接受條件。不登入試驗；Adobe 主機 403 不算整筆失敗，表單下一步待公開文件或取用改善時再核。
 
 正式逐 ID 研究 6 筆（4 筆實質局部發布、2 筆交接），另 Canva／Microsoft 去重、TechSoup 轉介排除。R 為 `reviewed_ids`，A 為 `new_ids`，attempted 為 `attempted_failed_ids`；三集合互斥，U=N−R，含只留交接、未選及若有的整筆失敗。整筆核實、整筆失敗、僅更新日期、移除和新卡各 0；新增歷史事件 1，不是新政策卡。主 `openai-codex/gpt-6.2-sol` 用 `read`、`web_search`、Playwright／Chrome；omp `task` 三個唯讀 `scout` 實際為 `litellm/deepseek-flash-gmi:medium`，皆完成。未登入供應商、送件、付款或啟用試用。發布依 `make check`、`make check-ui`、四卡互動預覽、同 SHA Frontend QA／Pages 與公開 JSON、畫面核對。
+
+## 2026-12-01 10:05–10:14 Asia/Taipei｜N=1,296 · R=3 · A=0 · U=1,293 · attempted=0
+
+起始 `main`／`d76b6167b7832db862fb1851fe0b2f53da13202d`＝`origin/main`；無 AGENTS.md、開放 PR、主線保護或適用 ruleset。Pages 從 main 根目錄發布；前批 Frontend QA／Pages 成功。寫前取得維護鎖，保留未追蹤 `omp-maintenance-prompt.md`。
+
+10:05:47 切片：1,296 筆、3,329 條歷史（1,233 個 ID）、非結案 1,149、複核到期 202、七日硬期限 31、已過硬期限 0；風險代理 295、與到期交集 87。代理＝七日硬期限、狀態 conflict、暫時不限量、REGION-LOCKED 或摘要／費用／資格等命中扣款、續約、加值詞，可能命中否定句。開發者 view 723。ID／標題字串 `student` 50、`nonprofit` 36、`startup` 141、`compute` 29；僅 19 筆有 provider，首來源網域為弱代理（NSTC 22、AWS 17、Kaggle 16）。選三筆逾期、兩筆久未查輪替及研究算力探索；跳過早班已讀的 Qodo、Together、StackOne、Adobe 與長榮候補，不在截止前重查 Fireworks。
+
+### 主問題：台灣大專教師能否用免費 DataCamp Classroom 排 AI 課，不必另確認 AI Tutor 權限？
+
+舊卡「核准後教師及獲邀學生免費六個月」只提示 Tableau／Power BI 例外。預判一般 AI 課可用，AI Tutor 未必；替代解釋是客服稱「full Teams access」也給一般 Teams 導師時數。以專用課堂資格、個人條款、群組用量區分。
+
+- `datacamp-classrooms-higher-education-six-months`（局部發布）：[申請頁](https://www.datacamp.com/universities) 列認可高教「worldwide」、校務信箱及教職頁；[課堂 FAQ](https://support.datacamp.com/en-us/articles/17599022-datacamp-classrooms-frequently-asked-questions) 限「up to the number you requested」，從起始日開通，六個月後建新班並重邀。台灣高中不在兩份清單，僅客服列 Singapore。行銷寫全課程並列 Power BI，客服排除 Tableau／Power BI；審查天數也有 2–3 與 3–4 工作日兩說。
+- [§2.6(b)](https://www.datacamp.com/terms-of-use#datacamp-plans-and-purchase-terms) 明列 Classrooms 不符合個人 Subscription Credits；[客服表](https://support.datacamp.com/en-us/articles/17598783-ai-tutor-credits-for-premium-subscribers) 同樣不附點，卻寫「can be purchased and topped up at any time」，與條款需先升級衝突。[一般 Teams](https://support.datacamp.com/en-us/articles/17598774-how-many-credits-does-my-team-have-for-ai-tutor-courses-teams-enterprise) 列 10 點／席、促銷 5 點／席，未列 Classroom。[Learn 推薦助理](https://support.datacamp.com/en-us/articles/17598762-finding-learning-suggestions-with-our-ai-assistant) 是每帳戶功能；[Ask Ari](https://support.datacamp.com/en-us/articles/17598761-for-business-get-reports-create-assignments-and-manage-your-group-with-ask-ari) 明列 Classrooms 群組，依管理角色且可能需客服開通。這兩項不是 AI Tutor。可安排一般 AI 教材；紫標 AI Tutor 或 DataLab 助理作必修前，確認具體課名、群組與學生權限。未證變更生效日、不寫政策事件。
+
+### 其他決策
+
+- `atlassian-nonprofit-annual-twentyfive-ai`（局部發布）：[Social Impact](https://www.atlassian.com/teams/nonprofits/discount-pricing) 年繳指定方案最多 25 席免費，26 席起全部席次按折扣；排除高教，不能因非營利就假設大學合格。「same allowances as commercial customers per their plan」。[Rovo 用量](https://support.atlassian.com/rovo/docs/rovo-usage-limits/) 列 2026-12-03 超額計費、預設開啟，[超額指南](https://support.atlassian.com/subscriptions-and-billing/docs/manage-pay-as-you-go-usage-for-a-meter/) 指付款資料與下張帳單；[Dev FAQ](https://www.atlassian.com/licensing/rovo-dev) 列 Code Reviewer 同日遷到組織池、獨立 Dev 不自動取消且退場日未定。核准組織先查 Usage → Meters，不能把零元席次當零元 AI 帳單。
+- `aws-cloud-credit-for-research`（去重、併原卡局部發布）：[申請頁](https://pages.awscloud.com/aws-cloud-credit-for-research.html)「Effective February 16, 2026, Free Tier accounts will be ineligible for promotional credits」；[帳型 FAQ](https://aws.amazon.com/free/free-tier-faqs/) 區分 Free Plan 與付費帳型的 Always Free。申請 30–60 天、主頁 90–120 天且不加速；採較長排期，不證不同梯次。申請頁稱套用起一年，[促銷條款 §10(b)](https://aws.amazon.com/awscredits/)（更新 2026-09-24）取收碼、入帳較早日，不能靠延後兌換延長。Allowed services、review process、billing FAQ 子頁都轉通用政府教育頁；EC2 on-demand／spot 不證 Bedrock。`greater China region` 是否含台灣仍未知，勿先為申請升級。2/16 是既有規則生效日，本輪只是首次補登。
+
+### 只留交接與探索去向
+
+- `shift-asia-prototype-twenty-companies`：[諮詢頁](https://shiftasia.com/ja/ai-driven-development-free-trial/) 仍「20社限定で受付中」「会社メールアドレス」，免費限「合意したトライアル範囲」；未證剩額或台灣企業受理。`tairoa-kpmg-ai-robotics-forum-2026`：[工研院](https://college.itri.org.tw/edm/D3/010/29/index.html) 12/2 截止、每公司 2 名，[表單](https://itricollege.surveycake.biz/s/6RV8O) 只見單人欄位，會員可選否，未證實收與第二人填法。`advantech-yuntech-robotics-one-day-workshop-2026`：[主辦票頁](https://www.accupass.com/event/2610160551252898232440) 正文及原始票務只證免費下一步、須登入及審核；2 名是另審研究計畫的設備福利，不是工作坊席次。「校園場」未明文限校籍。
+- 探索台灣高教／非營利研究算力：`nchc-teaching-free-compute` 去重，[iService](https://iservice.nchc.org.tw/nchc_service/nchc_service_qa.php?target=57) 仍只列台灣杉三號與創進一號、教師申請、課後一個月；不把付費 H200 當教學免費，儲存是否涵蓋未證。校級舊梯 `nchc-university-ai-compute-discount-2026` 已結案；中正跨校及學術 iService 已收錄且付費。NVIDIA Academic Grant 排除：[官方頁](https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/) 仍有舊 CFP／Apply Now，但明示「currently not accepting new applications」；worker 的 CFP 404、portal 僅 cookie 外殼。不能因此推論台灣沒有其他免費 GPU 路徑。
+
+### 下一輪入口
+
+1. `fireworks-glimmer-sft`：台北 12/1 16:00 後對讀 [cookbook](https://docs.fireworks.ai/fine-tuning/training-api/cookbook/muse-glimmer.md) 與[定價](https://fireworks.ai/pricing)，查跨窗續跑與逾期新啟動是否同費率、評估是否另計，不開工作。
+2. `atlassian-nonprofit-annual-twentyfive-ai`：12/2–3 依 Rovo 帳務及 Social Impact 頁看零元帳戶是否預開超額、首次帳期、折後價與 Dev 遷移通知。每日留意具日期更新，不刷新相同正文。
+3. `datacamp-classrooms-higher-education-six-months`／`aws-cloud-credit-for-research`：重要付款矛盾按日留意條款或客服改版。等 Classroom 專用群組點數／DataLab 席次說明；AWS 等[研究 FAQ](https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/faqs/) 恢復 allowed services 或明列 Taiwan／Bedrock。一般資格按月輪替。
+4. `tairoa-kpmg-ai-robotics-forum-2026`／`advantech-yuntech-robotics-one-day-workshop-2026`：12/2／12/3 到期後對讀同一入口找停收、候補、延期，明確結束退出每日序列。`shift-asia-prototype-twenty-companies` 等正式名額、台灣資格或停收通知。
+5. `nchc-teaching-free-compute` 按月重看 HFS、教學 GPU 與免費額度；校級舊梯及 NVIDIA 等有日期新 CFP 或可讀送件頁。Qodo、Together、StackOne 的書面證據缺口沿用上輪。
+
+逐 ID 七筆：三筆實質局部發布、四筆只留交接。N 取起始 ID；R、A、attempted 各取 `reviewed_ids`、`new_ids`、`attempted_failed_ids`，互斥；U=N−R，含只留交接及若有的整筆失敗。整筆核實、整筆失敗、純日期變更、移除與新卡均 0；歷史新增兩件具日期事件。主 `openai-codex/gpt-6.2-sol` 用 `read`、`web_search`、本機腳本與 Chrome；omp `task` 三位唯讀 `scout`（`litellm/deepseek-flash-gmi:medium`）均完成，worker 查閱精度只到日期。未登入供應商、送件、付款或用額。驗收：`make check`、`make check-ui`、三卡／本輪／台灣篩選、同 SHA Frontend QA／Pages、公開 JSON 與卡片。
