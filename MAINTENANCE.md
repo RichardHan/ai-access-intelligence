@@ -9781,3 +9781,23 @@ R 為 10 個已實質更新的局部複核 ID，整筆核實、整筆追查失�
 4. `azure-translator-f0-two-million-chars-monthly`、`google-workspace-nonprofit-free-ai` 回月輪替。前者等 Microsoft 更新 [Custom Translator 入門](https://learn.microsoft.com/en-us/azure/ai-services/translator/custom-translator/quickstart)或官方帳務說明列 F0 訓練估費及超額；後者等 Vids 方案矩陣或台灣管理員文件有新功能／限額訊號。
 
 口徑：4 筆刊登局部成功皆有實質欄位變更；整筆核實、整筆失敗、僅維護日期、移除均 0。探索去重與只交接未納入 R；U=N−R，R／A／attempted 互斥。保留所有 ID、`discovered_at` 及全部政策歷史；未看到可定位的新政策生效，故不追加歷史事件。主模型 `openai-codex/gpt-6.2-sol`，omp `task` 三位唯讀 `scout`（`litellm/deepseek-flash-gmi:medium`）均完成；worker 查閱僅保留日精度。使用 `read`、`web_search`、Python HTTP／Chrome／curl，未登入供應商、送件或付款。驗收為 `make check`、`make check-ui`、實際卡片、同 SHA Frontend QA 與 Pages、公開資料與卡片。無排程。
+
+## 2026-12-02 04:05–04:12 Asia/Taipei｜N=1,299 · R=4 · A=0 · U=1,295 · attempted=0
+
+起始 `main`／`f97e2d6f06beffc725107b67e55470bbb36218a3` 同 `origin/main`；保留未追蹤的 `omp-maintenance-prompt.md`。無 AGENTS.md、開放 PR 或主線保護／規則；Pages 從 main 根目錄發布。前版 Frontend QA 46724797006、Pages 46724794673 成功；04:06:56 取得維護鎖。起始 3,344 歷史事件／1,234 ID，非結案 1,145，複核日已到 187，七日內硬期限 25，已過硬期限未結案 1。高風險粗篩 794、與到期交集 119：非結案中七日內或已過硬期限、衝突、限地、暫時不限量，或摘要／費用／取消／存取／資格含扣款、續訂、超額、綁卡、信用卡、付款方式等詞（含否定句）。首來源網域以國科會 22、AWS 17、Kaggle 16 為首，非供應商全集。上輪 Azure Translator F0、Google 非營利 Vids、台北職訓及臺菲論壇無新訊號不重查。
+
+**主問題：台灣參賽者過了台北 12/2 04:00，還能首次申請 Kiroween 4,000 點嗎？** 暫判按時停收；反證應是主辦延期或原表單仍收。`kiroween-2026-hackathon-4000-credits` 原卡寫「可在台北 12/2 04:00 前申請」，[規則 §4](https://kiroween.devpost.com/rules)列「December 1, 2026 at 12:00 pm Pacific Time」，[實際表單](https://forms.gle/ykuadfNyNdWdbJfH9)轉 `/closedform`：「This form is now closed」。[Credits 專頁](https://kiroween.devpost.com/details/credit-info)續審限定「as long as it was submitted before the cutoff」，允許不領點交件。合資格者仍可在台北 12/5 06:00 前報名交件。按時件查 Devpost Credits 電郵或原驗證信；已拿碼先確認帳號再儘早兌換。12/4 PT 兌換未列時刻，不以交件 14:00 代入。歷史區分原定生效與實際看見停收時點。
+
+- `gai-code-with-ai-reading-group-22-2026`：[主辦 KKTIX](https://blindegg.kktix.cc/events/dec2026-codewithai)「請於 12/2 前」，獎學金票期另到 12/9 21:30 +0800；公開表單仍有「提交」，取票頁有多個隱藏狀態模板，不算已關閉。保留原文日期，移除視同全天受理的倒數；先問主辦是否收件。
+- `google-deep-review-two-free-weekly`：[網頁 FAQ](https://research.google/deepreview/)兩次／週、免費 Medium／Medium；網頁也可自帶金鑰，上傳後、審閱前估價，按 Gemini 呼叫計。[API 配額](https://developers.google.com/deep-review/docs/rate-limits)「Rolling 7-day quota」，自帶金鑰不扣該額度；20 MB／300,000 tokens 與 DOCX 等格式限 API 文件範圍。[API 入門](https://developers.google.com/deep-review/docs/quickstart)要求 Cloud Billing。Gemini API 列 Taiwan 不等於網頁個案已核。網頁 FAQ 寫「up to one year」，另有自願同意改善選項；沒有精確政策生效證據。
+- `adi-ai-computing-power-platform-grant` 原稱「在線受理中」；[收件入口](https://aipower.dginfra.gov.tw/front/login)「115年【算力平台使用申請】報名已截止！」。[須知](https://aipower.dginfra.gov.tw/front/index)同年度、主辦及執行者，最後梯次為 115/10/30 23:59:59 系統時間。12 月工作坊另有報名。併入更早、已結案的 `taiwan-adi-ai-compute-115`，與 `tw-moda-aipower-compute-grant` 同指一張主卡。
+
+**只交接與探索：** `memobase-free-credit-operation-conflict` 的[新 MCP OpenAPI](https://mcp.memobase.ai/openapi.json)用量只列 `credits_used_this_month`／`credit_limit_this_month`，舊 billing 文件用 `token_left`。worker 未登入查 `/api/memory/usage` 得 401；不能推翻[條款](https://memobase.ai/terms)「50 operations」或證明與 500 credits 的換算、並行、超額、綁卡及台灣資格。不刷新卡片，不算整筆失敗。校際／學術算力缺口：[國網新進研究人員](https://iservice.nchc.org.tw/nchc_service/nchc_service_qa.php?target=57)仍暫停，已在 `nchc-teaching-free-compute` 來源記錄；學生付費另有 `nchc-iservice-academic-individual-compute`。[政大試營運](https://cc.nccu.edu.tw/p/426-1001-119.php?Lang=zh-tw)只限校內申請人及校園網路，不屬跨校機會。屏科大觀察線索只交接：正式資源表列校外 H200 Active／Occupied 每 GPU 小時 NT$150／NT$30，要求帳號 ID 與計畫主持人；[中心首頁](https://bigdata.npust.edu.tw/)未列校外開帳或送件，[校方窗口](https://grsc.npust.edu.tw/商業與資訊管理類/)可查。等開帳、送件與閒置計費說明才納入。
+
+**下輪依決策價值：**
+
+1. `kiroween-2026-hackathon-4000-credits` 新申請只在有重開訊號時追；若 [Credits 專頁](https://kiroween.devpost.com/details/credit-info)／[Updates](https://kiroween.devpost.com/updates)補鐘點或延期，再查兌換及按時件補正。`gai-code-with-ai-reading-group-22-2026`：12/3 00:30 後查 [KKTIX](https://blindegg.kktix.cc/events/dec2026-codewithai)與表單有無明示停收、候補或仍接受 12/2 送件。限時未結案者日查。
+2. `runway-black-friday-first-year-2026`：台北 12/2 15:59 後查[條款](https://runway.com/code-terms/bf2-yearly-30off-terms)與入口有無延期。`fireworks-glimmer-sft` 等公開訓練帳務說明台灣 Serverless 評估、跨窗收費及時區，不重試登入牆。
+3. `memobase-free-credit-operation-conflict` 日查具名用量與錯誤說明的新訊號，不重試 401。`google-deep-review-two-free-weekly` 回月輪替；待公開 FAQ 或 `GetUserQuota` 文件連結網頁／API 計數、台灣帳戶及 Web 上傳限制，不為查證登入或開帳務。`taiwan-adi-ai-compute-115` 結案，等新年度梯次。
+
+口徑：R=4 均為有實質變更的局部成功；整筆核實、整筆失敗、僅日期、移除均 0。只交接與探索不計 R，除已修正的 ADI 重複卡。U=N−R，R／A／attempted 互斥；保留 ID、`discovered_at` 與既有歷史，追加 1 筆按原定時程停收事件。主模型 `openai-codex/gpt-6.2-sol`；omp `task` 三位唯讀 `scout`（`litellm/deepseek-flash-gmi:medium`）完成。主編重讀決定性來源，未登入供應商、送件或付款。發布驗收：`make check`、`make check-ui`、代表卡片、同 SHA Frontend QA 與 Pages、公開資料及卡片。無排程。
