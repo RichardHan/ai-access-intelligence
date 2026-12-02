@@ -1,8 +1,84 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-02T12:11:00+08:00",
-  "scope": "2026-12-02 12:05–2026-12-02 12:11 Asia/Taipei：局部複核 3 筆，新增 1 筆，整筆追查失敗 0 筆；其餘 1,299 筆既有紀錄未完成本輪複核。Crawl4AI 每月發放 1,000 點，2,500 點是用量上限；Nanonets Starter 與付費帳務分開，Featherless Chat 不供自動化。新增近史所網域限定的館藏 MCP。",
+  "updated_at": "2026-12-02T13:10:34+08:00",
+  "scope": "2026-12-02 13:05–2026-12-02 13:10 Asia/Taipei：局部複核 3 筆，新增 1 筆，整筆追查失敗 0 筆；其餘 1,300 筆既有紀錄未完成本輪複核。Google Cloud 新戶 US$300 不抵 Gemini 平台（原 Vertex AI）；Groq 互動表分 Free 和 Developer；Respan 補查免費觀測與 Gateway 帳務。新增清大 Scopus AI 校外入口。",
   "offers": [
+    {
+      "id": "nthu-scopus-ai-institutional-access",
+      "title": "清華大學圖書館 Scopus AI：校外限合格清大讀者",
+      "summary": "清大圖書館列 Scopus AI 為研究工具，提供依 Scopus 摘要產生的主題摘要、引用與概念圖。合格讀者校外可從館方入口用借閱帳密登入；校友、休學生及短期研究人員不在校外授權內。Elsevier 要求機構訂閱包含 Scopus AI；只看到 Semantic Search 或 AI Query Builder，不等於已開通完整模組。取得摘要不等於可讀全文。",
+      "record_type": "opportunity",
+      "status": "conditional",
+      "verification": "Official",
+      "legal_status": "not_verified",
+      "categories": [
+        "QUALIFICATION"
+      ],
+      "views": [
+        "education"
+      ],
+      "setup_cost_usd": null,
+      "recurring_cost_usd": null,
+      "effort_minutes_max": null,
+      "taiwan": "Yes",
+      "regions": [
+        "Taiwan"
+      ],
+      "usage_type": "機構授權的文獻探索與摘要",
+      "quota_classification": "UNKNOWN",
+      "usable_benefit_usd": null,
+      "benefit_cost_ratio": null,
+      "savings_usd": null,
+      "valuation_scenario": null,
+      "discovered_at": "2026-12-02T13:08:01+08:00",
+      "verified_at": "2026-12-02T13:10:34+08:00",
+      "review_cadence": "monthly",
+      "next_review_at": "2027-01-02T13:10:34+08:00",
+      "cost_note": "館方未列此工具個人費用或採購金額；不列為公開免費方案。",
+      "access_risk": "先確認登入後有 Scopus AI 頁籤，再依引用查原文；館方未保證校友到館可使用此模組。",
+      "eligibility": {
+        "service_availability": "清大圖書館 AI 研究工具頁的 Scopus AI「開始查詢」連向校方代理；匿名讀取停在認證頁。",
+        "account_eligibility": "館方列教師、學生、職技員工、研究人員、研究助理等有效讀者。校外用圖書館個人借閱紀錄帳密。",
+        "billing_country": "館方未列個人費率或購買途徑；Elsevier 說須由機構訂閱包含。",
+        "identity_residency": "在台或持一般圖書館證不是校外資格；校友、休學生、短期研究人員、圖書館之友及準研究生不在清大校外授權內。",
+        "terms_restrictions": "館方禁止用程式系統性或大量下載，不得共用館帳。",
+        "taiwan_note": "限符合清大電子資源校外資格的讀者；個別帳號及到館訪客可用性未核。"
+      },
+      "unknowns": [
+        "清大訂閱的確切 AI 模組、登入後是否顯示 Scopus AI、配額及續訂日期。",
+        "校內是否另需原廠帳號、訪客公用電腦是否可用具名模組；費用未公開核實。"
+      ],
+      "verification_scope": "2026-12-02 台北時間核對館方具名入口、校外角色與資源規則，以及 Elsevier 對完整模組與兩項基本功能的區分；未登入，不核個別開通。",
+      "sources": [
+        {
+          "url": "https://www.lib.nthu.edu.tw/research/ai_tools.html",
+          "scope": "館方具名工具、用途與校外入口",
+          "evidence": "Scopus AI 列主題摘要、引用等；「校外連線請以圖書館帳密登入後即可使用」。開始查詢經校方代理轉登入，未登入。",
+          "accessed_at": "2026-12-02T13:09:23+08:00"
+        },
+        {
+          "url": "https://www.lib.nthu.edu.tw/use/faq/q_a5.html",
+          "scope": "校外有效身分與校友排除",
+          "evidence": "「校外連線使用服務對象僅限於持有效證件之本校教職員生」；另列研究人員、研究助理等有效讀者。校友、休學生、短期研究人員等不能校外使用或申請付費。",
+          "accessed_at": "2026-12-02T13:08:21+08:00"
+        },
+        {
+          "url": "https://www.lib.nthu.edu.tw/use/faq/q_a10.html",
+          "scope": "電子資源下載與館帳規則",
+          "evidence": "「尤其禁止使用任何程式軟體有系統或大量的下載、列印」；要求帳密勿供他人使用。",
+          "accessed_at": "2026-12-02T13:08:21+08:00"
+        },
+        {
+          "url": "https://www.elsevier.support/scopus/answer/what-is-scopus-ai",
+          "scope": "完整模組與基本功能的資格差異",
+          "evidence": "Last updated on September 08, 2026；「Scopus AI is only available to users if it's part of their institutional subscription.」機構未包含 Scopus AI 時，AI Query Builder 與 Semantic Search 各列「5 searches per day」，不是完整模組日額。",
+          "accessed_at": "2026-12-02T13:10:34+08:00"
+        }
+      ],
+      "priority_score": 15.6,
+      "priority_tier": "S",
+      "priority_note": "官方來源·需符合條件·費用未知·台灣Yes·時間未知·有資格門檻"
+    },
     {
       "id": "sinica-mh-library-archives-mcp",
       "title": "中研院近史所郭廷以圖書館：館藏 MCP，限近史所網域",
@@ -23681,7 +23757,7 @@
     {
       "id": "respan-free-hundred-k-logs-terms-conflict",
       "title": "Respan Free：10萬logs與自動化條款衝突待釐清",
-      "summary": "Respan Free 方案提供免卡 100k logs、1k scores、預設資料保留 30 日及 412 logs/min 寫入限制。然而官方定價頁與計費文檔至今仍未標示 100k logs 與 1k scores 究竟為『每月重置』或『帳號終身一次性』額度，亦未說明免費超額時之硬停或扣款機制。更嚴重的是，2026-10-27 生效之 ToS 明文禁止未經核准的商業用途（§7）與自動化/腳本存取（§3(6)），與其作為 LLM 觀測與 Gateway 平台的 API/SDK 自動化日誌用途直接牴觸，僅 §2 之 internal business purpose 為潛在自用抗辯空間。此外，§5.1 確立 Gateway Credits 自購買日起 12 個月過期沒收。",
+      "summary": "Respan Free 免卡，列 100k logs、1k scores、預設留存 30 日與寫入 412 logs/min。定價比較表不含額外 logs／scores，通用 FAQ 卻列超額單價；匯出說明指出超出 Free 可見上限的日誌可能被排除，不能當成完整備份，也不能據此判斷超量會停寫或扣款。SDK 示範自動追蹤，但條款仍限制自動化及未核准商業用途，正式接入前請取得書面說明。",
       "categories": [
         "FREE"
       ],
@@ -23704,37 +23780,37 @@
       "valuation_scenario": null,
       "cancellation": "Free免卡；另訂付費方案會自動續約，取消當期末生效不退款；Gateway 預付 credits 自加入起 12 個月到期（ToS §5.1，2026-10-27 生效，之前購買者自生效日起算），可另選 auto reload 扣卡。",
       "usable_duration": "Free定價仍刊登；logs/scores重置週期未標。",
-      "access_risk": "免費觀測額度的超限硬停或付費方式未核；Gateway預付餘額用盡401不能推論觀測額度行為。",
-      "verified_at": "2026-11-23T01:15:00+08:00",
+      "access_risk": "Free 比較表不含批次匯出；匯出文件例示超過 Free 可見上限的日誌可被略過。不要依賴 Free 保存完整稽核軌跡；Gateway 用盡回 401 不是觀測超限規則。",
+      "verified_at": "2026-12-02T13:10:34+08:00",
       "discovered_at": "2026-10-28T04:07:35+08:00",
       "announcement_at": null,
       "previous_limit": null,
-      "review_cadence": "weekly",
-      "next_review_at": "2026-11-30T09:00:00+08:00",
+      "review_cadence": "daily",
+      "next_review_at": "2026-12-03T13:10:34+08:00",
       "priority": "watch",
       "status": "conflicting_official_usage_claims",
       "legal_status": "not_verified",
       "eligibility": {
         "service_availability": "官方定價頁列 Free；未登入確認帳戶開通。",
         "account_eligibility": "帳戶免信用卡；Free 含 100k logs、1k scores、5 datasets、2 evaluators、10 prompts。",
-        "billing_country": "Free 免卡；付費 Gateway 預付最低 US$10，台灣卡未核。",
+        "billing_country": "觀測 Free 免卡。另購 Gateway 預付點數首筆至少 US$5、之後 US$10 起；自備供應商金鑰為 Team 以上。台灣卡及購買結果未核。",
         "identity_residency": "條款最低 13 歲、未成年人需監護同意；準據法加州；未列國家排除。",
-        "terms_restrictions": "§7 禁未經核准之商業用途；§3(6) 禁 bot/script 自動化存取；§2 限個人非商業或內部業務用途。Observe-only 或自有應用送資料是否屬 endorsed 未列。",
+        "terms_restrictions": "§3(6) 限制 bot/script 自動存取；§7 限制未經核准商業用途。§2 的內部業務用途涉及 Content and Marks，不是自動化例外。產品教學示範自動追蹤；需廠商釐清哪些 API／SDK 工作流程獲明示核准。",
         "taiwan_note": "Unknown：公開定價不證台灣帳戶或 API 使用符合條款；法律/監管未核。"
       },
       "unknowns": [
         "logs 與 scores 額度重置週期（定價頁與計費文件均未公布）",
-        "免費觀測超限行為（硬停或計費）",
-        "API/SDK 自動化與商業用途的授權衝突如何適用",
+        "Free 超限是否仍寫入、多久可見、哪些匯出能用、是否計費；比較表與通用 FAQ 不足以裁定。",
+        "API/SDK 自動化及商業用途是否有適用具名工作流程的書面核准或例外。",
         "台灣帳戶、付款與法律適用",
         "預設保留 30 日的起算與既有帳戶是否回溯適用（頁面未寫生效日）"
       ],
       "sources": [
         {
           "url": "https://www.respan.ai/pricing",
-          "scope": "免費層額度、限流與預設資料保留（2026-11-14 重讀）",
-          "evidence": "2026-11-14 重讀：「Free $0 … 100k logs 1k scores 5 datasets 2 evaluators 10 prompts」；「Proxy throughput 4,200 requests / min」「Ingestion throughput 412 logs / min」；「Default retention period 30 days」（Team 亦 30 days、Enterprise Custom）。較早紀錄（2026-11-10）：「Free $0 … 100k logs 1k scores 5 datasets 2 evaluators 10 prompts」；「Proxy throughput 4,200 requests / min」「Data Ingestion throughput 412 logs / min」「Default retention period 7 days」（原記 7 日，2026-11-14 已變為 30 日）",
-          "accessed_at": "2026-11-23T01:15:00+08:00"
+          "scope": "Free 觀測及 Gateway 的適用方案、超量價與資料留存",
+          "evidence": "Free「100k logs」「1k scores」；比較表 Additional logs、Additional scores 與 Batch export 皆「Not included」。通用 FAQ「Usage beyond plan limits is billed at $8 per 100k logs and $1 per 1k scores.」，Gateway FAQ 另指 Team 超量 logs $8 / 100k。另列 30 days、412 logs / min、BYOK 只在 Team 以上。較早紀錄：2026-11-14 讀到留存 30 日；11-10 時為 7 日。兩次皆見 100k logs、1k scores 及 412 logs/min。",
+          "accessed_at": "2026-12-02T13:10:02+08:00"
         },
         {
           "url": "https://www.respan.ai/legal/terms-of-use",
@@ -23744,16 +23820,28 @@
         },
         {
           "url": "https://www.respan.ai/docs/documentation/admin/credits-billing.md",
-          "scope": "計費與額度文件：是否載明 logs／scores 重置週期（2026-11-14 重讀）",
-          "evidence": "2026-11-14 重讀：文件只涵蓋 gateway credits（一次加值 $10–$2,000、餘額不足回 HTTP 401 activation_required、自備 provider key 不受影響），全篇未提 logs／scores 額度重置週期或免費層超限行為。較早紀錄：每次最低US$10預付；Gateway金鑰餘額耗盡回401，BYOK可繼續。",
-          "accessed_at": "2026-11-23T01:15:00+08:00"
+          "scope": "Gateway 首購、加值與餘額耗盡，不是觀測用量",
+          "evidence": "「at least $5 the first time and $10 after that」；餘額用盡、須 Respan 金鑰的請求回 401 activation_required。Auto reload 需另開。較早紀錄：一次加值 $10–$2,000，未區分首購。",
+          "accessed_at": "2026-12-02T13:10:34+08:00"
+        },
+        {
+          "url": "https://www.respan.ai/docs/documentation/features/tracing/quickstart.md",
+          "scope": "SDK 正規用法，不是條款例外",
+          "evidence": "「The Respan SDK traces the major LLM SDKs automatically once you initialize it.」API key 分「Production」或「Test」；未聲明條款例外。",
+          "accessed_at": "2026-12-02T13:09:46+08:00"
+        },
+        {
+          "url": "https://www.respan.ai/docs/documentation/features/observe/export-retention.md",
+          "scope": "匯出排除，非超限計費或寫入保證",
+          "evidence": "警告可標示「rows the export left out, such as logs beyond the Free plan's visible-log limit」。未保證 Free 全部匯出管道可用。",
+          "accessed_at": "2026-12-02T13:09:46+08:00"
         }
       ],
       "record_type": "watchlist",
       "priority_score": null,
       "priority_tier": null,
       "priority_note": "非機會紀錄（政策/待覆核），未評級",
-      "verification_scope": "2026-11-23 01:15 實讀定價頁與 2026-10-27 服務條款，確認 Free 100k logs 未標示重置週期、條款禁止非核准商業與自動化存取之矛盾持續。"
+      "verification_scope": "2026-12-02 台北時間局部複核定價比較表、Gateway 首購與 BYOK、匯出排除、SDK 自動追蹤與條款 §2／§3(6)／§7；未核免費超量帳單、持久化或商業核准。"
     },
     {
       "id": "confident-ai-free-five-weekly-runs-gbmonth",
@@ -28507,8 +28595,8 @@
     },
     {
       "id": "groq-free",
-      "title": "Groq Free：組織共用API免費層，公開數字不是Free保證",
-      "summary": "Free仍存在；公開Rate Limits表明文為Developer plan基礎限額，不能把30 RPM/1K RPD等抄成免費保證。實際Free模型與RPM/RPD/TPM須登入組織Limits確認；超限429。升Developer須主動提供有效付款方式並按量扣款。2026-06-22協議要求18+專業/企業用途，未經明確授權不得以輸入輸出訓練模型。",
+      "title": "Groq Free：公開互動表有免費限額，實際按組織",
+      "summary": "官方 Rate Limits 互動頁有 Free 和 Developer 兩張表，導言卻只寫 Developer 基礎限額。Free 表 gpt-oss-120b 參考值為 30 RPM、1,000 RPD、8,000 TPM、200,000 TPD；Developer 同模型列 1,000 RPM、500,000 RPD、250,000 TPM。規劃容量前以登入後的組織 Limits 為準；超限回 429。升級 Developer 要主動提供付款方式，之後按量扣款。",
       "categories": [
         "FREE",
         "EASY-EFFORT"
@@ -28533,13 +28621,13 @@
       "valuation_scenario": null,
       "cancellation": "不升級Developer維持Free；Developer自動開票扣付款方式，降級需付清未結帳單。",
       "usable_duration": "每模型組織級速率/日限；精確重置時區未證實。",
-      "access_risk": "資格、容量、條款與政策可能改變",
-      "verified_at": "2026-11-23T09:15:00+08:00",
+      "access_risk": "公開 Free 表不承諾每個組織有相同模型和配額。Developer 月支出上限由組織擁有者設定，官方列 10–15 分鐘偵測落差，不能視為即時止付。",
+      "verified_at": "2026-12-02T13:09:23+08:00",
       "discovered_at": "2026-10-23T13:07:00+08:00",
       "announcement_at": null,
       "previous_limit": null,
       "review_cadence": "monthly",
-      "next_review_at": "2026-11-30T15:06:24+08:00",
+      "next_review_at": "2027-01-02T13:09:23+08:00",
       "priority": "watch",
       "eligibility": {
         "service_availability": "Free及Developer有官方billing FAQ確認；模型目錄含GPT-OSS-120B/20B、Qwen3.8-27B、Whisper及Orpheus，並非已確認所有Free帳戶全部開放。",
@@ -28550,7 +28638,7 @@
         "taiwan_note": "Unknown：官方頁沒明列台灣帳戶/電話資格，不能由非排除或亞洲簽約主體推定可領。"
       },
       "unknowns": [
-        "Free帳戶精確模型/RPM/RPD/TPM",
+        "各 Free 組織的實際模型、速率及日用量；公開表僅為參考值",
         "日限重置時區",
         "台灣註冊及+886/付款資格",
         "Free開戶是否觸發卡片或電話風控"
@@ -28559,9 +28647,9 @@
         {
           "url": "https://console.groq.com/docs/rate-limits",
           "label": "Groq官方Rate Limits",
-          "scope": "數字適用方案與組織限額",
-          "evidence": "'limits shown below are the base limits for the Developer plan'; 'organization level, not individual users'; exact limits見登入Limits。GPT-OSS120B/20B及Qwen3.8-27B表列30 RPM/1K RPD/8K TPM/200K TPD但非Free保證；超額429。｜本輪：重讀仍明示公開限額是「base limits for the Developer plan」、限額以「organization level」計算，不得當 Free 保證。",
-          "accessed_at": "2026-11-23T09:15:00+08:00"
+          "scope": "瀏覽器切換 Free 與 Developer；文字版沒有分頁標籤",
+          "evidence": "Free Plan Limits：openai/gpt-oss-120b 為 30 RPM / 1K RPD / 8K TPM / 200K TPD；Developer Plan Limits 則為 1K RPM / 500K RPD / 250K TPM。共用導言仍稱「base limits for the Developer plan」；文字版顯示 Free 數字、缺按鈕。精確數字見帳戶組織 Limits。",
+          "accessed_at": "2026-12-02T13:08:59+08:00"
         },
         {
           "url": "https://console.groq.com/docs/billing-faqs",
@@ -28576,6 +28664,12 @@
           "scope": "年齡、用途、帳戶限制及資料訓練",
           "evidence": "§2須滿18歲且服務非消費用途；§3.2帳戶僅供授權者，不得轉售或出租；§6.3禁止意圖規避費用；§4.2未經明確許可或指示不得用輸入輸出訓練。可靠營運、安全及法律用途有例外，零留存限符合資格者。",
           "accessed_at": "2026-11-23T09:15:00+08:00"
+        },
+        {
+          "url": "https://console.groq.com/docs/spend-limits",
+          "scope": "付費組織支出上限延遲",
+          "evidence": "「Paid tier account with organization owner permissions」；「10-15 minute delay in spend tracking」，高流量時可能超出上限。",
+          "accessed_at": "2026-12-02T13:09:23+08:00"
         }
       ],
       "record_type": "opportunity",
@@ -28589,7 +28683,7 @@
       "priority_score": 19.4,
       "priority_tier": "A",
       "priority_note": "官方來源·需符合條件·免費·台灣未標記·≤15分鐘",
-      "verification_scope": "2026-11-23 09:10 實讀 Groq 速率限制文件與服務協議：速率頁已拆出獨立 Free Plan Limits 標籤頁（gpt-oss-120b 為 30 RPM/1K RPD/8K TPM），協議明定免費服務排除 SLA 承諾與賠償責任。",
+      "verification_scope": "2026-12-02 台北時間局部複核：Chrome 切換兩張速率表，核對 gpt-oss-120b 與共用導言；另核付費升級與支出上限。未核帳戶配額、台灣資格或重讀全份協議。",
       "legal_status": "not_verified"
     },
     {
@@ -52494,8 +52588,8 @@
     },
     {
       "id": "google-cloud-free-trial-300-90d",
-      "title": "Google Cloud 免費試用：US$300／90天",
-      "summary": "Google Cloud新客戶US$300 Welcome credit／90天未變；台灣官方Cloud Billing表列Taiwan/TWD與信用卡/轉帳卡，並在同頁提供新客戶US$300試用入口，支持台灣符合新戶條件者申請，不保證個別驗證成功。須有效付款方式及身分驗證，未手動升級不扣款。額滿/90天先到即停用，30天恢復寬限期後可能刪除資源。Free Tier有逐產品月額度而非無限；e2-micro/Cloud Storage免費地區限指定美國region，台灣資料中心不自動享有該免費額度；不涵蓋AI Studio Gemini API、代管第三方模型及未升級時GPU等。",
+      "title": "Google Cloud 免費試用：US$300／90 天，新戶不抵 Vertex AI",
+      "summary": "台灣符合條件的新客戶仍可申請 US$300／90 天 Google Cloud Welcome credit。但官方明列：2026-11-16（含）後註冊試用或升級付費，額度不抵 Gemini 平台（原 Vertex AI／Gemini Enterprise Agent Platform），不只是 Claude 等第三方代管模型；AI Studio Gemini API 也另計。未手動升級不自動扣款；升級只開放原受限服務，不恢復抵扣，不涵蓋的使用可直接收費。",
       "categories": [
         "FREE",
         "HIGH-QUOTA",
@@ -52521,51 +52615,69 @@
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
-      "cancellation": "試用期間不自動扣款；只有手動升級至付費帳單帳戶後，超出剩餘credit/Free Tier或不涵蓋產品才按量收費。未升級時餘額用盡或90天到期即關閉並停止資源。",
-      "usable_duration": "US$300額度自註冊起90天；額度用完或90天到期，以先到者為準",
-      "access_risk": "必須提供有效付款方式並通過身分驗證；升級後可產生超額費用；Free Trial不涵蓋Gemini API in AI Studio、第三方代管模型、GPU等特定服務",
-      "verified_at": "2026-11-23T09:15:00+08:00",
+      "cancellation": "未升級不自動扣款，額度耗盡或滿 90 天即停用資源，30 天寬限後可能刪除。升級即離開試用；餘額只在原有效期內抵合格用量，超額或排除用量按價計費。",
+      "usable_duration": "說明頁列 US$300 自開通起 90 天；補充條款寫 3 個月。升級不重置期限，以帳單顯示的到期日為準。",
+      "access_risk": "付費前查模型、端點、SKU 與成本控制。只需 Gemini 原型可查 AI Studio 獨立 Free Tier 與當前模型配額。預算通知不阻擋用量；可用的專案支出上限也未必即時，已在途請求或既有資源仍可能收費。",
+      "verified_at": "2026-12-02T13:09:46+08:00",
       "discovered_at": "2026-10-24T23:47:57+08:00",
       "announcement_at": null,
       "previous_limit": null,
       "review_cadence": "monthly",
-      "next_review_at": "2026-11-30T19:06:26+08:00",
-      "verification_scope": "2026-11-23 09:10 實讀 Google Cloud 官方 Free Cloud Features、Free Trial 條款：US$300 額度 / 90 天效期，20+ Always Free 產品（e2-micro 等僅限美區）。",
+      "next_review_at": "2027-01-02T13:09:46+08:00",
+      "verification_scope": "2026-12-02 台北時間局部複核：英／繁中試用說明、正式條款、台灣帳單、夥伴模型分類及付費上限。未註冊、升級、呼叫 API 或實測抵扣。",
       "priority": "watch",
       "eligibility": {
-        "service_availability": "提供台灣繁中官方試用說明頁；頁面未列完整可申請國家清單，個別服務/SKU依產品與地區另有限制。",
+        "service_availability": "試用仍抵合格用量，另有逐產品 Free Tier。e2-micro 及 Cloud Storage 的免費地區限指定美國區域，不因台灣帳單適用台灣資料中心。",
         "account_eligibility": "從未付費使用 Google Cloud、Google Maps Platform 或 Firebase，且從未申請過免費試用；須提供有效付款方式及完成身分/付款驗證。",
         "billing_country": "官方表列Taiwan/TWD/credit-debit card；同頁新客戶US$300試用。須符合卡種及付款驗證，個別通過不保證。",
         "identity_residency": "試用條款限新客戶，不列台灣排除；台灣Billing國別明列。未要求美國居住。IP/+886驗證細節未明示。",
-        "terms_restrictions": "官方試用條款：僅限Free Trial描述頁列出的服務；禁止加密貨幣挖礦，Compute Engine最多8個並行核心；試用不含SLA/賠償/TSS；付款方式失效可停帳，Google可修改/終止試用。未升級不轉付費；額度耗盡或90天到期停止服務，手動升級後超額與不涵蓋服務按量計費。$300不適用Gemini API in AI Studio、代管第三方模型及若干SKU。",
+        "terms_restrictions": "補充條款 §1.1、§4.2 交由試用說明規範可抵服務。2026-11-16（含）後註冊或升級者不抵 Gemini 平台；AI Studio Gemini API、代管合作夥伴模型另列排除。不計費試用帳戶不能用 Marketplace 或替 VM 加 GPU。試用禁挖礦、Compute Engine 最多八個並行核心，不含 SLA／賠償／技術支援；付款方式失效可停帳。",
         "taiwan_note": "Yes（有條件）：官方Billing明列Taiwan/TWD及credit-debit card且提供新客戶US$300試用；仍須未曾付費/試用及通過身分付款驗證。不是個人已核准，也不是保證+886/SMS或特定卡通過。"
       },
       "unknowns": [
         "個人台灣付款/身分驗證與IP/+886風控結果",
-        "逐生成式AI SKU及區域是否涵蓋credit",
+        "2026-11-16 切點時區、切點前已註冊並升級的歷史帳戶，各 SKU 實際抵扣與支援區域；未登入查帳單。",
         "個別使用量及升級後超額成本"
       ],
       "sources": [
         {
           "url": "https://docs.cloud.google.com/free/docs/free-cloud-features",
           "label": "官方來源",
-          "scope": "US$300/90天、卡片、Free Tier服務與到期",
-          "evidence": "試用US$300/90天；有效付款方式與身分驗證，$0–1暫時hold；未升級不自動收費；停用後30天grace。Compute e2-micro與Storage免費限us-west1/us-central1/us-east1，BigQuery月1TiB query/10GiB storage、Cloud Run request-based月2M requests等。",
-          "accessed_at": "2026-11-23T09:15:00+08:00"
+          "scope": "試用額度、切點、排除產品及升級行為",
+          "evidence": "「The $300 credit can't pay for Gemini platform (formerly known as Gemini Enterprise Agent Platform, Vertex AI) services if you sign up for a free trial or upgrade to a paid account on or after November 16, 2026.」英／繁中一致。另排除 AI Studio Gemini API、managed API partner model；Marketplace、VM 加 GPU 不對非計費試用開放。既有證據：US$300／90 天、暫扣 US$0–1 非實扣、未升級不收費、有 30 天寬限。",
+          "accessed_at": "2026-12-02T13:09:46+08:00"
         },
         {
           "url": "https://cloud.google.com/terms/free-trial",
           "label": "官方來源",
           "scope": "官方試用條款",
-          "evidence": "新客戶；條款期限3個月，描述頁90天；最多8 Compute cores，禁挖礦，無SLA/TSS；手動升級保留原到期前credit。",
-          "accessed_at": "2026-11-23T09:15:00+08:00"
+          "evidence": "§1.1 「as further described at」指定試用說明；§4.2 保留餘額「subject to the limitations described at the Free Trial Description Page」。條款寫 3 months，說明頁寫 90 days；頁尾 Last modified February 12, 2026 不是切點公告日。另列新戶、最多 8 核、禁挖礦、無 SLA／TSS。",
+          "accessed_at": "2026-12-02T13:07:22+08:00"
         },
         {
           "url": "https://docs.cloud.google.com/billing/docs/resources/currency",
           "label": "官方來源",
           "scope": "直接台灣帳單證據並連試用",
           "evidence": "Taiwan | TWD | credit/debit card；頁尾Try it for yourself明載新客戶US$300及Get started for free。",
-          "accessed_at": "2026-11-23T09:15:00+08:00"
+          "accessed_at": "2026-12-02T13:09:46+08:00"
+        },
+        {
+          "url": "https://cloud.google.com/model-garden/partner-models/pricing",
+          "scope": "具名 Claude 等夥伴模型的提供及計價",
+          "evidence": "「Partner models are offered as managed APIs.」價目列 Anthropic Claude、xAI Grok 等；上架不代表可抵。",
+          "accessed_at": "2026-12-02T13:07:43+08:00"
+        },
+        {
+          "url": "https://docs.cloud.google.com/billing/docs/how-to/budgets-spend-caps",
+          "scope": "專案支出上限與超額風險",
+          "evidence": "列 Gemini Enterprise Agent Platform（formerly Vertex AI）及獨立 Gemini API；限單一專案與服務，按預估毛額；「the enforcement of spend caps isn't instant and any cost overages are billed as normal」。",
+          "accessed_at": "2026-12-02T13:08:21+08:00"
+        },
+        {
+          "url": "https://ai.google.dev/gemini-api/docs/billing",
+          "scope": "AI Studio 的獨立免費途徑",
+          "evidence": "「New accounts begin on the Free Tier, which allows access to certain models … up to the models' free tier rate limits.」部分專案需驗證。",
+          "accessed_at": "2026-12-02T13:08:21+08:00"
         }
       ],
       "record_type": "opportunity",
@@ -110336,29 +110448,29 @@
       ]
     }
   ],
-  "latest_research_at": "2026-12-02T12:11:00+08:00",
+  "latest_research_at": "2026-12-02T13:10:34+08:00",
   "last_research_run": {
-    "started_at": "2026-12-02T12:05:49+08:00",
-    "completed_at": "2026-12-02T12:11:00+08:00",
+    "started_at": "2026-12-02T13:05:50+08:00",
+    "completed_at": "2026-12-02T13:10:34+08:00",
     "reviewed_ids": [
-      "crawl4ai-cloud-monthly-thousand-no-card",
-      "nanonets-50-credits-no-card",
-      "featherless-chat-twentyfive-unlimited-human-interactive"
+      "google-cloud-free-trial-300-90d",
+      "groq-free",
+      "respan-free-hundred-k-logs-terms-conflict"
     ],
     "new_ids": [
-      "sinica-mh-library-archives-mcp"
+      "nthu-scopus-ai-institutional-access"
     ],
     "attempted_failed_ids": [],
-    "unreviewed_existing_count": 1299
+    "unreviewed_existing_count": 1300
   },
-  "generated_at": "2026-12-02T12:11:00+08:00",
+  "generated_at": "2026-12-02T13:10:34+08:00",
   "reviewed_ids": [
-    "crawl4ai-cloud-monthly-thousand-no-card",
-    "nanonets-50-credits-no-card",
-    "featherless-chat-twentyfive-unlimited-human-interactive"
+    "google-cloud-free-trial-300-90d",
+    "groq-free",
+    "respan-free-hundred-k-logs-terms-conflict"
   ],
   "attempted_failed_ids": [],
   "new_ids": [
-    "sinica-mh-library-archives-mcp"
+    "nthu-scopus-ai-institutional-access"
   ]
 }
