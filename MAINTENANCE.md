@@ -10020,3 +10020,27 @@ R 為 10 個已實質更新的局部複核 ID，整筆核實、整筆追查失�
 4. `nthu-wos-research-assistant-institutional-access`：按月看具名館藏、訂購公告或向館方確認席別、期限及是否另需 WoS 帳號；中興候選另循館方資料庫紀錄查角色與續訂，不與清大合併。
 
 口徑：3 個既有 ID 有來源結果，1 筆局部核實並有讀者可見實質更新（R），2 筆只記交接仍在 U；整筆核實、僅日期、整筆追查失敗及移除均 0。A 為 1 筆機會。R／A／attempted 互斥，U=N−R；來源嘗試按 ID 去重。新發現是入口、授權及帳務證據，不是可定位的政策轉折；不追加歷史事件。不登入、不申請、不付款。主模型 `openai-codex/gpt-6.2-sol`，三個 omp 唯讀 `scout` 結果已收齊，確認模型 `litellm/deepseek-flash-gmi:medium`；主編使用 `read`、`web_search`、curl、Chrome Playwright 與 GitHub CLI。發布閘門：`make check`、`make check-ui`、本機與公開代表卡片、同 SHA Frontend QA／Pages、兩份公開 JSON 與發布內容一致。
+
+## 2026-12-02 15:05–15:09 Asia/Taipei｜N=1,305 · R=1 · A=1 · U=1,304 · attempted=0
+
+基準：15:05:49 `main`／`origin/main`／遠端 `6281e36437658a8c99d33bd77f933c4d691e9656`，無開放 PR、分支保護或生效規則；Pages 從 main 根目錄部署。前版 Frontend QA 46823138828、Pages 46823136092 成功。無 AGENTS.md；保留未追蹤 `omp-maintenance-prompt.md`。15:08:15 取得維護鎖，四檔雜湊未變。政策歷史 3,353 筆／1,234 IDs。排除明確結束後 1,149 筆，嚴格複核到期 169、七日內有硬期限 24。風險聯集 188（七日內硬期限、狀態衝突／資格未知／受限、REGION-LOCKED、暫時不限量、摘要／費用／續約自動扣續費關鍵詞，含否定句），與到期交集 55。首來源國科會 22、AWS 17、Kaggle 16；分類 FREE 962、QUALIFICATION 738，可重疊。從校園文獻工具的清大以外機構與校外認證缺口探索；資料全文只命中既有清大 WoS RA。
+
+**主問題：台灣使用者要批次抽取文件，Nanonets Starter 是否要先綁卡，已購點數耗盡轉按量能否套到未綁卡的贈額？** 舊卡已分開 US$50 贈點、US$100 月費選項與預購耗盡，但缺具名啟用流程。暫判是不同帳務情境；替代解釋是免費贈點也進同一套按量帳務，可無卡累積欠款。辨識證據是 Starter 啟用步驟、v4 API 錯誤及預購帳務的實際收款文案。
+
+- `nanonets-50-credits-no-card`（局部入 R，15:08:15）：[定價](https://nanonets.com/pricing)「$50 in free credits, no card required」且列 API 存取；[v4 啟用指南](https://docs.nanonets.com/v4/docs/upgrade-plan.md)「Enter your credit card details」後點「Activate Pay-as-you-go on Starter」；[通用帳務](https://docs.nanonets.com/v4/docs/consumption-based-billing) Q4 的自動轉 PAYG 問的是 prepaid，Q11 是「charge your card on file」；[v4 錯誤表](https://docs.nanonets.com/v4/reference/response-code-error.md) 的「402 Exhausted Free API Calls」未指名 US$50。接受免卡起步、按量啟用需另操作、未見無卡賒帳的直接支持；不採「已證一定硬停／一定不會產生欠款」或「任何批次功能都適用」。2025-05-08 更新的工作流指南說 Starter PAYG 無固定月費，現行定價另列 US$100／月換 100 點，不假定兩者同一帳型或定位政策切點。先以小批量核每頁與匯入、匯出等步驟扣點，遇 402 或要求付款先停；台灣開戶、稅別、已留卡再次同意與耗盡後 UI 仍未核。
+- `tw-jcmit-medical-ai-conference-2026`（局部只交接，約 15:09）：[主辦](https://jcmit2026.medinfo.org.tw/) 及[公開表單](https://forms.gle/xuE47kVz1JTRSHjq9) 仍列一般與會免費、12/14 截止僅日期、至少一名錄取作者繳 NT$1,500／篇；申請積分才填身分證字號。動態 News 仍「載入中」，worker 所讀 payload 空白、學會索引沒有異動；可見表單不證受理或席位。
+- `wda-photography-association-ai-brand-workflow-173101`（局部只交接，至 15:08:49）：[班網](https://ojt.wda.gov.tw/ClassSearch/Detail?OCID=173101&plantype=1) 仍招生中、12/14 18:00 截止；11/29 看到的報名 34 人變成 37 人，班額 40，但「已報名人數不等於錄訓人數」，不改寫成有 3 席。[承訓頁](https://www.tpqc.com.tw/173101-ai-creative/) 的 NT$1,642 是符合補助後淨負擔，班網明列先繳全額 NT$8,210。未見改費或錄訓規則；只留人數快照。
+- `agentql-trial-three-hundred-monthly-fifty-metered`（局部只交接，約 15:09）：[定價](https://www.agentql.com/pricing) 的「no credit card required」屬 300 次試用，Starter 另有「50 free API calls/month」「$0.02 per API call after the initial limit」；worker 讀[條款](https://www.agentql.com/legal/terms-of-service)（2026-04-21 生效）未見 Starter 卡片要求。讀者不要把試用與月額相加；帳務門檻未更新。
+- `nthu-taica-generative-text-image-mooc-2026`（局部只交接，約 15:09）：[課號 471](https://mooc.nthu.edu.tw/course/info/471) 仍列 12/31 報名截止、課程及 AI 學習履歷申請免費、線上成績單不予申請。課綱教 OpenAI API 與 Colab 不證有提供額度，也不證學員一定自費；登入後可修課狀態未核。
+- `runway-black-friday-first-year-2026`（期限點查，只交接）：[促銷條款](https://runway.com/code-terms/bf2-yearly-30off-terms) 仍寫「ends December 1, 2026 at 11:59pm PT」，台北 12/02 15:59；僅指定網頁年約、非 API，首年後按當時年費自動續約。取證時未過窗，不能寫成已閉窗或已展延。
+
+**探索裁決：**新增 `nchu-wos-research-assistant-institutional-access`。前輪已找到[中興公告](https://www.lib.nchu.edu.tw/en/news_detail.php?Key=187)（12/02 14:10 批次首次記錄），本輪核「available from February 1, 2026 to January 31, 2027」與校內 IP／校外 SSO、SSLVPN。具分類的[校外 FAQ](https://www.lib.nchu.edu.tw/en/study.php?cID=14&Key=57) 可讀；無分類中英 URL 都是 HTTP 200 空正文（reader、公開 GET／匿名 Chrome）；不把空頁當撤回。館方 FAQ 建議校外先認證、出錯再用 SSLVPN；計資中心[連線條件](https://cc.nchu.edu.tw/sslvpn/02condition.html) 的退休教職員可用 VPN 不證有 WoS RA。不同於清大另一校的訂閱，也不同於 Primo 館藏問答；[原廠](https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/web-of-science-research-assistant/) 明列需機構訂閱，不採「任何校園 VPN 身分均可用」或「費用為零」。中興 Scopus AI 留本節觀察、不新建卡：worker 讀到 Scopus 作者檔案／基礎產品教材，沒有具名訂閱；兩個嘗試的館方路徑 404，資料庫索引僅出認證說明。等館方館藏或電子資源公告點名 Scopus AI 再查。
+
+**下輪依決策價值：**
+
+1. `runway-black-friday-first-year-2026`／`ntu-koolib-ai-academic-english-workshops-2026`：各過 12/02 台北 15:59、17:00 後重讀活動條款與校方原單場表單，確認是否展延。確認閉窗才改狀態並退出日查。
+2. `nanonets-50-credits-no-card`：重大帳務缺口日查。已試定價、v4 啟用、錯誤表及通用帳務；下一入口是[官方支援](https://docs.nanonets.com/v4/docs/raise-support-ticket.md)的書面說明或具名「無卡 US$50 耗盡」政策，分開問免費贈點、已留卡未啟用、已購預付三種工作區，以及現售 US$100 與 PAYG 的分流。Scaleway／Respan 的帳務或超量衝突仍沿前輪日查。
+3. `wda-photography-association-ai-brand-workflow-173101` 看班網改標或承訓單位確認轉備取；`tw-jcmit-medical-ai-conference-2026` 以主辦消息或表單停止收件為觸發，核 12/14 具體截止鐘點及名額；TAICA 在同課 12/31 前後核展延或登入後停課訊號；AgentQL 按原月輪替，出現 Starter 具名付款說明才提前。
+4. `nchu-wos-research-assistant-institutional-access` 月查館方電子資源或洽 `reflib@nchu.edu.tw`，問個人帳號、席別、額度及續訂；2027-01-31 前提高頻率。Scholarcy、清大 WoS、Google Cloud、Groq、Crawl4AI、Featherless 本日已充分查過各自列明範圍，無新訊號不刷新。
+
+口徑：既有來源結果 6 ID，皆僅局部；1 筆有讀者可見實質更新列 R，5 筆只交接仍在 U；A 為 1 筆機會。整筆核實、僅維護日期、整筆失敗、移除及新增歷史事件均 0。R／A／attempted 互斥，U=N−R；來源多次嘗試按 ID 去重。本輪是首次找到適用範圍的補充證據，不是已定位生效日的政策異動。主模型 `openai-codex/gpt-6.2-sol`；omp `task` 三位唯讀 `scout` 均完成，回報模型 `litellm/deepseek-flash-gmi:medium`；主編用 `read`、`web_search`、curl、Chrome Playwright、GitHub CLI。未登入供應商、申請、領取或付款。發布閘門：`make check`、`make check-ui`、逐 ID 差異及本機代表卡、同 SHA Frontend QA 與 Pages、公開兩份 JSON 位元比對與代表卡片。
