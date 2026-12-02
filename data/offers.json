@@ -1,8 +1,74 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-02T11:13:49+08:00",
-  "scope": "2026-12-02 11:05–2026-12-02 11:13 Asia/Taipei：局部複核 3 筆，新增 0 筆，整筆追查失敗 0 筆；其餘 1,299 筆既有紀錄未完成本輪複核。產業新尖兵的 AI 訂閱費由辦訓單位編列、分署審查，不是個人補貼；更正 QNX 獎金加總及標題截止日，釐清 Viktor 表單不等於參賽資格。",
+  "updated_at": "2026-12-02T12:11:00+08:00",
+  "scope": "2026-12-02 12:05–2026-12-02 12:11 Asia/Taipei：局部複核 3 筆，新增 1 筆，整筆追查失敗 0 筆；其餘 1,299 筆既有紀錄未完成本輪複核。Crawl4AI 每月發放 1,000 點，2,500 點是用量上限；Nanonets Starter 與付費帳務分開，Featherless Chat 不供自動化。新增近史所網域限定的館藏 MCP。",
   "offers": [
+    {
+      "id": "sinica-mh-library-archives-mcp",
+      "title": "中研院近史所郭廷以圖書館：館藏 MCP，限近史所網域",
+      "summary": "在中研院近史所網域內，可依館方教學在 Codex、Antigravity 或 Claude Desktop 串接 MCP，查中研院與全球館藏、MHDB 史料與人物資料、郭廷以圖書館數位典藏目錄。館方說免費版 AI 帳號也可串接，但受該方案額度與模型限制；不送模型額度，也不解鎖數位原件。外部讀者到館前，先問訪客網路是否符合 MCP 條件。",
+      "record_type": "opportunity",
+      "status": "conditional",
+      "verification": "Official",
+      "legal_status": "not_verified",
+      "categories": [
+        "QUALIFICATION"
+      ],
+      "views": [
+        "education"
+      ],
+      "setup_cost_usd": null,
+      "recurring_cost_usd": null,
+      "benefit_cost_ratio": null,
+      "usable_benefit_usd": null,
+      "savings_usd": null,
+      "valuation_scenario": null,
+      "effort_minutes_max": null,
+      "taiwan": "Yes",
+      "regions": [
+        "Taiwan"
+      ],
+      "usage_type": "機構網域限定的館藏檢索連接器",
+      "quota_classification": "UNKNOWN",
+      "cost_note": "館方明示可用免費版 AI 帳號，未另列 MCP 費用；自選付費客戶端的費用不由館方負擔。",
+      "usable_duration": "館方公告已上線，未公布服務截止；12/1 為一次設定教學，不是服務截止。",
+      "access_risk": "須在近史所網域；能查到書目不代表可取得全文。引用前回原始館藏或資料庫核對。",
+      "eligibility": {
+        "service_availability": "郭廷以圖書館公開提供 Codex、Antigravity 與 Claude Desktop 的設定說明。",
+        "account_eligibility": "自備相容 AI 帳號或客戶端；館方表示免費版也可串接，未承諾每種客戶端的所有免費方案均適用。",
+        "billing_country": "查閱的館方文件未列 MCP 收費、付款地區或付款要求。",
+        "identity_residency": "明列近史所網域限制；是否有額外身分驗證、訪客網路是否符合條件未核。",
+        "terms_restrictions": "本館數位典藏 MCP 以目錄查詢為主；本所研究人員可用個人帳號閱覽原件，非本所研究人員須到館並遵守閱覽規定。",
+        "taiwan_note": "台灣讀者須能使用館方認可的近史所網路；不是在台灣即可遠端串接。"
+      },
+      "unknowns": [
+        "訪客可用網段、館外合法連線或額外驗證規則，未實測。",
+        "MCP 自身限速、客戶端個別額度與館方獨立費用未公布於所查頁面。"
+      ],
+      "announcement_at": "2026-11-23T10:30:00+08:00",
+      "discovered_at": "2026-12-02T12:09:25+08:00",
+      "verified_at": "2026-12-02T12:09:25+08:00",
+      "review_cadence": "monthly",
+      "next_review_at": "2027-01-02T12:00:00+08:00",
+      "verification_scope": "2026-12-02 核館方公開服務、上線公告、工具、免費帳號相容說明及閱覽限制；未連線測試、登入、到館或核可個別讀者。",
+      "sources": [
+        {
+          "url": "https://lib.mh.sinica.edu.tw/lib/Fpage?nid=159",
+          "scope": "使用入口、網域、查詢資源、客戶端與全文限制",
+          "evidence": "「本服務目前須在近史所網域內使用」；「查得到書目」不一定等於「可以直接取得全文」。設定簡報分 Codex／Antigravity 與 Claude Desktop。頁面標示最後更新 2026-11-16，不當作上線日期。",
+          "accessed_at": "2026-12-02T12:09:25+08:00"
+        },
+        {
+          "url": "https://asmhlibref.blogspot.com/2026/11/mc.html",
+          "scope": "館方 11/23 公告、免費客戶端與數位原件資格",
+          "evidence": "郭廷以圖書館公告「使用免費版 AI 帳號亦可串接本館 MCP 服務」；數位原件「非本所研究人員則須至館內閱覽」。12/1 是設定教學場次。",
+          "accessed_at": "2026-12-02T12:09:25+08:00"
+        }
+      ],
+      "priority_score": 15.6,
+      "priority_tier": "S",
+      "priority_note": "官方來源·需符合條件·費用未知·台灣Yes·時間未知·有資格門檻"
+    },
     {
       "id": "nycu-library-mcp-ai-assistant",
       "title": "陽明交大圖書館 MCP：校帳號連接免費版 ChatGPT／Claude 查館藏",
@@ -23344,8 +23410,8 @@
     },
     {
       "id": "crawl4ai-cloud-monthly-thousand-no-card",
-      "title": "Crawl4AI Cloud：免卡每月 1,000 共享 credits，站方三處一致但 API 仍報 2,500",
-      "summary": "Crawl4AI Cloud Free 免卡、每月 1,000 credits（首把為 7 天 pass key，驗證 email 後換永久金鑰並取得每月免費額度），官網首頁、/pricing 與 llms.txt 三處一致寫 1,000，Free 方案約當每月 10,000 一般頁；但即時費率端點 GET /v1/prices 的 limits.free.allowance_per_month 仍為 2,500，兩者並存的內部矛盾在本次複核後仍未解。1 credit = US$0.001；計價依頁面難度（一般頁 0.1、真實瀏覽器 0.5、難頁 2），search／serp／answer 各 1、extract／site／jobs／scan 0.5、verify 1.5、vendor_record 3；失敗呼叫不計費，已存檔結果半價。Free 限速每 10 秒 5 次、每分鐘 10 次、並行 2、最多 3 把 key、每分鐘 20 次搜尋；額度用盡回 402 no_credit，月額度用盡回 402 plan_cap（每月 1 日重置）。方案 credits 不結轉、加購 credits 永不過期；首次付款或加購 14 天內未用可全額退。另有 guest 20 credits 與 overdraft 50。伺服器分 EU／新加坡／美國三區，就近路由；台灣註冊未核。",
+      "title": "Crawl4AI Cloud Free：每月發放 1,000 點；2,500 是用量上限",
+      "summary": "Free 免卡，驗證 email 後換永久金鑰並每月獲 1,000 點；7 天試用是另一筆 20 點。官方帳務將月贈額 credit.monthly 與用量上限 limits.free.allowance_per_month 分開：2,500 是用量上限，不是額外贈點，Free 無付費方案不能加購。先用 1,000 點排預算，驗證後查自己的餘額；在自動流程遇到 402 就停，不要自動升級。點數跨工具共用；一般頁 0.1、瀏覽器頁 0.5、難頁 2 點，複合操作以官方估價和回執為準。台灣開戶未核。",
       "categories": [
         "FREE"
       ],
@@ -23366,30 +23432,30 @@
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
-      "cancellation": "Free 免卡；升級付費方案預收月費（年繳 Starter US$100、Builder US$990、Scale US$4,990），取消於當期結束生效；auto-recharge 可隨時關閉。",
-      "usable_duration": "每月 1,000 點（站方三處一致），不結轉；軟啟動期間價格與免費額度可能變更。",
-      "access_risk": "每分鐘 10 請求、並行 2；點數用盡回 402；站方與 API 的免費額度數字不一致（1,000 vs 2,500）；年齡條款在新舊文件間未取得一致表述。",
-      "verified_at": "2026-11-23T07:15:00+08:00",
+      "cancellation": "Free 免卡；付費 Starter 為 US$10／月或 US$100／年，取消於已付期間結束時生效。加購與自動補值屬付費路徑；不要把 402 的升級提示當成應自動執行的動作。",
+      "usable_duration": "驗證後每月發放 1,000 點，不結轉；用量上限按日曆月計，文件稱於每月 1 日重置。軟啟動期間規格可能變更。",
+      "access_risk": "一般 Free 限速每分鐘 10 次、並行 2；無餘額是 402 no_credit，碰到用量上限是 402 plan_cap。查看自己的餘額與剩餘用量，不把範例中的 1,774 點或 overdraft 設定當作普遍贈額。",
+      "verified_at": "2026-12-02T12:08:48+08:00",
       "discovered_at": "2026-10-28T12:09:34+08:00",
       "announcement_at": null,
       "previous_limit": null,
-      "review_cadence": "weekly",
-      "next_review_at": "2026-11-30T09:00:00+08:00",
+      "review_cadence": "monthly",
+      "next_review_at": "2027-01-02T12:00:00+08:00",
       "priority": "watch",
-      "status": "terms_conflict",
+      "status": "conditional",
       "legal_status": "not_verified",
       "eligibility": {
-        "service_availability": "官網首頁、/pricing 與 /docs 仍列 Free 方案；未建立台灣帳號或實測 API。",
+        "service_availability": "公開定價及官方帳務文件列免卡 Free；未建立台灣帳號或執行應用 API。",
         "account_eligibility": "驗證 email 後取得永久金鑰與每月免費額度（驗證會撤銷 7 天 pass key 並換發新 key）；terms 頁要求有權擷取資料並遵守目標網站條款。",
         "billing_country": "Free 免卡；付費升級以 Stripe 計費，台灣付款方式未核。",
-        "identity_residency": "本次讀取的 terms 頁未取得年齡門檻條文，新舊官方頁的年齡不一致問題本輪無法判定；台灣開戶及個別資格未知。",
+        "identity_residency": "現行隱私政策（2026-11-24 生效）稱服務不面向未滿 18 歲者；不是台灣帳戶已核准或已實測年齡檢查。",
         "terms_restrictions": "不得繞過登入或付費牆、重售服務、侵權或多帳號規避；保密 API key；責任上限為前 6 個月費用或 US$100 取其高者。",
         "taiwan_note": "EU／新加坡／美國三區就近路由不等於台灣帳戶核准；地區資格 Unknown，法律未核。"
       },
       "unknowns": [
-        "GET /v1/prices 的 limits.free.allowance_per_month=2,500 與官網／pricing／llms.txt 三處的 1,000 之差異與適用順序（本輪仍未解，且 community 與 play 方案的 allowance 也同為 2,500）",
+        "已驗證 Free 帳戶在特殊餘額或歷史帳戶情境下能否用逾 1,000 點，以及 402／餘額的實際行為未測；文件 429 範例中的 1,774 點沒有交代來源。",
         "台灣 email 註冊與 API 實際開通",
-        "年齡門檻條文（terms 頁本次未取得，新舊頁 16 與 18 歲衝突未定）",
+        "現行隱私政策寫 under 18，但歷史文件的 16 歲說法未取得適用版本裁決；未核實註冊端年齡執行。",
         "超額與付費升級付款條件、稅別",
         "台灣法律／監管"
       ],
@@ -23402,9 +23468,9 @@
         },
         {
           "url": "https://api.crawl4ai.com/v1/prices",
-          "scope": "即時費率、free 限速與 allowance 2,500 矛盾（2026-11-14 重讀）",
-          "evidence": "2026-11-23 07:08 實讀確認：官網載 Free 每月 1,000 credits 免信用卡，但 API limits.free.allowance_per_month 回傳 2500，條款衝突持續。",
-          "accessed_at": "2026-11-23T07:15:00+08:00"
+          "scope": "公開費率的發放額、上限與限速；不是個人帳戶的餘額",
+          "evidence": "同一回應列 credit.guest=\"20.00\"、credit.monthly=\"1000.00\"、limits.free.allowance_per_month=2500；另有 community、play 同額。note 載明 soft launch。較早紀錄：2026-11-23 已看見該數字，當時未區分兩個欄位。",
+          "accessed_at": "2026-12-02T12:07:16+08:00"
         },
         {
           "url": "https://crawl4ai.com/docs/",
@@ -23414,9 +23480,9 @@
         },
         {
           "url": "https://crawl4ai.com/pricing/",
-          "scope": "Free 方案文字與三區路由（本輪新增來源）",
-          "evidence": "2026-11-23 07:08 實讀確認：官網載 Free 每月 1,000 credits 免信用卡，但 API limits.free.allowance_per_month 回傳 2500，條款衝突持續。",
-          "accessed_at": "2026-11-23T07:15:00+08:00"
+          "scope": "免費方案、驗證前試用、限速、共享點數與費率",
+          "evidence": "「You get 20 free credits with no signup. Verify your email to get 1,000 free credits every month.」Free 列「no card needed」、10 / min、2 at once。較早紀錄：2026-11-23 同列免費月贈 1,000。",
+          "accessed_at": "2026-12-02T12:07:16+08:00"
         },
         {
           "url": "https://crawl4ai.com/llms.txt",
@@ -23429,13 +23495,25 @@
           "scope": "計費、不結轉、退款、auto-recharge 與責任上限（本輪新增來源）",
           "evidence": "2026-11-23 07:08 實讀確認：官網載 Free 每月 1,000 credits 免信用卡，但 API limits.free.allowance_per_month 回傳 2500，條款衝突持續。",
           "accessed_at": "2026-11-23T07:15:00+08:00"
+        },
+        {
+          "url": "https://crawl4ai.com/docs/credits.md",
+          "scope": "計費規格：月贈額、每月用量上限、加購門檻、402",
+          "evidence": "Free 的「credits a month」對應 credit.monthly；「monthly allowance per plan, calendar month」對應 limits.<plan>.allowance_per_month；「The monthly allowance covers both」且「Extra credits need a plan」。402 no_credit、plan_cap 和 spend_cap 是不同理由；例句 1,774 是餘額示例，不是發放承諾。",
+          "accessed_at": "2026-12-02T12:08:48+08:00"
+        },
+        {
+          "url": "https://crawl4ai.com/legal/#privacy",
+          "scope": "現行隱私政策年齡；同頁服務條款第 5 節付費、加購與自動補值",
+          "evidence": "隱私政策 Effective 24 November 2026：「The Services are not intended for anyone under 18」。同頁 Terms Effective 15 October 2026 §5：「On a paid plan you may also buy extra credits, which never expire.」",
+          "accessed_at": "2026-12-02T12:07:47+08:00"
         }
       ],
       "record_type": "opportunity",
       "priority_score": 16.3,
       "priority_tier": "C",
-      "priority_note": "官方來源·官方條款有差異·免費·台灣未標記·時間未知",
-      "verification_scope": "2026-11-23 07:08 實讀 Crawl4AI 官網、定價頁、llms.txt 與 GET /v1/prices API：官網首頁、定價頁與 llms.txt 三處一致標註 Free 方案為免信用卡、每月 1,000 credits；但即時費率 API 端點 GET /v1/prices 中 limits.free.allowance_per_month 仍回傳 2500，站方文件與 API 數值之內部矛盾持續存在。"
+      "priority_note": "官方來源·需符合條件·免費·台灣未標記·時間未知",
+      "verification_scope": "2026-12-02 局部核公開定價、額度 JSON、帳務規格、試用／驗證及年齡措辭；未核帳戶、實際扣點、台灣入場或舊年度年齡條款。原 1,000／2,500 並非同一指標；未找到政策生效轉折。"
     },
     {
       "id": "hetzner-inference-experimental-free",
@@ -72204,8 +72282,8 @@
     },
     {
       "id": "featherless-chat-twentyfive-unlimited-human-interactive",
-      "title": "Featherless Chat：付費 US$25／月不限 tokens，僅限本人互動聊天（禁 API／agent）",
-      "summary": "付費方案，非免費：US$25／月固定、訂閱即扣、每月自動續費，Stripe 處理，可於帳單頁取消或暫停。官方寫 Unlimited tokens，但真正的上限是 32K context 與 4 個 concurrent units（70B 以上模型一次吃 4 單位），且僅限購買者本人互動使用；誤用於 API／agent／背景自動化可被終止且不退款。條款頁（2024-06）仍用舊方案名 Individual／Scale，與定價頁的 Chat／Developer 不同步。",
+      "title": "Featherless Chat：US$25／月不限 tokens，只供本人互動，非自動化 API 方案",
+      "summary": "Chat US$25／月可用相容前端的 API key 互動聊天，仍禁止 production API、coding agents、背景自動化與 benchmarking。不限 tokens 不等於不限上下文或同時請求：最多 32K 與 4 並行單位。自動化依官網應選 Pay-As-You-Go：月基費 US$0、預付 US$5 起、成功請求依模型與 tokens 扣點。不要因 Chat 提供 API key 就買來跑代理，已付 Chat 改方案立即生效且不按比例退費。",
       "record_type": "opportunity",
       "status": "conditional",
       "verification": "Official",
@@ -72230,13 +72308,13 @@
       "quota_classification": "OFFICIALLY UNLIMITED",
       "limited_confirmed": true,
       "usable_duration": "按月訂閱；Unlimited指tokens及月請求數，不代表無並行、context、容量或用途限制。",
-      "verified_at": "2026-11-23T07:15:00+08:00",
+      "verified_at": "2026-12-02T12:09:53+08:00",
       "discovered_at": "2026-11-07T14:17:00+08:00",
-      "review_cadence": "weekly",
-      "next_review_at": "2026-11-30T09:00:00+08:00",
-      "verification_scope": "2026-11-23 07:12 實讀 Featherless 定價與條款頁：Chat 方案月費維持 25 美元，提供目錄全部 40,000+ 模型互動式不限 token，4 並行單位與 32K context。",
-      "cancellation": "每月自動續費；可於billing頁取消或暫停後續扣款。條款稱當月費用不退。定價FAQ稱切換至Developer立即生效且不補回原Chat剩餘期間。",
-      "access_risk": "4 concurrent units不是保證4個大型模型同時運行；70B以上模型一般需4單位，實際依模型頁。超出並行預算會收到HTTP 429，模型飽和可能HTTP 503。誤用Chat於agents或自動化可能遭取消且不退款。模型本身授權仍由使用者負責。",
+      "review_cadence": "monthly",
+      "next_review_at": "2027-01-02T12:00:00+08:00",
+      "verification_scope": "2026-12-02 局部核現行 Chat 與 Pay-As-You-Go 的分流、改方案費用、並行單位及舊名條款；未登入、測容量、查地區或付款。",
+      "cancellation": "Chat 每月自動續費，可在帳務頁取消或暫停；當月不退。改為 Pay-As-You-Go 立即生效，未用完的 Chat 期間不折抵、不退費；可在原續約前規劃切換。",
+      "access_risk": "並行單位不是請求數；官方表 36B–72B 多為 4 單位，例外看模型頁，超並行回 429，飽和可能回 503。Pay-As-You-Go 可選自動加值，零餘額會停；不應假定切換 Chat 就能用預付點數。",
       "eligibility": {
         "service_availability": "提供OpenAI-compatible endpoint與供互動前端使用的API key；官方列SillyTavern、RisuAI及Wyvern。台灣實際連線未核。",
         "account_eligibility": "Chat僅供購買者本人、人類驅動的互動聊天；非coding agents、production API或背景自動化方案。",
@@ -72249,15 +72327,15 @@
         "台灣註冊、帳單國家及付款卡接受性",
         "稅費與實際結帳總額",
         "個別模型即時容量、確切容量單位及授權",
-        "服務條款仍使用Individual／Scale舊名稱，與現行Chat／Developer方案名稱未完全同步；採現行定價頁較嚴格用途限制",
+        "服務條款仍使用 Individual／Scale，現行價目列 Chat／Pay-As-You-Go／Business；未公開所有舊帳戶的映射或遷移生效日。",
         "法律與監管未全面核實"
       ],
       "sources": [
         {
           "url": "https://featherless.ai/pricing",
-          "scope": "現行月費、不限量宣稱、上下文、用途限制及續費取消（2026-11-14 重讀，Chat 條款未變）",
-          "evidence": "2026-11-23 07:12 實讀確認：Chat 方案 $25/mo 提供 40,000+ 模型互動式不限量 tokens、4 並行與 32K context。",
-          "accessed_at": "2026-11-23T07:15:00+08:00"
+          "scope": "Chat 用途、費用、現行方案及續約",
+          "evidence": "現行比較表 Chat：Production API / Coding agents / Background automation 全列 No；FAQ 指 Chat 提供供相容前端使用的 API key。較早紀錄：2026-11-23 讀得 Chat US$25、32K、4 units。",
+          "accessed_at": "2026-12-02T12:07:47+08:00"
         },
         {
           "url": "https://featherless.ai/docs/plans",
@@ -72267,15 +72345,21 @@
         },
         {
           "url": "https://featherless.ai/docs/concurrency-limits",
-          "scope": "容量單位與實際並行限制",
-          "evidence": "2026-11-23 07:12 實讀確認：Chat 方案 $25/mo 提供 40,000+ 模型互動式不限量 tokens、4 並行與 32K context。",
-          "accessed_at": "2026-11-23T07:15:00+08:00"
+          "scope": "容量單位與實際並行上限；文件 2026-11-12 編輯",
+          "evidence": "模型大小 ≤16B 為 1 單位、>16B 且 ≤35B 為 2、36B–72B 與 >72B 為 4；「There are some exceptions」，以各模型頁為準。較早紀錄：2026-11-23 讀得 Chat 配 4 單位。",
+          "accessed_at": "2026-12-02T12:08:27+08:00"
         },
         {
           "url": "https://featherless.ai/terms",
           "scope": "付款卡、年齡、退款、模型授權與舊方案條款（2026-11-14 重讀，仍為 2024-06 版）",
           "evidence": "2026-11-23 07:12 實讀確認：Chat 方案 $25/mo 提供 40,000+ 模型互動式不限量 tokens、4 並行與 32K context。",
           "accessed_at": "2026-11-23T07:15:00+08:00"
+        },
+        {
+          "url": "https://featherless.ai/docs/request-pricing-and-credits",
+          "scope": "預付計費、可選自動加值與 Chat 轉換；文件 2026-11-06 編輯",
+          "evidence": "「the plan itself is $0 per month, and you add credits from $5」；「Switching does not prorate」。點數留存在組織但僅於 Pay-As-You-Go 使用；自動加值可開關。",
+          "accessed_at": "2026-12-02T12:09:53+08:00"
         }
       ],
       "priority_score": 16.0,
@@ -72286,7 +72370,7 @@
         "reset_period": "訂閱週期內不限 tokens 與月請求數，無重置週期",
         "context_window": "32K",
         "concurrent_units": 4,
-        "note": "concurrency 以「units」計：<16B 模型 1 單位、<35B 2 單位、≥70B 4 單位；超出保留額度直接回 HTTP 429。用途限本人 human-driven 對話：禁 API／app 流量、coding agents、背景自動化、轉售與 benchmarking。"
+        "note": "並行採 units：≤16B 通常 1，>16B 且 ≤35B 通常 2，36B–72B 與 >72B 通常 4；例外看各模型頁。本人互動可用相容 API 前端，不可跑正式 API、coding agents、背景自動化、轉售或 benchmarking。"
       }
     },
     {
@@ -83203,7 +83287,7 @@
     {
       "id": "nanonets-50-credits-no-card",
       "title": "Nanonets：US$50 起始額度免綁卡、不過期，含 API 存取",
-      "summary": "Nanonets 現行定價頁把 Starter 列為 Free：$50 in credits to start、no card required，含 Data extraction、API access、Email／雲端硬碟連接器與最多 3 位使用者；官方 FAQ 明講 credits「shared across your team and never expire」。用完後是 US$100／月含 100 credits 的付費方案，不是每月自動補回的免費額度。計價以 block 為單位：簡單操作 US$0.02／次、標準 AI US$0.10／次、複雜 AI（含資料抽取與生成式）US$0.30／次，典型發票流程每份文件 4–6 個 block。最大陷阱：$50 是一次性起始額度，複雜 AI 每 block US$0.30，實際可處理量有限。",
+      "summary": "Starter 新帳戶免卡，有一次性 US$50、團隊共用，定價 FAQ 稱不過期，含資料抽取、API 存取及最多 3 位使用者。抽取按處理頁執行，其他步驟可能按列再計；獨立生成式 AI blocks 列在 Growth，不能因同屬 US$0.30 費率就假定 Starter 可用。US$100／月為另列付費選項；通用帳務文件另稱已購預付額度耗盡會轉按量，不能據此判定免卡 Starter 耗盡後停用或扣款。先核工作區方案、用量及帳務設定，再批次處理。",
       "record_type": "opportunity",
       "status": "active_verified",
       "verification": "Official",
@@ -83223,54 +83307,66 @@
       "limited_confirmed": true,
       "quota_details": {
         "credit_amount_usd": 50,
-        "reset_period": "一次性 US$50、不重置、官方稱永不過期；用完即不能跑 workflow，須自行升級或加購",
+        "reset_period": "一次性 US$50、不重置、Starter 定價 FAQ 稱不過期；Starter 用盡時實際行為未核。",
         "form": "prepaid usage credits（跨 workflow blocks 共用）",
         "users_included": 3,
-        "note": "計價按 block：simple US$0.02、standard AI US$0.10、complex AI US$0.30 per run；典型發票流程每份 4–6 blocks。Starter 上限 3 位使用者。付費 Growth 起為洽談式容積定價。"
+        "note": "定價按 block：simple US$0.02、standard AI US$0.10、complex AI US$0.30／次。Data Extraction AI 逐頁計 run（5 頁 PDF＝5 次，其他步驟另計）；獨立 Generative AI blocks 列 Growth，所需抽取模型與附加步驟先查方案。"
       },
       "usable_benefit_usd": null,
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
-      "cancellation": "免費層免綁卡、無自動扣款；付費 Order 到期會自動續約，須事前書面通知不續約（ToS §8.1）；免費 Limited Use 官方得隨時終止（§3.6）。",
-      "cost_note": "官方定價頁把 Starter 列為「Free — $50 in credits to start」並逐字寫「Start automating with $50 in free credits, no card required. Then $100/month for 100 credits.」：US$100／月是額度用完後的選用升級，不是免費層的月費，也不自動扣款（免綁卡）。credits 由團隊共用、官方稱永不過期。",
-      "usable_duration": "起始額度不過期、用完為止；Starter 方案本身長期存在。",
-      "access_risk": "起始額度為一次性；AI block 單價高使實際文件量有限；資料落地（US／EU／APAC）僅 Enterprise 提供。",
-      "verified_at": "2026-11-23T04:15:00+08:00",
+      "cancellation": "免費入口免卡；未驗帳戶用盡後狀態。通用帳務文件說已購預付額度用完會轉 PAYG；付費 Order 依 ToS §8.1 原則自動續約，須事前書面不續約。免費 Limited Use 授權可依 §3.6 終止。",
+      "cost_note": "US$50 是 Starter 起始贈點，不是每月返還；US$100／月含 100 點是價目另列的付費路徑。勿把付費預付點數的自動轉 PAYG 解作免卡 Starter 啟用即扣款，亦勿當作免費帳戶硬停已證實。",
+      "usable_duration": "Starter 定價 FAQ 稱額度不過期；通用帳務所稱可因合約自訂的已購點數期限不代入贈額。免費服務可依條款停止。",
+      "access_risk": "一個 PDF 或一個 API 請求不等於一次抽取；按實際處理頁與各步驟估算。資料落地 US／EU／APAC 只列 Enterprise。",
+      "verified_at": "2026-12-02T12:09:25+08:00",
       "discovered_at": "2026-11-09T18:21:00+08:00",
       "announcement_at": null,
       "previous_limit": null,
-      "review_cadence": "weekly",
-      "next_review_at": "2026-11-30T09:00:00+08:00",
+      "review_cadence": "daily",
+      "next_review_at": "2026-12-03T12:00:00+08:00",
       "deadline_at": null,
       "expires_at": null,
       "eligibility": {
         "service_availability": "nanonets.com/pricing 現行頁面可讀，Starter Free 仍列 US$50 credits。",
-        "account_eligibility": "自助註冊；Starter 限 3 位使用者；頁面標示 no card required。",
-        "billing_country": "免費期不需付款；額度用完後 US$100／月 100 credits，未公布最低儲值。",
+        "account_eligibility": "公開入口有 Google 或 Work email 登入表單；Starter 最多 3 人、標示免卡。未送出驗證個人信箱網域。",
+        "billing_country": "定價免卡起始；台灣帳戶接受性、付費卡與 Starter 耗盡行為未核。",
         "identity_residency": "條款僅要求年滿 18 歲並遵守美國出口管制（§2、§13.1），未列國別白名單或台灣限制；註冊流程、稅費與資料落地（US／EU／APAC 僅 Enterprise）未實測。",
-        "terms_restrictions": "起始額度為一次性 credit；credits 團隊共用且不過期；SOC2／HIPAA 與 US／EU／APAC 資料落地僅 Enterprise。",
+        "terms_restrictions": "贈點為一次性、定價 FAQ 稱共用且不過期。獨立生成式 AI blocks 列於 Growth；SOC2／HIPAA 與資料落地選項列於 Enterprise。",
         "taiwan_note": "Unknown：條款只要求 18 歲以上與遵守美國出口管制，未列台灣限制；但「未點名」不等於已確認可註冊，註冊流程、稅費與資料落地（US／EU／APAC 僅 Enterprise）未實測。"
       },
       "unknowns": [
         "台灣註冊是否需企業資料或額外驗證",
-        "US$50 額度是否可折抵全部 AI block 類型（FAQ 只寫可跨 workflow 使用）",
+        "Starter 用盡後免卡帳戶是否硬停、已留卡帳戶需不需要再次同意、工作區各 block 的實際額度和 API 用量帳本。",
         "免費層的速率／併發上限",
         "資料保存與訓練使用政策（data residency 僅列 Enterprise）"
       ],
-      "verification_scope": "於 2026-11-23 04:15 (Asia/Taipei) 實測 Nanonets 定價頁與服務條款（HTTP 200）。Starter 方案新戶贈送 US$50 額度，免綁信用卡且額度永不過期，含 API 存取權限。",
+      "verification_scope": "2026-12-02 局部核定價、功能分層、逐頁抽取、通用預付轉按量與公開註冊路徑；未送出、綁卡或驗證台灣開戶、耗盡後行為與實扣。",
       "sources": [
         {
           "url": "https://nanonets.com/pricing",
           "scope": "免費額度、費用結構、credit 效期與 block 計價",
-          "evidence": "2026-11-21 實讀：Starter Free  in credits to start ... Start automating with  in free credits, no card required. Then /month for 100 credits. Pay only for what you use.",
-          "accessed_at": "2026-11-23T04:15:00+08:00"
+          "evidence": "「Start automating with $50 in free credits, no card required. Then $100/month for 100 credits.」Starter 列 Data extraction AI、API access；Generative AI blocks 列 Growth。FAQ 稱「shared across your team and never expire」。較早 2026-11-21 同文的數字缺字已依原頁修正。",
+          "accessed_at": "2026-12-02T12:07:47+08:00"
         },
         {
           "url": "https://legal.nanonets.com/terms.md",
           "scope": "出口管制、自動續約與免費使用終止條款",
           "evidence": "2026-11-14 13:16 Asia/Taipei 實讀：terms.md 仍載 §2「YOU REPRESENT AND WARRANT THAT (A) YOU ARE AT LEAST 18 YEARS OF AGE」；§3.6「Customer acknowledges and agrees that the Limited Use is provided on an \"as-is\" basis… Nanonets may terminate the Limited Use at any time and for any reason」；§8.1「Each Order will renew automatically at the end of the applicable term unless either party provides to the other advance written notice with respect to non-renewal prior to the end of the then current term.」；§13.1 美國出口管制。全文未點名台灣。｜較早紀錄：2026-11-10 15:34 讀得相同條文。",
           "accessed_at": "2026-11-23T04:15:00+08:00"
+        },
+        {
+          "url": "https://docs.nanonets.com/v4/docs/consumption-based-billing",
+          "scope": "逐頁抽取、預購點數用盡的通用帳務規則；文件 2025-06-11 更新",
+          "evidence": "Data Extraction AI：「Each page processed by an AI model」；例 5 頁文件＝5 runs。已購 prepaid credits 耗盡 FAQ：「Your account automatically switches to Pay As You Go billing」；未列免卡 Starter 贈點的專屬結果。",
+          "accessed_at": "2026-12-02T12:07:47+08:00"
+        },
+        {
+          "url": "https://accounts.nanonets.com/signup",
+          "scope": "公開註冊欄位，不證試用到期或帳務結果",
+          "evidence": "首讀外殼；文字替代讀到「Sign up with Google」「Work email」「Create free account」；未送出。",
+          "accessed_at": "2026-12-02T12:09:25+08:00"
         }
       ],
       "priority_score": 20.6,
@@ -110240,25 +110336,29 @@
       ]
     }
   ],
-  "latest_research_at": "2026-12-02T11:13:49+08:00",
+  "latest_research_at": "2026-12-02T12:11:00+08:00",
   "last_research_run": {
-    "started_at": "2026-12-02T11:05:49+08:00",
-    "completed_at": "2026-12-02T11:13:49+08:00",
+    "started_at": "2026-12-02T12:05:49+08:00",
+    "completed_at": "2026-12-02T12:11:00+08:00",
     "reviewed_ids": [
-      "taiwan-nsp-youth-ai-training-subsidy-2026",
-      "qnx-global-hackathon-2026",
-      "viktor-build-with-viktor-challenge-2026"
+      "crawl4ai-cloud-monthly-thousand-no-card",
+      "nanonets-50-credits-no-card",
+      "featherless-chat-twentyfive-unlimited-human-interactive"
     ],
-    "new_ids": [],
+    "new_ids": [
+      "sinica-mh-library-archives-mcp"
+    ],
     "attempted_failed_ids": [],
     "unreviewed_existing_count": 1299
   },
-  "generated_at": "2026-12-02T11:13:49+08:00",
+  "generated_at": "2026-12-02T12:11:00+08:00",
   "reviewed_ids": [
-    "taiwan-nsp-youth-ai-training-subsidy-2026",
-    "qnx-global-hackathon-2026",
-    "viktor-build-with-viktor-challenge-2026"
+    "crawl4ai-cloud-monthly-thousand-no-card",
+    "nanonets-50-credits-no-card",
+    "featherless-chat-twentyfive-unlimited-human-interactive"
   ],
   "attempted_failed_ids": [],
-  "new_ids": []
+  "new_ids": [
+    "sinica-mh-library-archives-mcp"
+  ]
 }
