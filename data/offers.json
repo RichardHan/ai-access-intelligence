@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-03T05:13:12+08:00",
-  "scope": "2026-12-03 05:05–2026-12-03 05:13 Asia/Taipei：局部複核 2 筆、新增 0 筆、整筆追查失敗 0 筆；其餘 1,311 筆既有紀錄未完成本輪複核。釐清 AIHubMix 首儲管道及商用授權，以及 EmberCloud 核准後的公司驗證。",
+  "updated_at": "2026-12-03T06:12:05+08:00",
+  "scope": "2026-12-03 06:05–2026-12-03 06:12 Asia/Taipei：局部複核 3 筆、新增 0 筆、整筆追查失敗 0 筆；其餘 1,310 筆既有紀錄未完成本輪複核。區分 Nous Portal 的 Hermes Free 與 API key 帳務、釐清 TinyFish 超額開關，並補上臺大論壇報到時段。",
   "offers": [
     {
       "id": "qoder-developer-pass-ultra-oss",
@@ -17534,7 +17534,7 @@
     {
       "id": "tinyfish-search-fetch-free-wallet-eight-once",
       "title": "TinyFish：免費Search／Fetch，新戶一次US$8錢包",
-      "summary": "TinySearch每分鐘30次、每小時500次；TinyFetch每分鐘150個URL、每日1000個URL，兩者不扣Wallet。新戶另有一次US$8 Wallet，非每月補充；付費代理、瀏覽器及超額另計。",
+      "summary": "TinySearch／TinyFetch 只在免費限額內不扣 Wallet，零餘額也可用；新戶一次 US$8，不按月補充，與付費產品共用錢包。用完每日免費額度時，關閉 Wallet spending 回 429；開啟但餘額不為正則回 402。儲值不會自行啟用 Wallet spending；執行中的付費用量仍可能使餘額轉負。",
       "record_type": "opportunity",
       "status": "conditional",
       "verification": "Official",
@@ -17558,14 +17558,16 @@
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
-      "verified_at": "2026-11-09T17:20:13+08:00",
+      "verified_at": "2026-12-03T06:11:20+08:00",
       "discovered_at": "2026-10-30T17:07:09+08:00",
       "announcement_at": null,
       "review_cadence": "monthly",
-      "next_review_at": "2026-12-09T17:20:13+08:00",
-      "cancellation": "無訂閱或月最低消費；加值後可啟用自動加值，設定及退款個案未核。",
-      "usable_duration": "新戶US$8一次；促銷餘額未另定期限通常12個月。",
-      "access_risk": "超額可能超出Wallet並須負責；付費Agent（2併發起、US$0.016/步）、Browser（5併發起、US$0.002/分）及Monitor（US$0.005/次）另計；加值最低US$10。",
+      "next_review_at": "2027-01-03T06:11:20+08:00",
+      "cancellation": "Wallet 無訂閱或月最低消費；首次儲值後可選開 auto-reload，低於自訂門檻時扣卡，可在設定中關閉。auto-reload 與 Wallet spending 是不同開關。",
+      "usable_duration": "新戶 US$8 一次；促銷餘額未另列期限時，自發放起 12 個月到期，先扣促銷餘額再扣自購餘額。",
+      "access_risk": "在途付費用量與計量延遲可能造成負餘額。條款允許從下次儲值或已存付款方式收回負額，不以開啟 auto-reload 為前提；免卡不等於免除欠款。TinyAgent US$0.016／步、TinyBrowser US$0.002／分、TinyMonitor US$0.005／次。",
+      "cost_note": "新戶 US$8 Wallet 可先免卡用於付費 Agent／Browser。官網自助卡片儲值至少 US$10；只用免費 Search／Fetch 時，保持 Wallet spending 關閉，勿把餘額當成付費用量的硬上限。",
+      "quota_details": "TinySearch 免費：30 次／分、500 次／時；文件另列 Hobby 每日 12,000 次。TinyFetch 免費：150 個 URL／分、每日 1,000 個成功 URL。兩者日額 00:00 UTC（台北 08:00）重置。Search Builder 每次 US$0.005，不是 Hobby 超額單價。",
       "eligibility": {
         "service_availability": "公開定價列免費Search及Fetch與新戶Wallet；未註冊。",
         "account_eligibility": "年滿18歲且具締約能力；實際新戶資格未核。",
@@ -17576,22 +17578,34 @@
       },
       "unknowns": [
         "台灣帳戶及付款",
-        "新戶重複領取規則及超額扣款流程",
+        "Hobby／Fetch 超額單價、Wallet spending 啟用是否另需付款資料，以及新戶重複領取規則",
         "第三方網站授權、個資及台灣法律"
       ],
-      "verification_scope": "2026-11-09T17:20 重讀 pricing：Search／Fetch 免費且不扣 Wallet、新戶 US$8、免卡、無月費與最低消費，與前次相同；另取得 TinyMonitor US$0.005/次與 Agent／Browser 起售併發數。條款未重讀；未註冊、未核台灣帳戶。",
+      "verification_scope": "2026-12-03 局部核對定價、條款及兩份 API 文件：新戶錢包、免費日額、Wallet spending、欠款及自動儲值的區別。未登入、儲值或查核台灣個別帳務與法律。",
       "sources": [
         {
           "url": "https://www.tinyfish.ai/pricing",
-          "scope": "免費服務、新戶錢包與併發限制",
-          "evidence": "「TinySearch Free — 30 requests / min · 500 requests / hour」「TinyFetch Free — 150 urls / min · 1,000 urls / day」；「New accounts start with $8 in Wallet funds」「No card required」；TinyAgent US$0.016/step（2 併發）、TinyBrowser US$0.002/min（5 併發）、TinyMonitor US$0.005/check。",
-          "accessed_at": "2026-11-09T17:20:13+08:00"
+          "scope": "免費功能、新戶錢包與付費用量",
+          "evidence": "「New accounts start with $8 in Wallet funds」「There are no recurring Wallet plans.」「A TinyAgent run that is already under way will finish.」；Search 30 requests/min、500/hour；Fetch 150 urls/min、1,000/day。自助卡片儲值最低 US$10。較早紀錄：Agent US$0.016/step（2 併發）、Browser US$0.002/min（5 併發）、Monitor US$0.005/check。",
+          "accessed_at": "2026-12-03T06:08:51+08:00"
         },
         {
           "url": "https://www.tinyfish.ai/terms",
-          "scope": "年齡、促銷餘額及超額",
-          "evidence": "18歲以上；促銷餘額未另定期限則12個月到期；計量延遲可能超出餘額，客戶仍須負責。",
-          "accessed_at": "2026-10-30T17:06:42+08:00"
+          "scope": "2026-08-17 條款：促銷餘額、自動儲值與負額清償",
+          "evidence": "「Usage deducts from Promotional Balance first, then from Purchased Balance」；未另列期限自發放起 12 個月到期。「If you enable auto-reload」才按所設門檻儲值，但 Usage Overruns 另列「may recover any negative balance by deducting it from your next top-up or, if you have a saved payment method, by charging that payment method」。較早紀錄：18 歲以上；計量延遲造成的負額仍須負責。",
+          "accessed_at": "2026-12-03T06:08:51+08:00"
+        },
+        {
+          "url": "https://docs.tinyfish.ai/tinysearch/reference.md",
+          "scope": "Search Hobby 日額、Builder 單價與超額條件",
+          "evidence": "「Search is free on the Hobby plan, up to 12,000 requests per day; the allowance resets at 00:00 UTC. On the Builder plan, each query costs $0.005.」超出日額：開啟 wallet spending 且餘額為零或負數回 402；關閉回 429。「Adding funds alone does not enable wallet spending」。",
+          "accessed_at": "2026-12-03T06:11:20+08:00"
+        },
+        {
+          "url": "https://docs.tinyfish.ai/tinyfetch/reference.md",
+          "scope": "Fetch 免費用量、成功 URL 計量及超額條件",
+          "evidence": "「Fetch is free up to 1,000 URLs per day, counted per successfully fetched URL; the allowance resets at 00:00 UTC.」開啟 wallet spending 且餘額為零或負數回 402；關閉回 429；未載超額單價。",
+          "accessed_at": "2026-12-03T06:11:20+08:00"
         }
       ],
       "priority_score": 15.8,
@@ -77893,8 +77907,8 @@
     },
     {
       "id": "nousresearch-portal-free-models",
-      "title": "Nous Portal Free：US$0 只用免費模型，免費目錄現剩 3 款",
-      "summary": "Nous Portal Free 仍為 US$0／月、每月 US$0 額度，限用標為 FREE 的模型並適用 Standard rate limits；方案頁同時載明 API key 一律走 credits（pay-as-you-go），不吃訂閱內含量。2026-11-14 重讀模型頁，Free Models 區只剩三款：LongCat-2.5:Free、StepFun Step 3.7 Flash、Upstage Solar Mini 4；11-10 還在的 Reflection Beam 1.0 501B A23B 已整頁 0 命中，11-08 的 Crouton Alpha 亦仍不在。模型總數由 342 增至 346，Active Promos 現列 Tencent Hy4 80% off、Gemini 4 Carbon 50% off、Gemini 4 Argon 50% off。條款載 13 歲以上可用、13–18 歲須家長同意與監督、Free Trial 期間不需信用卡，但免費試用每人或每實體限一次，且明文禁止以多帳號取得額外免費試用或容量；Free Trial 到期未付首期費，2 週後 Nous 得永久刪除帳號與資料。免費模型的 RPM／TPM、是否共用容量與台灣註冊可用性均未公布。",
+      "title": "Nous Portal Free：Hermes 免費模型與 API key 分開計費",
+      "summary": "Nous Portal Free 為 US$0／月、每月 US$0 credits，Hermes 可選免費型號。本次公開目錄列 StepFun Step 3.7 Flash 與 Upstage Solar Mini 4 的兩個 :free 變體；例如無 :free 的 Solar Mini 4 同名付費版另有價格。獨立 API key 走帳戶 credits，不吃方案內含用量。FREE 價目不保證零餘額、免儲值可建 key 或呼叫；若只想試用，先核 Hermes 的 Portal 登入與所選型號，不要為取得 API 額度先買訂閱。台灣帳戶資格未確認。",
       "record_type": "opportunity",
       "status": "conditional",
       "verification": "Official",
@@ -77912,8 +77926,8 @@
       "setup_cost_usd": 0,
       "recurring_cost_usd": 0,
       "effort_minutes_max": 15,
-      "effort_basis": "分析者估計：建立帳號並取得金鑰，未含整合時間",
-      "usage_type": "Free models only, standard rate limits",
+      "effort_basis": "分析者估計：建立帳號並核對 Hermes Portal 登入及模型選項，未含安裝或 API 整合。",
+      "usage_type": "Hermes Free：限標示 FREE 的模型，適用標準速率限制；獨立 API key 另走 credits",
       "quota_classification": "NO FIXED CAP PUBLISHED",
       "limited_confirmed": false,
       "usable_benefit_usd": null,
@@ -77922,48 +77936,66 @@
       "valuation_scenario": null,
       "taiwan": "Unknown",
       "regions": [],
-      "usable_duration": "Free 方案未列結束日；免費模型清單隨時變動，本次實讀為 3 款，官方未載個別模型免費期限或下架預告。",
-      "cost_note": "Free 為 US$0／月、每月 US$0 credits，僅能用免費模型；Plus US$20／Super US$100／Ultra US$200 才含付費模型額度。API key 一律走 credits（按量付費），不吃訂閱內含量。條款 5.6：Free Trial 不需信用卡，到期未付首期費時帳號先停用，2 週內未付可被永久刪除。",
-      "access_risk": "免費模型清單與速率限制可隨時調整（本輪已見 Reflection Beam 1.0 於 4 天內移出免費目錄）；條款保留要求身分或付款驗證之權；供應商規模小，容量與穩定性無 SLA。",
+      "usable_duration": "Free 方案未列結束日。2026-12-03 06:08 台北時間的匿名快照列 2 款 FREE，未公布個別免費期限或陣容切換生效時間。",
+      "cost_note": "Hermes Free 不含可供 API key 扣抵的贈額。API 文件稱須先加入 credits 或啟用訂閱，再建 key；未說明 US$0 Free 是否已符合。付費訂閱內含的是 Hermes 用量，不替獨立 API key 付費。x402 是另一個付費入口。",
+      "access_risk": "免費型號與速率可調整。Hermes 官方另有本機 Subscription Proxy，用 OAuth 轉接外部程式、沿用帳戶方案限制，不是 Portal API key；未保證兩款 :free ID 可用此路。代理本身沒有驗證，不宜對外暴露。",
+      "quota_details": "API 文件列 Free 級 API key 50 RPM、500,000 TPM；是速率上限，不代表零餘額可開 key、可用全部模型或有這些免費 token。Hermes Free 其他用量上限與是否共池未確認。",
       "eligibility": {
         "service_availability": "官方方案頁與模型頁未列可用國家或地區清單。",
         "account_eligibility": "需建立 Nous 帳號；條款寫「You must be 13 years or older」，13–18 歲須家長或監護人同意並在其直接監督下使用，且帳務資料（如信用卡）須為家長或監護人所有；Free Trial 期間不需信用卡，但 Nous 保留要求身分或付款方式驗證之權。",
-        "billing_country": "Free 方案 US$0、不需付款資料；付費方案的帳單國別與稅費未核。",
+        "billing_country": "Free 方案列 US$0，條款免卡原文針對 Free Trial 而非 API key。官方比較頁列付費方案及一般儲值經 Stripe 卡片；台灣帳單、卡別與稅費未核。",
         "identity_residency": "未列居住地要求；僅有 13 歲年齡門檻與 18 歲締約能力條款。",
         "terms_restrictions": "Free 方案限用標示 FREE 的模型；API key 使用一律計入 credits；條款明文禁止以自動化方式或虛假資料建立帳號，亦禁止建立、控制或使用多個帳號以取得額外 Free Trials、credits 或容量，或規避任何方案、用量或速率限制。",
         "taiwan_note": "官方頁未列地區限制，但也沒有正面承認台灣；實際註冊與呼叫未實測，故標 Unknown。"
       },
       "unknowns": [
-        "Reflection Beam 1.0 501B A23B 是永久下架或僅暫時移出免費目錄（官方無公告，4 天內即消失）",
-        "免費模型的 RPM／TPM 與是否共用容量",
-        "LongCat-2.5:Free 等免費模型的實際免費期限與下架預告機制",
+        "台灣 Free 帳戶零 credits 能否建立獨立 API key，以及能否以確切 :free ID 零費呼叫",
+        "兩個 :free ID 經 Hermes OAuth／本機 Subscription Proxy 的個別可用性、免費陣容持續時間與共用限制",
         "台灣註冊與 API 呼叫是否可用",
         "付費方案帳單國別、稅費與取消條件",
         "US$0 的 Free 方案是否適用條款 5.6 的 Free Trial 到期刪帳機制（方案頁未區分）"
       ],
-      "verification_scope": "2026-11-23 07:12 實讀 Nous Portal 方案頁與模型目錄：Free 方案維持 US$0 免綁卡，Free Models 目錄目前包含 5 款免費模型，目錄總數擴充至 354 款。",
-      "verified_at": "2026-11-23T07:15:00+08:00",
-      "next_review_at": "2026-11-30T09:00:00+08:00",
+      "verification_scope": "2026-12-03 局部核對 Free 方案、公開目錄、API 建 key 與計費規則、Hermes 本機代理及 Free Trial 條款。未登入、建 key、呼叫模型或核實台灣個別帳務。",
+      "verified_at": "2026-12-03T06:09:17+08:00",
+      "next_review_at": "2026-12-10T06:09:17+08:00",
       "review_cadence": "weekly",
       "sources": [
         {
           "url": "https://portal.nousresearch.com/manage-subscription",
-          "scope": "Free 方案價格、額度與限制（2026-11-14 重讀）",
-          "evidence": "2026-11-23 07:12 實讀確認：Free 方案免綁卡，提供 5 款 Free Models（含 Qwen4 Max、Solar Mini 4 等），總模型數 354 款。",
-          "access_method": "headless Chromium --dump-dom",
-          "accessed_at": "2026-11-23T07:15:00+08:00"
+          "scope": "Free 方案價格與付費方案的 API key 帳務區隔",
+          "evidence": "Free：「$0」「Free models only」「Standard rate limits」「$0 monthly credits」。Plus／Super／Ultra：「API keys always use your credits (pay-as-you-go), not included usage」。較早紀錄：11/23 研究記載 Free 免綁卡（本次方案頁未逐字列免卡）。",
+          "access_method": "匿名 Chrome",
+          "accessed_at": "2026-12-03T06:09:16+08:00"
         },
         {
           "url": "https://portal.nousresearch.com/models",
-          "scope": "Free Models 區當前列出的模型與促銷（2026-11-14 重讀）",
-          "evidence": "2026-11-23 07:12 實讀確認：Free 方案免綁卡，提供 5 款 Free Models（含 Qwen4 Max、Solar Mini 4 等），總模型數 354 款。",
-          "accessed_at": "2026-11-23T07:15:00+08:00"
+          "scope": "未加篩選的即時免費型號與同名付費 SKU",
+          "evidence": "「Free Models」列 `stepfun/step-3.7-flash:free` 與 `upstage/solar-mini4:free`（均 FREE）；無後綴 `upstage/solar-mini4` 列 in US$0.05／out US$0.20 per 1M（優惠價）。「Showing 1-50 of 349 models」。較早紀錄：11/23 快照列 5 款、總數 354；不知切換時點。",
+          "accessed_at": "2026-12-03T06:08:05+08:00"
         },
         {
           "url": "https://portal.nousresearch.com/terms",
-          "scope": "年齡、免卡、免費試用限制與多帳號禁令（2026-11-14 重讀）",
-          "evidence": "2026-11-23 07:12 實讀確認：Free 方案免綁卡，提供 5 款 Free Models（含 Qwen4 Max、Solar Mini 4 等），總模型數 354 款。",
-          "accessed_at": "2026-11-23T07:15:00+08:00"
+          "scope": "年齡與監護帳戶、§5.6 Free Trial、§10.1 多帳戶限制",
+          "evidence": "「You must be 13 years or older」；未成年人須符合監護及地區的數位同意年齡條件。§5.6：「You are not required to provide any credit card information during the period of Free Trial」；免費試用／促銷額度一般限每人或實體一次，未證等同 US$0 Free 方案。§10.1 禁多帳戶取得額外試用或規避限制。",
+          "accessed_at": "2026-12-03T06:08:51+08:00"
+        },
+        {
+          "url": "https://portal.nousresearch.com/api-docs",
+          "scope": "獨立 API key 前置條件、計費與 Free 級速率",
+          "evidence": "「Add API credits or activate a subscription, then generate an API key.」「Usage is charged by consumed tokens.」「Free: 50 RPM, 500,000 TPM」。未明示 Free 方案零餘額能否建 key 或呼叫具名 :free ID。",
+          "accessed_at": "2026-12-03T06:09:17+08:00"
+        },
+        {
+          "url": "https://portal.nousresearch.com/compare",
+          "scope": "官方 2026-11-11 比較：Hermes 免費型號不是 API key 內含用量",
+          "evidence": "「the Free plan covers free models with standard rate limits」；「API keys always bill your credits pay-as-you-go, per token, and never use a plan's included usage」。",
+          "accessed_at": "2026-12-03T06:08:51+08:00"
+        },
+        {
+          "url": "https://hermes-agent.nousresearch.com/docs/user-guide/features/subscription-proxy",
+          "scope": "Hermes OAuth 本機代理是不同的程式接入路徑",
+          "evidence": "「use your Hermes-managed provider subscription as their LLM endpoint」；「Your Portal tier's RPM/TPM limits apply across the whole proxy.」未保證指定 Free 型號；代理預設僅 localhost 且無自身驗證。",
+          "accessed_at": "2026-12-03T06:08:50+08:00"
         }
       ],
       "priority_score": 20.9,
@@ -106713,7 +106745,7 @@
     {
       "id": "tacc-ntu-advanced-ai-safety-forum-2026",
       "title": "臺大 2026 前瞻 AI 安全論壇｜12/6 可到場排候補",
-      "summary": "主辦線上表單已額滿。12/6 臺大法律學院霖澤館實體論壇，主辦開放到場排候補，依已錄取者當天報到情況決定入場。",
+      "summary": "12/6 臺大法律學院霖澤館論壇線上額滿，主辦表單仍允許到場排候補。議程列 08:30–09:00 報到，這不是候補受理時段；能否入場取決於現場報到與釋位。專程前往前，先向主辦確認候補時間。",
       "record_type": "opportunity",
       "status": "limited_availability",
       "verification": "Official",
@@ -106726,7 +106758,7 @@
       "deadline_at": null,
       "expires_at": "2026-12-06T16:30:00+08:00",
       "discovered_at": "2026-11-25T02:07:21+08:00",
-      "verified_at": "2026-11-29T01:06:57+08:00",
+      "verified_at": "2026-12-03T06:10:48+08:00",
       "setup_cost_usd": null,
       "recurring_cost_usd": null,
       "usable_benefit_usd": null,
@@ -106742,7 +106774,7 @@
         "education"
       ],
       "review_cadence": "daily",
-      "next_review_at": "2026-11-30T08:00:00+08:00",
+      "next_review_at": "2026-12-04T06:10:48+08:00",
       "sources": [
         {
           "url": "https://www.tacc.tw/news/detail?id=75",
@@ -106756,9 +106788,9 @@
         {
           "url": "https://sites.google.com/g.ntu.edu.tw/2026-advanced-ai-safety-forum",
           "label": "臺大前瞻 AI 安全論壇官網",
-          "scope": "預先報名、場地名額與報名保留",
-          "evidence": "實體論壇依報名時間順序保留席位，資料不全時主辦保留是否接受報名的權利。活動頁未列費用、總席次或截止時刻。",
-          "accessed_at": "2026-11-25T02:09:45+08:00",
+          "scope": "官方議程：一般報到時段、預先報名及席位",
+          "evidence": "議程逐字「08:30–09:00 30min｜報到」；官網未列候補專用時段。較早紀錄：按報名順序保留席位，資料不全時主辦保留是否受理的權利；未列費用或總席次。",
+          "accessed_at": "2026-12-03T06:10:48+08:00",
           "deadline_at": "2026-11-27"
         },
         {
@@ -106791,12 +106823,18 @@
           "scope": "額滿與現場候補",
           "evidence": "表單明示報名額滿，活動當天可到場排候補，視現場報到狀況開放入場。",
           "accessed_at": "2026-11-29T01:06:57+08:00"
+        },
+        {
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSewZnMB9M7u026sV95YI_FvGJhjycvneRO73oaBq0E-_SjxlA/closedform",
+          "scope": "公開表單停止收件與現場候補通知",
+          "evidence": "原表單導向 closedform：「目前報名人數已額滿！」「歡迎活動當天直接至現場排候補，我們將視現場報到狀況開放入場」。未列候補開始時間、截止或席次；未送件。",
+          "accessed_at": "2026-12-03T06:10:48+08:00"
         }
       ],
       "quota_details": "實體席位有限，按報名時間順序保留。總額及餘額未列。",
       "usage_type": "一次性實體 AI 安全論壇",
       "cost_note": "主辦公告、活動網站及公開表單未列活動費用或付款方式。",
-      "usable_duration": "原線上報名至 11/27，已額滿。論壇 12/6 08:30–16:30，16:30 為活動結束。主辦未列現場候補的停收時刻。",
+      "usable_duration": "原線上報名至 11/27，已額滿。12/6 08:30–09:00 一般報到，16:30 活動結束；現場候補受理時段未公告。",
       "access_risk": "已額滿。未報名者可現場排候補，主辦依報到情況安排。現場候補的開始、截止及席次未公布。",
       "eligibility": {
         "service_availability": "臺大霖澤館實體論壇，線上額滿後可現場排候補。",
@@ -106810,7 +106848,7 @@
         "現場候補時間、可釋出席次、入場與費用",
         "線上報名精確停收時刻"
       ],
-      "verification_scope": "2026-11-29 台北時間局部複核。核對主辦原報名截止、臺大公開表單額滿及 12/6 現場候補。候補受理由現場報到狀況決定，費用及入場待核。",
+      "verification_scope": "2026-12-03 局部核對臺大論壇議程的一般報到時段及關閉表單的現場候補文字；候補專用時段、釋位及費用未核，未送件。",
       "priority_score": 16.8,
       "priority_tier": "S",
       "priority_note": "官方來源·有限度開放·費用未知·台灣Yes·時間未知·有資格門檻"
@@ -111439,22 +111477,24 @@
       "priority_note": "官方來源·需符合條件·費用未知·台灣Yes·時間未知·有資格門檻"
     }
   ],
-  "latest_research_at": "2026-12-03T05:13:12+08:00",
+  "latest_research_at": "2026-12-03T06:12:05+08:00",
   "last_research_run": {
-    "started_at": "2026-12-03T05:05:50+08:00",
-    "completed_at": "2026-12-03T05:13:12+08:00",
+    "started_at": "2026-12-03T06:05:50+08:00",
+    "completed_at": "2026-12-03T06:12:05+08:00",
     "reviewed_ids": [
-      "aihubmix-one-dollar-daily-free-model-pool",
-      "embercloud-startup-verification-payment"
+      "nousresearch-portal-free-models",
+      "tinyfish-search-fetch-free-wallet-eight-once",
+      "tacc-ntu-advanced-ai-safety-forum-2026"
     ],
     "new_ids": [],
     "attempted_failed_ids": [],
-    "unreviewed_existing_count": 1311
+    "unreviewed_existing_count": 1310
   },
-  "generated_at": "2026-12-03T05:13:12+08:00",
+  "generated_at": "2026-12-03T06:12:05+08:00",
   "reviewed_ids": [
-    "aihubmix-one-dollar-daily-free-model-pool",
-    "embercloud-startup-verification-payment"
+    "nousresearch-portal-free-models",
+    "tinyfish-search-fetch-free-wallet-eight-once",
+    "tacc-ntu-advanced-ai-safety-forum-2026"
   ],
   "attempted_failed_ids": [],
   "new_ids": []

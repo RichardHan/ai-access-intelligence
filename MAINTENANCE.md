@@ -10245,3 +10245,26 @@ R 為 10 個已實質更新的局部複核 ID，整筆核實、整筆追查失�
 3. `aihubmix-one-dollar-daily-free-model-pool` 月查，待[支援](https://aihubmix.com/contact)或帳務明列台灣卡／獨立入口、重置時區，或發布涵蓋免費 ID 的商用書面條款再提前。`embercloud-startup-verification-payment` 月查[申請頁](https://www.embercloud.ai/startups)或官方公開答覆；有個人驗證、台灣付款或贈額效期再更新。
 
 口徑：實查既有 5 IDs，2 筆局部實質列 R、3 筆只交接仍在 U；整筆核實、僅日期更新、整筆失敗、新增、移除均 0，歷史不變。這是規則澄清與目錄觀察，未辨認新政策生效日。R／A／attempted 互斥，U=N−R，整筆失敗若有仍在 U；多來源依 ID 去重。主模型 `openai-codex/gpt-6.2-sol`，omp `task` 三位唯讀 `scout` 實際 `litellm/deepseek-flash-gmi:medium` 均完成。未登入供應商、送件、付款或領取。發布閘門：`make check`、`make check-ui`、代表卡及篩選、逐 ID diff、同 SHA Frontend QA／Pages 與公開內容。
+
+## 2026-12-03 06:05–06:12 Asia/Taipei｜N=1,313 · R=3 · A=0 · U=1,310 · attempted=0
+
+基準 06:05:50：`main`／`origin/main` 同為 `a7f766a8c70a4e6c0fda2ccb6b3a6203cb16dd66`，origin 為 RichardHan/ai-access-intelligence，無 AGENTS.md、開放 PR、主線保護或生效規則。Pages 從 `main` 根目錄發布；上一版 Frontend QA 46973530500 及 Pages 46973528509 成功，公開資料仍為 05:13 批次。06:07:21 同 shell 取鎖，四個研究路徑雜湊未漂移；保留未追蹤的 `omp-maintenance-prompt.md`。
+
+起始索引：機會 1,094、政策 50、觀察 169；歷史 3,363 件／1,236 IDs。佇列未結束等 1,154、嚴格逾期 177、七日內硬期限 27；高風險 263、與逾期交集 72。高風險＝七日內或已過硬期限、暫時不限量、狀態含 conflict／unverified／restrict、REGION-LOCKED，或摘要／風險／成本／帳務／資格含自動扣、續、加值、轉付費。首來源網域前三為國科會 22、AWS 17、Kaggle 16；FREE 966、QUALIFICATION 746 可重疊。台灣資格 Unknown 的機會 720；探索不限法人／PI、能抵推論或 GPU 的開源路徑，不把 coding assistant 席次當算力。前輪 AIHubMix、EmberCloud、Rovo、遠傳 588 與 Qoder 已核對列明範圍，不重查；工研院 2326100096 等 12/4 停收訊號。
+
+**主問題：**台灣個人開發者要把 Nous Portal 免費型號接進自己的程式，`FREE` 是否表示用獨立 API key、零餘額也能開始？舊卡寫「US$0 只用免費模型」、操作時間計入「建立帳號並取得金鑰」，並列 11/14 摘要 3 款和 11/23 範圍 5 款。暫判免費權益屬 Hermes 方案；另一解釋是 `:free` 為按量帳務的零單價，即使走 credits 也可能免先付。裁決須看確切型號價格、API key 開通條件及零餘額的官方規則。
+
+- `nousresearch-portal-free-models`（R，局部實質）：[方案](https://portal.nousresearch.com/manage-subscription)「$0 monthly credits」「API keys always use your credits (pay-as-you-go), not included usage」，[API](https://portal.nousresearch.com/api-docs)「Add API credits or activate a subscription, then generate an API key」。Free 50 RPM／500,000 TPM 是速率，不是贈額。06:08:05 的[匿名目錄](https://portal.nousresearch.com/models)列 StepFun、Upstage 兩個 `:free` ID；同名付費 Solar Mini 4 是 US$0.05／US$0.20 每百萬輸入／輸出 token（優惠價）。只證型號標價，不證零餘額開通或入帳；5→2 是和 11/23 快照的差異，生效日未知，不當成政策事件。[本機代理](https://hermes-agent.nousresearch.com/docs/user-guide/features/subscription-proxy)是 Hermes OAuth 的另一條程式接入途徑，不是靜態 API key，兩款 Free 型號相容性未明。原始 HTTP 曾 429 或只取到 API HTML 外殼；匿名 Chrome 兩頁均讀到原文。台灣帳戶未核。
+- `tinyfish-search-fetch-free-wallet-eight-once`（R，局部實質）：[定價](https://www.tinyfish.ai/pricing)的新戶 US$8 非月額。[Search](https://docs.tinyfish.ai/tinysearch/reference.md) Hobby 日額 12,000、[Fetch](https://docs.tinyfish.ai/tinyfetch/reference.md) 日額 1,000 個成功 URL，均 00:00 UTC 重置。日額用完時 Wallet spending 關閉回 429，開啟且餘額不為正回 402；「Adding funds alone does not enable wallet spending」。Search Builder US$0.005 是每次查詢價，不是 Hobby 超額單價。2026-08-17 版[條款](https://www.tinyfish.ai/terms)另允許從下次儲值或已存付款方式收回負額；關閉 auto-reload 不是付費用量硬停。只用免費功能要區分兩個開關；台灣付款及超額單價仍待核。不是新政策生效。
+- `tacc-ntu-advanced-ai-safety-forum-2026`（R，局部實質）：[議程](https://sites.google.com/g.ntu.edu.tw/2026-advanced-ai-safety-forum)「08:30–09:00 30min｜報到」；[關閉表單](https://docs.google.com/forms/d/e/1FAIpQLSewZnMB9M7u026sV95YI_FvGJhjycvneRO73oaBq0E-_SjxlA/closedform)仍「歡迎活動當天直接至現場排候補」。一般報到不是候補時段；未核費用、席次及停收。
+- **只交接、未刷新：**`gdg-devfest-changhua-2026` 顯示 50 RSVP；06:08:55 匿名開 RSVP 見「Sold out」，無候補重開證據。`agentql-trial-three-hundred-monthly-fifty-metered` 重讀定價（免卡限 300 次試用；Starter 50 次／月後 US$0.02／次）、2026-04-21 條款（依訂單或結帳條款）及 2024 定價公告，未解 Starter 綁卡、硬停或自動扣款。探索的公開帳務入口回 404、Dev Portal 需登入；不是整筆失敗。
+- **探索去向：**HF Community GPU Grant、Hanzo Grants、緯創第三梯均已有 ID：HF 是 Spaces 硬體非 API／CI；Hanzo 開源組看自家 repo／生態貢獻；緯創要求企業或學研 PI，開源成果不替代資格，至 12/13 23:59 台北時間。Modal Builders 已有 `modal-for-builders-compute-credits-2026`，與新創及學術方案不同。GitHub Sponsors 是現金；不把 CNCF 訂閱／代管當通用 GPU。MODA 115、Taipei-1、AMD／工研院舊梯次不當新開案，NCHC 教學或付費個人方案不符。未收錄的 Atlas Cloud：英文 `/docs/en/oss-program` 和德文 `/docs/de/oss-program` 回 404，德文 `/de/oss-program` 導回首頁。摘要不入庫；等官方公告連向可讀條款及申請表。
+
+**下輪依決策價值：**
+
+1. `tacc-ntu-advanced-ai-safety-forum-2026` 至 12/6 日查關閉表單及議程；候補或費用未載時，下一入口是主辦公開信箱。活動後退出日查。`gdg-devfest-changhua-2026` 同期只追票券釋位、候補或主辦加開。
+2. `nousresearch-portal-free-models` 12/10 查 API Docs／方案 FAQ 是否明列 Free 零餘額可建 key、具名 `:free` 路由及台灣開通；若先有目錄或帳務公告則提前，不為驗證建帳戶、加值或呼叫 API。
+3. `aocai-working-free-ai-courses-2026` 12/4 查工研院班頁 2326100096 收件、後續 12/11 零售班入口；`wistron-compute-donation-third-cohort-2027h1` 至 12/13 日看主辦表單及 FAQ，有展延、PI 資格或核配公告才改；期滿改按結果訊號追。
+4. `agentql-trial-three-hundred-monthly-fifty-metered` 12/9 找具名 Starter 帳務或價目 FAQ；`tinyfish-search-fetch-free-wallet-eight-once` 月輪替，等 API billing 補 Hobby／Fetch 超額價、開關前置或台灣資料。Atlas 等可讀官方申請入口；HF／Hanzo 等發放範圍、台灣或具名金額再查。
+
+口徑：核心既有實查 5 個 ID，3 筆局部且實質列 R、2 筆只交接仍在 U；探索只做去重及適用性判斷。整筆核實、僅日期更新、整筆失敗、新增、移除均 0，歷史不變。R／A／attempted 互斥，U=N−R，整筆失敗若有仍在 U；多來源按 ID 去重。主模型 `openai-codex/gpt-6.2-sol`，omp `task` 三位唯讀 `scout` 實際均為 `litellm/deepseek-flash-gmi:medium`、均已完成。使用 `read`、`web_search`、公開 HTTP、匿名 Chrome Playwright、Python 及 GitHub CLI，未登入供應商、送件、付款或領取。發布閘門：`make check`、`make check-ui`、逐 ID diff、代表卡及篩選、同 SHA Frontend QA／Pages、公開內容。
