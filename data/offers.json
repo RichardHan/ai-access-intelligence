@@ -1,8 +1,83 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-02T18:12:44+08:00",
-  "scope": "2026-12-02 18:05–2026-12-02 18:12 Asia/Taipei：局部複核 3 筆，新增 1 筆，整筆追查失敗 0 筆；其餘 1,305 筆既有紀錄未完成本輪複核。Mercury 直連 API 與儀表板公告只供應至 12/28；桃園 AI 文書職訓補上報名鐘點與免繳條件，Google Express 釐清既有戶與通用試用金，新增 CNCF 維護者的 Claude Ultra 申請途徑。",
+  "updated_at": "2026-12-02T19:12:18+08:00",
+  "scope": "2026-12-02 19:05–2026-12-02 19:12 Asia/Taipei：局部複核 2 筆，新增 1 筆，整筆追查失敗 0 筆；其餘 1,307 筆既有紀錄未完成本輪複核。釐清 Bivia 早鳥贈額上限與 API 計費下限、Runable 日點與付費用量的區別，並收錄台灣 Android 讀者的 Google Lookout 免費安裝途徑。",
   "offers": [
+    {
+      "id": "google-lookout-android-assisted-vision",
+      "title": "Google Lookout：台灣 Android 免費安裝，英文圖片追問另有限制",
+      "summary": "盲人及低視能使用者可從台灣 Google Play 安裝 Lookout（Android 6.0 以上），用相機朗讀文字與文件、聽英文 AI 圖片描述。圖片描述與追問是兩件事：商店將描述與問答合稱全球英文版，Google 使用說明卻只列美國、英國、加拿大的英文追問；在台灣不應預期有追問。繁中說明不等於支援繁中辨識；官方語言表列簡體中文，未列繁中。",
+      "record_type": "opportunity",
+      "status": "active_verified",
+      "verification": "Official",
+      "legal_status": "not_verified",
+      "categories": [
+        "FREE"
+      ],
+      "views": [
+        "free"
+      ],
+      "taiwan": "Yes",
+      "regions": [
+        "Taiwan"
+      ],
+      "setup_cost_usd": 0,
+      "recurring_cost_usd": null,
+      "setup_cost_basis": "台灣 Google Play 入口有「安裝」，安裝項目的商店標價為 0。",
+      "cost_note": "免費指 App 安裝；公開安裝流程未列付費方案或訂閱，也不是 Gemini 或 API 額度。",
+      "effort_minutes_max": null,
+      "usable_benefit_usd": null,
+      "benefit_cost_ratio": null,
+      "savings_usd": null,
+      "usage_type": "Android 視覺輔助、文字朗讀與圖片描述",
+      "quota_classification": "UNKNOWN",
+      "discovered_at": "2026-12-02T19:12:18+08:00",
+      "verified_at": "2026-12-02T19:12:18+08:00",
+      "review_cadence": "daily",
+      "next_review_at": "2026-12-03T19:12:00+08:00",
+      "verification_scope": "2026-12-02 首次收錄：台灣 Play 公開安裝控制及標價、Android 版本與帳戶步驟、英語圖片描述與追問的地區差別。未登入、未安裝、未驗裝置內功能或用量。",
+      "priority_score": 21.8,
+      "priority_tier": "S",
+      "priority_note": "官方來源·已核實列明主張·零設定費·台灣Yes·時間未知",
+      "eligibility": {
+        "service_availability": "台灣 Google Play 公開頁可見安裝；Google 公告英文 AI 圖片描述全球可用。英文追問的地區說法不一致。",
+        "account_eligibility": "需 Android 6.0 或以上；Google Play 建議至少 2 GB RAM。初次使用依說明同意條款、授權相機並選取 Google 帳戶。",
+        "billing_country": "台灣 Play 入口列零元安裝；Google Play 顯示內容依帳戶商店國家／地區與裝置而異。",
+        "identity_residency": "為盲人及低視能使用者設計；官方公開安裝流程未列身心障礙證明或申請審核。",
+        "terms_restrictions": "圖片描述細節列英文；食物標籤模式僅部分地區，貨幣模式僅美元、歐元、印度盧比，不支援辨識新台幣。",
+        "taiwan_note": "Yes 僅指相容 Android 裝置的台灣安裝途徑及基本功能，不保證任一帳戶具備英文圖片追問。用平常使用的台灣 Play 帳戶查看「安裝」，不需透過跨區商店。"
+      },
+      "unknowns": [
+        "Google Play 將英文描述及問答合稱全球版，使用說明只列美、英、加可追問；台灣裝置實際何時或是否開通追問未核。",
+        "個別裝置相容性、台灣食物標籤資料及雲端圖片描述用量未核；不把未公布數字寫成無限。"
+      ],
+      "sources": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.accessibility.reveal&hl=zh_TW&gl=TW",
+          "scope": "Google LLC 的台灣 Play 安裝入口、商店標價及功能文案",
+          "evidence": "匿名 Chrome 渲染：Google LLC、可見「安裝」，安裝項目的原始 HTML 標價為 itemprop=\"price\" content=\"0\"。商品說明「圖像描述和問答僅在全球範圍內提供英文版本。」商店更新日列 2026-11-20，非台灣追問的生效日。",
+          "accessed_at": "2026-12-02T19:10:42+08:00"
+        },
+        {
+          "url": "https://support.google.com/accessibility/android/answer/9031274?hl=zh-Hant",
+          "scope": "裝置、帳戶與相機授權、語言、各模式地區限制",
+          "evidence": "「Android 6.0 以上版本」；安裝後「選取帳戶」。語言表列「中文 (簡體)」。圖片模式可聽英文描述；「如果在美國、英國或加拿大境內，可利用鍵盤打字或語音輸入，以英文提出後續問題」。食物標籤僅部分國家／地區，貨幣僅美元、歐元、印度盧比。英文版同列追問三國。",
+          "accessed_at": "2026-12-02T19:09:24+08:00"
+        },
+        {
+          "url": "https://blog.google/company-news/outreach-and-initiatives/accessibility/ai-accessibility-update-gaad-2024/",
+          "scope": "Google 的 2024-05-16 公告，確認全球英語圖片描述的範圍",
+          "evidence": "「Earlier this year, AI-generated image captions became available on Lookout globally in English.」這句只指圖片描述，不宣告全球開放追問。",
+          "accessed_at": "2026-12-02T19:09:30+08:00"
+        },
+        {
+          "url": "https://support.google.com/googleplay/answer/7431675?hl=zh-Hant",
+          "scope": "商店地區依 Play 帳戶設定",
+          "evidence": "「系統會根據您在 Google Play 的國家/地區設定，決定商店和應用程式中顯示的內容。」公開頁不是任何一部裝置安裝成功的證明。",
+          "accessed_at": "2026-12-02T19:12:18+08:00"
+        }
+      ]
+    },
     {
       "id": "cncf-claude-ultra-maintainers-six-months",
       "title": "CNCF 維護者：申請 6 個月 Claude Ultra，計畫共 3,000 組代碼",
@@ -3247,56 +3322,68 @@
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
-      "verified_at": "2026-11-23T04:15:00+08:00",
+      "verified_at": "2026-12-02T19:11:43+08:00",
       "discovered_at": "2026-11-04T15:13:38+08:00",
       "announcement_at": null,
-      "review_cadence": "weekly",
-      "next_review_at": "2026-11-30T09:00:00+08:00",
+      "review_cadence": "daily",
+      "next_review_at": "2026-12-03T19:11:00+08:00",
       "priority_score": 16.3,
       "priority_tier": "C",
       "priority_note": "官方來源·需符合條件·免費·台灣未標記·時間未知",
       "id": "articul8-bivia-early-adopter-billion-tokens",
-      "title": "Articul8 Bivia：前1萬名早期使用者10億免費tokens",
-      "summary": "11/8 官方頁仍刊前 10,000 名早鳥贈 10 億（1 billion）tokens、免訂閱；CTA 導向帶 code=bivia 的註冊頁，本輪以無頭瀏覽器渲染後確認初始表單只有 Email、First／Last name、同意條款與「Send sign up code」，全頁無 card／CVV 欄位（未送出）。Bivia 為決策模型，標價輸入 US$0.042／百萬 tokens、輸出 US$0。條款（10/27 生效）要求個人客戶年滿 18、試用不得自動轉付費；可用地區以 Territory 與出口管制名單界定，未列台灣。剩餘名額、贈額效期、送出後是否要求付款方式仍未公開。",
+      "title": "Articul8 Bivia：前 1 萬名早鳥最高 10 億 tokens，先確認入帳",
+      "summary": "Bivia 頁仍刊「Get 1 billion tokens free」，但 Articul8 上線貼文明寫前 10,000 名「up to 1B」；不是所有新戶保證拿滿。領取與一般存取按鈕通往同一註冊頁，初步表單不顯示贈額、方案或卡欄。台灣開發者不要先把 10 億列入預算：先確認帳戶資格、實際入帳、效期及適用端點。Bivia 標價輸入 US$0.042／百萬 tokens、輸出 US$0；API 文件另列 /decide 每次至少計 1,000 tokens。",
       "eligibility": {
-        "service_availability": "官方頁公開列前10,000名早期使用者贈1 billion tokens、免訂閱；剩餘名額未公開。",
+        "service_availability": "Bivia 專頁標示前 10,000 名早鳥、免訂閱；官方上線貼文寫最高 10 億，未列名額餘量或實發規則。註冊入口不等於贈額仍可領。",
         "account_eligibility": "需註冊Articul8帳戶（Apple／Google／email）；個人客戶須年滿18。",
         "billing_country": "未公開；早鳥贈額是否需付款方式未核。",
         "identity_residency": "條款未列台灣亦未排除台灣；可用地區以Territory定義與出口管制名單（古巴、伊朗、北韓、克里米亞／DPR／LPR）界定。",
-        "terms_restrictions": "贈額細節、token到期與配額須於購買／接受前另揭露；試用不自動轉付費；不得違反出口管制與使用政策。",
-        "taiwan_note": "Unknown：條款無台灣字樣，台灣帳戶與付款可接受度未核。"
+        "terms_restrictions": "付費前依條款 §2.3–2.5 揭露可用範圍、計費單位、到期與配額；已接受範圍內的用量可計費，試用轉付費及自動加值則須另行揭露並明確同意。",
+        "taiwan_note": "Unknown：公開表單可開啟不代表台灣帳戶可領；條款依 Articul8 對各帳戶供應的 Territory 與已接受的購買明細，不以未列禁運名單推定適用。"
       },
       "unknowns": [
         "剩餘名額與活動截止日（頁面均未刊）",
-        "1 billion tokens的有效期、適用模型與超額計費",
-        "啟用／推論是否要求付款方式（初始表單無卡，後續步驟未核）",
+        "實際發放是否低於 10 億、是否自動入帳，以及效期、適用端點、贈額是否按 billable_tokens 扣除",
+        "啟用／推論是否要求付款方式（初始表單無卡，後續步驟未核）及贈額用畢是否有支出上限",
         "台灣帳戶與付款方式可否使用"
       ],
-      "verification_scope": "於 2026-11-23 04:15 (Asia/Taipei) 實測 Articul8 官網推廣頁與條款（HTTP 200）。前 10,000 名早鳥贈 10 億 tokens 免訂閱方案有效，條款明訂無自動續扣款。",
+      "verification_scope": "2026-12-02 局部複核：Bivia 頁的早鳥文案、10/28 GMT 官方貼文的 up to、共同註冊入口、一般條款與 /decide 計量下限。未核對個別帳戶的名額、台灣資格、贈額入帳或扣抵。",
       "sources": [
         {
           "url": "https://www.articul8.ai/bivia",
-          "scope": "贈額文案、免訂閱與標價（今日重讀）",
-          "evidence": "2026-11-14 13:16 Asia/Taipei 實讀：頁面仍載「Launch offer · First 10,000 early adopters」「Get 1 billion tokens free」「No subscription」；標價「$0.042 / M input tokens · $0 output tokens」。全頁未載截止日、活動起訖、剩餘名額或 token 到期。｜較早紀錄：2026-11-10 16:33 讀得相同文案。",
-          "accessed_at": "2026-11-23T04:15:00+08:00"
+          "scope": "Bivia 專頁：早鳥文案、CTA 與輸出／輸入標價",
+          "evidence": "匿名 Chrome 與原始 HTML 均見「Launch offer · First 10,000 early adopters」「Get 1 billion tokens free」「No subscription」；「Claim yours」與「Get access」同連結。標價「$0.042 / M input tokens · $0 output tokens」，未列餘量或截止。純文字 reader 遺漏優惠區，不是活動下架。｜較早紀錄：2026-11-10 與 11-14 已見同樣早鳥文案，11-23 再核。",
+          "accessed_at": "2026-12-02T19:09:46+08:00"
         },
         {
           "url": "https://articul8.ai/terms",
-          "scope": "年齡、試用轉付費、token 揭露與 Territory 定義（今日重讀）",
+          "scope": "2026-10-27 生效：一般合約 §1.38、2.3–2.5，非早鳥入帳規則",
           "evidence": "2026-11-14 13:16 Asia/Taipei 實讀：條款頁仍「Effective: October 27, 2026」；「An individual CUSTOMER must be at least 18.」「No trial converts to paid access and no recurring charge, renewal or automatic recharge applies unless separately disclosed and affirmatively accepted.」「Before CUSTOMER pays, Articul8 will disclose the number of tokens purchased, their price, the payment method or invoice arrangement, expiration, any quotas and spending limits, and available refund or credit terms.」「1.38 \"Territory\" means each location in which Articul8 makes the relevant Articul8 AI Product available to CUSTOMER for use, subject to applicable law and any express restriction in accepted Purchase Details or a Specific Add-On SOW. Availability in any location remains subject to applicable trade laws and other legal requirements.」未點名台灣。｜較早紀錄：2026-11-10 讀得相同條文與生效日。",
-          "accessed_at": "2026-11-23T04:15:00+08:00"
+          "accessed_at": "2026-12-02T19:07:39+08:00"
         },
         {
           "url": "https://app.articul8.ai/registration?source=bivia&code=bivia",
-          "scope": "註冊表單欄位（今日 Chromium 渲染，未送出）",
-          "evidence": "2026-11-14 13:16 Asia/Taipei 實讀：以 headless Chromium 渲染註冊頁（networkidle）後，DOM 表單元素僅 INPUT[email]traits.email、INPUT[text]traits.name.first、INPUT[text]traits.name.last、INPUT[hidden]csrf_token、INPUT[checkbox]terms、TEXTAREA g-recaptcha-response；畫面文字「Create your account／Sign up with Apple／Sign up with Google／Email／First name／Last name／I agree to the Terms of Service and Privacy Policy.／Send sign up code」。全頁無 card／CVV／billing 欄位，未送出表單。｜較早紀錄：2026-11-10 16:33 同一渲染結果；2026-11-10 02:11 曾僅取得前端外殼。",
-          "accessed_at": "2026-11-23T04:15:00+08:00"
+          "scope": "共同註冊入口：匿名 Chrome 初始表單，未送出",
+          "evidence": "實見 Create your account、Email、First name、Last name、同意條款及 Send sign up code；初始表單無卡欄、方案欄或贈額確認。較早 11/10 曾只取到前端外殼，11/14 Chrome 同見姓名、Email、條款，未送出。",
+          "accessed_at": "2026-12-02T19:08:50+08:00"
+        },
+        {
+          "url": "https://x.com/Articul8_AI/status/2115562803641962735",
+          "scope": "Articul8 上線貼文：贈額上限，不是新戶一般資格",
+          "evidence": "2026-10-28 21:54:12 GMT：「The first 10,000 users get up to 1B tokens free.」以官方貼文嵌入端點另外核對原句；與產品頁未寫 up to 的字樣並存，未公布縮減條件或政策切換日。",
+          "accessed_at": "2026-12-02T19:11:43+08:00"
+        },
+        {
+          "url": "https://docs.articul8.ai/bivia/api/resources/decisions/methods/decide/index.html",
+          "scope": "POST /decide 的 billable_tokens，非促銷扣抵條件",
+          "evidence": "「Billing token count = max(1000, input_tokens). This is the number used for usage metering, with a per-decision floor of 1,000 tokens.」不把每次原始輸入字數當成計費量，也不以此推定贈額扣抵相同。",
+          "accessed_at": "2026-12-02T19:11:19+08:00"
         }
       ],
-      "usable_duration": "免費額度效期未知；限前10,000名，剩餘名額未知。",
-      "access_risk": "限量活動不保證可領；台灣及付款驗證未知。",
+      "usable_duration": "前 10,000 名早鳥最高 10 億 tokens；名額餘量、贈額效期及停止受理時間未公布。",
+      "access_risk": "同一註冊入口可開啟不保證早鳥審核、入帳、免卡或台灣資格；先核對帳戶餘額和購買明細。",
       "cancellation": "一般條款規定試用轉付費須另行揭露並明確接受。",
-      "cost_note": "僅指公告早鳥贈額免費且免訂閱；須符合前10,000名條件。超出已同意費率／額度的新收費、試用轉付費及自動充值須另行揭露並明確接受。",
+      "cost_note": "早鳥文案免訂閱，付費推論另按公開牌價計輸入。/decide 低於 1,000 輸入 tokens 仍按至少 1,000 計量；不把贈額當成現金或付費餘額。試用轉付費及自動加值須另行揭露並同意。",
       "last_review_attempt_at": "2026-11-10T02:11:45+08:00",
       "last_review_attempt_reason": "註冊入口 app.articul8.ai/registration?source=bivia&code=bivia 於 2026-11-10 02:11 僅回傳前端渲染外殼（title「Numa - The A8 Platform」），無表單欄位可讀；未嘗試登入或送出。贈額與標價已由官方 bivia 頁重驗，故此項僅影響「表單無卡欄」之主張。"
     },
@@ -7221,15 +7308,15 @@
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
-      "verified_at": "2026-11-23T07:15:00+08:00",
+      "verified_at": "2026-12-02T19:12:18+08:00",
       "discovered_at": "2026-11-02T07:07:38+08:00",
       "announcement_at": null,
-      "review_cadence": "weekly",
-      "next_review_at": "2026-11-30T09:00:00+08:00",
-      "verification_scope": "2026-11-23 07:08 實讀 Runable 定價頁、FAQ 與服務條款：Free 方案維持「Limited Time」、每日發放 1,500 免費 credits，每日重置不遞延；FAQ 載明每月發放上限 15,000 點（定價頁前端 payload billingControls 內含 limit:15000 限制）；扣點優先順序為方案月額度、加購點數，最後為每日免費點數。",
+      "review_cadence": "daily",
+      "next_review_at": "2026-12-03T19:12:00+08:00",
+      "verification_scope": "2026-12-02 局部複核：Free 限時日點、FAQ 免費日點月上限及扣點順序、Pro／Max 另外列示的每月方案點與付費帳務。未核台灣實際開通、付款資料要求或付費方案日點月上限；註冊路徑部分追查遇 403。",
       "id": "runable-free-daily-fifteen-hundred-monthly-cap",
       "title": "Runable Free：每日1,500點、每月最多15,000點",
-      "summary": "2026-11-11 08:11 重讀：Free 仍標「Limited Time」、每日 1,500 點、每月最多 15,000 點（月上限只寫在 FAQ，定價頁全頁無「15,000」字樣），日重置且未用不結轉，達月上限至下月不再發放；仍無截止日與刷新時區。免訂閱不等於已證免卡，台灣資格未核。扣點順序：方案月點→加購點→每日免費點；付費方案可選自動補點並設月上限。",
+      "summary": "Free 限時、免訂閱，每日 1,500 點，用不完不遞延；FAQ 寫每月最多 15,000 點，只相當於 10 份完整日額，不能把日額乘 30 編預算。Pro／Max 另有各自的月點，並加列日點；FAQ 寫先扣方案月點、再扣加購點、最後才扣免費日點。Max 的不限量只標 Ask 模式聊天，不等於不限量生成。台灣資格與免卡未核。",
       "usage_type": "每日免費點數與月上限",
       "eligibility": {
         "service_availability": "免費AI建置與聊天；限時標示，截止未公布。",
@@ -7242,35 +7329,44 @@
       "unknowns": [
         "限時截止日、每日重置時區與精確月份邊界（定價頁與 FAQ 皆無日期）",
         "免費帳戶全流程是否需卡、台灣帳戶與付款資格",
-        "定價頁 payload 的 limit:15000 與 freePlan.credits.month:null 何者為實際計費依據"
+        "Pro／Max 額外列的每日 1,500 點是否適用同一 15,000 月上限，以及日點從哪一天依帳戶入帳"
       ],
       "sources": [
         {
           "url": "https://runable.com/faq",
-          "scope": "每日額度、每月上限、重置與扣點順序（2026-11-11 重讀）",
-          "evidence": "2026-11-23 07:08 實讀確認：Free 方案維持每日 1,500 點、每月上限 15,000 點硬限制，每日重置不遞延。",
-          "accessed_at": "2026-11-23T07:15:00+08:00"
+          "scope": "免費日點月上限、不遞延、扣點順序及付費續訂",
+          "evidence": "「1,500 free credits every day, up to 15,000 per month」；日重置且不遞延。扣點為「your plan's monthly credits first, then top-up credits, then your free daily credits」。付費訂閱期末自動續訂；自動補點須開啟並可設月上限。未對付費方案日點的月上限另立規則。",
+          "accessed_at": "2026-12-02T19:07:39+08:00"
         },
         {
           "url": "https://runable.com/pricing",
-          "scope": "Free 方案存在性、額度與限時標示（2026-11-11 重讀）",
-          "evidence": "2026-11-23 07:08 實讀確認：Free 方案維持每日 1,500 點、每月上限 15,000 點硬限制，每日重置不遞延。",
-          "accessed_at": "2026-11-23T07:15:00+08:00"
+          "scope": "各方案的點數與不限量宣稱範圍",
+          "evidence": "Free「Limited Time」「No subscriptions needed」「1,500 credits daily」，月上限不在 Free 卡。Pro「25,000 credits monthly」、Max「150,000 credits monthly」，兩者另列「+ 1,500 credits daily」。Max「Unlimited chats in Ask mode」只承諾該模式。",
+          "accessed_at": "2026-12-02T19:07:39+08:00"
         },
         {
           "url": "https://runable.com/terms-of-service",
-          "scope": "年齡與條款",
-          "evidence": "2026-11-23 07:08 實讀確認：Free 方案維持每日 1,500 點、每月上限 15,000 點硬限制，每日重置不遞延。",
+          "scope": "§1、3、9：年齡、帳戶與已購用量",
+          "evidence": "§1「at least 18 years old, or have legal capacity」；§3 特定功能須建立帳戶；§9「Usage limits, credit expirations, and plan details are described at checkout or in your account dashboard」。未寫 Free 免卡或台灣付款適用性。",
           "accessed_time_range": "2026-11-02T07:05:58+08:00–2026-11-02T07:07:38+08:00",
-          "accessed_at": "2026-11-23T07:15:00+08:00"
+          "accessed_at": "2026-12-02T19:08:50+08:00"
         },
         {
           "url": "https://runable.com/sign-in?signUp=true",
           "scope": "初始登入方式，非免卡全流程證明",
-          "evidence": "2026-11-23 07:08 實讀確認：Free 方案維持每日 1,500 點、每月上限 15,000 點硬限制，每日重置不遞延。",
+          "evidence": "舊來源保留供追溯；原摘要誤將 FAQ 的日點與月上限掛在此入口，不能作為註冊或免卡證據。2026-12-02 公開入口部分追查受阻，原因見最近追查紀錄。",
           "accessed_at": "2026-11-23T07:15:00+08:00"
+        },
+        {
+          "url": "https://runable.com/pricing.md",
+          "scope": "官方定價文字版：Pro／Max 月繳價，不包括加購點",
+          "evidence": "Pro「$20/month」，Max「$100/month」；此為月繳版而非 Free 轉正、年付折算或保證台灣帳戶可買。",
+          "accessed_at": "2026-12-02T19:12:18+08:00"
         }
       ],
+      "cost_note": "Free 不需訂閱。付費月繳公開標價為 Pro US$20、Max US$100；兩者不是 Free 的自動轉正價。確認結帳幣別及續訂，若開啟自動補點則檢查每月補點上限。",
+      "last_review_attempt_at": "2026-12-02T19:11:43+08:00",
+      "last_review_attempt_reason": "僅註冊路徑部分追查失敗：公開 sign-in?signUp=true 的直接 GET 回 HTTP 403，reader 與匿名 headless 亦遭 Cloudflare 阻擋；未登入或規避。FAQ、定價與公開條款可讀，不推定已關閉、免卡或台灣可開通。12/3 複核優先找官方地區／註冊說明或入口公開恢復。",
       "priority_score": 16.3,
       "priority_tier": "C",
       "priority_note": "官方來源·需符合條件·免費·台灣未標記·時間未知"
@@ -110948,29 +111044,27 @@
       ]
     }
   ],
-  "latest_research_at": "2026-12-02T18:12:44+08:00",
+  "latest_research_at": "2026-12-02T19:12:18+08:00",
   "last_research_run": {
-    "started_at": "2026-12-02T18:05:47+08:00",
-    "completed_at": "2026-12-02T18:12:44+08:00",
+    "started_at": "2026-12-02T19:05:49+08:00",
+    "completed_at": "2026-12-02T19:12:18+08:00",
     "reviewed_ids": [
-      "inception-api-once-hundred-million-shared",
-      "taoyuan-unemployed-ai-office-erp-2026",
-      "google-express-new-user-ninety-days"
+      "articul8-bivia-early-adopter-billion-tokens",
+      "runable-free-daily-fifteen-hundred-monthly-cap"
     ],
     "new_ids": [
-      "cncf-claude-ultra-maintainers-six-months"
+      "google-lookout-android-assisted-vision"
     ],
     "attempted_failed_ids": [],
-    "unreviewed_existing_count": 1305
+    "unreviewed_existing_count": 1307
   },
-  "generated_at": "2026-12-02T18:12:44+08:00",
+  "generated_at": "2026-12-02T19:12:18+08:00",
   "reviewed_ids": [
-    "inception-api-once-hundred-million-shared",
-    "taoyuan-unemployed-ai-office-erp-2026",
-    "google-express-new-user-ninety-days"
+    "articul8-bivia-early-adopter-billion-tokens",
+    "runable-free-daily-fifteen-hundred-monthly-cap"
   ],
   "attempted_failed_ids": [],
   "new_ids": [
-    "cncf-claude-ultra-maintainers-six-months"
+    "google-lookout-android-assisted-vision"
   ]
 }
