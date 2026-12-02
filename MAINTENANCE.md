@@ -10066,3 +10066,30 @@ R 為 10 個已實質更新的局部複核 ID，整筆核實、整筆追查失�
 4. `nccu-ai-compute-service-trial` 月查[中心公告](https://cc.nccu.edu.tw/)，一旦預告收費，先釐清已核案跨期；高科大等具日期節點受理或實際核配訊號，北科等新官方入口；全台免費 GPU 缺口等[國網新進研究者 FAQ](https://iservice.nchc.org.tw/nchc_service/nchc_service_qa.php?target=57)取消暫停或有獨立學生資格。
 
 口徑：5 個既有 ID 有點查結果（不含探索去重），2 筆局部實質改動入 R，3 筆只交接仍在 U。整筆核實、僅維護日期、整筆追查失敗、移除均 0；A 為 1 筆機會，官方切點的歷史事件另計 1。R／A／attempted 互斥，U=N−R（失敗如有仍在 U），來源按 ID 去重。主模型 `openai-codex/gpt-6.2-sol`；omp `task` 三位唯讀 `scout` 皆已結束，實際模型 `litellm/deepseek-flash-gmi:medium`。主編用 `read`、`web_search`、curl、Chrome Playwright 與 GitHub CLI，未登入供應商、申請、領取或付款。發布閘門：`make check`、`make check-ui`、逐 ID diff、本機與公開代表卡、同 SHA Frontend QA／Pages 及兩份公開 JSON。
+
+## 2026-12-02 17:05–17:10 Asia/Taipei｜N=1,307 · R=1 · A=1 · U=1,306 · attempted=0
+
+基準：17:05:51 `main` 與 `origin/main`、遠端皆為 `32e759bc2be2f4173242355a5b9b17a652d35504`，無開放 PR、分支保護或生效規則；Pages 取 main 根目錄。前版 Frontend QA 46840164693／Pages 46840162189 已成功。無 AGENTS.md；保留未追蹤 `omp-maintenance-prompt.md`。17:08:15 取得維護鎖，四個維護檔雜湊與起點相同。起始歷史 3,354 筆／1,234 IDs；未列結束的紀錄 1,150 筆，`next_review_at` 已到 178 筆。風險聯集 260 筆、與到期交集 64：未來七日截止 25 筆、已有切點仍未關 1 筆，另納入暫時不限量、狀態含 conflict／unverified／restrict、REGION-LOCKED、自動扣款／續約關鍵詞（含否定句）。首來源前三網域為國科會 22、AWS 17、Kaggle 16；以 nonprofit／non-profit／techsoup 的 ID 取樣，37 筆僅 11 筆台灣 Yes，探索本地公益組織的具體取得途徑。
+
+**主問題：台灣學生想報名 12/4 臺大 AI 學術英語寫作場，台北 12/2 17:00 後仍有公開餘席，是否還能報名？** 舊卡寫「12/2 上午公開顯示餘 2 席……報名到台北 12/2 17:00」。暫判照原窗關閉，也可能釋位且展延；以單場報名阻擋及現行截止為辨識證據，而非席次。
+
+- `ntu-koolib-ai-academic-english-workshops-2026`（實質、局部入 R）：[單場](https://my.ntu.edu.tw/actregister/sessionView.aspx?actID=20261911_05&sesID=4) 截止後列「您無法報名的原因有：尚未登入」及「報名截止」，截止仍是「2026-12-02 17:00:00」，「尚餘名額 1 人」。[系列總表](https://my.ntu.edu.tw/actregister/sessionList.aspx?actID=20261911_05) 同時列「報名截止」「尚餘名額：1人」。不推論名額由誰取得，也不把登入當成展延。`limited_availability → applications_closed`，維持精確截止、轉新訊號才重查，保留原收錄日並新增有明確切點的歷史。未報名者先向承辦 `ntukoolib@ntu.edu.tw` 問補位或候補；未證實有這些管道，也不判定活動取消或校外學生符合資格。
+- `tw-jcmit-medical-ai-conference-2026`（17:07 台北時間，局部只交接）：[大會](https://jcmit2026.medinfo.org.tw/) 列「免報名費(論文錄取者需繳納註冊費用)」與「2026 年 12 月 14 日」截止；[表單](https://forms.gle/xuE47kVz1JTRSHjq9) 可讀、明列一般免註冊費／錄取論文 NT$1,500 每篇。不是新條件；最新消息在文字版只見「載入中...」，未核即時名額、時刻或個人收件。
+- `wda-photography-association-ai-brand-workflow-173101`（17:07，局部只交接）：[班網](https://ojt.wda.gov.tw/ClassSearch/Detail?OCID=173101&plantype=1) 「招生中」、38 人報名、班額 40，明列「已報名人數不等於錄訓人數」；「應先繳全額訓練費用」8,210。[承訓單位](https://www.tpqc.com.tw/173101-ai-creative/) 的 1,642 為一般補助後支出，非付款金額。舊卡已分開三者；不為報名數 34→38 刷新，也不推成只剩兩席。
+- `embercloud-startup-verification-payment`（17:07，最久未核輪替，局部只交接）：[新創頁](https://www.embercloud.ai/startups)「$100 in free API credits upon approval」「No credit card required to apply」「Add $5 to verify your company and start building」；[條款](https://www.embercloud.ai/terms) 更新日 2026-02-13，§9「payments and added credits are non-refundable」但保留法律要求例外。兩頁未見條件變化；一般定價與 quickstart 不解 $5 是否入錢包、贈額效期或台灣付款條件。
+
+**探索裁決：**
+
+- 新增 `techsoup-taiwan-infoxchange-npo-ai-mentoring`。[科技濃湯台灣](https://www.techsouptaiwan.org/ai-mentoring) 2026-06-17 建立，明列非營利組織工作人員及備用來信；[Infoxchange](https://communities.infoxchange.org/topics/2813/page/aimentoring)「up to 10 hours … at ZERO COST to eligible nonprofits」、亞太慈善／NPO／NGO、英語或中文。官方預約頁 reader 只見頁尾，匿名 Chrome 在同一[正式表單](https://community.infoxchange.org/pages/book-a-consult.html) 讀到機構名稱及兩個諮詢類別，未提交。另一個合作方社群頁 reader 經文字代理可讀、Chrome 僅外殼；不以空殼認定下架。Google.org 基金 `google-org-ai-opportunity-fund-apac-phase3` 雖提對 Infoxchange 的資助，該卡走大眾課程／證書入口；這筆是具名的台灣在地轉介、最高時數與獨立組織預約，不是重刊，也非產品授權、資金或 API 額度。新收錄不代表新推出。
+- Microsoft 365 Copilot Business 非營利加購只列於交接觀察，不新建卡。微軟[英文方案](https://www.microsoft.com/en-us/nonprofits/empower-your-nonprofit-with-ai) 明示合格非營利折 15%、「$18 (USD) per user, per month, paid yearly」、須另有合格 Business 授權；[台灣價目](https://www.microsoft.com/zh-tw/microsoft-365/business/nonprofit-plans-and-pricing) 列為附加元件，未列該價格，且寫「可用性依國家/地區的不同而有差異」。[Learn 商用表](https://learn.microsoft.com/en-us/copilot/plan/copilot-license-options) 列 Business Basic，未指名台灣捐贈版可搭配該折扣。與既有 `microsoft-365-nonprofit-business-basic-300-free-copilot-chat` 免費 Chat 不同，不能把英文價寫成台灣價；[科技濃湯台灣](https://www.techsouptaiwan.org/o365-apply) 明示暫停提供 M365 進階授權，不能拿 TechSoup 美國價補台灣，改走微軟在地報價。
+- Canva 非營利為 `canva-nonprofit-ai-free` 重複，官方仍列一團隊最多 50 名，未重查 AI 額度。GitHub 路徑排除：官方[非營利 FAQ](https://docs.github.com/en/nonprofit/troubleshooting/frequently-asked-questions) 明說「we do not subsidize our add-on tooling such as GitHub Copilot」；Team 免費、Enterprise Cloud 七五折不等於 Copilot 補助。另有一般企業用 Copilot access 零席費但按量、不含額度，不是非營利補助，不混用。
+
+**下輪依決策價值：**
+
+1. `ovh-public-cloud-first-project-two-hundred-month`（重大帳務缺口日查）：上一輪已讀亞洲試用、英國導向開通與 AI Endpoints；等具名台灣帳單區第一次請求能否抵額、券額／效期、綁卡及停費條件，以[官方客服書面說明](https://help.ovhcloud.com/csm?id=csm_get_help)或地區帳務條款更新觸發。`nanonets-50-credits-no-card` 同等具名贈額耗盡後的無卡及已留卡分流；無新證據不重刷。
+2. `wda-photography-association-ai-brand-workflow-173101`／`tw-jcmit-medical-ai-conference-2026` 維持日查；前者看班網是否轉備取或承訓單位 02-66050418 公告，後者先查主辦動態消息與表單停收或 `jcmit.tw.conf@gmail.com` 的正式截止答覆，補名額與 12/14 時刻。臺大寫作場只在圖書館公布補位、新截止或新場次時重查。
+3. `microsoft-365-nonprofit-business-basic-300-free-copilot-chat`：具名台灣 Copilot Business 非營利報價、可否搭配免費 Basic grant、稅費與年約承諾，查[微軟台灣價目「與我們連絡」](https://go.microsoft.com/fwlink/?LinkID=2196026&clcid=0x404&culture=zh-tw)或具 SKU 的台灣授權合作夥伴書面報價。有證據再判是否另立付費卡。
+4. `techsoup-taiwan-infoxchange-npo-ai-mentoring` 月查表單及[台灣在地聯絡入口](https://www.techsouptaiwan.org/contact)，若增加具名截止、停止收件或公布資格文件再提前；優先補中文時段與準備度評估順序。`embercloud-startup-verification-payment` 留原月輪替，僅具名 $5 入帳／效期／台灣的條款或 `support@embercloud.ai` 書面答覆才重裁。
+5. 最近 Runway、政大 GPU、清大／中興 WoS、長榮與彰化已核列明範圍，沒有新訊號不刷日期；長榮／彰化等主辦釋位才提前。已經結束的活動不回每日佇列。
+
+口徑：4 個既有 ID 有點查（探索去重不計），皆局部；1 筆公開卡實質變更入 R，3 筆只交接仍在 U。整筆核實、僅維護日期、整筆失敗及移除均 0。A 為 1 筆機會，官方報名切點的歷史事件另計 1。R／A／attempted 互斥，U=N−R（失敗如有仍屬 U），同 ID 來源去重。主模型 `openai-codex/gpt-6.2-sol`；omp `task` 三位唯讀 `scout` 完成，實際模型 `litellm/deepseek-flash-gmi:medium`。用 `read`、`web_search`、匿名 Chrome Playwright 與 GitHub CLI，未登入供應商、送出表單、領取或付款。發布閘門：`make check`、`make check-ui`、逐 ID diff、本機與公開代表卡、同 SHA Frontend QA／Pages 及公開兩份 JSON。
