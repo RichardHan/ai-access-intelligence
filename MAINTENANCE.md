@@ -10268,3 +10268,26 @@ R 為 10 個已實質更新的局部複核 ID，整筆核實、整筆追查失�
 4. `agentql-trial-three-hundred-monthly-fifty-metered` 12/9 找具名 Starter 帳務或價目 FAQ；`tinyfish-search-fetch-free-wallet-eight-once` 月輪替，等 API billing 補 Hobby／Fetch 超額價、開關前置或台灣資料。Atlas 等可讀官方申請入口；HF／Hanzo 等發放範圍、台灣或具名金額再查。
 
 口徑：核心既有實查 5 個 ID，3 筆局部且實質列 R、2 筆只交接仍在 U；探索只做去重及適用性判斷。整筆核實、僅日期更新、整筆失敗、新增、移除均 0，歷史不變。R／A／attempted 互斥，U=N−R，整筆失敗若有仍在 U；多來源按 ID 去重。主模型 `openai-codex/gpt-6.2-sol`，omp `task` 三位唯讀 `scout` 實際均為 `litellm/deepseek-flash-gmi:medium`、均已完成。使用 `read`、`web_search`、公開 HTTP、匿名 Chrome Playwright、Python 及 GitHub CLI，未登入供應商、送件、付款或領取。發布閘門：`make check`、`make check-ui`、逐 ID diff、代表卡及篩選、同 SHA Frontend QA／Pages、公開內容。
+
+## 2026-12-03 07:05–07:14 Asia/Taipei｜N=1,313 · R=3 · A=0 · U=1,310 · attempted=0
+
+基準 07:05:52：`main`、`origin/main` 同為 `3c6eab7d8eb44e9eeba09f31936ee09827ff959a`；無 AGENTS.md、開放 PR、主線保護或生效規則。Pages 從 `main` 根目錄發布；前版 Frontend QA 46983747345、Pages 46983744447 成功，公開批次為 06:12。07:07:08 同 shell 取鎖，四個研究路徑編輯前雜湊未漂移；保留未追蹤 `omp-maintenance-prompt.md`。
+
+起始索引：1,094 機會／50 政策／169 觀察；歷史 3,363 件／1,236 IDs。佇列排除結束狀態後 1,154 筆，複核日嚴格逾期 180、七日內硬期限 27、高風險 275、與逾期交集 76。高風險＝七日內或已過硬期限、暫時不限量、狀態含 conflict／unverified／restrict、REGION-LOCKED、或成本／帳務／資格等文字含自動扣／續／加值／轉付費的聯集。首來源網域最多為國科會 22、AWS 17、Kaggle 16；FREE 966 與 QUALIFICATION 746 可重疊。720 筆機會台灣資格 Unknown；探索不須校籍的公共圖書館讀者。Nous、TinyFish、臺大論壇依上輪範圍不刷新；工研院 2326100096 待 12/4 截止訊號。
+
+**主問題：**台灣個人開發者用 Routeway Starter `:free` 做批次原型，能否按 20 RPM 排程？舊卡並列 5／20 RPM，但明寫免卡，風險欄另誤寫 20 RPD。暫判 20 不可保證；另一解釋是 5 為舊版或適用別的帳戶。以具名定價、頁面日期線索、限速及帳戶條款區分。
+
+- `routeway-free-models-two-hundred-daily-requests`（R，局部且實質）：[FAQ](https://docs.routeway.ai/getting-started/faq)、[模型](https://docs.routeway.ai/getting-started/models)寫 20 RPM，[限速](https://docs.routeway.ai/getting-started/rate-limits)寫「5 Requests Per Minute (RPM)」，同指 `:free`。[sitemap](https://docs.routeway.ai/sitemap.xml)標前兩頁 11/20、限速 6/24（UTC），不是生效日或文件優先順序。[定價](https://routeway.ai/pricing)列 Starter 200/day 與「Single concurrent request」；[帳務](https://docs.routeway.ai/getting-started/billing) 250／300／330 是付費 Core／Pro。先按 5 RPM、單一併發規劃，非實測保證。日額台北 08:00 重置。[§3.1](https://routeway.ai/terms)「Provide a valid email address and payment method」，頁尾 31.05.2025，未見 Starter 豁免。Dashboard 要登入；account.md 回 404，改讀 authentication 及條款。第一次記錄付款差異、不是已證新政策。取消免卡宣稱與免費篩選，設定費改未知。PAYG 正餘額與不必預買兩說仍在。
+- `xiaomi-mimo-tts-limited-free-api`（R，局部且實質）：[價目](https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go)兩區三款仍「限时免费」；[限速](https://mimo.mi.com/docs/zh-CN/api/guidance/rate-limit)各 100 RPM／10M TPM，同模型按帳號加總，非併發或日額。[付費 FAQ](https://mimo.mi.com/docs/zh-CN/quick-start/faq/payment)負餘額停推論，不回答零餘額；[付費 Token Plan](https://mimo.mi.com/docs/en-US/tokenplan/Token%20Plan/subscription)只是不扣套餐 credits；[首儲](https://mimo.mi.com/static/docs/quick-start/promotions/Welcome%20Bonus.md) US$0.72 限 MiMo API、入帳後 40 天。移除 10/21 錯當定價更新日及免費篩選；台灣、首儲開通、免費期商用未核。
+- `lets-go2-ai-ocr-launch-six-hundred-pages`（R，局部且實質）：[細則](https://www.lets-co.com/static/ai/ocr/campaign/index.html)「新規でご契約いただいたお客様」，須 10/13–12/28 簽約時指定，12/10 提供 OCR，600 頁自契約日起一年。[價格](https://www.lets-co.com/consideration/letsgenkakanrigo2_cloud/)單人 ¥264,000/年＋¥11,000 初期，均含稅。[服務詳細](https://www.lets-co.com/consideration/letsgenkakanrigo2_cloud/letsgo02_cloud_detail/)「日本国内でのみ有効」指服務及客戶權利；[9/1 利用規約](https://www.lets-co.com/pdf/Go2Coud_terms_update_202609.pdf) §5 原廠審核，未明列國籍限制，§12 定期約中途解約仍須付至期滿。台資日本據點先請原廠核主體。舊 PR TIMES 編號實指 KUNCA 藝展，改採 lets-co.com 10/6 原廠公告及細則；其 description 的 10/1 不覆蓋 10/13 細則。是更正舊證據，不是資格新政策。
+- `stackone-starter-monthly-thousand-credit-terms-conflict`（只交接，仍在 U）：[11/18 公告](https://www.stackone.com/changelog/plan-limit-alerts/)只說 mid-cycle credit top-up，[附表](https://www.stackone.com/terms/service-consumption-schedule/) §5.2 仍要「valid payment details on file」才可超額續用。未見 Starter 訂單；公開 URL 導向 `app.stackone.com/sign_up`，文字及渲染未提供帳務內容，未刷新核實日。
+
+**探索去向：**[教育部 11/18 啟用](https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=EE0FB1660EDBB982&sms=169B8E91BB75571F)重複既有 `moe-library-aihub-seat-trial-free-paid-ai`（12/2 已核國圖工具）。[新北市圖／國臺圖一證通須知](https://www.library.ntpc.gov.tw/download/69651a6f09164366b33eb9d5d07d72b1) 11/20 §6 列實體館藏、線上電子資源（依館別授權），非 AI 座位；[國臺圖 AI 專規](https://www.ntl.edu.tw/wSite/public/Attachment/611189201492.pdf) 明列「本館有效個人實體核卡借閱證」及到館登記。館站索引 HTTP 500，兩份規範 PDF 可讀。未見可另立新案的權益，等館方明示一證通或數位證能否登記再更新原案。
+
+**下輪依決策價值：**
+
+1. `routeway-free-models-two-hundred-daily-requests` 日查具名 Starter 定價／限速更正，或官方支援 `help@team.routeway.ai` 公開答覆；需台灣免留付款方式開通、實際 RPM 及 PAYG 餘額。僅 sitemap 改動不足，不為核實建帳或推論。
+2. `stackone-starter-monthly-thousand-credit-terms-conflict` 日查具名 Starter 訂單、附表或帳務公告；待明列無卡硬停、成敗計量、重置恢復或加卡扣款。`aocai-working-free-ai-courses-2026` 12/4 查工研院 2326100096 停收，接 12/11 零售班。
+3. `xiaomi-mimo-tts-limited-free-api` 12/10 查付費 FAQ 或 `support-mimo@xiaomi.com` 公開答覆，待零餘額、台灣付款、期限或商用。`lets-go2-ai-ocr-launch-six-hundred-pages` 12/10 查上線，至 12/28 日查展延，結束後低頻。國臺圖等座位系統公告或櫃檯書面答覆；一般穩定案月輪替。
+
+口徑：既有實查 4 IDs；3 筆局部且實質列 R、1 筆只交接仍在 U；整筆核實、僅日期、整筆失敗、新增、移除均 0。R／A／attempted 互斥，U=N−R，失敗若有仍在 U，同 ID 去重。無已定位的新政策生效，歷史不變。主模型 `openai-codex/gpt-6.2-sol`，omp `task` 三位唯讀 `scout`；完成兩位均 `litellm/deepseek-flash-gmi:medium`，圖書館 worker 逾時取消、主 agent 補讀官方 PDF。用 `read`、`web_search`、公開 HTTP、Python、GitHub CLI；未登入供應商、送件、付款或呼叫推論。發布閘門為 `make check`、`make check-ui`、逐 ID diff、代表卡及篩選、同 SHA Frontend QA／Pages 與公開內容。
