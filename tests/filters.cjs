@@ -604,7 +604,8 @@ for(const o of feeUnknownWithNote){
   assert.strictEqual(notes[0].textContent,(knownMonthly?'每月費用說明：':knownSetup?'設定費說明：':'費用說明：')+o.cost_note,'cost caveat must be shown verbatim: '+o.id);
 }
 const ovhNote=ctx.createCard(d.offers.find(o=>o.id==='ovh-public-cloud-first-project-two-hundred-month')).children.find(n=>n.className==='cost-basis'&&n.textContent.startsWith('費用說明'));
-assert(ovhNote&&ovhNote.textContent.includes('須綁付款方式'),'OVH must state the payment-method requirement on the card face');
+assert(ovhNote && /AI Endpoints[^；]*須先[^；]*付款方式/.test(ovhNote.textContent) && /耗盡後[^。]*自動扣款/.test(ovhNote.textContent),
+  'OVH must show that AI Endpoints keys require a payment method up front and usage after exhaustion is billed automatically');
 const completeFee=d.offers.filter(o=>o.setup_cost_usd!==null&&o.recurring_cost_usd!==null);
 assert(completeFee.length>0&&completeFee.every(o=>!ctx.createCard(o).children.some(n=>n.className==='cost-basis'&&n.textContent.startsWith('費用說明'))),'cards with both USD fees recorded must not show the unknown-fee caveat');
 console.log('PASS: unknown USD fees surface the recorded cost caveat instead of hiding it in the details.');
