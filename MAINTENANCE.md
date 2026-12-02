@@ -10219,3 +10219,29 @@ R 為 10 個已實質更新的局部複核 ID，整筆核實、整筆追查失�
 3. `aihubmix-one-dollar-daily-free-model-pool` 先校正目錄版本；台灣卡別及重置時區等官方付款 FAQ 或處理器規則。AWS 等[帳務 Applicable products](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/useconsolidatedbilling-credits.html)的具名 SKU 或非營利贈額官方範例；Miro 等新版 Help、[申請入口](https://miro.com/contact/npo/)或台灣正式報價。不重刷上輪 Qoder 或前輪 Cloudflare／Mango／AMD，等指定訊號。
 
 口徑：既有實查 4 ID，1 筆實質局部變更入 R，3 筆僅交接仍在 U；整筆核實、整筆失敗、僅維護日期、移除均 0。A=1 機會；追加 1 歷史事件不計 A。R／A／attempted 互斥，U=N−R，整筆失敗若有仍在 U；同 ID 來源嘗試去重。主模型 `openai-codex/gpt-6.2-sol`、omp `task` 三位唯讀 `scout` 實際 `litellm/deepseek-flash-gmi:medium` 均已完成。用 `read`、`web_search`、公開 HTTP／原始 HTML、匿名 Chrome Playwright、Python、GitHub CLI；未登入供應商、申請、領取或付款。發布閘門：`make check`、`make check-ui`、逐 ID diff、代表卡及篩選、同 SHA Frontend QA／Pages 及公開內容。
+
+## 2026-12-03 05:05–05:13 Asia/Taipei｜N=1,313 · R=2 · A=0 · U=1,311 · attempted=0
+
+基準 05:05:50：`main`／`origin/main` 為 `b2b2721e03f39e7078d42b3288df59103453168e`，無 AGENTS.md、開放 PR、主線保護或生效規則；保留未追蹤 `omp-maintenance-prompt.md`。05:07:14 獲維護鎖，研究路徑雜湊未漂移。前版 Frontend QA 46962640306、Pages 46962636978 成功；主線根目錄發布。歷史 3,363 件／1,236 IDs；未結束等 1,154 筆，嚴格逾期 178、七日內硬期限 27。高風險 263、與逾期交集 71：七日內或已過硬期限、暫時不限量、狀態含 conflict／unverified／restrict、REGION-LOCKED，或摘要／風險／成本／帳務／資格含自動扣、續、加值、轉付費字樣。首來源網域前三國科會 22、AWS 14、Kaggle 13；FREE 966 與 QUALIFICATION 746 可重疊。補查台灣非營利及公益開源的算力入口；上輪 Rovo、遠傳 588 與前輪 Qoder 不重查。
+
+**主問題：**台灣個人開發者想用 AIHubMix 每日免費模型池做商業原型，首儲是否同時取得商用許可，且可否只付 US$1？原卡寫「一次儲值至少 1 美元才永久切換每日共用配額」與「適合個人原型」，只在詳情提商用限制。暫判僅解鎖配額；競爭解釋是免費池有商用特約、或所有付款入口皆可只付 US$1。查具名授權、配額設定與各結帳管道原文。
+
+- `aihubmix-one-dollar-daily-free-model-pool`（局部實質 R）：[目錄](https://aihubmix.com/models/free)「shipping without a bill」不能代替 [§12.2](https://aihubmix.com/legal/terms) 的「for any commercial purpose without our express written consent」；§1.4 容許另訂適用協議，但未見免費池特約。換付費 ID 亦不自動授權；上游規則另核。12/2 版目錄 78 款／24 位作者（11/22 版 76 款，前輪 12/1 已觀察到 78）。
+- AIHubMix [即時設定](https://aihubmix.com/call/free_quota_config) 核定 10 次免卡試用、首儲後共用 100 次／日、10 次／分、100 萬 token／日。10/13 [原廠教學](https://aihubmix.com/blog/zh-TW/how-to-pay-on-aihubmix-with-alipay) 區分獨立支付寶 US$1 和 Stripe（含其支付寶按鈕）US$15；[10/14 帳務](https://docs.aihubmix.com/en/console/billing) 同列 US$15。自動加值需另開；[付款通知](https://aihubmix.com/legal/payment) 載特定情況扣費後可能退款。台灣維持 Unknown；US$1 是有適用管道的下限，商業原型先核授權再排預算。
+- `embercloud-startup-verification-payment`（局部實質 R）：[新創頁](https://www.embercloud.ai/startups) 同列「Startups & Indie Hackers」與「Add $5 to verify your company and start building」。申請免卡，核准後 US$100；建置前才須 US$5。未設公司者先問驗證文件。[2026-02-13 條款](https://www.embercloud.ai/terms) §5「for your internal business or personal lawful purposes」；§9「Except where required by law, payments and added credits are non-refundable.」。不能以儲值推定可對外提供推論服務。
+- **只交接：**`cjcu-google-ai-creative-workshop-2026` [單場](https://eweb.cjcu.edu.tw/act/act.aspx?id=20322) 報名 54→53、48 席仍核准 48，[索引](https://eweb.cjcu.edu.tw/act/ActiveList.aspx?siteid=B2800) 仍額滿。`aocai-working-free-ai-courses-2026` [工研院 2326100096](https://college.itri.org.tw/Lesson/LessonData/4665A6CA-82A0-4A6C-B2F7-28B2B11A6B9C) 仍只列「報名截止日期：2026/12/04」、預計 100 人、實體優先；公開頁不顯示名額和鐘點，未登入。
+- **只交接：**`stackone-starter-monthly-thousand-credit-terms-conflict` [定價](https://www.stackone.com/pricing/) 區分內部 Gateway 與嵌入 OEM；Gateway 每席 1,000 credits 且「Background and failed calls aren't billed」，[附表](https://www.stackone.com/terms/service-consumption-schedule/) 適用「all customers … unless otherwise specified in the Customer Order」，每月 1,000 Action Calls、成敗皆計，超額 US$0.003 後付。用途區分未消解差異，未取得具體訂單。
+
+**探索去向：**
+
+- [Google 非營利產品清單](https://support.google.com/nonprofits/answer/1614581?hl=en) 的 US$250／月是 Maps，不是 Gemini API；[Cloud 抵免額說明](https://support.google.com/nonprofits/answer/16245748?hl=zh-Hant) 是「所有 Google Cloud 使用者」的一般免費方案，無法支持非營利專屬 US$10,000。第三方聲稱的網址 404 不作主要反證；Workspace 與 Cloud 一般方案已分案。
+- Microsoft [現行 Azure 贈額](https://www.microsoft.com/en-us/nonprofits/azure) 年 US$2,000；[TechSoup 舊申請頁](https://www.techsouptaiwan.org/ms-azure-donation) 仍列 US$3,500，[新版總覽](https://www.techsouptaiwan.org/cloud_services) 列 2023-10-01 切點，去重 `azure-nonprofit-annual-two-k`；勿推定 Marketplace SKU 可抵。
+- TechSoup Taiwan 公開目錄與 AI 諮詢未見新 AI 算力 SKU，既有 `aws-nonprofit-techsoup-budget-tiers`、`techsoup-taiwan-infoxchange-npo-ai-mentoring` 分別涵蓋 AWS 與陪伴指導；非完整目錄稽核。三類均不入庫；待具名新福利或適用 SKU 再開案。
+
+**下輪依決策價值：**
+
+1. `aocai-working-free-ai-courses-2026`：12/4 查 2326100096 停收時間、剩餘名額與純線上選項。已讀課頁與計畫總覽；下個入口是班頁 03-5917920 或主辦公告。若停收，改核 12/11 零售班、台中場地及表單。`cjcu-google-ai-creative-workshop-2026` 至 12/10 只追釋位或具名候補；過期退出日查。
+2. `stackone-starter-monthly-thousand-credit-terms-conflict`：日查 Gateway Starter 專用訂單或帳務 FAQ 的計量、失敗扣量、無卡達額與恢復；已讀定價、附表、SaaS 條款與組織公告，勿為查核註冊或加卡。
+3. `aihubmix-one-dollar-daily-free-model-pool` 月查，待[支援](https://aihubmix.com/contact)或帳務明列台灣卡／獨立入口、重置時區，或發布涵蓋免費 ID 的商用書面條款再提前。`embercloud-startup-verification-payment` 月查[申請頁](https://www.embercloud.ai/startups)或官方公開答覆；有個人驗證、台灣付款或贈額效期再更新。
+
+口徑：實查既有 5 IDs，2 筆局部實質列 R、3 筆只交接仍在 U；整筆核實、僅日期更新、整筆失敗、新增、移除均 0，歷史不變。這是規則澄清與目錄觀察，未辨認新政策生效日。R／A／attempted 互斥，U=N−R，整筆失敗若有仍在 U；多來源依 ID 去重。主模型 `openai-codex/gpt-6.2-sol`，omp `task` 三位唯讀 `scout` 實際 `litellm/deepseek-flash-gmi:medium` 均完成。未登入供應商、送件、付款或領取。發布閘門：`make check`、`make check-ui`、代表卡及篩選、逐 ID diff、同 SHA Frontend QA／Pages 與公開內容。
