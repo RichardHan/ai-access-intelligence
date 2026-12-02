@@ -9891,3 +9891,25 @@ R 為 10 個已實質更新的局部複核 ID，整筆核實、整筆追查失�
 4. AWS OSS：等 1 月具名核發、個人／台灣帳戶及 Bedrock 或 EC2 GPU 哪項 SKU 可抵；查原申請表或 Eligible Services 書面更新。GitHub 只等 Sponsors 增列台灣，DigitalOcean 等官方重開。前輪 Google AI Pro 憑證、Firefly／TechSoup、中央大學沿原證據入口，不刷新。
 
 口徑：4 個既有 ID 均為有實質修正的局部複核；整筆核實、僅日期、新增、移除、整筆失敗皆 0。R／A／attempted 互斥，U=N−R；來源重試不重複計 ID。保留所有 ID、`discovered_at` 及既有歷史，追加兩筆定日文件事件。主模型 `openai-codex/gpt-6.2-sol`，omp `task` 三位唯讀 `scout`（`litellm/deepseek-flash-gmi:medium`）均完成。主編用 `read`、`web_search`、curl；未登入供應商、申請、領取或付款。發布驗收為 `make check`、`make check-ui`、代表卡片、同 SHA Frontend QA 與 Pages、公開資料及卡片。無排程。
+
+## 2026-12-02 09:05–09:16 Asia/Taipei｜N=1,300 · R=4 · A=1 · U=1,296 · attempted=0
+
+基準：`main`／`3adc3a3feda9b5052cd93a7cf5e5e333a69a1864` 與 `origin/main` 同步，remote `RichardHan/ai-access-intelligence`。無 AGENTS.md、開放 PR、主線保護或 branch rules；直接推 main，Frontend QA 與 Pages 由主線觸發，Pages 來源為根目錄。前版 Frontend QA 46777674335、Pages 46777672954 均成功。保留未追蹤 `omp-maintenance-prompt.md`；09:06:41 取鎖、寫前核四檔雜湊。起始 3,350 歷史事件／1,234 ID；可行動 1,144、複核到期 178、七日內硬期限 24、過硬期限未結案 0。高風險粗篩 264，與到期交集 66：非結案、非 `on_new_signal`，取七日內或已過硬期限、衝突／限地或台灣資格待核狀態、暫時不限量，或摘要／費用／存取含扣款、續費、續約、儲值、轉正等詞（含否定句，不代表逐筆付款風險）。首來源網域以國科會 22、AWS 17、Kaggle 16 居前；FREE 961、QUALIFICATION 733，可重疊。缺口是台灣非教授學研人員可直接取得的算力。fal、Z.ai、LangWatch、元大無新訊號不重讀；Runway 等 15:59 收窗，Google 憑證、Firefly 及中央大學沿前輪入口。
+
+**主問題：中研院非教授研究員要決定是否為緯創第三屆免費 GPU 準備機構提案，主辦是否接受其職稱與聘任型態作 PI？** 舊卡說「正式公告及專頁資格欄列教授或研究員可任主持人，但同頁 FAQ 只寫教授」。暫判學研公告支持先備件；反解是當屆審查採更窄的身分或機構清單。可裁決的證據是第三屆的書面資格解釋或對應申請欄位，非上一屆錄取名單。
+
+- `wistron-compute-donation-third-cohort-2027h1`：[正式 PDF](https://drive.google.com/uc?export=download&id=1q17gsL6QTFpoManip0ZDO9cb9VB_RKbv)第 2 頁含「中央研究院」及「必須為教授或研究員」；[網站](https://garageplus.asia/wistronpower)資格欄僅列「台灣合法登記之大專院校」，FAQ Q1 說「須由教授擔任」；[英文頁](https://garageplus.asia/en/wistronpower)也有同類差異，不能歸因於單一翻譯。[主辦所發第二屆公告](https://meet.bnext.com.tw/blog/view/31119)記有中研院助理研究員列備取、備取提供算力，是往例非本屆保證。[當屆學研入口](https://twepoch.org/WPCA301)及其直接 [Google Forms 短址](https://forms.gle/qrigH3BDK4vWuh5j8)匿名只見登入頁，未核欄位；中文版 FAQ 要下載範本，英文 Q3 稱無制式範本。先寫詢主辦 <wen@epoch.org.tw> 具體職稱、證明、機構填法及當屆範本，再在 12/13 23:59 台北前送完整件（「逾期恕不受理補件」）。聯合案也須有主申請機構，共用 GPU/PVC，不能繞過責任；可做研發與原型驗證，不可在環境直接營運，使用平台供應商模型另付。
+- `ntu-koolib-ai-academic-english-workshops-2026`：[總表](https://my.ntu.edu.tw/actregister/sessionList.aspx?actID=20261911_05)「開放報名中」「尚餘名額：2人」，[明細](https://my.ntu.edu.tw/actregister/sessionView.aspx?actID=20261911_05&sesID=4)同為 2 席、限學生、免費。相較 11/29 的 0 席是即時席次變動，不是政策調整。12/2 17:00 前查看即時席次；校外學生先向承辦確認，系統級校外登入不證活動資格。匿名未核候補或實際受理。
+- `coreweave-distillation-private-preview`：[Overview](https://docs.coreweave.com/model-distillation/overview)把「available only to allowlisted organizations」和「Usage is billed at the standard rates」寫在同頁；[產品頁](https://coreweave.com/products/coreweave-forge/model-distillation)也列 Serverless SFT 每 GPU 小時 US$2.70（按活躍訓練計），[定價 FAQ](https://coreweave.com/forge-pricing/post-training)原始 HTML 正文仍說「During Private Preview, you will not be charged … when used as part of the Model Distillation workflow」。一般 SFT 是公開預覽，不能套工作流豁免。公開文件未給台灣名單、書面減免適用範圍或起計日；組織獲准後仍先確認費率。Python 直接 HTTP 403，`read` 的 Markdown 及 HTML 有正文，故非整筆失敗。
+- `memobase-free-credit-operation-conflict`：[OpenAPI](https://mcp.memobase.ai/openapi.json)用量回應列 `credits_used_this_month`、`credit_limit_this_month`，無 operations 欄位；[首頁](https://memobase.ai/)的 500 credits 與 [2026-03-02 條款](https://memobase.ai/terms)的 50 operations 仍並存。只證公開回應契約，不能宣告 50 次已取消、直接換算或推定超額行為。舊 `.io` 產品線不混入現卡。
+
+**探索裁決：**新增 `sinica-its-ccs-research-gpu`。[資訊服務處](https://its.sinica.edu.tw/pages/1686)寫「全院研究人員」「助研究員及研究助技師（含）以上」為「專案管理員」，他人須由管理員加入；CCS 每專案及任務各上限 2 張 GPU，資源不足排隊。是院內 SSO＋雙重驗證的長期服務，與院內 AI API、緯創贈額及 `asgc-nstccore-paid-hpc-account` 不同。公開頁不列費用，不填零或標免費；匿名 [入口](https://ascs.sinica.edu.tw/)與[手冊](https://docs.ascs.sinica.edu.tw/s/user-guide)逾時（含讀取工具的無頭替代），未核實際開通。ASGC 既有卡去重，[帳務](https://scale.grid.sinica.edu.tw/payment/)明列先用後付；國網[學術 iService](https://iservice.nchc.org.tw/nchc_service/nchc_service_qa.php?target=16)也要買額度，同頁 RAC 只給 CPU 優先權、排除 GPU。清大×NVIDIA [公開徵案](https://nvidia.site.nthu.edu.tw/s/NVAITC)排除：2026/8/31 23:59 已過、主 PI 限清大助理教授以上，共同主持人不限；等 2027 具名徵案再查。
+
+**下一輪依決策價值：**
+
+1. `wistron-compute-donation-third-cohort-2027h1`：收窗前日看雙語 FAQ、第三屆申請公告或時代基金會具名書面釐清職稱、機構及範本；不要把登入牆或往例當本屆證據。12/13 23:59 後查是否延長或結案，明確結束即移出日查。
+2. `ntu-koolib-ai-academic-english-workshops-2026`、`runway-black-friday-first-year-2026`：各在 17:00／15:59 後查原入口停收或展延；臺大系統若公布候補／外校受理才改欄位，無展延轉低頻。
+3. `sinica-its-ccs-research-gpu`：12/4 先用[官方公開說明](https://its.sinica.edu.tw/pages/1686)或資訊服務處具名費率，查入口故障是否恢復、是否有費與 GPU 型號；不要用 ASGC 資費代填。穩定後按月輪替。
+4. `coreweave-distillation-private-preview`、`memobase-free-credit-operation-conflict`：日查定價 FAQ／Overview 或具名訂單的私測減免與部署範圍；Memobase 等 ToS/Billing 增列 operations 定義、超額或帳務範例。後端與個別帳戶未核，不重跑登入牆。
+
+口徑：4 筆有實質修改的既有局部成功、1 筆新機會；整筆核實、僅日期、移除、整筆失敗皆 0。R／A／attempted 互斥；U=N−R；欄位級入口逾時或登入限制已記，不把來源重試重複計 ID。所有舊 ID、`discovered_at` 與歷史保留，差異為席次觀察、首次取得證據或新增收錄，無可定年日的政策轉變，未改政策歷史。主模型 `openai-codex/gpt-6.2-sol`，omp `task` 三位唯讀 `scout`（`litellm/deepseek-flash-gmi:medium`）均取得回報。主編使用 `read`、`web_search`、HTTP/curl、Playwright 與 GitHub CLI；未登入供應商、申請、領取或付款。發布驗收為 `make check`、`make check-ui`、逐 ID 差異、代表卡片、同 SHA Frontend QA 與 Pages、公開資料及卡片；無排程。
