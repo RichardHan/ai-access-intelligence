@@ -9999,3 +9999,24 @@ R 為 10 個已實質更新的局部複核 ID，整筆核實、整筆追查失�
 3. `cjcu-google-ai-creative-workshop-2026`：單場改標、候補公告或考照收費才更新，過窗核結案再降頻。`google-cloud-free-trial-300-90d`、`groq-free`、`nthu-scopus-ai-institutional-access` 月輪替；Google FAQ 新增切點前帳戶／SKU 範例、Groq 分頁或付費規則改版、清大具名採購或停訂公告時提前。WoS 候選查清大書目及 Clarivate 的訂購與席別。
 
 口徑：研究 4 個既有 ID，3 筆有實質修正並列 R、1 筆成功只交接仍在 U；整筆核實、僅日期、整筆追查失敗、移除均 0。A 為 1 筆機會；歷史事件不是新增政策卡。R／A／attempted 互斥，U=N−R，來源重試按 ID 去重。主模型 `openai-codex/gpt-6.2-sol`；三個 omp `task` 唯讀 `scout`（`litellm/deepseek-flash-gmi:medium`）均完成；主編用 `read`、`web_search`、Chrome Playwright、GitHub CLI。未登入供應商、申請、領取或付款，無排程。發布驗收：同 SHA Frontend QA 與 Pages、公開兩份 JSON 及代表卡片。
+
+## 2026-12-02 14:05–14:10 Asia/Taipei｜N=1,304 · R=1 · A=1 · U=1,303 · attempted=0
+
+基準：`main`／`origin/main`／遠端 `c3681fb90b80819ddc2d832dfd1babb8e44090ea`；無開放 PR、分支保護或生效規則；Pages 從 main 根目錄部署。前版 Frontend QA 46816660414、Pages 46816658974 成功。無 AGENTS.md；未追蹤 `omp-maintenance-prompt.md` 保留；14:08:50 取得維護鎖，四檔雜湊與基準相同。歷史 3,353 筆／1,234 IDs；排除結束狀態後 1,148 筆，168 筆複核到期、24 筆七日內有截止點。高風險粗篩 173 筆（七日內截止、官方異文／受限狀態、REGION-LOCKED、暫時不限量、摘要／費用／續約欄的自動扣續費關鍵詞，含否定句），與到期交集 55。首來源國科會 22、AWS 17、Kaggle 16；分類 FREE 962、QUALIFICATION 737（可重疊）。探索缺口為校園授權文獻工具：WoS／Clarivate／科睿唯安在資料全文及來源索引均未命中。
+
+**主問題：台灣讀者要處理多篇論文，能否不開 Scholarcy Library 試用，就依賴每日固定免費份數？** 舊卡「定價卡 10 份未列週期，同頁 FAQ 每日 1 份，連結卻導向列每日 3 份的工具頁」。暫判不保證份數；合理替代是舊獨立工具與 Library 免費帳有不同池。比對落地 CTA、官方教學及付款條款，發現兩個免費 CTA 都走同一 `/try`，付款方案才走 `/signup?plan=monthly`；未見各自額度池。也可能是未同步文案，無日期不能判新版。
+
+- `scholarcy-free-summarizer-quota-conflict-watch`（局部，14:09:29）：[定價](https://www.scholarcy.com/pricing)「Limit of 10 summaries」不列週期、同頁 FAQ「up to 1 summary per day」所連網域轉到[工具頁](https://www.scholarcy.com/article-summarizer)「Limit of 3 summaries per day」。[FAQ](https://www.scholarcy.com/faq) 確認「with a free Scholarcy account」匯入 11 MB，不證摘要日額。[Library 條款](https://www.scholarcy.com/scholarcy-library-terms-of-service) §3.2(c)「current and valid payment method」與 §5.4「will be charged」針對定義中的訂閱，不採 worker 對免費註冊首屏與條款必然矛盾的判斷。[帳務說明](https://www.scholarcy.com/help/my-card-has-been-charged-during-my-trial-period)「either a £0 or £1 (or equivalent in your local currency) authorisation」，有時出現、會撤銷，不是已轉正。公開價目仍 7 日、US$9.99／月或 US$90／年。避免扣款請走免費 CTA，若出現付款要求先停；要開試用才核取消截止、稅幣及續費。`last_review_attempt_at`（來源級，僅交接）14:08:26：Chrome 直開免費／訂閱入口回 Cloudflare 403；讀取工具拿到 `/try` 匯入首屏、訂閱註冊首屏及 `/summarize` 轉登入。不是整筆失敗，但沒有匿名轉生成、註冊後免卡或台灣入帳證據；未上傳。
+- `gdg-devfest-changhua-2026`（局部僅交接）：[單場](https://gdg.community.dev/events/details/google-gdg-changhua-presents-devfest-changhua-2026/) 仍寫「50 RSVP’d」與「RSVP」；worker 原始公開票務讀到 `available=0`、`used=50`、`waitlist_enabled=false`，同上次，未公告現場候補。不可只看按鈕就前往；不刷新卡片。
+- `tacc-ntu-advanced-ai-safety-forum-2026`（局部僅交接）：[表單](https://docs.google.com/forms/d/e/1FAIpQLSewZnMB9M7u026sV95YI_FvGJhjycvneRO73oaBq0E-_SjxlA/viewform) 轉關閉頁：「目前報名人數已額滿」「活動當天直接至現場排候補」。原公告仍留「開放報名」與 11/27 截止；現場候補仍可行但無席次、時刻、費用保證。不刷新卡片。
+
+**探索裁決：**新增 `nthu-wos-research-assistant-institutional-access`。[清大館方](https://www.lib.nthu.edu.tw/research/ai_tools.html)有具名入口，匿名 HTTP 200 落在認證牆，另以館方 [LibGuide](https://libguides.lib.nthu.edu.tw/research_support/AI)確認具名書目；Primo 詳目未呈現正文、閱讀器回 304，不用來判合約。Clarivate 明列「through an institutional subscription」，免費 Researcher Profile 並未開通模組，6/18 版本說明未授權文獻仍鎖定。接受 worker 的條件式入口，不採「免費」、「校內所有讀者適用」或未公布上限即不限量；費用與額度未知。Scopus AI 為 Elsevier 不同授權；Primo 為館藏問答，不併入。排除「單憑免費 WoS 個人檔案即可用 RA」候選；等原廠具名自助入口才重開。[中興公告](https://www.lib.nchu.edu.tw/en/news_detail.php?Key=187) 明列另校訂閱 2026-02-01 至 2027-01-31、校外 SSO／SSLVPN，留作下一校收錄候選，不借用其期限為清大證據。
+
+**下輪依決策價值：**
+
+1. `runway-black-friday-first-year-2026` 與 `ntu-koolib-ai-academic-english-workshops-2026`：各等原截止 12/02 台北 15:59、17:00 後核活動條款／校方單場是否展延，閉窗後降頻。本輪尚未跨過，不用舊頁推測關閉。
+2. `scholarcy-free-summarizer-quota-conflict-watch`：每日看 `/try`、定價 FAQ 或[客服](https://www.scholarcy.com/contact-us)是否有具名 Free 帳號的份數、重置時區、是否需卡的書面說明；出現計數器或政策日期才重裁。403 不等於停用；直接瀏覽器受阻不再反覆重試。`nanonets-50-credits-no-card` 等官方文件明定未綁卡 Starter 耗盡是否硬停，與已購預付分開；Scaleway、Respan 沿前輪重大條件日查。
+3. `gdg-devfest-changhua-2026`／`tacc-ntu-advanced-ai-safety-forum-2026`：12/6 前只看主辦釋位、候補時間及受理新訊號，活動過後降頻。不重讀前輪 Google Cloud、Groq、Respan、Scopus 或剛確認額滿的長榮，除非切點、卡片或入口更新。
+4. `nthu-wos-research-assistant-institutional-access`：按月看具名館藏、訂購公告或向館方確認席別、期限及是否另需 WoS 帳號；中興候選另循館方資料庫紀錄查角色與續訂，不與清大合併。
+
+口徑：3 個既有 ID 有來源結果，1 筆局部核實並有讀者可見實質更新（R），2 筆只記交接仍在 U；整筆核實、僅日期、整筆追查失敗及移除均 0。A 為 1 筆機會。R／A／attempted 互斥，U=N−R；來源嘗試按 ID 去重。新發現是入口、授權及帳務證據，不是可定位的政策轉折；不追加歷史事件。不登入、不申請、不付款。主模型 `openai-codex/gpt-6.2-sol`，三個 omp 唯讀 `scout` 結果已收齊，確認模型 `litellm/deepseek-flash-gmi:medium`；主編使用 `read`、`web_search`、curl、Chrome Playwright 與 GitHub CLI。發布閘門：`make check`、`make check-ui`、本機與公開代表卡片、同 SHA Frontend QA／Pages、兩份公開 JSON 與發布內容一致。

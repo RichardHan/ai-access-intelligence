@@ -1,8 +1,96 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-02T13:10:34+08:00",
-  "scope": "2026-12-02 13:05–2026-12-02 13:10 Asia/Taipei：局部複核 3 筆，新增 1 筆，整筆追查失敗 0 筆；其餘 1,300 筆既有紀錄未完成本輪複核。Google Cloud 新戶 US$300 不抵 Gemini 平台（原 Vertex AI）；Groq 互動表分 Free 和 Developer；Respan 補查免費觀測與 Gateway 帳務。新增清大 Scopus AI 校外入口。",
+  "updated_at": "2026-12-02T14:10:22+08:00",
+  "scope": "2026-12-02 14:05–2026-12-02 14:10 Asia/Taipei：局部複核 1 筆，新增 1 筆，整筆追查失敗 0 筆；其餘 1,303 筆既有紀錄未完成本輪複核。Scholarcy 免費摘要與付費試用入口分開，公開配額仍衝突；新增清大 Web of Science Research Assistant 校外入口。",
   "offers": [
+    {
+      "id": "nthu-wos-research-assistant-institutional-access",
+      "title": "清華大學圖書館 Web of Science Research Assistant：校外限合格清大讀者",
+      "summary": "清大圖書館列有 Web of Science Research Assistant 獨立入口，可用於自然語言文獻檢索、主題摘要、共引網絡與投稿期刊探索。合格讀者在校外先用清大圖書館借閱帳密認證。Clarivate 要求機構訂閱包含此模組；免費 WoS Researcher Profile 或一般 WoS 資料庫存取不等於取得 AI 助理，看到摘要也不等於取得原文。這是不同於 Scopus AI 的授權。",
+      "record_type": "opportunity",
+      "status": "conditional",
+      "verification": "Official",
+      "legal_status": "not_verified",
+      "categories": [
+        "QUALIFICATION"
+      ],
+      "views": [
+        "education"
+      ],
+      "setup_cost_usd": null,
+      "recurring_cost_usd": null,
+      "effort_minutes_max": null,
+      "taiwan": "Yes",
+      "regions": [
+        "Taiwan"
+      ],
+      "usage_type": "機構授權的 AI 文獻探索與摘要",
+      "quota_classification": "UNKNOWN",
+      "usable_benefit_usd": null,
+      "benefit_cost_ratio": null,
+      "savings_usd": null,
+      "valuation_scenario": null,
+      "discovered_at": "2026-12-02T14:07:52+08:00",
+      "verified_at": "2026-12-02T14:10:22+08:00",
+      "review_cadence": "monthly",
+      "next_review_at": "2027-01-02T14:10:22+08:00",
+      "cost_note": "館方未列個人費用或採購金額；不是公開免費方案。",
+      "access_risk": "校外先走館方入口，登入後確認 Research Assistant 頁籤；若只有一般 WoS 查詢或 Researcher Profile，向圖書館確認模組授權及是否需另登入個人帳號。",
+      "eligibility": {
+        "service_availability": "館方公開列出具名模組；匿名開啟開始查詢會轉到清大圖書館認證，未登入。",
+        "account_eligibility": "校外資料庫認證面向教師、學生、職技員工、研究人員與研究助理等有效讀者，用圖書館個人借閱紀錄帳密。",
+        "billing_country": "原廠要求機構訂閱含此模組；無清大個人費率證據。",
+        "identity_residency": "校友、休學生、短期研究人員、圖書館之友及準研究生不適用清大校外授權。",
+        "terms_restrictions": "館方禁止用程式系統性或大量下載，不得共用館帳；未獲文獻存取權的項目仍受限制。",
+        "taiwan_note": "限符合清大校外授權的讀者；未核個別開通及館內訪客權限。"
+      },
+      "unknowns": [
+        "清大合約起訖、席次、查詢額度及是否包含加值版 Extended Research Assistant。",
+        "是否另需個人 WoS 帳號、登入後哪些角色會看到模組、校內訪客是否可用。"
+      ],
+      "verification_scope": "2026-12-02 台北時間核對具名館方入口及校外轉址、有效讀者範圍與館帳規則、原廠機構授權及未授權文獻限制；未登入，不核合約或個別開通。",
+      "sources": [
+        {
+          "url": "https://www.lib.nthu.edu.tw/research/ai_tools.html",
+          "scope": "館方具名產品、功能和校外入口",
+          "evidence": "「Web of Science Research Assistant為生成式 AI 工具，提供自然語言、多語言檢索功能」；「校外連線請以圖書館帳密登入後即可使用。」開始查詢連至 WoS Research Assistant，匿名 GET 轉館方認證。",
+          "accessed_at": "2026-12-02T14:07:52+08:00"
+        },
+        {
+          "url": "https://www.lib.nthu.edu.tw/use/faq/q_a5.html",
+          "scope": "校外有效身分與排除",
+          "evidence": "「校外連線使用服務對象僅限於持有效證件之本校教職員生」；另列研究人員、研究助理等有效讀者，並排除校友、休學生、短期研究人員等。",
+          "accessed_at": "2026-12-02T14:07:52+08:00"
+        },
+        {
+          "url": "https://www.lib.nthu.edu.tw/use/faq/q_a10.html",
+          "scope": "館帳與電子資源規則",
+          "evidence": "「尤其禁止使用任何程式軟體有系統或大量的下載、列印」；館帳密勿提供他人使用。",
+          "accessed_at": "2026-12-02T14:08:58+08:00"
+        },
+        {
+          "url": "https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/web-of-science-research-assistant/",
+          "scope": "原廠機構模組資格與加值版區別",
+          "evidence": "「Anyone with access to the Web of Science Research Assistant through an institutional subscription can use the assistant」；另將 extended assistant 列給有 Web of Science Research Intelligence 的機構。",
+          "accessed_at": "2026-12-02T14:07:52+08:00"
+        },
+        {
+          "url": "https://webofscience.zendesk.com/hc/en-us/articles/20011617329425-Registering-and-Signing-in-to-the-Web-of-Science",
+          "scope": "免費個人檔案不是機構訂閱",
+          "evidence": "2026-07-10 更新：「Users who do not have a Web of Science subscription can register and sign in to create and manage their free Web of Science Researcher Profile.」",
+          "accessed_at": "2026-12-02T14:09:29+08:00"
+        },
+        {
+          "url": "https://webofscience.zendesk.com/hc/en-us/articles/48081904505105-June-18-2026-Release-Notes-WOSRA-answers-beyond-Entitlements",
+          "scope": "摘要與文獻存取權不同",
+          "evidence": "6/18 版公告（6/24 更新）：「WoSRA will generate summaries using all WoS Collection data while restricting access to non-entitled documents.」未授權項目顯示灰色及鎖定。",
+          "accessed_at": "2026-12-02T14:10:22+08:00"
+        }
+      ],
+      "priority_score": 15.6,
+      "priority_tier": "S",
+      "priority_note": "官方來源·需符合條件·費用未知·台灣Yes·時間未知·有資格門檻"
+    },
     {
       "id": "nthu-scopus-ai-institutional-access",
       "title": "清華大學圖書館 Scopus AI：校外限合格清大讀者",
@@ -6665,7 +6753,7 @@
     {
       "id": "scholarcy-free-summarizer-quota-conflict-watch",
       "title": "Scholarcy免費摘要：官方額度週期衝突待核",
-      "summary": "免費 Article Summarizer 仍有三種官方數字：定價卡 10 份未列週期，同頁 FAQ 每日 1 份，連結卻導向列每日 3 份的工具頁；不要把任一數字當保證。Scholarcy Library 是另一項付費訂閱，公開價目為月付 US$9.99 或年付 US$90，7 日試用須有有效付款方式，到期前未取消會扣款。開通前確認個人結帳金額。",
+      "summary": "只要試免費摘要，先從 Article Summarizer 的「Try for free」進入，不要選付費方案的「Get started」。兩處免費入口都指向 /try；定價卡列 10 份但沒有週期，同頁 FAQ 列每日 1 份，所連工具頁卻列每日 3 份。三個數字不能相加，也不能當成固定日額。Library 訂閱試用 7 日、須有有效付款方式，未在期滿前取消會扣款；即使仍在試用，刷卡也可能出現一筆會撤銷的小額預授權。",
       "record_type": "watchlist",
       "status": "conflicting_official_usage_claims",
       "verification": "Official",
@@ -6682,22 +6770,22 @@
       "effort_minutes_max": null,
       "taiwan": "Unknown",
       "regions": [],
-      "usage_type": "免費方案或試用，限官方列明範圍",
+      "usage_type": "免費文獻摘要入口；Library 訂閱試用另計",
       "quota_classification": "UNKNOWN",
       "limited_confirmed": null,
       "usable_benefit_usd": null,
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
-      "verified_at": "2026-11-30T17:09:49+08:00",
+      "verified_at": "2026-12-02T14:09:29+08:00",
       "discovered_at": "2026-11-02T08:08:09+08:00",
       "announcement_at": null,
       "review_cadence": "daily",
-      "next_review_at": "2026-12-01T09:00:00+08:00",
-      "verification_scope": "2026-11-30 台北時間局部複核：免費定價卡、FAQ 工具連結及落地頁、Library 條款與公開美元價目；未核免費配額實際扣抵、個別結帳或台灣付款方式。",
+      "next_review_at": "2026-12-03T09:00:00+08:00",
+      "verification_scope": "2026-12-02 台北時間局部複核：免費入口與訂閱 CTA、三種公開額度、FAQ 檔案上限、Library 試用條款、美元價目及卡片預授權。未登入、未上傳或付款，不核實際配額、免費帳號後續要求或台灣結帳。",
       "eligibility": {
-        "service_availability": "依官方來源與服務條件",
-        "account_eligibility": "實際帳戶及方案資格未核",
+        "service_availability": "免費 CTA 指向 /try，公開讀取可見新增論文及示例；無法由此證明匿名可生成摘要。",
+        "account_eligibility": "公開 /summarize 轉登入。FAQ 明列免費帳號，但未核註冊後是否能生成摘要、何時需付款資料。",
         "billing_country": "Library 訂閱帳戶需有效付款方式。官方條款舉信用卡、簽帳卡或其同意的其他方式為例。台灣可用付款方法待核。",
         "identity_residency": "台灣身分及居住資格未核",
         "terms_restrictions": "須遵守供應商條款；未核完整服務契約，不操作跨區規避。",
@@ -6706,41 +6794,59 @@
       "unknowns": [
         "10 份的週期及免費工具實際共用池",
         "三項公開描述哪一個對應實際免費額度",
-        "免費工具登入條件、個別結帳幣別／稅費與台灣付款資格",
+        "免費註冊後生成摘要的條件、個別結帳幣別／稅費與台灣付款資格",
         "適用法律與監管未核"
       ],
       "sources": [
         {
           "url": "https://www.scholarcy.com/pricing",
           "scope": "定價卡、FAQ 所連工具與 Library 試用",
-          "evidence": "免費卡「Limit of 10 summaries」，無重置週期；FAQ「up to 1 summary per day」直接連至導向列每日 3 份的工具頁。另一張 Monthly plan 卡寫「1 week free trial, then you'll be billed each month」。較早紀錄（11/29）：同樣是 10／1／3，非實測。",
-          "accessed_at": "2026-11-30T17:09:49+08:00"
+          "evidence": "「Limit of 10 summaries」無週期；FAQ「up to 1 summary per day」連到導向列每日 3 份的工具頁；免費卡 CTA 指 /try，付費 Monthly plan CTA 指 /signup?plan=monthly，並寫「1 week free trial, then you'll be billed each month」。11/29、11/30 亦見 10／1／3，非實測。",
+          "accessed_at": "2026-12-02T14:07:52+08:00"
         },
         {
           "url": "https://library.scholarcy.com/try?import=true&ref_page=pricing&ref_loc=main&ref_cta=as_tryFree",
           "scope": "免費入口",
-          "evidence": "公開頁顯示上傳、open access URL及Zotero匯入；未登入或送出。",
-          "accessed_at": "2026-11-02T08:08:09+08:00"
+          "evidence": "公開網頁讀取顯示「Get started by adding your first paper or view example」；主編 Chrome 直開回 403，未上傳，不能判斷不登入能否生成。11/02 曾見上傳、open access URL 與 Zotero 匯入。",
+          "accessed_at": "2026-12-02T14:08:26+08:00"
         },
         {
           "url": "https://www.scholarcy.com/article-summarizer",
-          "scope": "FAQ 連結的最終目的與對應免費額度",
-          "evidence": "定價 FAQ 所連子網域導向此頁的同一免費工具說明，此頁列每日 3 份。｜較早紀錄：Compare plans 對免費工具列 3 summaries per day。",
-          "accessed_at": "2026-11-29T05:07:00+08:00",
-          "label": "同頁 Article Summarizer「Free」方案卡"
+          "scope": "定價 FAQ 所連工具頁及免費入口",
+          "evidence": "定價 FAQ 所連子網域轉到此頁；「Limit of 3 summaries per day」。兩處免費 CTA 皆指向 library.scholarcy.com/try，僅追蹤參數不同。11/29 亦列 3 summaries per day。",
+          "accessed_at": "2026-12-02T14:09:29+08:00",
+          "label": "Article Summarizer 免費方案比較表"
         },
         {
           "url": "https://www.scholarcy.com/scholarcy-library-terms-of-service",
           "scope": "Library 試用付款、取消、續訂及退款",
-          "evidence": "§3.2(c) 要求有效付款方式。§5.2–5.4 列試用期內可取消，否則期滿扣款並自動續訂。§7.3 列付費後取消仍可用至當期末。第 8 節 說明除法律要求外，訂閱費原則不退。",
-          "accessed_at": "2026-11-25T12:09:24+08:00"
+          "evidence": "§3.2(c)「the details of a current and valid payment method」；§5.4「your registered payment method will be charged」。§5.2 試用可取消，§7.3 付費後取消仍可用至當期末，第 8 節除法律要求外原則不退。條款定義的 Service 是 Library 訂閱，不拿來判免費入口免卡與否。",
+          "accessed_at": "2026-12-02T14:07:52+08:00"
         },
         {
           "url": "https://library.scholarcy.com/x/pricing",
           "label": "Scholarcy Library 公開價目資料",
           "scope": "美元價目及試用天數，不是免費摘要配額",
           "evidence": "trialPeriod 為 7；monthlyPrice 為 9.99 USD、annualPrice 為 90 USD。不證明台灣個別結帳價格或稅費。",
-          "accessed_at": "2026-11-30T17:09:49+08:00"
+          "accessed_at": "2026-12-02T14:09:29+08:00"
+        },
+        {
+          "url": "https://www.scholarcy.com/faq",
+          "scope": "免費帳號文件大小，不是摘要額度",
+          "evidence": "「With a free Scholarcy account, the file maximum size you can import is 11MB.」付費則列 50MB；不證免費註冊後的摘要權限。",
+          "accessed_at": "2026-12-02T14:07:52+08:00"
+        },
+        {
+          "url": "https://library.scholarcy.com/summarize",
+          "scope": "匿名摘要頁轉址",
+          "evidence": "公開讀取轉 /login，頁面顯示「Welcome back」與「Sign in with Email」；不證 /try 每個操作都需登入或免費帳號一定免卡。",
+          "accessed_at": "2026-12-02T14:09:29+08:00"
+        },
+        {
+          "url": "https://www.scholarcy.com/help/my-card-has-been-charged-during-my-trial-period",
+          "scope": "Library 訂閱試用的卡片預授權",
+          "evidence": "Stripe 有時會發出並自動撤銷「either a £0 or £1 (or equivalent in your local currency) authorisation」；說明寫一兩天內撤銷，並非正式訂閱費。",
+          "accessed_at": "2026-12-02T14:09:29+08:00"
         }
       ],
       "priority_score": null,
@@ -6748,7 +6854,7 @@
       "priority_note": "非機會紀錄（政策/待覆核），未評級",
       "cost_note": "Article Summarizer 定價 US$0。Scholarcy Library 公開價目月付 US$9.99、年付 US$90，需有效付款方式；不要為了釐清免費份數而進入訂閱結帳。若要試用，先確認試用截止、幣別／稅費與到期扣款。",
       "cancellation": "Library 試用期間可免費取消，未取消者期滿扣款並自動續訂。付費期間取消後仍可用至當期結束。官方退款政策列除依法須退外，訂閱費原則不退。",
-      "quota_note": "定價卡列 10 份，重置週期未公布。定價 FAQ 列每日 1 份，所連免費工具會導向列每日 3 份的官方工具頁。實際免費上限與週期待核。"
+      "quota_note": "定價卡列 10 份但沒有週期；定價 FAQ 列每日 1 份，所連工具頁列每日 3 份。兩個免費 CTA 都走 /try，不能用「不同入口」解釋成兩個可疊加的額度。一般 FAQ 另列免費帳號匯入上限 11 MB、付費 50 MB，與摘要份數不同。"
     },
     {
       "record_type": "opportunity",
@@ -110448,29 +110554,25 @@
       ]
     }
   ],
-  "latest_research_at": "2026-12-02T13:10:34+08:00",
+  "latest_research_at": "2026-12-02T14:10:22+08:00",
   "last_research_run": {
-    "started_at": "2026-12-02T13:05:50+08:00",
-    "completed_at": "2026-12-02T13:10:34+08:00",
+    "started_at": "2026-12-02T14:05:50+08:00",
+    "completed_at": "2026-12-02T14:10:22+08:00",
     "reviewed_ids": [
-      "google-cloud-free-trial-300-90d",
-      "groq-free",
-      "respan-free-hundred-k-logs-terms-conflict"
+      "scholarcy-free-summarizer-quota-conflict-watch"
     ],
     "new_ids": [
-      "nthu-scopus-ai-institutional-access"
+      "nthu-wos-research-assistant-institutional-access"
     ],
     "attempted_failed_ids": [],
-    "unreviewed_existing_count": 1300
+    "unreviewed_existing_count": 1303
   },
-  "generated_at": "2026-12-02T13:10:34+08:00",
+  "generated_at": "2026-12-02T14:10:22+08:00",
   "reviewed_ids": [
-    "google-cloud-free-trial-300-90d",
-    "groq-free",
-    "respan-free-hundred-k-logs-terms-conflict"
+    "scholarcy-free-summarizer-quota-conflict-watch"
   ],
   "attempted_failed_ids": [],
   "new_ids": [
-    "nthu-scopus-ai-institutional-access"
+    "nthu-wos-research-assistant-institutional-access"
   ]
 }
