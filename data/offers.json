@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-03T01:17:30+08:00",
-  "scope": "2026-12-03 01:05–2026-12-03 01:17 Asia/Taipei：局部複核 3 筆、新增 1 筆、整筆追查失敗 0 筆；其餘 1,307 筆既有紀錄未完成本輪複核。釐清 ChatGPT Dots 的 Plus 分批與 Enterprise 計費、Felo 新戶贈點與常態免費功能、臺北首梯職前訓練截止，以及 Microsoft 非營利 Copilot Business 加購。",
+  "updated_at": "2026-12-03T02:18:37+08:00",
+  "scope": "2026-12-03 02:05–2026-12-03 02:18 Asia/Taipei：局部複核 3 筆、新增 0 筆、整筆追查失敗 0 筆；其餘 1,308 筆既有紀錄未完成本輪複核。釐清 Cloudflare AI Search 的 Workers Free 月額與超額風險、Mango 的舊贈額與現行牌價，以及 AMD Token Factory 的中國站註冊與每日點數。",
   "offers": [
     {
       "id": "microsoft-365-copilot-business-nonprofit-addon-18",
@@ -7049,8 +7049,8 @@
     },
     {
       "id": "cloudflare-ai-search-monthly-included-november-billing",
-      "title": "Cloudflare AI Search：每月納入搜尋與索引額度",
-      "summary": "官方頁2026-11-08載明AI Search計費自2026-12-01開始（原紀錄記11/01）；每帳戶每月含500萬ingestion tokens（OCR影像token共用）、10 GB-month儲存、1,000語意查詢及1,000全文查詢。Embedding與reranking包含；生成、query rewriting及外部模型另計。Workers Free每帳戶100個instance、Paid預設5,000。台灣帳戶與免費超額硬停未核。",
+      "title": "Cloudflare AI Search：Workers Free 也含月額，查詢超額可能暫停",
+      "summary": "Cloudflare 公告 AI Search 自 2026-12-01 開始計費。Workers Free、Paid 每帳戶（非每 namespace）每月均含 500 萬匯入 tokens（OCR 共用）、10 GB-month 儲存、1,000 次語意與 1,000 次全文查詢。超出查詢配額可回 HTTP 429，不能假設 Free 會自動付費續用；生成、查詢改寫、檔案摘要和外部模型依服務另計。台灣帳戶開通、付款方式及 Free 匯入／儲存超額處理未核。",
       "record_type": "opportunity",
       "status": "conditional",
       "verification": "Official",
@@ -7067,39 +7067,39 @@
       "effort_minutes_max": null,
       "taiwan": "Unknown",
       "regions": [],
-      "usage_type": "免費方案或試用，限官方列明範圍",
+      "usage_type": "兩種 Workers 方案均有帳戶共用月額；不是不限量或全部模型免費",
       "quota_classification": "HIGH BUT LIMITED",
       "limited_confirmed": true,
       "usable_benefit_usd": null,
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
-      "verified_at": "2026-11-23T04:15:00+08:00",
+      "verified_at": "2026-12-03T02:13:49+08:00",
       "discovered_at": "2026-11-02T08:08:09+08:00",
       "announcement_at": null,
-      "review_cadence": "monthly",
-      "next_review_at": "2026-12-01T09:00:00+08:00",
-      "verification_scope": "於 2026-11-23 04:15 (Asia/Taipei) 實測 Cloudflare limits-pricing 文檔（2026-11-17 更新，HTTP 200）。計費起算日期正式明定為 2026-12-01，每帳戶每月內含 5M ingestion tokens、10 GB 儲存與 1,000 語意搜尋配額維持有效。",
+      "review_cadence": "daily",
+      "next_review_at": "2026-12-04T09:00:00+08:00",
+      "verification_scope": "2026-12-03 台北時間局部核對正式延期、適用方案、帳戶月額、查詢配額錯誤、額外計費與支出上限；未登入或觸發扣款，未核個別帳戶。",
       "eligibility": {
         "service_availability": "依官方來源與服務條件",
-        "account_eligibility": "實際帳戶及方案資格未核",
+        "account_eligibility": "Workers Free、Paid 均有帳戶共用月額。Free 每帳戶 100 個實例、每天最多爬取 500 頁；Paid 預設 5,000 個實例。",
         "billing_country": "台灣帳單及付款資格未核",
         "identity_residency": "台灣身分及居住資格未核",
         "terms_restrictions": "須遵守供應商條款；未核完整服務契約，不操作跨區規避。",
         "taiwan_note": "Unknown；未核台灣使用者的實際申請與使用資格。"
       },
       "unknowns": [
-        "免費帳戶超額是否硬停及是否須付款方式",
-        "台灣帳戶開通、身分及帳單資格",
+        "Workers Free 匯入或儲存超額會停用、要求升級還是計費；台灣帳戶開通、帳單及是否必須綁付款方式",
+        "查詢月額重置的時刻和時區、個別帳戶的超額啟用情況",
         "生成、外部模型實際價格與取消條件"
       ],
       "sources": [
         {
           "url": "https://developers.cloudflare.com/ai-search/platform/limits-pricing/index.md",
           "label": "本次官方來源複核",
-          "scope": "計費起日、每月納入額度、超額費率與instance上限",
-          "evidence": "2026-11-14 19:0x Asia/Taipei實讀markdown版（頁面Last updated Nov 12, 2026）：仍寫「AI Search billing begins on December 1, 2026」；每月納入5M ingestion tokens、10 GB-month、1,000語意查詢、1,000全文查詢；超額base ingestion $0.75/百萬tokens、影像處理另加$0.50/百萬tokens、儲存$2.00/GB-month、語意/向量/混合$0.75/1,000、全文$0.10/1,000；Workers Free 100 instances、Paid預設5,000且第5,000個以上每個$0.10/月。；較早紀錄：2026-11-08實讀markdown版：同樣寫December 1, 2026開始計費，額度與費率與HTML版一致。；較早紀錄：11/1起計費；每月含500萬ingestion tokens、10 GB-month及語意、全文查詢各1,000次；超額及生成等另計。；較早紀錄：2026-11-01開始計費；免費月額500萬ingestion tokens、10 GB-month、語意及全文各1,000次，生成及query rewriting另計。",
-          "accessed_at": "2026-11-23T04:15:00+08:00"
+          "scope": "計費起日、Workers Free／Paid 額度、計量邊界與超額費率",
+          "evidence": "「Every account receives the following included usage each month」：500 萬匯入 tokens、10 GB-month、語意與全文查詢各 1,000；Workers Free 與 Paid 欄都列相同查詢額度。超額價目沒有逐方案註明開通方式。代管 Workers AI embedding／reranking 計入 AI Search；生成、改寫、檔案摘要、外部模型另計，自有 R2 bucket 也不免帳單。較早紀錄：2026-11-14 及 11-08 讀到 12/1 起計費、月額及超額價目；早期讀值為 11/1，納入額度不變。另一版來源保留舊值。",
+          "accessed_at": "2026-12-03T02:07:11+08:00"
         },
         {
           "url": "https://developers.cloudflare.com/ai-search/platform/limits-pricing/",
@@ -7121,14 +7121,35 @@
           "scope": "確認無計費起日或額度變更公告",
           "evidence": "2026-11-14 19:0x Asia/Taipei實讀changelog索引：2026-11-12/13的AI Search項目只有D1資料來源(beta)與Terraform跨namespace管理，另有一則Workers/Durable Objects支出上限；沒有AI Search計費起日或納入額度的變更公告。",
           "accessed_at": "2026-11-23T04:15:00+08:00"
+        },
+        {
+          "url": "https://developers.cloudflare.com/changelog/post/2026-11-02-billing-postponed-default-sync-interval/",
+          "label": "2026-11-02 官方延期公告",
+          "scope": "公告日期與用量計費生效日；未列時刻或時區",
+          "evidence": "「now begins on December 1, 2026, instead of November 1, 2026. You will not be charged for AI Search usage before December 1, 2026. Pricing and included usage are unchanged.」",
+          "accessed_at": "2026-12-03T02:07:11+08:00"
+        },
+        {
+          "url": "https://developers.cloudflare.com/ai-search/troubleshooting/api-error-codes/",
+          "label": "API error codes",
+          "scope": "搜尋與聊天的帳戶月額用罄行為；不證所有資源硬停",
+          "evidence": "搜尋與聊天均列 7069／HTTP 429 `monthly_query_quota_exceeded`：「The account reached the monthly query quota for its Workers plan.」建議等重置或升級；未寫明各計量資源的 Free 超額扣款方式。",
+          "accessed_at": "2026-12-03T02:13:49+08:00"
+        },
+        {
+          "url": "https://developers.cloudflare.com/billing/manage/spend-management/",
+          "label": "Spending limits and alerts",
+          "scope": "Workers 支出上限與帳戶預算通知的適用範圍",
+          "evidence": "「Workers | Requests and CPU time」；Workers 上限排除其他產品用量。Budget alert 為電郵通知，「Products keep running.」不是 AI Search 硬停。",
+          "accessed_at": "2026-12-03T02:07:50+08:00"
         }
       ],
       "priority_score": 15.3,
       "priority_tier": "C",
       "priority_note": "官方來源·需符合條件·費用未知·台灣未標記·時間未知",
-      "access_risk": "官方頁現載2026-12-01起計費；超額依價目計費，生成與query rewriting另計。原紀錄的11/01起計費與 2026-11-14 頁面文字衝突，已保留舊證據並以該日文字更新；免費帳戶超額是否硬停未核。",
-      "usable_duration": "計費起日2026-12-01（官方頁現行文字）；納入額度按月計算。頁面未另附變更公告，11月是否仍不計費僅能依該頁文字判讀。",
-      "cost_note": "官方頁2026-11-12價目：超額base ingestion $0.75/百萬tokens、影像處理另加$0.50/百萬tokens（OCR token共用5M納入額度）、儲存$2.00/GB-month、語意/向量/混合查詢$0.75/1,000、全文查詢$0.10/1,000；Workers Paid第5,000個instance以上每個$0.10/月。"
+      "access_risk": "先用小量純搜尋並按帳戶監測用量，為 429 預留停用或降級路徑。Workers 的請求／CPU 支出上限不管 AI Search 帳單；台灣帳戶在開大批匯入、儲存或啟用生成前應先確認帳務與超額設定。",
+      "usable_duration": "2026-11-02 公告確定計費由原定 2026-11-01 延至 2026-12-01；未列生效時刻或時區。月額重置切點未核。",
+      "cost_note": "AI Search 超額價目：匯入 US$0.75／百萬 tokens、影像處理加 US$0.50／百萬 tokens、儲存 US$2／GB-month、語意／向量／混合 US$0.75／千次、全文 US$0.10／千次。Workers Paid 超過 5,000 個實例後每個額外 US$0.10／月；代管 embedding／reranking 不另列 Workers AI 帳單，生成等則另計。"
     },
     {
       "id": "anythingllm-desktop-mit-local-no-account",
@@ -31045,12 +31066,10 @@
     },
     {
       "id": "mango-inference-community",
-      "title": "Mango Inference：官方US$10註冊額度與限時七折；「1T免費tokens」為誤讀",
-      "summary": "Mango Inference 為 OpenAI 相容的按量計費 API（無訂閱、無最低消費）。2026-11-11 09:16 重讀：platform 頁仍列「$10 in free credits when you sign up」與「30% off all models for 30 days after launch, through Nov 11」，價格表同時印原價與折扣價（例 DeepSeek V4.1 Flash 1017：input $0.20→$0.14、cached $0.006→$0.004、output $0.80→$0.56 per 1M tokens）；pricing 頁仍寫「30% off for new users until Nov 11.」，兩處都未標年份，重讀當日 11/11 折扣仍在，11/12 起是否即回原價未實測。社群原文的「$100 이상 결제 시 결제액만큼 추가 크레딧（계정당 최대 $1,000）」配對活動標題與內文都寫「10/31까지」，截止日已過、不再可申請；官方兩頁本輪仍無「1T」「trillion」或配對方案字樣。US$10 註冊贈額未標結束日，明細只寫「will expire after the stated validity period」。餘額歸零即拒絕請求，充值上下限與自動加值未公布。 另取得 ToS v2026-10-12：§19.3 排除俄羅斯、白俄、敘利亞、中國大陸與香港（台灣不在清單，但未被正面列名，故 taiwan 仍為 Unknown）；促銷額度到期為「發放時指定日或發放後六個月較早者」，platform 頁未寫期限。 2026-11-11 12:12–12:14 重讀：折扣與贈額文案仍在、價格表仍印折扣價（DeepSeek V4.1 Flash 1017 input $0.20→$0.14、output $0.80→$0.56 per 1M tokens），官方 docs 全站無贈額與折扣字樣。11/12 起是否回原價，2026-11-15 記錄時仍未確認。",
+      "title": "Mango Inference：勿把舊 US$10 新戶贈額和七折算進 API 預算",
+      "summary": "現行公開平台只寫「Playground credits included」，未見舊 US$10 註冊額度或可抵 API 的承諾。公開模型價目也不再顯示舊七折：DeepSeek V4.1 Flash (1017) 每百萬 tokens 的輸入、快取輸入、輸出為 US$0.20／0.006／0.80，未稅。標準帳戶預付，歸零後停止服務。台灣商業或專業用戶先確認 API 餘額、台灣開通和付款方式，不要把 Playground 試用或歷史「1T」宣傳當現行額度。",
       "categories": [
-        "FREE",
-        "QUALIFICATION",
-        "HIGH-QUOTA"
+        "QUALIFICATION"
       ],
       "views": [],
       "setup_cost_usd": null,
@@ -31061,36 +31080,36 @@
       "regions": [],
       "verification": "Official",
       "usage_type": null,
-      "quota_classification": "HIGH BUT LIMITED",
+      "quota_classification": "UNKNOWN",
       "limited_confirmed": null,
       "usable_benefit_usd": null,
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
       "cancellation": null,
-      "usable_duration": "贈額到期＝發放時指定日期或發放後六個月較早者（ToS v2026-10-12 逐字「Promotional Credits expire on the earlier of the date stated at issuance or six (6) months after issuance.」）；platform 頁只寫 will expire after the stated validity period，未給期限。30% 折扣頁面稱至 11/11 但未列年份，2026-11-11 當日仍生效。",
-      "access_risk": "資格、容量及政策可能改變",
-      "verified_at": "2026-11-23T07:15:00+08:00",
+      "usable_duration": "現行條款 v2026-11-25 §11.1：已發放的促銷額度在指定日或發放後六個月較早者到期，付費額度自購買起 12 個月；不代表仍發 US$10。",
+      "access_risk": "公開頁沒有承諾現行 US$10 API 贈額；也未證個別帳戶不會獲贈。未核 Playground 點能否轉 API。零預付餘額會停請求，不要假設自動加值已啟用。",
+      "verified_at": "2026-12-03T02:08:55+08:00",
       "discovered_at": "2026-10-23T15:04:00+08:00",
       "announcement_at": "2026-10-17",
       "previous_limit": null,
-      "review_cadence": "weekly",
-      "next_review_at": "2026-11-30T09:00:00+08:00",
+      "review_cadence": "on_new_signal",
+      "next_review_at": null,
       "priority": "watch",
-      "verification_scope": "2026-11-23 07:08 實讀 Mango Inference 官網平台頁、定價頁、PyTorchKR 社群與文檔：官網平台頁已撤下「$10 in free credits when you sign up」及 11/11 期限橫幅，全站已無註冊送 US$10 額度之標示；模型定價卡片仍保留 -30% 折扣標籤與折後價格。",
+      "verification_scope": "2026-12-03 台北時間局部複核公開行銷、匿名 Chrome 定價、預付帳務及 11/25 條款；不證登入後贈額、台灣帳戶開通或實際付款。",
       "eligibility": {
         "service_availability": "依方案及產品範圍",
         "account_eligibility": "限商業或專業用途，須滿18歲及所在地成年年齡；代表企業者須有授權。",
-        "billing_country": "預付額度，付款由Stripe處理；台灣付款接受度未核。訂閱及保留容量等週期費用依約續扣至取消。",
-        "identity_residency": "正式條款（v2026-10-12 §19.3）排除俄羅斯、白俄、敘利亞、中國大陸、香港；台灣不在排除清單，但條款未正面列名可用，維持 Unknown。",
-        "terms_restrictions": "優惠每帳戶限一次，不可轉讓或兌現；重複或欺詐使用可撤銷。VPN不產生居住／身分／付款資格。",
-        "taiwan_note": "Unknown：ToS §19.3 排除清單不含台灣，但條款未正面列名可用；台灣帳戶與付款仍未核。"
+        "billing_country": "標準 API 預付；條款 §11.2 信用卡由 Stripe 處理，另有付費週期項目才按約續扣。台灣發卡機構接受度未核。",
+        "identity_residency": "v2026-11-25 §19.2–19.4 列制裁／禁運及額外司法管轄區的裁量限制；18 歲以上且已達所在地成年年齡。",
+        "terms_restrictions": "額度限用於帳戶的 Serverless 計費用量，不可轉讓或兌現；Playground 試用是否相通未證，不得繞過地區限制。",
+        "taiwan_note": "Unknown：現行條款未正面授權台灣，且 §19.3 保留拒絕註冊與地理管制；未驗證台灣帳戶及付款。"
       },
       "unknowns": [
-        "「Nov 11」的年份，以及逾 11/11 仍顯示折扣價是延長、頁面未更新或另有年份",
-        "US$10 贈額的發放條件、期限與是否須先綁付款方式（docs 全站 0 命中）",
+        "是否有個別新戶贈額、是否須先預付才取得 API 用量，以及 Playground credits 與 API 餘額是否共用",
+        "舊七折實際停止計費的日期；本輪只確定公開牌價不再顯示舊折扣",
         "充值上下限與自動加值",
-        "台灣帳戶與發卡機構接受度（ToS §19.3 排除清單不含台灣，但未正面列名）"
+        "台灣帳戶開通、發卡機構接受度及含稅成交金額"
       ],
       "sources": [
         {
@@ -31101,27 +31120,27 @@
         },
         {
           "url": "https://inference.mangoboost.io/terms-of-service",
-          "scope": "資格、促銷額度與受限地區（同日早前存證）",
-          "evidence": "2026-11-23 07:08 實讀確認：官方 platform 與 pricing 頁已撤下註冊送 $10 與 11/11 促銷橫幅，模型卡片仍顯示 -30% 劃線特價。",
-          "accessed_at": "2026-11-23T07:15:00+08:00"
+          "scope": "2026-11-25 生效條款：商業用途、額度效期、付款與地區裁量",
+          "evidence": "§1.2「solely for business and professional use」；§11.1「Paid Credits expire twelve (12) months after purchase. Promotional Credits expire on the earlier of the date stated at issuance or six (6) months after issuance.」§19.3「may decline to offer the Service in any other jurisdiction」；11/23 舊引證反映的是產品頁而非條款文字。",
+          "accessed_at": "2026-12-03T02:08:55+08:00"
         },
         {
           "url": "https://inference.mangoboost.io/docs/operations/credits-and-balance/",
-          "scope": "預付制、餘額歸零即拒服務、加值上下限未公布；docs 是否有贈額字樣（2026-11-11 重讀）",
-          "evidence": "2026-11-23 07:08 實讀確認：官方 platform 與 pricing 頁已撤下註冊送 $10 與 11/11 促銷橫幅，模型卡片仍顯示 -30% 劃線特價。",
-          "accessed_at": "2026-11-23T07:15:00+08:00"
+          "scope": "預付餘額、加值與餘額用罄",
+          "evidence": "「A zero balance stops service: requests are rejected until you top up.」加值上下限及是否有自動加值未公布。",
+          "accessed_at": "2026-12-03T02:08:16+08:00"
         },
         {
           "url": "https://www.mangoboost.io/platform/mango-inference",
-          "scope": "註冊贈額、折扣結束日、原價／折扣價對照與贈額不可轉讓／到期條款（2026-11-11 重讀）",
-          "evidence": "2026-11-23 07:08 實讀確認：官方 platform 與 pricing 頁已撤下註冊送 $10 與 11/11 促銷橫幅，模型卡片仍顯示 -30% 劃線特價。",
-          "accessed_at": "2026-11-23T07:15:00+08:00"
+          "scope": "現行 Playground 文案對照舊註冊贈額",
+          "evidence": "目前只寫「Playground credits included」，不承諾 US$10 或 API 抵扣。較早紀錄：原寫「$10 in free credits when you sign up」「30% off all models … through Nov 11」（不列年份）；11/23 已見贈額與期限橫幅下架，當時仍有折扣標籤。",
+          "accessed_at": "2026-12-03T02:08:16+08:00"
         },
         {
           "url": "https://inference.mangoboost.io/pricing",
-          "scope": "折扣客群與結束日文案（2026-11-11 重讀；價格表本次未載入）",
-          "evidence": "2026-11-23 07:08 實讀確認：官方 platform 與 pricing 頁已撤下註冊送 $10 與 11/11 促銷橫幅，模型卡片仍顯示 -30% 劃線特價。",
-          "accessed_at": "2026-11-23T07:15:00+08:00"
+          "scope": "匿名 Chrome 讀到渲染後的價目，非靜態 Loading pricing… 外殼",
+          "evidence": "DeepSeek V4.1 Flash (1017) 依序 input／cached input／output：$0.20／$0.006／$0.80 per 1M tokens；未見 -30% 標籤或折後價。「Prices are in US dollars and exclude tax.」「There is no subscription and no minimum spend.」",
+          "accessed_at": "2026-12-03T02:08:55+08:00"
         }
       ],
       "record_type": "watchlist",
@@ -31130,17 +31149,17 @@
         "additional_cost_usd": null,
         "eligibility_note": "VPN僅是網路情境；不授予身分、居住、門號或帳單資格。未推薦或操作跨區繞限制。"
       },
-      "status": "conditional",
-      "setup_cost_basis": "活動頁列註冊US$10額度；是否須付款方式及其他帳戶費用未核。",
+      "status": "unverified_redemption",
+      "setup_cost_basis": "公開 API 不收訂閱或最低消費，標準用量預付；新帳戶啟用 API 所需初始付款未核。",
       "priority_score": null,
       "priority_tier": null,
       "priority_note": "非機會紀錄（政策/待覆核），未評級",
       "legal_status": "not_verified",
       "expiry": {
-        "text": "限時七折在 platform 與 pricing 兩頁都寫「Nov 11」（未標年份），2026-11-11 重讀仍顯示折扣中；社群 US$100+ 儲值配對活動明列 10/31 截止、已結束；US$10 註冊贈額未公布到期日，明細只寫 will expire after the stated validity period",
+        "text": "歷史七折寫 Nov 11（未標年份）；2026-12-03 公開價目無該折扣。社群 US$100 起的儲值配對原寫 10/31 截止；均非現行可承諾福利。",
         "timezone": null
       },
-      "cost_note": "官方行銷頁（www.mangoboost.io/platform/mango-inference）寫「$10 in free credits when you sign up」與「30% off all models … through Nov 11」（未標年份、也未寫贈額到期日），但 inference.mangoboost.io 的 docs 全站沒有贈額或折扣字樣（credits-and-balance、billing-and-payments、models-and-pricing 等頁以 free credit／$10／30%／discount／promo 搜尋 0 命中），贈額目前只有行銷頁一種來源。按量計費、預付制：餘額歸零即拒絕請求（docs 逐字 requests are rejected until you top up），加值上下限與自動加值未公布。US$10 是贈額，不是月費減免；用完要自行加值。"
+      "cost_note": "標準帳戶按 token 價格從預付餘額扣抵，無訂閱及最低消費；公開價格未稅。Playground 試用不作為 API 入帳依據。"
     },
     {
       "id": "assemblyai-trial",
@@ -99043,7 +99062,7 @@
     {
       "id": "amd-radeon-token-factory-free-api",
       "title": "AMD Radeon Token Factory：中國站免費 OpenAI／Anthropic 相容推理 API",
-      "summary": "AMD Radeon Cloud 在中國站提供常開的 Token Factory 免費模型 API，走 OpenAI 相容介面並另接受 Anthropic Messages API（可接 Claude Code），官方逐字「It’s free and always on: get an API key and start sending requests」，不扣 GPU credits、不必先開實例。限制：每金鑰 30 RPM、每帳戶 20 RPM（60 秒滑動視窗）、每金鑰併發 8，另有以點數計的每日上限（數字未公布、台北時間 00:00 重置，即 UTC+8）。條款明定這是 trial／development 服務、不得放 production、不得轉售或轉供；會記錄 prompt 與輸出內容，保留約兩天、不用於訓練。中國站帳號走 AMD AI Developer Program，台灣能否註冊與使用未實證。",
+      "summary": "AMD Radeon Cloud 的 Token Factory 免費推理只在中國站，支援 OpenAI 與 Anthropic Messages 相容介面，不扣 GPU 實例 credits。典型每金鑰 30 RPM／併發 8、每帳戶 20 RPM；每日點數依帳戶而異，台北 00:00 重置，官方範例 10 不是統一額度或美元。AMD 文件列電郵也是註冊途徑，未證台灣用戶一定能開通取金鑰。限測試與開發，禁止正式環境、轉供及處理敏感資料；原廠會短期留存提示與輸出。",
       "categories": [
         "FREE",
         "BETA-ACCESS"
@@ -99060,7 +99079,7 @@
       "savings_usd": null,
       "valuation_scenario": null,
       "effort_minutes_max": 20,
-      "effort_basis": "註冊中國站 AMD AI Developer Program 帳號後在 console 取金鑰，改 base URL 即可用 OpenAI SDK 呼叫，約 15–20 分鐘。",
+      "effort_basis": "已核准中國站帳號取金鑰並設定客戶端的估計；未計註冊驗證或人工審核。",
       "taiwan": "Unknown",
       "regions": [],
       "verification": "Official",
@@ -99069,23 +99088,23 @@
       "limited_confirmed": true,
       "cancellation": "無付費訂閱、無需付款資料；停止呼叫即可，金鑰可由 console 輪替或撤銷。",
       "usable_duration": "官方稱 always on，但可隨時變更、暫停或終止；未公布結束日。",
-      "access_risk": "不得用於 production、不得轉售或轉供他人（含代理、gateway）；每日點數上限未公布，用罄回 429；prompt 與輸出會被記錄約兩天，禁止送入個資或機密；模型由平台挑選並隨時更換。",
-      "verified_at": "2026-11-23T01:14:14+08:00",
+      "access_risk": "不得用於 production、不得轉售或轉供；每日點數用罄回 429，帳戶配額可變。部分新帳戶須審核完才拿得到金鑰。提示與輸出通常留存兩天；不要送入個資或機密。",
+      "verified_at": "2026-12-03T02:13:49+08:00",
       "discovered_at": "2026-11-16T18:44:00+08:00",
       "announcement_at": null,
       "previous_limit": null,
-      "review_cadence": "weekly",
-      "next_review_at": "2026-11-30T09:00:00+08:00",
+      "review_cadence": "monthly",
+      "next_review_at": "2027-01-03T09:00:00+08:00",
       "eligibility": {
         "service_availability": "Token Factory 僅在 Radeon Cloud 中國站提供；全球站（radeon-global.anruicloud.com）只有 GPU 實例。",
-        "account_eligibility": "需中國站 AMD AI Developer Program 帳號才拿得到金鑰；同一人僅能有一個帳號與一把金鑰。",
+        "account_eligibility": "僅認中國站 AMD AI Developer Program 帳號。官方 FAQ 列手機、電郵或第三方帳號為建立途徑，仍需驗證且可能審核；一人一號一金鑰。",
         "billing_country": "官方稱免費且不扣 credits；文件未要求付款資料，也未列可用國家清單。",
         "identity_residency": "文件未列居住地或國別限制，但服務掛在 developer.amd.com.cn，台灣帳號能否完成註冊與驗證未實證。",
         "terms_restrictions": "限評估、實驗、學習、demo、hackathon 與開源開發；禁止 production 與高可用用途；禁止轉售、轉供、多帳號（含 email 別名）與自動化註冊；禁止處理個資、健康、財務等敏感資料。",
         "taiwan_note": "Unknown：文件沒有國別排除文字，但 Token Factory 只在中國站，台灣能否註冊取金鑰未實測。"
       },
       "unknowns": [
-        "每日點數上限的實際數字與對應 token 量",
+        "實際帳戶每日點數、各模型點數換算及可供應量；範例 10 pts 不可用於估算",
         "台灣帳號能否完成中國站註冊、驗證並取得金鑰",
         "中國站是否有未記載的地區封鎖或實名要求",
         "可用模型清單會隨平台更換，長期穩定性未知"
@@ -99098,7 +99117,7 @@
         "additional_cost_usd": null,
         "eligibility_note": "文件未以國別限制存取；未建議或操作以 VPN 變更地區。"
       },
-      "verification_scope": "2026-11-23 01:14 實讀介紹、指南與速率限制頁，確認中國站免費 OpenAI/Anthropic Messages 相容 API 在線，雙層限制 30 RPM/Key 與 20 RPM/帳戶，每日重置。",
+      "verification_scope": "2026-12-03 台北時間局部核對中國站限定、註冊文件、配額欄位與用途；未登入、取金鑰或呼叫 API，不證台灣可完成驗證。",
       "sources": [
         {
           "url": "https://amd-aim.github.io/radeon-cloud-docs/introduction/",
@@ -99120,6 +99139,20 @@
           "scope": "用途限制、禁轉售、記錄內容與保留期（Last updated 2026-09-10）",
           "evidence": "「Token Factory is offered by the AMD developer community as a trial and development service」「Do not put a production workload behind these endpoints.」「You may not resell, sublicense, or otherwise provide access to these endpoints, whether for money or not.」；「We log API requests, including the content of prompts and model outputs」「currently two days」「We do not train models on your data」；「Process personal, health, financial, or otherwise sensitive data」列為禁止用途。",
           "accessed_at": "2026-11-23T01:14:14+08:00"
+        },
+        {
+          "url": "https://amd-aim.github.io/radeon-cloud-docs/api/usage/",
+          "label": "Usage and quota",
+          "scope": "按帳戶回報真實每日配額；範例不是統一福利",
+          "evidence": "「The numbers above are an example」「they differ between accounts and change over time.」`daily_cost_limit_usd` 雖有 _usd 後綴，實際以 Token Factory 點數計，不是美元或 GPU credits。",
+          "accessed_at": "2026-12-03T02:13:49+08:00"
+        },
+        {
+          "url": "https://developer.amd.com.cn/developer-program-intro",
+          "label": "AMD AI 開發者計畫 FAQ",
+          "scope": "中國站帳戶註冊替代途徑與帳戶風控",
+          "evidence": "「通过手机、邮箱或第三方合作账户免费创建」；「对异常IP、设备、注册频率或批量注册行为，平台可限制注册」。主站直接讀取逾時，經轉讀讀取公開正文；未測表單送件。",
+          "accessed_at": "2026-12-03T02:13:49+08:00"
         }
       ],
       "priority_score": 18.1,
@@ -111171,29 +111204,25 @@
       ]
     }
   ],
-  "latest_research_at": "2026-12-03T01:17:30+08:00",
+  "latest_research_at": "2026-12-03T02:18:37+08:00",
   "last_research_run": {
-    "started_at": "2026-12-03T01:05:50+08:00",
-    "completed_at": "2026-12-03T01:17:30+08:00",
+    "started_at": "2026-12-03T02:05:47+08:00",
+    "completed_at": "2026-12-03T02:18:37+08:00",
     "reviewed_ids": [
-      "chatgpt-dots",
-      "felo-standard-free-new-user-daily-two-hundred-campaign",
-      "taipei-tvdi-free-ai-vocational-training-116h1"
+      "cloudflare-ai-search-monthly-included-november-billing",
+      "mango-inference-community",
+      "amd-radeon-token-factory-free-api"
     ],
-    "new_ids": [
-      "microsoft-365-copilot-business-nonprofit-addon-18"
-    ],
+    "new_ids": [],
     "attempted_failed_ids": [],
-    "unreviewed_existing_count": 1307
+    "unreviewed_existing_count": 1308
   },
-  "generated_at": "2026-12-03T01:17:30+08:00",
+  "generated_at": "2026-12-03T02:18:37+08:00",
   "reviewed_ids": [
-    "chatgpt-dots",
-    "felo-standard-free-new-user-daily-two-hundred-campaign",
-    "taipei-tvdi-free-ai-vocational-training-116h1"
+    "cloudflare-ai-search-monthly-included-november-billing",
+    "mango-inference-community",
+    "amd-radeon-token-factory-free-api"
   ],
   "attempted_failed_ids": [],
-  "new_ids": [
-    "microsoft-365-copilot-business-nonprofit-addon-18"
-  ]
+  "new_ids": []
 }
