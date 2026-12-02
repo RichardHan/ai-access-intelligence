@@ -9869,3 +9869,25 @@ R 為 10 個已實質更新的局部複核 ID，整筆核實、整筆追查失�
 4. 上輪未解仍包括 `google-ai-professional-certificate-tw-pro-3mo` 台灣舊連結、`adobe-firefly-twelve-month-model-promotion` 台灣黑五續費、`adobe-creative-cloud-nonprofit-techsoup-tw` 第二年實價與點數、`ncu-nstc-robotics-talent-training-2026` 文件提交與收窗；沿上一節入口和時點，無新訊號不刷新。
 
 口徑：四筆既有研究佇列（3 筆有實質更新的局部成功、1 筆僅交接不計 R），兩筆既有 ID 在新案探索去重、不算 R。整筆核實、僅日期更新、移除、新增、整筆追查失敗皆 0；R／A／attempted 互斥，U=N−R，來源重試不重複計 ID。`verified_at` 依 repo 的批次契約與 `verification_scope` 成對標示局部成功，不是整張卡保證。本輪主模型 `openai-codex/gpt-6.2-sol`；三位 omp `task` 唯讀 `scout`（`litellm/deepseek-flash-gmi:medium`）均完成。主編用 `read`、`web_search`、Python/Playwright 查來源，未登入供應商、提交、領取或付款。發布門檻為 `make check`、`make check-ui`、代表卡片、同 SHA Frontend QA、Pages 與公開資料／卡片。無排程。
+
+## 2026-12-02 08:05–08:09 Asia/Taipei｜N=1,300 · R=4 · A=0 · U=1,296 · attempted=0
+
+起點 `main`／`e91fc35b4cba7b557a97bb44e6765fd884cbe70b` 與 `origin/main` 同步，remote `RichardHan/ai-access-intelligence`；無 AGENTS.md、開放 PR、主線保護或 rules，Pages 由 main 根目錄發布。前版 Frontend QA 46768245694、Pages 46768244137 成功。保留未追蹤 `omp-maintenance-prompt.md`；08:07:22 取鎖，寫前核四檔雜湊。起始 3,348 歷史事件／1,234 ID；可行動 1,144、複核到期 180、七日內硬期限 24、過硬期限未結案 0。高風險粗篩 218，與到期交集 62：非結案且非 `on_new_signal`，取七日內／已過硬期限、衝突或限地狀態、暫時不限量、或摘要／費用／存取含續費、儲值、轉正等詞，含否定非逐案判定。首來源國科會 22、AWS 17、Kaggle 16 居前；FREE 961、QUALIFICATION 733（可重疊）。本輪探索獨立開源維護者算力，不重刷 GitLab 教育、Luma、臺大論壇、Firefly、語音兩案及尚未到時的 Runway。
+
+**主問題：台灣創作者要用 fal FLUX 3 Max 編 API 影片預算，廣告六折是否真是同端點費率，Sandbox 免費生成能否抵？** 舊卡寫「50% 折扣 11/22 結束、11/23 台北 07:59 恢復原價」，舊 scope 才記六折廣告。暫不計優惠；若兩個端點都報六折，或 Sandbox 條款寫明能跨 API，才推翻。
+
+- `fal-flux3-max-five-daily-sandbox`：文字／圖片轉影片 [模型文件](https://fal.ai/models/blackforestlabs/flux-3-max/text-to-video/llms.txt)同列「From Nov 23 through Dec 7, 2026 (UTC) … 35% off at $0.1105/s for 720p」，「Regular rates … resume Dec 8 at 00:00 UTC」（台北 08:00）。[生成器](https://fal.ai/flux-video)還列「40% off until December 7」、US$0.102／秒、無時區；[平台價目](https://fal.ai/pricing.md)仍列 US$0.085，但指向 llms.txt 查 exact current price。先按原價 US$0.17／秒估，核端點費率後再承諾成本。[Sandbox 文件](https://fal.ai/docs/documentation/model-apis/sandbox.md)明寫「cannot be used through the API or Workflows」，匿名橫幅 6 次未指名模型。08:07:52 正式 Pricing API 匿名 401（文件要求金鑰；先前網站路徑 404）；實扣無法核，記局部失敗、不算整筆失敗。歷史記錄的是文件排定窗口，不是實扣或網頁更新日。
+- `zai-free-flash-api-models`：[定價](https://docs.z.ai/guides/overview/pricing)三款仍四欄 Free；[Key Guide](https://docs.z.ai/devpack/notice/api-key-management.md)明列 10/16 起「the key type determines how calls are billed」，Standard 不扣 Coding Plan；舊 Compatible key 用標準端點也走標準帳務。[Quick Start](https://docs.z.ai/guides/overview/quick-start.md)「top up if needed」不證零餘額可用，設定費改未知，不是改模型售價；台灣未列禁用不代表開通。新增首次找到、已有生效日的歷史切分。
+- `yuanta-securities-gemini-enterprise-six-months-2026`：[活動辦法](https://www.yuanta.com.tw/file-repository/content/gemini_enterprise/index.html)允許符合條件的重開戶者。需三筆合格成交、IPO 募集 ETF 不計；有抽獎及早鳥資格仍最多領一份。紙本簽收須 1/13 前，早於 1/15 預計通知上限；連結須簽收後才發。已有交易需求者先問名額、費用與簽收安排，不宜為贈品交易；期滿不能自費續訂。不是本輪政策變更。
+- `langwatch-developer-free-fiftyk-terms-conflict`：[定價](https://langwatch.ai/pricing)「free forever」與[條款](https://langwatch.ai/legal/terms-conditions)「14-day free trial to new users」仍未調和；Growth 的 Try for Free 按鈕不證 Developer 豁免。trace 14 天遮蔽是另一回事。[Data Privacy](https://langwatch.ai/docs/platform/data-privacy.md)補出 Growth 管理員接受後 Strict 模型每百萬字元 US$0.50 未含 VAT，「A gateway budget … does not cap it」；Essential 不收模型費，未接受價格的規則式 Strict 也不是按字元收費。未定位政策生效日、未查台灣帳務或實際停權。
+
+**探索（0 新增）：** AWS 開源贈額維持 11/30 交接觀察：[公告](https://aws.amazon.com/blogs/opensource/aws-cloud-credits-for-open-source-projects-affirming-our-commitment/)列 OSI、非單一廠商主導或 VC 支持，12 月仍審查但不發點；[表格](https://opensourcecreditsapplicationform.s3.us-east-2.amazonaws.com/AWS+Open+Source+Credits+Application+Form.xlsx)有 Country/Region、年度贈額、僅指定專案。[促銷條款](https://aws.amazon.com/awscredits/)只抵指定服務、Marketplace 原則排除；不證台灣帳戶或 Bedrock／GPU 指定費用。GitHub Fund 的 Sponsors 居住地門檻不是 Copilot 維護者福利，公開 repo 標準 runner 免費也不等於推論贈額；台灣居住資格未見納入。DigitalOcean [舊入口](https://www.digitalocean.com/open-source/credits-for-projects)轉首頁，無可申請路徑，未用第三方宣布作官方終止證據。要找可支付 fal 的福利，查既有 `fal-open-source-research-grant`，不建重複卡。
+
+**下輪依決策價值：**
+
+1. `fal-flux3-max-five-daily-sandbox`：日查生成器與兩端點 llms.txt 是否同價；12/08 台北 08:00 後確認恢復原價與廣告移除；帳戶價只在具名公開說明或讀者自己的帳務資料可核時更新。
+2. `langwatch-developer-free-fiftyk-terms-conflict`：日追 §3.2 是否加入 Developer 例外、SDK／OTel 是否明列授權；Strict 待帳務文件改價或改預算範圍。Z.ai 回月輪替，Quick Start／FAQ 明列零餘額、首儲或速率則提前。
+3. `yuanta-securities-gemini-enterprise-six-months-2026`：查活動頁額滿或簽收補充；尾段日查，12/31 後查延期再結案、01/02 查名單、01/13 前核通知安排。`runway-black-friday-first-year-2026` 12/02 15:59 後查前輪條款有無展延。
+4. AWS OSS：等 1 月具名核發、個人／台灣帳戶及 Bedrock 或 EC2 GPU 哪項 SKU 可抵；查原申請表或 Eligible Services 書面更新。GitHub 只等 Sponsors 增列台灣，DigitalOcean 等官方重開。前輪 Google AI Pro 憑證、Firefly／TechSoup、中央大學沿原證據入口，不刷新。
+
+口徑：4 個既有 ID 均為有實質修正的局部複核；整筆核實、僅日期、新增、移除、整筆失敗皆 0。R／A／attempted 互斥，U=N−R；來源重試不重複計 ID。保留所有 ID、`discovered_at` 及既有歷史，追加兩筆定日文件事件。主模型 `openai-codex/gpt-6.2-sol`，omp `task` 三位唯讀 `scout`（`litellm/deepseek-flash-gmi:medium`）均完成。主編用 `read`、`web_search`、curl；未登入供應商、申請、領取或付款。發布驗收為 `make check`、`make check-ui`、代表卡片、同 SHA Frontend QA 與 Pages、公開資料及卡片。無排程。

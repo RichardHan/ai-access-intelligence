@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-02T07:10:43+08:00",
-  "scope": "2026-12-02 07:05–2026-12-02 07:10 Asia/Taipei 局部複核 3 筆，新增 0 筆，整筆追查失敗 0 筆，其餘 1,297 筆既有紀錄未完成本輪複核。GitLab 教育版不附 AI 點數；Luma 試用產出限內部評估；臺大論壇公函列 8 小時公務人員學習時數。",
+  "updated_at": "2026-12-02T08:09:31+08:00",
+  "scope": "2026-12-02 08:05–2026-12-02 08:09 Asia/Taipei 局部複核 4 筆，新增 0 筆，整筆追查失敗 0 筆，其餘 1,296 筆既有紀錄未完成本輪複核。fal FLUX 3 Max 模型文件標 65 折，宣傳頁仍標 6 折；Sandbox 免費點數不能抵 API。Z.ai 指定 Flash 標價免費，不保證零餘額可用。",
   "offers": [
     {
       "id": "adobe-creative-cloud-nonprofit-techsoup-tw",
@@ -23610,7 +23610,7 @@
     {
       "id": "langwatch-developer-free-fiftyk-terms-conflict",
       "title": "LangWatch Developer每月5萬events：永久免費與14日試用衝突",
-      "summary": "官方定價頁與服務條款（ToS）依然存在不可調和的法規衝突：定價頁與文檔 FAQ 明確保證 Developer 方案『free forever』、『50k events / month』、『No credit card required』；但法律條款（Last updated 2026-09-22）仍明訂『LangWatch offers a 14-day free trial ... subscription will be suspended until upgraded to a paid package at the end of the free trial』，且條款第 6 條禁止任何 script/bot 等自動化存取。定價頁的 14-day data access 經文檔釐清係指『資料保存 49 天但超過 14 天之 trace 內容遮蔽』，與條款之 14 天停權試用是完全不同的概念。此外，免費組織之 Instant Evals 僅提供全組織終身 $1 額度，耗盡即拒絕服務。",
+      "summary": "LangWatch Developer 定價列免卡、永久免費、每月 5 萬 events；條款 §3.2 卻寫新使用者試用 14 天後停權，未明示只適用 Growth。14 天資料存取是 trace 內容遮蔽，不是帳戶試用期；文件列 Free 預設保留 49 天。Instant Evals 免費額為全組織合計 US$1，非每月。Growth 管理員若同意啟用 Strict 個資遮蔽模型，按字元另計，不受 Gateway 預算上限約束；不是所有遮蔽都收費。",
       "categories": [
         "FREE"
       ],
@@ -23633,13 +23633,13 @@
       "valuation_scenario": null,
       "cancellation": "依條款 §8.2 終止與資料處理；免費層實際取消入口與資料保留期另核。",
       "usable_duration": "定價頁稱 50k events／月、免費永久；條款稱 14 天試用。兩者衝突未解。",
-      "access_risk": "events不是獨立對話數，含spans/logs/metrics和評估步驟；Instant Evals的US$1免費預算為組織總額非每月。",
-      "verified_at": "2026-11-23T01:15:00+08:00",
+      "access_risk": "events 包含 spans、logs、metrics 和評估步驟，不等於對話數。Growth 管理員同意選用 Strict 個資遮蔽模型後，每百萬字元 US$0.50（未含 VAT，歐元帳單 €0.425），無每月免費量、Gateway 預算不封頂；Essential 不收模型費。",
+      "verified_at": "2026-12-02T08:09:02+08:00",
       "discovered_at": "2026-10-28T00:07:36+08:00",
       "announcement_at": null,
       "previous_limit": null,
-      "review_cadence": "weekly",
-      "next_review_at": "2026-11-30T09:00:00+08:00",
+      "review_cadence": "daily",
+      "next_review_at": "2026-12-03T08:00:00+08:00",
       "priority": "watch",
       "status": "conflicting_official_usage_claims",
       "legal_status": "not_verified",
@@ -23652,7 +23652,7 @@
         "taiwan_note": "Unknown：公開頁面不證台灣註冊或永久免費資格；法律未核。"
       },
       "unknowns": [
-        "14 天後帳戶是否真的被暫停",
+        "14 天試用是否只適用有 Try for Free 按鈕的 Growth；未見 Developer 例外，未查實際停權",
         "50k events/月超量行為（硬停或計費）",
         "SDK/OTel 送事件與條款 §14.1(6) 自動化禁令之關係",
         "台灣使用者之準據法與管轄影響",
@@ -23676,13 +23676,19 @@
           "scope": "14 天試用條款與自動化禁令（Last updated 2026-09-22，2026-11-16 重讀）",
           "evidence": "2026-11-16 重讀仍逐字：「LangWatch offers a 14-day free trial to new users of the Platform. The account will not be charged and the subscription will be suspended until upgraded to a paid package at the end of the free trial.」；§14.1「(6) you will not access the Platform through automated or non-human means, whether through a bot, script or otherwise」；未見與定價頁「free forever」協調的條文。",
           "accessed_at": "2026-11-23T01:15:00+08:00"
+        },
+        {
+          "url": "https://langwatch.ai/docs/platform/data-privacy.md",
+          "scope": "Growth 的 Strict 個資遮蔽模型、費率與除外",
+          "evidence": "「monthly, as its own line on a Growth plan」「A gateway budget … does not cap it」「Essential never calls the model and is never charged」；管理員接受價格才計費，規則式 Strict 未同意轉用則不收模型費，另有組織含用例外。",
+          "accessed_at": "2026-12-02T08:09:02+08:00"
         }
       ],
       "record_type": "watchlist",
       "priority_score": null,
       "priority_tier": null,
       "priority_note": "非機會紀錄（政策/待覆核），未評級",
-      "verification_scope": "2026-11-23 01:15 實讀定價頁、文件與 2026-09-22 條款，確認 Developer 方案永久免費 50k events/月與條款 14 天試用停權及非自動化矛盾持續。"
+      "verification_scope": "2026-12-02 局部核對 Developer 標價、試用及 trace 遮蔽差異、Instant Evals，及 Growth 選用 Strict 模型的另計費條件；未核台灣帳務或實際停權。"
     },
     {
       "id": "google-gemini-academy-taiwan-educators-workshop-watch",
@@ -46768,12 +46774,12 @@
     {
       "id": "zai-free-flash-api-models",
       "title": "Z.ai：指定 Flash 模型免費，非全系列 Flash",
-      "summary": "官方定價頁 2026-11-09 仍把 GLM-4.7-Flash、GLM-4.5-Flash（文字）與 GLM-4.6V-Flash（視覺）的輸入、快取輸入、快取儲存與輸出四欄全標 Free，且未寫截止日。名稱有 Flash 不等於免費：GLM-5.3-Flash 每 M tokens 收 $0.15/$0.50、GLM-5.3-FlashX $0.37/$1.25、GLM-4.7-FlashX $0.07/$0.4、GLM-4.6V-FlashX $0.04/$0.4，全部要付費。工具另計：Web Search 每次 $0.01、GLM-Image 每張 $0.015，Cached Input Storage 只標「Limited-time Free」，不是永久。免費 token 不等於免費併發——官方文件沒有任何 TPM/RPM 或每日次數，FAQ 只叫你登入 console 的 rate-limits 頁看自己帳戶的限額。台灣方面，2026-04-14 版 ToU 的禁用地區清單仍只有伊朗、北韓、古巴、克里米亞、頓內茨克、扎波羅熱，未列台灣；但未實測台灣註冊流程與免費模型是否需要先儲值。",
+      "summary": "標準 Model API 的 GLM-4.7-Flash、GLM-4.5-Flash（文字）與 GLM-4.6V-Flash（視覺）四個 token／快取欄位全標 Free；GLM-5.3-Flash、FlashX 不能依名稱判定免費。Web Search 每次 US$0.01 另計。2026-10-16 起新建金鑰依類型分開計費，舊 Compatible 金鑰另依端點與帳戶歷史。標價為零不代表零餘額可呼叫；上量前先查完整模型 ID、金鑰類別與帳戶速率。",
       "categories": [
         "FREE"
       ],
       "views": [],
-      "setup_cost_usd": 0,
+      "setup_cost_usd": null,
       "recurring_cost_usd": null,
       "effort_minutes_max": 20,
       "effort_basis": "分析估計閱讀與基本設定5–20分鐘；不含審核、程式整合或實際部署，未操作。",
@@ -46791,21 +46797,21 @@
       "valuation_scenario": "僅在已有實際需求且符合資格時抵用；未估宣傳額為保證價值。免費分母為0時效益成本比不適用。",
       "cancellation": "未核自動續費；未登入或啟用。",
       "usable_duration": "目前價目，未列截止",
-      "access_risk": "資格、額度或政策可能改變；試用耗盡及效期後可能失去存取。",
-      "verified_at": "2026-11-23T02:16:00+08:00",
+      "access_risk": "即使已訂 Coding Plan，Standard key 選到付費模型或工具仍可扣標準 API 餘額；免費模型是否可在零餘額下啟用未核。",
+      "verified_at": "2026-12-02T08:09:23+08:00",
       "discovered_at": "2026-10-24T13:00:41+08:00",
       "announcement_at": null,
       "previous_limit": null,
-      "review_cadence": "weekly",
-      "next_review_at": "2026-11-30T09:00:00+08:00",
+      "review_cadence": "monthly",
+      "next_review_at": "2027-01-02T08:00:00+08:00",
       "priority": "watch",
       "eligibility": {
-        "service_availability": "公開 API 文件與定價頁可讀；免費模型無須付費即可用，實際額度以帳戶 console 顯示為準。",
-        "account_eligibility": "需註冊 Z.ai 開發者帳戶取得 API key；非 Coding Plan 或網頁聊天額度。",
+        "service_availability": "指定模型標價為零，實際開通、零餘額呼叫與速率未核。",
+        "account_eligibility": "一般 API 新建 Standard API Key；Coding Plan 個人及團隊有獨立金鑰。舊 Compatible key 在標準端點仍走標準帳務。",
         "billing_country": "免費模型標價 0；若要儲值，FAQ 明說信用卡 3DS 驗證不支援，台灣發卡實際成功率未核。",
         "identity_residency": "ToU 採負面表列（僅禁伊朗、北韓、古巴、克里米亞、頓內茨克、扎波羅熱），台灣不在其中；無正面支援國家清單。",
         "terms_restrictions": "不得偽造身分、不得為制裁名單對象或軍事用途提供服務；未操作繞過限制。",
-        "taiwan_note": "本輪改判 Yes 的唯一依據是 2026-04-14 版 ToU 的禁用地區負面表列未含台灣（清單與上輪相同），屬官方條款層級而非『網站在台灣打得開』；但仍未實測台灣註冊與免費模型呼叫，付款成功與否、門號要求屬未知，不等於保證零摩擦。"
+        "taiwan_note": "Yes：2026-04-14 條款負面地區清單未列台灣；這不是正面支援清單，台灣註冊、門號、零餘額呼叫與信用卡儲值未核。"
       },
       "unknowns": [
         "免費模型的實際 TPM/RPM、併發與是否有每日上限（docs 無數字，僅指向 console 個人頁）",
@@ -46836,6 +46842,18 @@
           "scope": "禁用地區清單是否含台灣、制裁與出口管制（2026-11-14 重讀）",
           "evidence": "2026-11-14 重讀：仍為「Last Update: April 14, 2026」；「You confirm that you are not located in the following regions: Iran, North Korea, Cuba, Crimea, Donetsk, or Zaporizhzhia.」與第 6 項禁為上述地區之人或實體使用；全文 Taiwan 出現 0 次。；較早紀錄：2026-11-09 直讀（Last Update: April 14, 2026）：第 X 節第 3 項『You confirm that you are not located in the following regions: Iran, North Korea, Cuba, Crimea, Donetsk, or Zaporizhzhia.』；第 6 項禁將服務用於上述地區之人或實體。全文未出現 Taiwan。",
           "accessed_at": "2026-11-23T02:16:00+08:00"
+        },
+        {
+          "url": "https://docs.z.ai/devpack/notice/api-key-management.md",
+          "scope": "2026-10-16 公告及生效：新舊 API 金鑰的帳務",
+          "evidence": "「For Standard and Coding Plan keys created from October 16 onward, the key type determines how calls are billed.」Standard 不扣 Coding Plan；舊 Compatible key 用標準端點也走餘額／用量包，其他端點另依帳戶歷史。",
+          "accessed_at": "2026-12-02T08:08:01+08:00"
+        },
+        {
+          "url": "https://docs.z.ai/guides/overview/quick-start.md",
+          "scope": "標準 API 的儲值開通",
+          "evidence": "「Access Billing Page … to top up if needed.」未明示零餘額可呼叫免費模型，也未說每位使用者必須先儲值。",
+          "accessed_at": "2026-12-02T08:08:01+08:00"
         }
       ],
       "record_type": "opportunity",
@@ -46844,12 +46862,12 @@
         "additional_cost_usd": null,
         "eligibility_note": "換IP不授予居住、付款或帳戶資格；未操作VPN或推薦繞限制。"
       },
-      "priority_score": 23.8,
+      "priority_score": 23.3,
       "priority_tier": "S",
-      "priority_note": "官方來源·已核實列明主張·零設定費·台灣Yes·≤20分鐘",
+      "priority_note": "官方來源·已核實列明主張·費用未知·台灣Yes·≤20分鐘",
       "legal_status": "not_verified",
       "status": "active_verified",
-      "verification_scope": "2026-11-23 02:11 實讀定價文檔，確認僅指定 GLM-4.7-Flash、GLM-4.5-Flash、GLM-4.6V-Flash 標為 Free，其餘 GLM-5.3 及 FlashX 均為付費模型。"
+      "verification_scope": "2026-12-02 局部核對三款模型標價、10/16 金鑰帳務切分、Quick Start 儲值文字及條款地區清單；未核零餘額開通及個別速率。"
     },
     {
       "id": "zai-flash-night-campaign-ended",
@@ -64479,8 +64497,8 @@
     {
       "id": "fal-flux3-max-five-daily-sandbox",
       "status": "terms_conflict",
-      "title": "fal FLUX 3 Max：sandbox 免費次數由介面動態顯示（2026-11-16 仍 6 次），50% 折扣 11/22 結束、11/23 台北 07:59 恢復原價",
-      "summary": "sandbox 的 FLUX 3 Max 免費生成次數仍無官方公告值：2026-11-14 頁首由伺服器輸出「6 free generations today. No account needed.」（11-09 為 7，11-10、11-11、11-14、11-16 皆 6），官方 sandbox 文件只寫「Sandbox occasionally offers free credits for specific models」，全篇無 daily／reset／24 hour 字樣，也未定義判給規則。折扣結束日維持以模型 llms.txt 為權威：11/8 00:00 UTC 至 11/22 為 50% 折（720p US$0.085／秒、1080p US$0.145／秒），「Regular rates … resume on November 23, 2026 at 00:00 UTC」，即台北時間 11/23 07:59 起恢復原價；2026-11-14 記錄時仍在折扣窗內。landing 頁 /flux-3-max 自標「Information updated as of November 10, 2026」卻仍寫「50% off until November 21」，仍是差一日的未同步文案。原 /flux-video 頁本次已改為 FLUX 3 Max 生成器頁（200，標題「Flux Video Generator | FLUX 3 Max AI Video」），先前的「Launch discounts are running until December 31」字樣已不在頁面上，第三種說法消失。",
+      "title": "fal FLUX 3 Max：API 模型文件 65 折、宣傳頁 6 折；Sandbox 免費額不能抵 API",
+      "summary": "fal 的文字／圖片轉影片模型文件均列 2026-11-23 至 12-07（UTC）65 折，720p 每秒 US$0.1105；生成器宣傳頁仍寫 6 折、US$0.102，平台定價表還列 US$0.085。平台定價文件指向各模型 llms.txt 查現價，不等於實扣。台灣創作者先按 720p 原價每秒 US$0.17 估，核對帳戶端點費率再承諾成本。只想試生成，可查看該模型是否顯示免費；Sandbox／Playground 免費點數或券不能抵 API 或 Workflows。",
       "categories": [
         "VALUE-DEAL"
       ],
@@ -64489,47 +64507,47 @@
       ],
       "setup_cost_usd": null,
       "recurring_cost_usd": null,
-      "cost_note": "免費額度內 US$0；付費按秒計，須登入並儲值 credits（服務條款第 8 條），可用信用卡或 ACH，價格未含稅。折扣結束日以模型 llms.txt 為準：11/8 00:00 UTC 至 11/22 五折（720p US$0.085／秒、1080p US$0.145／秒），11/23 00:00 UTC 起恢復原價（720p US$0.17、1080p US$0.29）；landing 頁仍寫 11/21，原 /flux-video 的 12/31 說法已消失。",
+      "cost_note": "65 折按生成秒數，720p／1080p／2K／4K 分別 US$0.1105／0.1885／0.26／0.52 每秒。720p 10 秒為 US$1.105；公示原價依序 US$0.17／0.29／0.40／0.80 每秒。一般 Model API 從預付額扣，未核實扣或台灣付款。",
       "effort_minutes_max": null,
       "taiwan": "Unknown",
       "regions": [],
       "verification": "Official",
-      "usage_type": "限時 Playground、Sandbox；登入亦可用 fal Agent，API 另計",
+      "usage_type": "Sandbox／Playground 免費額限指定模型；Model API 按成品秒數另計",
       "quota_classification": "UNKNOWN",
       "limited_confirmed": true,
-      "quota_details": "現行可證（2026-11-14 13:10 讀原始 HTML）：/sandbox 橫幅「6 free generations today. No account needed.」，未載模型範圍；官方 sandbox 文件只寫「Sandbox occasionally offers free credits for specific models」「Free credits come from: Global campaigns (available to all users); User-specific grants」，全篇無 daily／reset／24 hour 字樣。FLUX 3 Max 官方模型頁與付費流程均要求登入並加值。付費：50% 期 720p US$0.085／秒（原價 US$0.17），llms.txt 為價格權威。",
+      "quota_details": "2026-12-02 匿名 Sandbox 首頁顯示 6 次免費且免帳號，但未指定 FLUX 3 Max。文件只說偶爾向指定模型送免費額，含全站活動及個別授予；沒有固定每日額或重置時刻，請查所選模型的 Free 標記。",
       "usable_benefit_usd": null,
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
-      "cancellation": "活動頁稱按秒付費無訂閱；超額或結束後需付費，是否先確認或硬停未實測。",
-      "usable_duration": "sandbox 免費生成次數由介面動態輸出（11-09 為 7、11-10／11-11／11-14 為 6），官方文件只寫 occasionally offers free credits，未定義每日重置；50% 折扣至 2026-11-22（含當日），台北時間 11/23 07:59 起恢復原價。",
-      "access_risk": "付費 50% 折扣需登入並加值；免費 sandbox 次數無公告值、隨時可變，且免費 credit 只能在 Sandbox／Playground 用，不能走 API 或 Workflows。",
-      "verified_at": "2026-11-23T06:10:00+08:00",
+      "cancellation": "生成器按成品秒數計費、無訂閱；一般 API FAQ 稱預付額低於帳戶鎖定門檻時拒絕請求，個別門檻未核。",
+      "usable_duration": "模型文件列 2026-11-23 至 12-07（UTC）；2026-12-08 00:00 UTC（台北 08:00）起恢復原價。此為折扣換檔，非整項服務到期。宣傳頁只列 12/7、無時區。",
+      "access_risk": "三份官方公開資料列不同單價；儲值或批量生成前核對帳戶端點。Sandbox 顯示免費不代表 API 免費。",
+      "last_review_attempt_at": "2026-12-02T08:07:52+08:00",
+      "last_review_attempt_reason": "局部：正式 Pricing API 匿名 HTTP 401（需 API key；先前嘗試的網站路徑 404）。以模型文件、生成器與平台定價核公開主張；未登入，實扣待帳戶報價。",
+      "verified_at": "2026-12-02T08:08:29+08:00",
       "discovered_at": "2026-10-25T21:22:29+08:00",
       "announcement_at": null,
       "previous_limit": null,
-      "review_cadence": "weekly",
-      "next_review_at": "2026-11-30T09:00:00+08:00",
+      "review_cadence": "daily",
+      "next_review_at": "2026-12-03T08:00:00+08:00",
       "priority": "watch",
-      "verification_scope": "2026-11-23 06:08 實讀官方模型頁 llms.txt、landing 頁 /flux-3-max、pricing.md 與 sandbox 頁面：landing 頁已更新為 40% 折扣至 12/7，與 llms.txt 仍標示 50% 折扣至 11/22 UTC 且 11/23 00:00 UTC 恢復原價直接衝突；sandbox 維持伺服器動態輸出 6 free generations today 且未載重置規則。",
+      "verification_scope": "2026-12-02 局部核對兩轉影片端點、生成器、平台定價、Sandbox 文件及匿名橫幅；確認公開折扣時段、單價差與免費額不能抵 API／Workflows，未核台灣帳單。",
       "eligibility": {
-        "service_availability": "FLUX 3 Max 仍提供服務但改為按秒計費並限時 50% 折扣；原每日免費影片頁已下架（308／404），付費需登入並加值。",
-        "account_eligibility": "sandbox 免費生成頁面寫「No account needed」；付費與折扣頁的完整方案需登入並加值。",
+        "service_availability": "文字／圖片轉影片按成品秒數標價；免費網頁生成依模型實際顯示。",
+        "account_eligibility": "一般付費 Model API 用帳號金鑰及預付額；匿名 Sandbox 橫幅不是各模型配額。",
         "billing_country": "頁面未列國別限制；台灣卡片與帳單國別未實測。",
         "identity_residency": "未列居住或國籍條款。",
-        "terms_restrictions": "商業使用可用（模型頁 FAQ）；折扣與免費額度由 fal 單方調整，同一模型三處結束日不一致。",
+        "terms_restrictions": "生成器 FAQ 稱可商用，仍依對應服務條款；Sandbox／Playground 免費點數與券不適用 API／Workflows。",
         "taiwan_note": "官方頁未列地區限制；台灣卡片與帳單未實測。"
       },
       "offer_validity": "officially_advertised",
       "terms_compliance": "conditional_on_account_activation_age_model_license_and_aup",
       "legal_status": "not_verified",
       "unknowns": [
-        "sandbox 免費次數的重置週期與判給規則（官方只寫 occasionally offers；介面數字每次進站不同：11-09 為 7、11-10／11-11／11-14 為 6）",
-        "landing 頁 /flux-3-max 自標 updated as of November 10, 2026 仍寫「50% off until November 21」，與 llms.txt 的 11/22（11/23 00:00 UTC 恢復原價）差一日：fal 文件自訂 llms.txt 為價格權威，故以 11/22 為準，但官方未解釋落差",
-        "sandbox「No account needed」與付費流程要求登入並加值並存，官方無調和文字",
-        "原每日免費影片頁（/flux-video-free、/flux-3-max-free）下架的官方說明",
-        "台灣卡片、帳單國別與預授權金額"
+        "FLUX 3 Max 是否配發匿名免費額、判給規則及重置週期",
+        "同一 720p 價格差異未有官方說明；待帳戶端點報價及 2026-12-08 台北 08:00 換檔的公開資料",
+        "台灣發卡、帳單國別與個別預付／鎖定門檻"
       ],
       "sources": [
         {
@@ -64546,9 +64564,9 @@
         },
         {
           "url": "https://fal.ai/flux-video",
-          "scope": "原影片頁 FAQ 的第三種折扣說法是否仍在（2026-11-14 重讀）",
-          "evidence": "2026-11-23 06:08 實讀確認：landing 頁改標 40% off 至 12/7（$0.102/秒），與 llms.txt 之 50% off 至 11/22 UTC（$0.085/秒）價格衝突；sandbox 維持 6 free generations today。",
-          "accessed_at": "2026-11-23T06:10:00+08:00"
+          "scope": "生成器 720p 標價與免費入口",
+          "evidence": "「FLUX 3 Max is 40% off until December 7」「$0.102 / second List $0.17」；「Use any free runs available to you, or sign in to generate with your fal account credits.」11/23 已觀察到同一 6 折宣傳。",
+          "accessed_at": "2026-12-02T08:07:35+08:00"
         },
         {
           "url": "https://fal.ai/grok-imagine-free",
@@ -64558,9 +64576,9 @@
         },
         {
           "url": "https://fal.ai/sandbox",
-          "scope": "sandbox 每日免費次數的實際顯示與是否需要帳號（2026-11-14 實讀原始 HTML）",
-          "evidence": "2026-11-23 06:08 實讀確認：landing 頁改標 40% off 至 12/7（$0.102/秒），與 llms.txt 之 50% off 至 11/22 UTC（$0.085/秒）價格衝突；sandbox 維持 6 free generations today。",
-          "accessed_at": "2026-11-23T06:10:00+08:00"
+          "scope": "Sandbox 首頁匿名廣告，不代表指定模型",
+          "evidence": "原始 HTML：「6 free generations today. No account needed.」未指名模型，11/23 舊快照也列 6 次。",
+          "accessed_at": "2026-12-02T08:07:35+08:00"
         },
         {
           "url": "https://fal.ai/flux-3-max",
@@ -64570,9 +64588,9 @@
         },
         {
           "url": "https://fal.ai/models/blackforestlabs/flux-3-max/text-to-video/llms.txt",
-          "scope": "機器可讀計費中繼資料：折扣三段與恢復原價（2026-11-14 重讀）",
-          "evidence": "2026-11-23 06:08 實讀確認：landing 頁改標 40% off 至 12/7（$0.102/秒），與 llms.txt 之 50% off 至 11/22 UTC（$0.085/秒）價格衝突；sandbox 維持 6 free generations today。",
-          "accessed_at": "2026-11-23T06:10:00+08:00"
+          "scope": "文字轉影片公開費率、UTC 檔期與換檔",
+          "evidence": "「From Nov 23 through Dec 7, 2026 (UTC), FLUX 3 Max is 35% off at $0.1105/s for 720p」；「A 10-second 720p video costs $1.105」「Regular rates … resume Dec 8 at 00:00 UTC.」11/23 台北清晨較早快照仍列截至 11/22 UTC 的 50% 檔。",
+          "accessed_at": "2026-12-02T08:07:35+08:00"
         },
         {
           "url": "https://fal.ai/docs/documentation/model-apis/faq",
@@ -64597,23 +64615,23 @@
         },
         {
           "url": "https://fal.ai/pricing.md",
-          "scope": "fal 自訂的價格權威階層與 FLUX 3 Max 現行單價（2026-11-14 重讀）",
-          "evidence": "2026-11-23 06:08 實讀確認：landing 頁改標 40% off 至 12/7（$0.102/秒），與 llms.txt 之 50% off 至 11/22 UTC（$0.085/秒）價格衝突；sandbox 維持 6 free generations today。",
+          "scope": "平台定價表、端點文件優先與預付",
+          "evidence": "「The exact, current price of any model is in https://fal.ai/models/<endpoint-id>/llms.txt.」表中卻列兩端點「$0.085 per seconds」；一般 API 「drawn from prepaid credits」。",
           "label": "fal 定價文件",
-          "accessed_at": "2026-11-23T06:10:00+08:00"
+          "accessed_at": "2026-12-02T08:08:29+08:00"
         },
         {
           "url": "https://fal.ai/models/blackforestlabs/flux-3-max/image-to-video/llms.txt",
-          "scope": "同一折扣排程套用於 image-to-video（2026-11-09 18:12 重讀）",
-          "evidence": "2026-11-23 06:08 實讀確認：landing 頁改標 40% off 至 12/7（$0.102/秒），與 llms.txt 之 50% off 至 11/22 UTC（$0.085/秒）價格衝突；sandbox 維持 6 free generations today。",
+          "scope": "圖片轉影片公開費率、UTC 檔期",
+          "evidence": "同為 11/23–12/07 UTC、35% off，四價 US$0.1105／0.1885／0.26／0.52 每秒，12/08 00:00 UTC 恢復原價。11/23 舊快照仍寫五折至 11/22 UTC。",
           "label": "fal 模型 llms.txt",
-          "accessed_at": "2026-11-23T06:10:00+08:00"
+          "accessed_at": "2026-12-02T08:07:23+08:00"
         },
         {
           "url": "https://fal.ai/docs/documentation/model-apis/sandbox.md",
-          "scope": "官方 Sandbox 文件：免費 credits 的來源與可用範圍（2026-11-14 重讀，仍無每日重置規則）",
-          "evidence": "2026-11-23 06:08 實讀確認：landing 頁改標 40% off 至 12/7（$0.102/秒），與 llms.txt 之 50% off 至 11/22 UTC（$0.085/秒）價格衝突；sandbox 維持 6 free generations today。",
-          "accessed_at": "2026-11-23T06:10:00+08:00",
+          "scope": "Sandbox 免費點數及券排除 API 與 Workflows",
+          "evidence": "「Sandbox occasionally offers free credits for specific models」；「only usable in Sandbox and the Playground — they cannot be used through the API or Workflows.」未列固定每日量或重置條款。",
+          "accessed_at": "2026-12-02T08:07:35+08:00",
           "label": "fal Sandbox 文件"
         },
         {
@@ -64621,6 +64639,12 @@
           "scope": "證明 /flux-3-max-free 已自官方 URL 清單移除（其他 -free 落地頁仍在）",
           "evidence": "2026-11-23 06:08 實讀確認：landing 頁改標 40% off 至 12/7（$0.102/秒），與 llms.txt 之 50% off 至 11/22 UTC（$0.085/秒）價格衝突；sandbox 維持 6 free generations today。",
           "accessed_at": "2026-11-23T06:10:00+08:00"
+        },
+        {
+          "url": "https://fal.ai/docs/platform-apis/v1/models/pricing.md",
+          "scope": "帳戶報價入口認證要求",
+          "evidence": "「Authentication: Required. Users must provide a valid API key. Custom pricing or discounts may be applied based on account status.」正式路徑匿名 HTTP 401。",
+          "accessed_at": "2026-12-02T08:07:52+08:00"
         }
       ],
       "record_type": "opportunity",
@@ -71686,7 +71710,7 @@
       "usage_type": "Sandbox Credits",
       "quota_classification": "HIGH BUT LIMITED",
       "limited_confirmed": true,
-      "usable_benefit_usd": 100.0,
+      "usable_benefit_usd": 100,
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
@@ -80449,7 +80473,7 @@
       "quota_details": {
         "delivery_minutes_free_per_month": 100000,
         "robots_units_free_per_month": 100000,
-        "robots_units_value_usd": 1.0,
+        "robots_units_value_usd": 1,
         "payg_monthly_usage_credit_usd": 20,
         "reset_cycle": "每月（時區未公布）"
       },
@@ -84857,10 +84881,10 @@
       ],
       "usage_type": "Gemini Enterprise 6 個月，官方稱無限 Token 但受公平使用政策限制",
       "quota_classification": "TEMPORARILY UNLIMITED",
-      "summary": "活動仍進行中（2026-11-14 記錄時在活動期間內）：2026/11/02–12/31 於活動網站完成登錄並開戶成功之全新戶，可抽 20 名「Gemini Enterprise 6 個月方案（Token 吃到飽）」；另有限量前 200 名早鳥，條件是登錄、開戶完成且成功買進台股或美股累計任 3 筆，依完成登錄時間排序，同時間再比開戶完成先後。官方寫「提供企業級商務辦公之無限Token使用體驗」，但同時載明須遵守 Google 公平使用政策，並排除自動化高頻請求、大規模程式原始碼分析／開發（如 Code Assist 高頻調用）與超大型影音密集生成。6 個月期滿系統自動終止，官方明寫不提供續訂、延長或折抵其他方案。對象限「從未於元大證券開過戶之全新戶：限本國自然人、不含98戶」，同一身分證字號限領一次；11/1（含）前註銷又於 11/2（含）後新開戶者視為全新戶，但 11/2（含）後銷戶或有證券違約交易紀錄者不適用。名額是否額滿以元大系統 2027/1/2 判定為準；得獎通知與領獎連結預計 2027/1/15 前發放。本次另核到原紀錄未載的時序：得獎人須於 2027 年 1 月 13 日前回覆紙本領獎同意簽收函，並於 2027/1/20 前完成領獎；獎項金額超過 NT$1,000 者開立扣繳憑單。這是需開證券戶（早鳥另需實際成交 3 筆）的行銷活動，交易有市場風險與手續費，不是無條件免費方案。",
+      "summary": "2026/11/02–12/31，符合資格者登錄並通過開戶審核可抽 20 名；台美股合計 3 筆合格買進成交可參加限量前 200 早鳥，依登錄時間排序、同時間再比開戶。IPO 募集期間申購 ETF 不計，名額由元大 2027/01/02 系統判定，同一身分證限領一次。紙本簽收函須 01/13 前回覆，早於通知預計最晚 01/15，別等到 01/15 才查；簽收後才發連結，01/20 前完成領獎。超過 NT$1,000 獎項依規定開扣繳憑單。六個月後自動終止且不能自費續訂，不適用高頻自動化等用途。",
       "eligibility": {
         "service_availability": "台灣限定活動；Gemini Enterprise 由 Google Cloud 提供，主辦單位僅提供獎項。",
-        "account_eligibility": "限從未於元大證券開過戶之全新戶，且限本國自然人（不含98戶）；完成開戶須送出申請並經元大證券審核通過；同一身分證字號限領一次。",
+        "account_eligibility": "限本國自然人（不含 98 戶）。除從未開戶者，2026/11/01（含）前銷戶並於 11/02（含）後新開戶也可；11/02（含）後銷戶或有證券違約交易紀錄不適用。以通過開戶審核為準。",
         "billing_country": "無須付款給 Google；但須開立元大證券帳戶，早鳥需實際成交 3 筆（手續費與市場風險自負）。",
         "identity_residency": "須以身分證字號登錄與核對；領獎須回覆紙本同意簽收函。",
         "terms_restrictions": "須遵守 Google 公平使用政策；排除自動化高頻請求、大規模程式碼分析與超大型影音生成；獎項不得折現、影印使用或轉讓，期滿不提供續訂、延長或折抵；主辦單位得隨時變更或終止活動。",
@@ -84869,26 +84893,26 @@
       "unknowns": [
         "前 200 名早鳥是否仍有名額（頁面無即時計數，最終以元大系統 2027/1/2 判定為準）",
         "實際開通的是哪一級 Gemini Enterprise 與席次數，是否含 Workspace 端功能",
-        "開戶與 3 筆交易的手續費、最低交易金額與市場風險（本次未讀元大費率表）",
+        "交易實支依商品、個別費率及活動而異；不宜為贈品增加投資或交易",
         "活動截止 12/31 的精確時刻（頁面只寫日期）",
-        "同一人是否可同時參加抽獎與早鳥（規則只寫同一身分證字號限領一次）"
+        "若仍未收到通知，如何在 1/13 前完成簽收；請先向營業員確認，不要等 1/15"
       ],
       "sources": [
         {
           "url": "https://www.yuanta.com.tw/file-repository/content/gemini_enterprise/index.html",
-          "scope": "活動期間、對象、獎項名額、早鳥條件、領獎與稅務時序、公平使用限制（2026-11-14 重讀活動頁全文）",
-          "evidence": "2026-11-23 06:08 實讀確認：活動期間 2026/11/02~2026/12/31，早鳥交易任 3 筆優先前 200 名贈 Gemini Enterprise 6 個月。",
-          "accessed_at": "2026-11-23T06:10:00+08:00"
+          "scope": "新開戶例外、可計成交、名額與通知／簽收順序",
+          "evidence": "§四「每個身分證字號限領乙次」「每筆委託成功成交視為1筆」，IPO 募集期間申購 ETF 不列入；§六「得獎人於期限內完成簽收後」才發連結；§七「2027年1月13日前回覆紙本領獎同意簽收函」。FAQ「恕不開放自費續訂」。較早 11/23 讀到活動至 12/31 與前 200 早鳥。",
+          "accessed_at": "2026-12-02T08:09:14+08:00"
         }
       ],
-      "verified_at": "2026-11-23T06:10:00+08:00",
+      "verified_at": "2026-12-02T08:09:23+08:00",
       "discovered_at": "2026-11-10",
       "announcement_at": "2026-11-02",
       "review_cadence": "weekly",
-      "next_review_at": "2026-11-30T09:00:00+08:00",
+      "next_review_at": "2026-12-09T08:00:00+08:00",
       "deadline_at": "2026-12-31",
       "expires_at": null,
-      "verification_scope": "2026-11-23 06:08 實讀元大證券活動頁全文：活動期間 2026/11/02~2026/12/31 正式進行中，全新戶登錄開戶抽 20 名、早鳥交易 3 筆贈 200 名 Gemini Enterprise 6 個月方案，遵守 Google 公平使用政策，2027/1/15 前通知、1/13 前回覆紙本簽收函、1/20 前完成領獎。",
+      "verification_scope": "2026-12-02 局部核對重開戶例外、交易與雙路徑規則、紙本簽收早於通知上限、期滿不續；不證即時名額、實際開通級別或交易費率。",
       "priority_score": 26.1,
       "priority_tier": "S",
       "priority_note": "官方來源·方案仍列示·費用未知·台灣Yes·較費工/未知·有資格門檻"
@@ -91435,8 +91459,8 @@
         "free",
         "student"
       ],
-      "setup_cost_usd": 0.0,
-      "recurring_cost_usd": 0.0,
+      "setup_cost_usd": 0,
+      "recurring_cost_usd": 0,
       "effort_minutes_max": 30,
       "effort_basis": "分析者估計僅報名表單填寫與資格資料；不含 3 天賽事投入、提案製作與交通。",
       "taiwan": "Yes",
@@ -91507,7 +91531,7 @@
         "value"
       ],
       "setup_cost_usd": null,
-      "recurring_cost_usd": 0.0,
+      "recurring_cost_usd": 0,
       "effort_minutes_max": 240,
       "effort_basis": "分析者估計企劃書 3-10 頁與報名文件準備；不含決賽簡報、原型製作與現場發表。",
       "taiwan": "Yes",
@@ -91629,7 +91653,7 @@
         "value"
       ],
       "setup_cost_usd": null,
-      "recurring_cost_usd": 0.0,
+      "recurring_cost_usd": 0,
       "effort_minutes_max": 300,
       "effort_basis": "分析者估計作品說明書、影片連結、切結書與在學證明準備；不含專題開發、初賽審查與決賽現場展示。",
       "taiwan": "Yes",
@@ -91752,8 +91776,8 @@
         "education",
         "student"
       ],
-      "setup_cost_usd": 0.0,
-      "recurring_cost_usd": 0.0,
+      "setup_cost_usd": 0,
+      "recurring_cost_usd": 0,
       "effort_minutes_max": 20,
       "effort_basis": "分析者估計以學校信箱驗證教師身分並認領或建立課程；不含教材上傳、課程設計與平台審核等待。",
       "taiwan": "Yes",
@@ -109931,24 +109955,26 @@
       ]
     }
   ],
-  "latest_research_at": "2026-12-02T07:10:43+08:00",
+  "latest_research_at": "2026-12-02T08:09:31+08:00",
   "last_research_run": {
-    "started_at": "2026-12-02T07:05:48+08:00",
-    "completed_at": "2026-12-02T07:10:43+08:00",
+    "started_at": "2026-12-02T08:05:49+08:00",
+    "completed_at": "2026-12-02T08:09:31+08:00",
     "reviewed_ids": [
-      "gitlab-education-ai-credit-exclusion",
-      "luma-dream-machine-free-generation-watchlist",
-      "ntu-unagentable-future-higher-ed-forum-2026"
+      "fal-flux3-max-five-daily-sandbox",
+      "langwatch-developer-free-fiftyk-terms-conflict",
+      "zai-free-flash-api-models",
+      "yuanta-securities-gemini-enterprise-six-months-2026"
     ],
     "new_ids": [],
     "attempted_failed_ids": [],
-    "unreviewed_existing_count": 1297
+    "unreviewed_existing_count": 1296
   },
-  "generated_at": "2026-12-02T07:10:43+08:00",
+  "generated_at": "2026-12-02T08:09:31+08:00",
   "reviewed_ids": [
-    "gitlab-education-ai-credit-exclusion",
-    "luma-dream-machine-free-generation-watchlist",
-    "ntu-unagentable-future-higher-ed-forum-2026"
+    "fal-flux3-max-five-daily-sandbox",
+    "langwatch-developer-free-fiftyk-terms-conflict",
+    "zai-free-flash-api-models",
+    "yuanta-securities-gemini-enterprise-six-months-2026"
   ],
   "attempted_failed_ids": [],
   "new_ids": []
