@@ -4,7 +4,7 @@
 
 線上網站：[AI Access Intelligence · AI 超值福利研究](https://richardhan.github.io/ai-access-intelligence/)
 
-資料集目前有 **1,316 筆**（1,097 項機會、50 項政策、169 筆觀察線索），更新時間 **2026-12-03 15:13 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **3 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,312 筆**既有紀錄未完成本輪複核。Amazon Translate 的 12 個月試用列在 Paid plan，Free plan 不含；Google Cloud Translation 則對合格 NMT 文字用量提供每月抵免，須啟用帳務。
+資料集目前有 **1,317 筆**（1,098 項機會、50 項政策、169 筆觀察線索），更新時間 **2026-12-03 16:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **6 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,310 筆**既有紀錄未完成本輪複核。AWS 的 Transcribe、Textract Core、Comprehend 具名試用不屬於 Free plan；Google Cloud Speech-to-Text V1 有繁中月額，但須啟用帳務。
 
 ## 使用方式
 

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-03T15:13:29+08:00",
-  "scope": "2026-12-03 15:05–2026-12-03 15:13 Asia/Taipei：局部複核 3 筆、新增 1 筆、整筆追查失敗 0 筆；其餘 1,312 筆既有紀錄未完成本輪複核。Amazon Translate 的 12 個月試用列在 Paid plan，不是 Free plan 權益；新增 Google Cloud Translation 的 NMT 文字月額，須啟用帳務。",
+  "updated_at": "2026-12-03T16:14:37+08:00",
+  "scope": "2026-12-03 16:05–2026-12-03 16:14 Asia/Taipei：局部複核 6 筆、新增 1 筆、整筆追查失敗 0 筆；其餘 1,310 筆既有紀錄未完成本輪複核。AWS 三項具名試用不是 Free plan 權益；Comprehend 三項功能又獨立停止對新客開放。新增 Google Cloud Speech-to-Text V1 繁中轉錄月額，須啟用帳務。",
   "offers": [
     {
       "id": "qoder-developer-pass-ultra-oss",
@@ -31723,7 +31723,8 @@
     {
       "id": "deepgram-trial",
       "title": "Deepgram：US$200免卡試用仍有限額",
-      "summary": "官方定價頁 2026-11-14 仍寫 Pay as you go「No minimums, no expiration, and no credit card required. Free $200 credit then pay-as-you-go」，US$200 試用沒有消失也沒有改成限時；FAQ 換算為約 43,000 分鐘、逾 700 小時的 Nova-3 轉錄，並寫「It does not expire」「No credit card is required to start」。額度用完後轉 PAYG 計價（現行牌價：Flux STT 英語 $0.0065/分、Flux STT 多語 $0.0078/分、Nova-3 單語 $0.0048/分、Nova-3 多語 $0.0058/分），PAYG 串流 STT 併發 150、Growth 225。要注意兩件事：免費額度不是無限，用完若帳上沒有卡，請求會直接回 402；超額若綁卡則按 Growth 價加 10% 每週一結算。官方頁未逐國列出註冊資格，台灣未經確認。",
+      "summary": "Deepgram 定價列 US$200 一次性免卡試用，不是每月額度。有效期間的兩份官方文件互相矛盾：定價 FAQ 說不過期，專案帳務文件說免費促銷額度自註冊一年到期；請先確認專案到期日，不宜當作永久餘額。Growth 的超額加價 10% 不適用於一般 PAYG 的公開報價；語音請求餘額不足且無超額協議時會回 402。台灣註冊仍待核。",
+      "cost_note": "試用額度免卡；用完後要確認專案付款／續用設定。只有 Growth FAQ 明列超額加 10% 並每週一結算，不能套到一般 PAYG。",
       "categories": [
         "FREE",
         "HIGH-QUOTA",
@@ -31748,25 +31749,26 @@
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
-      "cancellation": "關閉帳戶／特定方案終止可能失去餘額；試用不等於開啟自動補值",
-      "usable_duration": "官方價格頁no expiration；帳戶條款需再核",
-      "access_risk": "資格、容量及政策可能改變",
-      "verified_at": "2026-11-23T03:10:14+08:00",
+      "usable_duration": "非每月重置。定價 FAQ 說無到期；專案帳務文件說免費促銷額度自註冊起一年到期，公開資料未釐清此 US$200 是否例外。",
+      "cancellation": "免費額度並非啟用自動補值；額度屬於初始專案，換專案先確認可否移轉及原效期。",
+      "access_risk": "用畢或到期前確認 Project balance、到期及付款設定；不要用定價承諾推定永久有效。",
+      "verified_at": "2026-12-03T16:10:12+08:00",
       "discovered_at": "2026-10-23T16:02:28+08:00",
       "announcement_at": null,
       "previous_limit": "2026-11-09 頁面為 Flux STT $0.0077/分、Nova-3 多語 $0.0092/分；2026-11-14 改列 Flux STT 英語 $0.0065、Flux 多語 $0.0078、Nova-3 單語 $0.0048、Nova-3 多語 $0.0058（舊價以 was 標示）。",
-      "review_cadence": "biweekly",
-      "next_review_at": "2026-12-07T03:10:14+08:00",
+      "review_cadence": "daily",
+      "next_review_at": "2026-12-04T16:10:12+08:00",
       "priority": "watch",
       "eligibility": {
         "service_availability": "官方定價頁公開列免費額度；具體端點費率表已列。",
-        "account_eligibility": "新帳號註冊即給 US$200，免填信用卡；是否限新客未明文。",
-        "billing_country": "免費額度免付款；PAYG 超額需卡在檔，台灣發卡支援未核。",
+        "account_eligibility": "定價列免卡試用；專案文件說已獲促銷額度附於首個專案。",
+        "billing_country": "免費試用不要求信用卡；台灣發卡、一般 PAYG 用完後的扣款設定待核。",
         "identity_residency": "官方未列國家資格清單。",
-        "terms_restrictions": "額度用完未綁卡將拒絕請求（402）；不得以多帳號重複領取（未明文，待核）。",
+        "terms_restrictions": "STT 錯誤文件：餘額不足且無超額協議會回 402；定價的每週一加價結算說明專指 Growth。促銷額度的官方效期有衝突。",
         "taiwan_note": "Unknown：本輪仍未取得官方台灣資格或排除的明文，也未實際在台灣註冊；免費額度存在不等於台灣帳戶必然核准。"
       },
       "unknowns": [
+        "定價的 US$200 是否為專案文件所列一年效期的例外；專案實際到期日",
         "台灣註冊、帳單國家與電話驗證要求",
         "US$200 是否僅限新帳號、同一人或同一公司多帳號是否受限",
         "TTS、Voice Agent、Audio Intelligence 的 PAYG 併發數字未逐一抄錄",
@@ -31778,15 +31780,27 @@
         {
           "url": "https://deepgram.com/pricing",
           "label": "官方定價頁與 FAQ",
-          "scope": "US$200 免卡額度、無到期日、PAYG 費率與併發、超額行為",
-          "evidence": "2026-11-09 直讀：hero『Pay as you go — No minimums, no expiration, and no credit card required.』『Free $200 credit then pay-as-you-go』；FAQ『What does the $200 free credit cover? Roughly 43,000 minutes, over 700 hours, of Nova-3 transcription. It does not expire… No credit card is required to start.』『Exceeding your credits bills at your Growth rate plus 10%, charged weekly on Mondays… without one, requests return a 402 once credits run out.』併發 FAQ：『Pay as you go allows 150 concurrent streaming speech-to-text connections and Growth 225』；Growth 起價 $4,000/年。｜2026-11-14 17:14 重讀（變更）：hero 仍為 Pay as you go「No minimums, no expiration, and no credit card required.」「Free $200 credit then pay-as-you-go」，FAQ 仍為「Roughly 43,000 minutes, over 700 hours, of Nova-3 transcription. It does not expire… No credit card is required to start.」；但費率表已改列現行牌價並以 was 標示舊價：Flux STT English $0.0065（was $0.0077）／min、Flux STT Multilingual $0.0078／min、Nova-3 Monolingual $0.0048（was $0.0077）／min、Nova-3 Multilingual $0.0058（was $0.0092）／min；FAQ 另載串流每小時：單語 $0.46（Nova-3 或 Flux STT）、Growth $0.39，多語 Nova-3 $0.55、Flux STT $0.47。併發與超額規則未變：Pay as you go 150 條串流 STT 連線、Growth 225；超額按 Growth 價加 10%，每週一結算，未綁卡則額度用盡後回 402。",
-          "accessed_at": "2026-11-23T03:10:14+08:00"
+          "scope": "US$200 免卡、價目所稱效期與分方案超額規則",
+          "evidence": "現行 FAQ：「What does the $200 free credit cover? … It does not expire … No credit card is required to start.」另列「How do overages work on Growth?」「Exceeding your credits bills at your Growth rate plus 10%」。較早紀錄：11/09 與 11/14 已見免卡與無到期宣稱；11/14 串流表列 Flux 英語 US$0.0065（原 US$0.0077）／分、多語 US$0.0078／分、Nova-3 單語 US$0.0048（原 US$0.0077）／分、多語 US$0.0058（原 US$0.0092）／分；併發 PAYG 150、Growth 225。舊卡把 Growth 超額規則套到 PAYG，本輪更正。",
+          "accessed_at": "2026-12-03T16:10:12+08:00"
         },
         {
           "url": "https://developers.deepgram.com/docs/working-with-concurrency-rate-limits.md",
           "scope": "併發限制文件（原 docs/Concurrencies 已 404，改讀現行路徑）",
           "evidence": "2026-11-14 17:14 直讀：文件只說明併發與速率限制的處理方式與 429 行為，未再列各方案的數字表，並註 Users on Pay As You Go and Growth plans cannot have their limits increased；數字仍以定價頁 FAQ（PAYG 150、Growth 225）為準。",
           "accessed_at": "2026-11-23T03:10:14+08:00"
+        },
+        {
+          "url": "https://developers.deepgram.com/guides/deep-dives/managing-projects",
+          "scope": "免費促銷額度效期與專案歸屬",
+          "evidence": "「Deepgram free promotional credits expire one year from signup.」與定價 FAQ 的不過期衝突。已獲的促銷額度附於首個專案；個人自行刷卡購買的額度不過期。",
+          "accessed_at": "2026-12-03T16:10:12+08:00"
+        },
+        {
+          "url": "https://developers.deepgram.com/docs/errors",
+          "scope": "餘額不足時 STT 的行為",
+          "evidence": "402：「Project does not have enough credits for an ASR request and does not have an overage agreement.」",
+          "accessed_at": "2026-12-03T16:10:12+08:00"
         }
       ],
       "record_type": "opportunity",
@@ -31795,12 +31809,12 @@
         "additional_cost_usd": null,
         "eligibility_note": "VPN僅是網路情境；不授予身分、居住、門號或帳單資格。未推薦或操作跨區繞限制。"
       },
-      "status": "active_verified",
-      "priority_score": 22.3,
+      "status": "terms_conflict",
+      "priority_score": 19.6,
       "priority_tier": "A",
-      "priority_note": "官方來源·已核實列明主張·零設定費·台灣未標記·≤20分鐘",
+      "priority_note": "官方來源·官方條款有差異·零設定費·台灣未標記·≤20分鐘",
       "legal_status": "not_verified",
-      "verification_scope": "於 2026-11-23 03:10 (Asia/Taipei) 實測 Deepgram 定價頁與併發文件（HTTP 200）。新戶 US$200 免費額度永久有效且免信用卡，PAYG 併發上限 150 條連線不可申請調升。"
+      "verification_scope": "2026-12-03 台北時間局部複核：定價、專案文件的兩種效期原句、免卡開始、Growth 專屬超額條款及 STT 402。未查帳戶、實際刷卡或台灣審查。"
     },
     {
       "id": "deepgram-speak-attendee",
@@ -87759,15 +87773,14 @@
     },
     {
       "id": "amazon-textract-free-tier-three-months",
-      "title": "Amazon Textract 免費層：新客戶 3 個月，Detect Document Text 每月 1,000 頁、支援繁中",
-      "summary": "AWS 免費層對新客戶提供 3 個月的 Textract 額度：Detect Document Text 每月 1,000 頁；Analyze Document 簽章 1,000 頁、Forms／Tables／Layout 100 頁、Queries 各 100 頁；Expense／ID 100 頁；Custom Queries 不適用免費層。文件稱支援 40 多種語言含簡繁中文。AWS Free Tier FAQ 稱多數新客戶註冊不需付款方式，排除區只有中國 ZHY／BJS 與 GovCloud，台灣不在其中；但 Textract 端點表沒有台北區域，台灣使用者需選東京／新加坡等區。",
+      "title": "Amazon Textract Core｜Paid plan 新客試用 3 個月，文字擷取每月 1,000 頁",
+      "summary": "AWS 簡化註冊須升 Paid plan 才可用 Textract；三個月的新客試用只列 Textract Core，Detect Document Text 每月 1,000 頁。繁中支援印刷文字、Tables、Signatures、Layout，不含 Forms、Queries 或手寫。11/20 上線的 Textract Insights 是美國兩區按頁計價的另一產品面，未列 Core 試用，也不支援繁中。",
+      "cost_note": "簡化帳戶升 Paid 須提供付款方式；未符合試用、超額或不可抵用的用量會按量計費。Insights 費率、S3 與稅費另計。",
       "categories": [
-        "FREE",
         "HIGH-QUOTA",
-        "EASY-EFFORT"
+        "QUALIFICATION"
       ],
       "views": [
-        "free",
         "quota",
         "developer"
       ],
@@ -87777,33 +87790,67 @@
         "Global"
       ],
       "quota_classification": "HIGH BUT LIMITED",
-      "usage_type": "新客戶限時（3 個月）每月頁數額度",
-      "effort_minutes_max": 20,
-      "effort_basis": "需新 AWS 帳戶與 IAM 權限；分析者估計 ≤20 分鐘，未註冊。",
-      "usable_duration": "3 個月（官方寫「The Free Tier lasts for three months」），自新帳戶起算的實際起點未逐字說明。",
-      "cancellation": "免費額度用完後按頁計費；未建立付費計畫者不會被自動收費的條件未載，需自行確認帳戶方案。",
-      "access_risk": "只限「new AWS customers」，既有或曾有帳戶者不適用；Custom Queries 無免費額度；超過額度即按頁計費；服務未在台北區域提供。",
+      "usage_type": "Paid plan 新客 Core 限時試用（3 個月，每月頁數依功能）",
+      "effort_minutes_max": null,
+      "effort_basis": "需合格新客帳戶、付款方式與 AWS 權限；未開戶或估算升級時間。",
+      "usable_duration": "Core 3 個月；價目與產品 FAQ 沒指明新開、後升級 Paid 的精確起算點。",
+      "cancellation": "超額按頁計價；停止操作並核對 S3 等關聯資源是否仍計費。",
+      "access_risk": "Core 新客額度：Detect Document Text 1,000 頁/月；僅簽章 1,000、Forms／Tables／Layout 100、Queries 組合各 100、Expense／ID 各 100、Lending 2,000。Custom Queries 不在試用；不要把各項頁數當成一個通用池。",
       "eligibility": {
-        "service_availability": "Amazon Textract 提供文字、表單、表格、查詢與費用單據擷取；官方語言清單含 Chinese (Simplified and Traditional)。",
-        "account_eligibility": "官方原文限「new AWS customers」；既有或曾有 AWS 帳戶者不適用。",
-        "billing_country": "AWS Free Tier FAQ：「A payment method isn't required to sign up for most new customers.」；排除區為中國 ZHY／BJS 與 GovCloud，台灣不在清單。",
-        "identity_residency": "官方未列年齡或居住條件；註冊需真實資料並可能被要求額外驗證。",
-        "terms_restrictions": "免費層僅 3 個月；Custom Queries 不適用；超過免費量後按頁計費。",
-        "taiwan_note": "台灣不在 Free Tier 排除清單；但 Textract 端點表未列 Asia Pacific (Taipei)，需使用東京／新加坡／雪梨等支援區，資料落地與延遲須自行評估。"
+        "service_availability": "Textract Core 語言表：Category 3 含中文簡繁，涵蓋 DetectDocumentText、Tables、Signatures、Layout；Forms 只列六種歐美語言；Queries、Expense、ID、Lending 列英語。Insights 僅六種歐美語言。",
+        "account_eligibility": "AWS 的 Free/Paid 對照表列 Paid plan 三個月；簡化服務清單也只在 Paid 列 Textract。Core 定價另限新 AWS 客戶。",
+        "billing_country": "簡化 Paid 升級須加入付款方式，可能須提供稅務資料。",
+        "identity_residency": "按 AWS 一般有效帳戶資料與驗證要求；未核個別身分。",
+        "terms_restrictions": "Core 依功能計頁且不含 Custom Queries；定價的 Insights 另外分頁計費，不要拿 Core 頁數抵用。",
+        "taiwan_note": "台灣聯絡地址的簡化專案預配雪梨，Core 在雪梨有端點、未列台北；資料駐留與功能可用性需另核。"
       },
       "unknowns": [
-        "免費層 3 個月的起算點（帳戶建立或第一次呼叫）原文未逐字寫明",
-        "與 AWS Free Tier 新制「Free plan 最多 6 個月／US$200 credits」的關係，官方未說明產品層 3 個月額度如何並存",
-        "繁中在 Forms／Tables 特徵下的準確率",
-        "3 個月後的每頁費率與稅費",
-        "是否會支援台北（ap-east-2）區域"
+        "3 個月在新開 Paid 與由 Free 升級時各從何日起算",
+        "個別帳戶可見的用量類型與通用抵用金適用範圍",
+        "繁中印刷文件在指定 Core 功能的辨識品質；沒有實測"
       ],
       "sources": [
         {
           "url": "https://aws.amazon.com/textract/pricing/",
-          "scope": "免費層頁數與期限",
-          "accessed_at": "2026-11-10T10:26:00+08:00",
-          "evidence": "「The Free Tier lasts for three months, and new AWS customers can analyze up to:」「Detect Document Text API: 1,000 pages per month」「There is no free-tier for Custom Queries」。"
+          "scope": "Core 試用頁數與 Insights 獨立價目",
+          "accessed_at": "2026-12-03T16:09:30+08:00",
+          "evidence": "Core：「The Free Tier lasts for three months, and new AWS customers can analyze up to」「Detect Document Text API: 1,000 pages per month」「There is no free-tier for Custom Queries」。Insights 另列「You pay one price per 1,000 pages for the output type you choose」。"
+        },
+        {
+          "url": "https://docs.aws.amazon.com/textract/latest/dg/supported-languages.html",
+          "scope": "Core API 及 Insights 的繁中範圍",
+          "evidence": "Category 3 列「Chinese (Simplified and Traditional)」，含 DetectDocumentText、Tables、Signatures、Layout。Forms 為 Category 2；Queries 為 Category 1；Insights 只列六種語言（均非中文）。",
+          "accessed_at": "2026-12-03T16:09:30+08:00"
+        },
+        {
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/textract-insights-ga/",
+          "scope": "Insights 公開上線及區域",
+          "evidence": "2026-11-20：「now generally available in the US East (N. Virginia) and US West (Oregon) AWS Regions」。",
+          "accessed_at": "2026-12-03T16:09:30+08:00"
+        },
+        {
+          "url": "https://aws.amazon.com/free/machine-learning/",
+          "scope": "具名試用的方案門檻",
+          "evidence": "Textract：「3-month free trial on the Paid plan」「1,000 pages per month」。",
+          "accessed_at": "2026-12-03T16:09:30+08:00"
+        },
+        {
+          "url": "https://docs.aws.amazon.com/accounts/latest/reference/supported-services-sign-up-new.html",
+          "scope": "簡化帳戶服務清單",
+          "evidence": "Amazon Textract 在 Paid 清單、不在 Free 清單。",
+          "accessed_at": "2026-12-03T16:09:30+08:00"
+        },
+        {
+          "url": "https://docs.aws.amazon.com/accounts/latest/reference/project-regions.html",
+          "scope": "台灣簡化專案地區",
+          "evidence": "Taiwan／TW 列 Asia Pacific (Sydney) ap-southeast-2；不是台灣資料駐留。",
+          "accessed_at": "2026-12-03T16:09:30+08:00"
+        },
+        {
+          "url": "https://docs.aws.amazon.com/accounts/latest/reference/upgrade-account.html",
+          "scope": "升級付款與不可逆",
+          "evidence": "「Add your payment method」「You must pay for charges that exceed the credit balance」「You cannot reverse the upgrade process」。",
+          "accessed_at": "2026-12-03T16:09:30+08:00"
         },
         {
           "url": "https://docs.aws.amazon.com/textract/latest/dg/limits-document.html",
@@ -87825,12 +87872,12 @@
         }
       ],
       "review_cadence": "monthly",
-      "next_review_at": "2026-12-10T10:00:00+08:00",
+      "next_review_at": "2027-01-03T16:09:30+08:00",
       "verification": "Official",
       "record_type": "opportunity",
       "legal_status": "not_verified",
       "setup_cost_usd": 0,
-      "recurring_cost_usd": 0,
+      "recurring_cost_usd": null,
       "benefit_cost_ratio": null,
       "usable_benefit_usd": null,
       "savings_usd": null,
@@ -87842,23 +87889,22 @@
       "expires_at": null,
       "previous_limit": null,
       "discovered_at": "2026-11-10",
-      "verified_at": "2026-11-10T10:26:00+08:00",
-      "verification_scope": "2026-11-10 10:13–10:22 逐字讀 Textract 定價頁（3 個月、各 API 頁數、Custom Queries 排除）、文件限制頁語言清單、端點表與 AWS Free Tier FAQ（付款方式與地區排除）。未註冊 AWS。",
-      "priority_score": 24.6,
+      "verified_at": "2026-12-03T16:09:30+08:00",
+      "verification_scope": "2026-12-03 台北時間局部複核：Core 試用與 Insights 分開，核方案、付款、台灣預配地區、各 API 繁中範圍、Core 頁數；未查個別帳戶起算或扣款。",
+      "priority_score": 18.8,
       "priority_tier": "S",
-      "priority_note": "官方來源·需符合條件·免費·台灣Yes·≤20分鐘"
+      "priority_note": "官方來源·需符合條件·零設定費·台灣Yes·時間未知·有資格門檻"
     },
     {
       "id": "amazon-transcribe-free-tier-60-minutes-twelve-months",
-      "title": "Amazon Transcribe 免費層：每月 60 分鐘、為期 12 個月，官方支援繁中批次與串流",
-      "summary": "Amazon Transcribe 免費層每月 60 分鐘、為期 12 個月，從建立第一個轉錄請求起算；用量跨所有區域合計、未用額度不累積；自動內容遮蔽與自訂語言模型不適用免費層。官方語言表列 Chinese, Traditional（zh-TW）支援 batch 與 streaming。AWS Free Tier FAQ 稱多數新客戶不需付款方式，排除區只有中國 ZHY／BJS 與 GovCloud；但轉錄端點表沒有台北區域，需用東京／新加坡等區。",
+      "title": "Amazon Transcribe｜Paid plan 的 12 個月試用，每月 60 分鐘",
+      "summary": "AWS 簡化帳戶的 Free plan 不支援 Transcribe；Paid plan 列具名試用每月 60 分鐘、首個轉錄請求起 12 個月。標準批次與串流支援 zh-TW，並非繁中 Call Analytics。台灣聯絡地址的新簡化專案預配雪梨。先在帳務查到試用與適用用量再送件，超額或不適用不會自動停用。",
+      "cost_note": "簡化帳戶升 Paid 需加入付款方式；超額、試用結束或不符資格按量計費。自動內容遮蔽及自訂語言模型不在這項標準試用。",
       "categories": [
-        "FREE",
         "HIGH-QUOTA",
-        "EASY-EFFORT"
+        "QUALIFICATION"
       ],
       "views": [
-        "free",
         "quota",
         "developer"
       ],
@@ -87868,24 +87914,24 @@
         "Global"
       ],
       "quota_classification": "HIGH BUT LIMITED",
-      "usage_type": "每月固定分鐘數的限時免費層（12 個月）",
-      "effort_minutes_max": 20,
-      "effort_basis": "需 AWS 帳戶與 IAM 權限；分析者估計 ≤20 分鐘，未註冊。",
-      "usable_duration": "12 個月，自建立第一個轉錄請求起算；每月 60 分鐘不累積。",
-      "cancellation": "免費額度用完後按分鐘計費；AWS 稱多數新客戶註冊不需付款方式，仍須自行確認帳戶方案。",
-      "access_risk": "免費額度跨區域合計且不累積；自動內容遮蔽與自訂語言模型不適用；服務未在台北區域提供；超過 60 分鐘即按分鐘計費。",
+      "usage_type": "Paid plan 的每月固定分鐘數試用（12 個月）",
+      "effort_minutes_max": null,
+      "effort_basis": "需 AWS 帳戶、相應方案及 IAM 權限；未開戶或估算升級時間。",
+      "usable_duration": "產品定價列首次轉錄請求起 12 個月；每月 60 分鐘、跨區合計、不累積。",
+      "cancellation": "Paid plan 超額、期滿或無適用抵用金會按量計價；升級不可逆，停止呼叫與排程，另查 S3。",
+      "access_risk": "無法保證批次、串流及 Call Analytics 各有可相加的 60 分鐘；繁中沒有 Call Analytics；不要把通用抵用金當作具名試用。",
       "eligibility": {
         "service_availability": "Amazon Transcribe 提供批次與串流語音轉文字；官方語言表列 Chinese, Traditional（zh-TW）支援 batch 與 streaming。",
-        "account_eligibility": "免費層為期 12 個月，自建立第一個轉錄請求起算；AWS 稱 Free Tier 開放所有新客戶。",
-        "billing_country": "AWS Free Tier FAQ：「A payment method isn't required to sign up for most new customers.」；排除區為中國 ZHY／BJS 與 GovCloud，台灣不在清單。",
+        "account_eligibility": "具名試用列 Paid plan；簡化註冊服務清單也只在 Paid 列 Transcribe。個別舊制、直接開 Paid 或從 Free 升級仍要確認。",
+        "billing_country": "簡化帳戶升級須加入付款方式，可能須提供稅務資料；精確金額依區域與實際用量。",
         "identity_residency": "官方未列居住地或年齡條件；註冊需真實資料。",
         "terms_restrictions": "免費額度跨所有區域合計、不累積；automatic content redaction 與 custom language models 不適用；超過後按分鐘計費。",
-        "taiwan_note": "台灣不在 Free Tier 排除清單；轉錄端點表未列 Asia Pacific (Taipei)，需用東京／新加坡／首爾等支援區，繁中串流在亞太區的延遲未實測。"
+        "taiwan_note": "台灣聯絡地址的簡化專案預配雪梨；雪梨有標準批次與串流端點，未列台北端點。語言與帳戶條件不代表本地資料駐留。"
       },
       "unknowns": [
         "批次與串流是否共用同一 60 分鐘額度",
-        "與 AWS Free Tier 新制「Free plan 最多 6 個月」的關係，官方未說明 12 個月產品額度如何並存",
-        "Call Analytics 是否另有獨立免費額度",
+        "舊制帳戶首用及由 Free 升 Paid 的個別起算；抵用金適用 SKU",
+        "Call Analytics 另列 60 分鐘，但是否能與標準轉錄分池相加未證實；不適用 zh-TW",
         "繁中與中英夾雜的準確率",
         "超過 60 分鐘後的每分鐘費率與稅費"
       ],
@@ -87893,14 +87939,38 @@
         {
           "url": "https://aws.amazon.com/transcribe/pricing/",
           "scope": "免費層分鐘數、起算點、跨區與排除項",
-          "accessed_at": "2026-11-10T10:26:00+08:00",
-          "evidence": "「Free tier 60 minutes per month for 12 months」「starting from the date on which you create your first transcription request」「calculated each month across all AWS Regions … unused monthly usage will not roll over」「Free tier is not applicable for automatic content redaction.」"
+          "accessed_at": "2026-12-03T16:09:30+08:00",
+          "evidence": "「60 minutes per month for 12 months」「starting from the date on which you create your first transcription request」「unused monthly usage will not roll over」。自動內容遮蔽、自訂語言模型各明列「Free tier is not applicable」。"
+        },
+        {
+          "url": "https://aws.amazon.com/free/machine-learning/",
+          "scope": "具名試用所屬方案",
+          "evidence": "Transcribe：「12-month free trial with the Paid plan」「60 minutes per month」。",
+          "accessed_at": "2026-12-03T16:09:30+08:00"
+        },
+        {
+          "url": "https://docs.aws.amazon.com/accounts/latest/reference/supported-services-sign-up-new.html",
+          "scope": "簡化註冊服務權限",
+          "evidence": "Amazon Transcribe 只在 Paid 清單；Free 清單不含。",
+          "accessed_at": "2026-12-03T16:09:30+08:00"
+        },
+        {
+          "url": "https://docs.aws.amazon.com/accounts/latest/reference/upgrade-account.html",
+          "scope": "升級、付款及費用",
+          "evidence": "「Add your payment method」「You must pay for charges that exceed the credit balance」；不可逆。",
+          "accessed_at": "2026-12-03T16:09:30+08:00"
+        },
+        {
+          "url": "https://docs.aws.amazon.com/accounts/latest/reference/project-regions.html",
+          "scope": "台灣簡化專案地區",
+          "evidence": "Taiwan／TW 列 Sydney；產品端點表另外列該區批次與串流，不表示台灣資料駐留。",
+          "accessed_at": "2026-12-03T16:09:30+08:00"
         },
         {
           "url": "https://docs.aws.amazon.com/transcribe/latest/dg/supported-languages.html",
           "scope": "zh-TW 語言支援",
-          "accessed_at": "2026-11-10T10:26:00+08:00",
-          "evidence": "語言表列「Chinese, Traditional zh-TW batch, streaming」。"
+          "accessed_at": "2026-12-03T16:09:30+08:00",
+          "evidence": "語言表「Chinese, Traditional」「zh-TW」「batch, streaming」，但 Call Analytics 欄為「no」。"
         },
         {
           "url": "https://docs.aws.amazon.com/general/latest/gr/transcribe.html",
@@ -87916,12 +87986,12 @@
         }
       ],
       "review_cadence": "monthly",
-      "next_review_at": "2026-12-10T10:00:00+08:00",
+      "next_review_at": "2027-01-03T16:09:30+08:00",
       "verification": "Official",
       "record_type": "opportunity",
       "legal_status": "not_verified",
       "setup_cost_usd": 0,
-      "recurring_cost_usd": 0,
+      "recurring_cost_usd": null,
       "benefit_cost_ratio": null,
       "usable_benefit_usd": null,
       "savings_usd": null,
@@ -87933,11 +88003,11 @@
       "expires_at": null,
       "previous_limit": null,
       "discovered_at": "2026-11-10",
-      "verified_at": "2026-11-10T10:26:00+08:00",
-      "verification_scope": "2026-11-10 10:13–10:22 逐字讀 Transcribe 定價頁（60 分鐘／12 個月、起算點、跨區不累積、排除項）、語言表（zh-TW 批次與串流）、端點表與 AWS Free Tier FAQ。未註冊 AWS。",
-      "priority_score": 24.6,
+      "verified_at": "2026-12-03T16:09:30+08:00",
+      "verification_scope": "2026-12-03 台北時間局部複核：AWS 三層文件的 Paid 方案、付款、地區、標準轉錄分鐘數、語言與排除項；未查個別帳戶、共池或帳單。",
+      "priority_score": 18.8,
       "priority_tier": "S",
-      "priority_note": "官方來源·需符合條件·免費·台灣Yes·≤20分鐘"
+      "priority_note": "官方來源·需符合條件·零設定費·台灣Yes·時間未知·有資格門檻"
     },
     {
       "id": "mediatek-breeze-taigi-asr-apache-open-weights",
@@ -88106,15 +88176,14 @@
     },
     {
       "id": "amazon-comprehend-free-tier-50k-units-twelve-months",
-      "title": "Amazon Comprehend 免費層：每個 API 每月 5 萬單位（500 萬字元），自首次請求起 12 個月",
-      "summary": "官方列免費層涵蓋關鍵片語、情感、目標情感、實體、語言偵測、事件偵測、語法、Detect PII、Contains PII 與 Prompt Safety 等 API，每個 API 每月 5 萬單位（1 單位＝100 字元，單次請求最低 3 單位）；另含每月 5 個 ≤1MB 的 Topic Modeling 工作。新舊 AWS 客戶皆適用，自首次 Comprehend 請求起算 12 個月。繁中 zh-TW 支援實體、關鍵片語、情感與語言偵測，但目標情感僅英文、語法分析不含中文、PII 僅英西文、Topic Modeling 不支援中文；Custom Comprehend 無免費額度。端點表無台北。",
+      "title": "Amazon Comprehend｜Paid plan 列每 API 月額；三項功能不再收新客",
+      "summary": "AWS 方案表把 Comprehend 的每 API 每月 5 萬單位、首用起 12 個月試用列在 Paid plan，不是 Free plan 權益；簡化註冊的 Paid 清單也未列 Comprehend，不能假設只升級就能開通。自 2026-04-30 起，Topic Modeling、Event Detection、Prompt Safety Classification 不再對新客開放，定價仍列額度並不授權使用。繁中可查實體、關鍵片語、情感及語言偵測；自訂分類另付費。",
+      "cost_note": "費用依 API、使用量及正確帳戶而定；Custom Comprehend 不含在試用內，若已部署自訂同步端點，即使沒有呼叫也計費至刪除。",
       "categories": [
-        "FREE",
         "HIGH-QUOTA",
-        "EASY-EFFORT"
+        "QUALIFICATION"
       ],
       "views": [
-        "free",
         "quota",
         "developer"
       ],
@@ -88124,23 +88193,23 @@
         "Global"
       ],
       "quota_classification": "HIGH BUT LIMITED",
-      "usage_type": "12 個月限時、每 API 每月固定單位數（1 單位＝100 字元）",
-      "effort_minutes_max": 20,
-      "effort_basis": "需 AWS 帳戶與呼叫一次 API 以啟動 12 個月起算；分析者估計 ≤20 分鐘，未實際開通。",
+      "usage_type": "Paid plan 具名試用（12 個月；合格 API 各有月額）",
+      "effort_minutes_max": null,
+      "effort_basis": "簡化註冊清單未列該服務，須先確認帳戶路徑；未開戶或估算時間。",
       "usable_duration": "自首次 Comprehend 請求起 12 個月；額度每月重置、不累積。",
-      "cancellation": "無訂閱；超過免費額度按單位計費，停止呼叫即不再產生費用。",
-      "access_risk": "額度是「每個 API」各 5 萬單位，同一段文字跑多個 API 會分別消耗；單次請求最低計 3 單位（300 字元），短文字成本被放大；中文支援僅限部分功能，Custom Comprehend 完全無免費額度。",
+      "cancellation": "合格預訓練 API 超額按使用量計費；停止呼叫不會刪除自訂同步端點，端點持續計費到刪除，相關 S3 資源另計。",
+      "access_risk": "單次請求最低 3 單位（300 字元）；不能把既有 AWS 帳戶等同既有三項維護功能使用者。啟用進階功能不可逆，既有簡化專案支出上限會移除。",
       "eligibility": {
         "service_availability": "Comprehend 為區域性 AWS API；端點表列 ap-northeast-1（東京）、ap-southeast-1（新加坡）、ap-southeast-2（雪梨）等，無台北。",
-        "account_eligibility": "官方明列「available to both new and existing AWS customers for 12 months, starting from the date of their first Amazon Comprehend request」，不需新帳戶。",
-        "billing_country": "AWS Free Tier FAQ 排除清單只有中國 ZHY／BJS 與 GovCloud；台灣未列排除，註冊國家白名單未逐一核對。",
+        "account_eligibility": "定價稱新舊 AWS 客戶首用起算；方案表列 Paid。簡化註冊 Free 與 Paid 均未具名列 Comprehend，文件對未列服務指向進階註冊／啟用進階功能；後者須先升 Paid。三項維護功能僅供曾用合格帳戶延續。",
+        "billing_country": "台灣聯絡地址的簡化專案預配雪梨，但不等於有 Comprehend 服務或試用；先查帳戶方案及實際可用區域。",
         "identity_residency": "官方頁未列居住地、國籍或年齡限制；仍受 AWS 通用條款與出口管制，未逐條核。",
-        "terms_restrictions": "1 單位＝100 字元、單請求最低 3 單位；Custom Comprehend（訓練、推論、模型管理）無免費額度；Topic Modeling 不支援中日韓等字元型語言；額度跨區合計、不累積。",
-        "taiwan_note": "Yes（條件式）：排除清單不含台灣，且既有 AWS 客戶同樣適用；繁中 zh-TW 可用於實體、關鍵片語、情感與語言偵測，但目標情感、語法分析、PII 與 Topic Modeling 不支援中文，需改用其他服務。"
+        "terms_restrictions": "1 單位＝100 字元，單請求最低 3 單位；Custom Comprehend 無試用。Topic Modeling 的 5 件（各 ≤1 MB）僅為定價所列，不解除維護功能規則且不支援中文。",
+        "taiwan_note": "繁中 zh-TW 支援實體、關鍵片語、情感與語言偵測；目標情感、語法分析、PII 與 Topic Modeling 不支援中文。使用者仍須核對進階帳戶的區域、試用及實際帳務。"
       },
       "unknowns": [
-        "12 個月額度屬 short-term trial 或 always free、新 free plan 是否適用",
-        "Prompt Safety 與 Event Detection 的繁中支援未逐項確認",
+        "進階新客、由簡化 Paid 切進階或既有 AWS 未用過 Comprehend 的帳戶，實際試用用量類型及抵用金條件",
+        "維護功能以何時為準計算『最近 12 個月』、是否逐功能計，不假定三項一起開通",
         "每個 API 5 萬單位能否在同一帳戶疊加使用的官方表述未逐字確認",
         "超量單價各 API 差異（約 US$0.0001–0.003／單位）未逐格核對",
         "台灣帳單國家白名單與資料處理地"
@@ -88163,15 +88232,45 @@
           "scope": "可用區域端點（無台北）",
           "evidence": "端點表列 ap-northeast-1（Tokyo）、ap-southeast-1（Singapore）、ap-southeast-2（Sydney）等，全文無 Taipei。",
           "accessed_at": "2026-11-10T11:22:30+08:00"
+        },
+        {
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/03/aws-service-availability/",
+          "scope": "三項功能進入維護的公告及生效日",
+          "evidence": "2026-03-31 公告：「no longer be accessible to new customers starting April 30, 2026」，明列 Topic Modeling、Event Detection、Prompt Safety Classification。",
+          "accessed_at": "2026-12-03T16:09:30+08:00"
+        },
+        {
+          "url": "https://docs.aws.amazon.com/comprehend/latest/dg/comprehend-availability-change.html",
+          "scope": "現行功能可用性與既有使用者",
+          "evidence": "「accounts that have used these features within the last 12 months … will continue to have access」「This does not impact the availability of other Amazon Comprehend features.」未核實個別帳戶。",
+          "accessed_at": "2026-12-03T16:09:30+08:00"
+        },
+        {
+          "url": "https://aws.amazon.com/free/machine-learning/",
+          "scope": "具名試用與帳戶方案",
+          "evidence": "Comprehend：「12-month free trial on the Paid plan」「50K units of text (5M characters) for each API per month」。",
+          "accessed_at": "2026-12-03T16:09:30+08:00"
+        },
+        {
+          "url": "https://docs.aws.amazon.com/accounts/latest/reference/supported-services-sign-up-new.html",
+          "scope": "簡化帳戶清單與進階路徑",
+          "evidence": "「If a service is not listed in either of the following lists … you must create an account by using Sign up for AWS (advanced) or Activate advanced AWS features.」Comprehend 不在兩份清單；Comprehend Medical 是不同產品。",
+          "accessed_at": "2026-12-03T16:09:30+08:00"
+        },
+        {
+          "url": "https://docs.aws.amazon.com/accounts/latest/reference/activate-advanced-features.html",
+          "scope": "進階啟用及既有支出上限風險",
+          "evidence": "「You must upgrade your account before you activate advanced features」「If you have a spend limit for any of your AWS accounts, it is removed」「Activation cannot be reversed.」資源控制政策出現 comprehend:* 不等於授予服務權限。",
+          "accessed_at": "2026-12-03T16:09:30+08:00"
         }
       ],
       "review_cadence": "monthly",
-      "next_review_at": "2026-12-10T10:00:00+08:00",
+      "next_review_at": "2027-01-03T16:09:30+08:00",
       "verification": "Official",
       "record_type": "opportunity",
       "legal_status": "not_verified",
       "setup_cost_usd": 0,
-      "recurring_cost_usd": 0,
+      "recurring_cost_usd": null,
       "benefit_cost_ratio": null,
       "usable_benefit_usd": null,
       "savings_usd": null,
@@ -88183,11 +88282,11 @@
       "expires_at": null,
       "previous_limit": null,
       "discovered_at": "2026-11-10",
-      "verified_at": "2026-11-10T11:22:30+08:00",
-      "verification_scope": "2026-11-10 11:21–11:22 逐字讀 Comprehend 定價頁（5 萬單位／API／月、單位定義、Topic Modeling、12 個月起算與適用客戶、Custom Comprehend 排除）、官方語言支援頁（zh-TW 與各功能限制）、端點表。未註冊 AWS、未呼叫 API；未核超量單價全表與 free plan 適用性。",
-      "priority_score": 24.6,
+      "verified_at": "2026-12-03T16:09:30+08:00",
+      "verification_scope": "2026-12-03 台北時間局部複核：具名 Paid 試用、簡化清單缺列與進階風險、舊定價與三項維護功能的適用性、Custom 端點計費。未查個別帳戶、用量結算與全部語言。",
+      "priority_score": 18.8,
       "priority_tier": "S",
-      "priority_note": "官方來源·需符合條件·免費·台灣Yes·≤20分鐘"
+      "priority_note": "官方來源·需符合條件·零設定費·台灣Yes·時間未知·有資格門檻"
     },
     {
       "id": "amazon-translate-free-tier-2-million-chars-twelve-months",
@@ -107421,7 +107520,7 @@
     {
       "id": "yuanjhen-twnic-ai-brand-marketing-2026",
       "title": "遠振資訊 × TWNIC：12/9 台北免費 AI 品牌行銷講座",
-      "summary": "遠振資訊與台灣網路資訊中心（TWNIC）於 12/9 13:30–16:30 在台北 IEAT 會議中心辦免費講座，聚焦 AI 品牌內容、自動化行銷與 .tw 網域安全。主辦列 60 席並開放預約，提供公開報名表。主辦保留 13:50 後釋出未報到席次的權利。",
+      "summary": "遠振資訊與台灣網路資訊中心（TWNIC）於 12/9 13:30–16:30 在台北 IEAT 會議中心辦免費 AI 品牌行銷講座。主辦官網仍顯示 60 席開放預約及提交表單，但未送件、未見剩席；先等報名成功確認信再出發。13:50 後主辦可釋出未報到席次，不是線上報名截止。",
       "record_type": "opportunity",
       "status": "conditional",
       "verification": "Official",
@@ -107448,17 +107547,17 @@
       "benefit_cost_ratio": null,
       "valuation_scenario": null,
       "discovered_at": "2026-11-25T05:08:34+08:00",
-      "verified_at": "2026-11-29T08:06:58+08:00",
+      "verified_at": "2026-12-03T16:08:27+08:00",
       "announcement_at": null,
       "deadline_at": null,
       "expires_at": "2026-12-09T16:30:00+08:00",
       "review_cadence": "daily",
-      "next_review_at": "2026-11-30T08:06:58+08:00",
+      "next_review_at": "2026-12-04T16:08:27+08:00",
       "usable_duration": "2026-12-09 13:30–16:30。台北 IEAT 會議中心 12 樓 1202 室（松江路 350 號）。",
       "setup_cost_basis": "主辦及 ACCUPASS 均公告免費參與。",
       "cancellation": null,
-      "access_risk": "主辦說明將寄報名確認信。逾 13:50 未報到者可能失去席次。是否仍受理、剩餘席次與候補方式待核。",
-      "verification_scope": "2026-11-29 台北時間局部複核。核對主辦公開預約說明、活動時段、60 席、報到與逾時釋位。未送件，候補登記、停收與剩席待核。",
+      "access_risk": "官網公開表單可見「確認送出報名」，不代表後端收件或有剩席。主辦說成功後寄確認信；ACCUPASS 的描述不能證明即時票況。逾 13:50 未報到可能失去席次。",
+      "verification_scope": "2026-12-03 台北時間局部複核：重開主辦實頁核 60 席、預約表單、成功信與逾時釋位；ACCUPASS 可見活動文案，未驗票況；未送件。",
       "eligibility": {
         "service_availability": "台北 IEAT 會議中心實體講座。",
         "account_eligibility": "主辦公開表單列姓名、電子信箱與安全驗證，公司欄未標必填，並允許自由工作者填個人品牌。",
@@ -107475,8 +107574,8 @@
           "url": "https://host.com.tw/twproduct/2026event",
           "label": "遠振資訊主辦活動及公開表單",
           "scope": "主辦公開預約、免費與席次規則",
-          "evidence": "主辦列免費及開放預約中，預約保留 60 席，13:30 開放報到，13:50 後可能釋出未報到席次。 較早紀錄：主辦公告為 12/9 13:30 至 16:30 的免費實體講座，預約限 60 席。公開表單列姓名、信箱與安全驗證，13:50 後可能釋出未報到席位。",
-          "accessed_at": "2026-11-29T08:06:58+08:00"
+          "evidence": "主辦列「目前開放預約中」及「現場席次預約保留名額為 60 席」；實頁有「確認送出報名」，說明列「報名成功確認信」，13:50 後得視現場釋位。較早紀錄：12/9 13:30–16:30，表單列姓名、信箱與安全驗證。",
+          "accessed_at": "2026-12-03T16:08:27+08:00"
         },
         {
           "url": "https://www.accupass.com/event/2611030910341187569645",
@@ -107929,16 +108028,16 @@
       ],
       "quota_classification": "UNKNOWN",
       "announcement_at": null,
-      "verified_at": "2026-11-29T06:08:09+08:00",
+      "verified_at": "2026-12-03T16:08:27+08:00",
       "discovered_at": "2026-11-25T09:09:38+08:00",
       "deadline_at": null,
       "review_cadence": "daily",
-      "next_review_at": "2026-11-30T06:05:00+08:00",
+      "next_review_at": "2026-12-04T16:08:27+08:00",
       "priority_tier": "S",
       "priority_score": 22.3,
       "usage_type": "一次免費混成演講",
       "usable_duration": "2026-12-10 14:00（台北時間）開始。結束時刻未列。",
-      "verification_scope": "2026-11-29 台北時間局部複核。核對主辦公告的 12/10、免費、免事先報名及混成參加方式。結束時間、Webex 席次與回放待核。",
+      "verification_scope": "2026-12-03 台北時間局部複核：主辦仍列 12/10、免費、免事先報名及混成參加方式；開始時間承接既有海報查核。未連入會議，席次、登入與回放待核。",
       "eligibility": {
         "service_availability": "中研院人社中心第一會議室及 Webex 線上會議，連結由主辦公告提供。",
         "account_eligibility": "主辦公告列免事先報名，未列聽眾身分門檻；線上登入條件待核。",
@@ -107955,8 +108054,8 @@
         {
           "url": "https://www.rchss.sinica.edu.tw/main/posts/13750",
           "scope": "主辦活動日期、混成地點、費用與報名",
-          "evidence": "公告列 12/10、中研院人社中心第一會議室及 Webex 混成、全程免費、無需事先報名。",
-          "accessed_at": "2026-11-29T06:08:09+08:00"
+          "evidence": "公告仍列 12/10、中研院人社中心第一會議室及 Webex Hybrid，並提供會議資料；「演講全程免費。無需事先報名。」",
+          "accessed_at": "2026-12-03T16:08:27+08:00"
         },
         {
           "url": "https://www.rchss.sinica.edu.tw/uploads/website/1/post/file_ch/13750/poster_20261210.png",
@@ -112109,31 +112208,126 @@
         }
       ],
       "priority_note": "官方來源·需符合條件·免費·台灣Yes·時間未知"
+    },
+    {
+      "id": "google-cloud-speech-to-text-v1-monthly-60-minutes",
+      "title": "Google Cloud Speech-to-Text V1｜繁中標準轉錄每帳戶每月前 60 分鐘",
+      "summary": "Google 的 V1 Standard 價目列每帳戶每月前 60 分鐘免費，不用開啟資料記錄；繁中台灣華語用 cmn-Hant-TW。先啟用 Cloud Billing，確認用 V1 而非從第一分鐘計價的 V2。V1 支援短音檔、非同步長音檔與 gRPC 串流；用量超額、長音檔儲存及多音軌都可能增加帳單。",
+      "record_type": "opportunity",
+      "status": "conditional",
+      "verification": "Official",
+      "legal_status": "not_verified",
+      "categories": [
+        "FREE"
+      ],
+      "views": [
+        "free",
+        "developer"
+      ],
+      "taiwan": "Yes",
+      "regions": [
+        "Global"
+      ],
+      "setup_cost_usd": 0,
+      "recurring_cost_usd": null,
+      "benefit_cost_ratio": null,
+      "usable_benefit_usd": null,
+      "savings_usd": null,
+      "valuation_scenario": null,
+      "quota_classification": "HIGH BUT LIMITED",
+      "limited_confirmed": true,
+      "usage_type": "V1 Standard 每帳戶每月 60 分鐘的產品價目門檻",
+      "cost_note": "同一月未啟用資料記錄的 V1 Standard 超出後牌價 US$0.024／分；啟用資料記錄列 US$0.016／分。不要把兩列視為可疊加的 120 分鐘；使用 V2 或 Cloud Storage 另計。",
+      "access_risk": "啟用帳務才可用，月額不是自動停用門檻。成功處理即使沒有轉錄結果也可計費；多音軌按各聲道總長度計費。",
+      "eligibility": {
+        "service_availability": "V1 語言表列 cmn-Hant-TW 的 default 與 command_and_search；V1 串流僅 gRPC，非同步長檔需按文件使用 Cloud Storage。",
+        "account_eligibility": "Google Cloud 專案須連結啟用的 Cloud Billing、啟用 Speech-to-Text API 並備妥授權。月額可用於良好狀態的 Paid 或 Free Trial 帳務；新戶 Free Trial 若用完 US$300 或滿 90 天且未升級，帳務會關閉；議價合約另核。",
+        "billing_country": "自助帳務表列 Taiwan／TWD／信用卡或簽帳卡。",
+        "identity_residency": "未見產品收費表列學籍或組織身分門檻；須符合台灣帳務驗證。",
+        "terms_restrictions": "只承諾 V1 Standard 表中的前 60 分鐘。資料記錄可選，無須開啟才能得 60 分鐘；不保證台灣境內處理。",
+        "taiwan_note": "台灣受自助帳務支援，V1 有台灣華語繁中模型；須自行核對帳戶、合約價與資料處理要求。"
+      },
+      "unknowns": [
+        "兩個資料記錄 SKU 是否共享同一個 60 分鐘門檻、月結重置時區；未驗個別帳單。",
+        "V1 接收繁中語音的資料駐留、特定合約與台灣稅費；未上傳音訊。"
+      ],
+      "discovered_at": "2026-12-03T16:08:44+08:00",
+      "verified_at": "2026-12-03T16:14:37+08:00",
+      "review_cadence": "monthly",
+      "next_review_at": "2027-01-03T16:14:37+08:00",
+      "verification_scope": "2026-12-03 台北時間核對版本、月額、兩種資料記錄費率、台灣帳務、V1 繁中語言與請求模式。未開專案或呼叫 API。",
+      "priority_tier": "S",
+      "priority_score": 20.3,
+      "sources": [
+        {
+          "url": "https://cloud.google.com/speech-to-text/pricing",
+          "scope": "V1 每月每帳戶 60 分鐘與 V2 分流、超額",
+          "evidence": "V1 Standard（with／without data logging）各列「0 minute to 60 minute」「$0.00 (Free) … per 1 month / account」。超額分別 US$0.016 與 US$0.024／分。V2 Standard 自 0 分鐘列 US$0.016／分，Dynamic Batch 列 US$0.003／分。",
+          "accessed_at": "2026-12-03T16:08:44+08:00"
+        },
+        {
+          "url": "https://docs.cloud.google.com/free/docs/free-cloud-features",
+          "scope": "計費帳戶層級、持續資格及新戶試用分流",
+          "evidence": "Free Tier 列 V1 每月 60 分鐘，月額按 billing account；良好狀態的 Paid 或 Free Trial 帳務可用，議價合約有例外。未升級的 Free Trial 用盡 US$300 或滿 90 天即停。",
+          "accessed_at": "2026-12-03T16:14:37+08:00"
+        },
+        {
+          "url": "https://docs.cloud.google.com/speech-to-text/docs/setup",
+          "scope": "啟帳務與記錄選項",
+          "evidence": "「You must enable billing to use Cloud Speech-to-Text API」「Optional: (API V1 only) Enable data logging」。",
+          "accessed_at": "2026-12-03T16:08:44+08:00"
+        },
+        {
+          "url": "https://docs.cloud.google.com/speech-to-text/docs/v1/speech-to-text-supported-languages",
+          "scope": "V1 繁中台灣華語",
+          "evidence": "「Chinese, Mandarin (Traditional, Taiwan) | cmn-Hant-TW」列 default 與 command_and_search。",
+          "accessed_at": "2026-12-03T16:08:44+08:00"
+        },
+        {
+          "url": "https://docs.cloud.google.com/speech-to-text/docs/v1/speech-to-text-requests",
+          "scope": "V1 音檔與串流模式",
+          "evidence": "「Synchronous recognition requests are limited to audio data of 1 minute or less」「Use asynchronous requests for audio data of any duration up to 480 minutes」「Streaming Recognition (gRPC only)」。",
+          "accessed_at": "2026-12-03T16:09:02+08:00"
+        },
+        {
+          "url": "https://docs.cloud.google.com/billing/docs/resources/currency",
+          "scope": "台灣自助帳務",
+          "evidence": "「Taiwan | TWD | credit/debit card」。",
+          "accessed_at": "2026-12-03T16:08:44+08:00"
+        }
+      ],
+      "priority_note": "官方來源·需符合條件·零設定費·台灣Yes·時間未知"
     }
   ],
-  "latest_research_at": "2026-12-03T15:13:29+08:00",
+  "latest_research_at": "2026-12-03T16:14:37+08:00",
   "last_research_run": {
-    "started_at": "2026-12-03T15:05:53+08:00",
-    "completed_at": "2026-12-03T15:13:29+08:00",
+    "started_at": "2026-12-03T16:05:53+08:00",
+    "completed_at": "2026-12-03T16:14:37+08:00",
     "reviewed_ids": [
-      "amazon-translate-free-tier-2-million-chars-twelve-months",
-      "taipei-ywca-her-way-ai-intro-2026",
-      "nutn-service-ai-practical-training-2027"
+      "amazon-transcribe-free-tier-60-minutes-twelve-months",
+      "amazon-textract-free-tier-three-months",
+      "amazon-comprehend-free-tier-50k-units-twelve-months",
+      "deepgram-trial",
+      "yuanjhen-twnic-ai-brand-marketing-2026",
+      "sinica-csr-chatbot-to-agent-hybrid-talk-2026"
     ],
     "new_ids": [
-      "google-cloud-translation-monthly-500k-chars"
+      "google-cloud-speech-to-text-v1-monthly-60-minutes"
     ],
     "attempted_failed_ids": [],
-    "unreviewed_existing_count": 1312
+    "unreviewed_existing_count": 1310
   },
-  "generated_at": "2026-12-03T15:13:29+08:00",
+  "generated_at": "2026-12-03T16:14:37+08:00",
   "reviewed_ids": [
-    "amazon-translate-free-tier-2-million-chars-twelve-months",
-    "taipei-ywca-her-way-ai-intro-2026",
-    "nutn-service-ai-practical-training-2027"
+    "amazon-transcribe-free-tier-60-minutes-twelve-months",
+    "amazon-textract-free-tier-three-months",
+    "amazon-comprehend-free-tier-50k-units-twelve-months",
+    "deepgram-trial",
+    "yuanjhen-twnic-ai-brand-marketing-2026",
+    "sinica-csr-chatbot-to-agent-hybrid-talk-2026"
   ],
   "attempted_failed_ids": [],
   "new_ids": [
-    "google-cloud-translation-monthly-500k-chars"
+    "google-cloud-speech-to-text-v1-monthly-60-minutes"
   ]
 }
