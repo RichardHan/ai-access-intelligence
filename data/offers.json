@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-03T10:12:04+08:00",
-  "scope": "2026-12-03 10:05–2026-12-03 10:12 Asia/Taipei：局部複核 4 筆、新增 0 筆、整筆追查失敗 0 筆；其餘 1,310 筆既有紀錄未完成本輪複核。彰化 DevFest 的 RSVP 不代表仍有票；清華 TAICA 自學課不給學分；Sentry 一般 Seer 改制與贊助額度須分開確認。",
+  "updated_at": "2026-12-03T11:15:12+08:00",
+  "scope": "2026-12-03 11:05–2026-12-03 11:15 Asia/Taipei：局部複核 4 筆、新增 1 筆、整筆追查失敗 0 筆；其餘 1,310 筆既有紀錄未完成本輪複核。Tripo API 通用路徑仍預付；具名 Studio 付費方案可另領點。混元國際原生 3D API 首啟列 200 點，須區分綁卡及後付費。",
   "offers": [
     {
       "id": "qoder-developer-pass-ultra-oss",
@@ -47688,8 +47688,10 @@
     },
     {
       "id": "tripo-api-free-credits-index-mismatch",
-      "title": "Tripo API：採預付點數，新戶免費贈額仍待核",
-      "summary": "Tripo 開發者定價列預購 API 點數，1 credit 為 US$0.01。Help Center 明列 Studio 點數與 API 分池，Studio 的月額度不能用於 API。300 credits／2 週及 2,000 免費 credits 的索引說法未取得官方公開正文支持。官方文件公告 2026-12-01 起控制台以美元顯示價格及餘額，既有點數價值與 API 成本維持，API 欄位仍傳回 credits。Studio 免費輸出授權另見 Studio 紀錄。",
+      "title": "Tripo API：一般預付，Studio Pro／Max／Team 可另領 API 點數",
+      "summary": "12/1 起公開價格以美元顯示，未因此改變 API 使用成本。一般路徑採獨立預付，US$1 起；Studio 月點數不能轉用。具名 CLI 活動讓有效 Pro／Max 用同電郵一次領 1,000 API 點，Team 由擁有者按申領時有效席次領 1,000 點／席。Starter 未列，首次建金鑰贈額只有行銷文章提及，不能當作可免預付的保證。",
+      "limit_note": "活動點不會到期，Studio 訂閱終止後仍有效；核准退款時撤回。方案續約、升級、重新訂閱或調整席數不會再送。台灣帳戶、Starter 與活動起迄未核。",
+      "setup_cost_basis": "公開 API 充值起點 US$1，不是建立帳號或取得金鑰的已知費用。",
       "categories": [],
       "views": [],
       "setup_cost_usd": null,
@@ -47709,18 +47711,20 @@
       "savings_usd": null,
       "valuation_scenario": "僅在已有實際需求且符合資格時抵用；未估宣傳額為保證價值。免費分母為0時效益成本比不適用。",
       "cancellation": "未核自動續費；未登入或啟用。",
-      "usable_duration": "未公布",
-      "access_risk": "12/1 起控制台美元數值僅為 API 點數折算，僅供抵 API 及相關費用。依文件，失敗或取消任務的凍結點數會退回可用餘額。新戶贈額與台灣付款待核。",
-      "verified_at": "2026-11-25T02:09:58+08:00",
+      "access_risk": "12/1 00:00 UTC（台北 08:00）是控制台依建帳時間分流的門檻。舊戶過渡期雙顯示、新戶直接顯示美元；API 舊欄仍是點數，新增美元欄，balance.low webhook 仍以點數回傳。美元餘額不可提領。失敗或取消任務不扣費。",
+      "usable_duration": "CLI 活動點依 FAQ 不到期；新戶贈額未核。12/1 起一般生成輸出最長保留 7 天；企業另約優先。",
+      "verified_at": "2026-12-03T11:15:12+08:00",
       "discovered_at": "2026-10-24T13:00:41+08:00",
       "announcement_at": null,
       "previous_limit": null,
-      "review_cadence": "event",
-      "next_review_at": "2026-12-01T09:00:00+08:00",
+      "review_cadence": "daily",
+      "next_review_at": "2026-12-04T09:00:00+08:00",
+      "quota_details": "H 系列公開價目：文生 3D 無貼圖 US$0.10、標準貼圖 US$0.20；不含另列加項，不可套用 P 系列。無貼圖須檢查 texture 與 pbr 預設值；啟用 PBR 會強制貼圖。",
+      "billing_note": "1 credit = US$0.01。既有 balance、frozen、credits_consumed 不改單位；美元對帳讀 balance_amount、frozen_amount、cost_amount 與 currency。未對登入帳戶或 API 實測。",
       "priority": "watch",
       "eligibility": {
         "service_availability": "公開來源可讀，未驗台灣帳戶",
-        "account_eligibility": "帳戶及地區資格未完整核實",
+        "account_eligibility": "CLI 活動須有效 Studio Pro／Max／Team，API 與 Studio 電郵須相同；Team 由擁有者領取，非成員各領。",
         "billing_country": "未核",
         "identity_residency": "未核",
         "terms_restrictions": "不得偽造身分或以VPN換IP繞過資格；未註冊或啟用。",
@@ -47728,8 +47732,8 @@
       },
       "unknowns": [
         "台灣帳戶資格、付款國家及居住條件",
-        "帳戶實際起始餘額",
-        "300 credits／2 週、2,000 免費 credits 的索引主張出處"
+        "行銷文章稱首把 API 金鑰有贈額，但公開開通文件無條款；實際入帳、金額、時效與 300／2,000 點索引說法待核。",
+        "CLI 活動的 Starter 資格、台灣帳戶適用性、起迄日及最低付款要求待核。"
       ],
       "sources": [
         {
@@ -47771,6 +47775,85 @@
           "scope": "Studio（web app）Free 方案額度、授權與圖片生成限制（2026-11-10 重讀，文件標 October 2026）",
           "evidence": "「Free｜$0/mo｜200 credits/month」「Yes. The Free plan includes 200 credits per month with no credit card required.」；方案表 Free 的「Image Generation｜No free quota」「3D export｜H2.5 only」「Smart Mesh P2.0｜2 trials」；授權表「Free｜With attribution｜IP belongs to Tripo」；方案列已無 Starter（改為 Free／Professional／Max／Team），Professional 為 US$13（年繳）／US$20（月繳）。",
           "accessed_at": "2026-11-10T19:27:34+08:00"
+        },
+        {
+          "url": "https://developers.tripo3d.ai/en/pricing",
+          "label": "公開 API 美元定價",
+          "scope": "是否已公開美元標價、最低加值及免費單項",
+          "evidence": "「Top up your balance and use it across all API operations」「enter any amount from $1」；Text to 3D 列 $0.10／$0.20（No Texture／Standard Texture），Rig Check 列 Free；未見新戶贈額。",
+          "accessed_time_range": "2026-12-03T11:05:52+08:00/2026-12-03T11:07:24+08:00"
+        },
+        {
+          "url": "https://developers.tripo3d.ai/en/docs/billing",
+          "label": "Tripo API 計費文件",
+          "scope": "現行美元顯示分流、點數相容性與退款範圍",
+          "evidence": "「This change will not affect your account balance value, existing top-up benefits, or API usage costs.」12/1 00:00 UTC 按建帳時間分流；balance.low 的 balance、threshold 仍為 credits。失敗、取消解凍而非轉成可提領餘額。",
+          "accessed_time_range": "2026-12-03T11:05:52+08:00/2026-12-03T11:07:24+08:00"
+        },
+        {
+          "url": "https://www.tripo3d.ai/help/api-plugins/tripo-studiotripo-api",
+          "label": "Tripo Studio 與 API 點數說明",
+          "scope": "Studio 點數不能支付 API",
+          "evidence": "「API credits must be purchased independently」；即使付費 Studio 仍「cannot use Studio credits to call the Tripo API」。",
+          "accessed_time_range": "2026-12-03T11:05:52+08:00/2026-12-03T11:07:24+08:00"
+        },
+        {
+          "url": "https://developers.tripo3d.ai/en/docs/changelog",
+          "label": "Tripo 開發者更新誌",
+          "scope": "12 月退場公告、資產期限及不足額回應",
+          "evidence": "12 月更新列「Generation/texture v2.5-20250123 … retired (400 / 2015)」；生成輸出保存 up to 7 days。帳務不足回 403／2010；非新戶贈額公告。更新誌僅列月份。",
+          "accessed_time_range": "2026-12-03T11:07:24+08:00/2026-12-03T11:09:22+08:00"
+        },
+        {
+          "url": "https://developers.tripo3d.ai/en/docs/generation-text-to-model/standard",
+          "label": "H 系列文生 3D",
+          "scope": "型號退場日期、金鑰門檻與預設貼圖",
+          "evidence": "「Legacy v2.5-20250123 was retired on December 1, 2026 and returns HTTP 400 (code=2015).」「When pbr is set to true, texture will be automatically forced to true.」未列退場時刻或時區。",
+          "accessed_time_range": "2026-12-03T11:07:24+08:00/2026-12-03T11:09:22+08:00",
+          "effective_at": "2026-12-01"
+        },
+        {
+          "url": "https://studio.tripo3d.ai/cli",
+          "label": "Tripo CLI 的 API 點數活動",
+          "scope": "付費方案、申領人、席數、期限及退款",
+          "evidence": "「Individual plans (Pro/Max): each account gets 1,000 API credits」「Team plans: each team gets 1,000 × seats API credits」；須有效訂閱且同電郵。贈額「never expire」，退款核准可撤回；未列 Starter 或活動起迄。",
+          "accessed_time_range": "2026-12-03T11:11:14+08:00/2026-12-03T11:15:12+08:00"
+        },
+        {
+          "url": "https://www.tripo3d.ai/blog/ai-3d-api-free-credits-testing",
+          "label": "Tripo 免費測試行銷文章",
+          "scope": "首把金鑰贈額主張，非發放細則",
+          "evidence": "2026-08-14 文章稱「generating a first API key grants a separate credit pool」，卻要求「Confirm the current allotments in the docs」；未列金額、效期、地區或申領條款。",
+          "accessed_time_range": "2026-12-03T11:11:14+08:00/2026-12-03T11:15:12+08:00"
+        },
+        {
+          "url": "https://developers.tripo3d.ai/en/docs/quick-start",
+          "label": "Tripo API Quick Start",
+          "scope": "現行一般金鑰開通指引",
+          "evidence": "「create an account, and open the 'API Keys' page to create an API Key」；未寫明建立後給點或免預付。",
+          "accessed_time_range": "2026-12-03T11:11:14+08:00/2026-12-03T11:15:12+08:00"
+        },
+        {
+          "url": "https://www.tripo3d.ai/product-doc/getting-started/pricing-credits",
+          "label": "Studio 具名方案",
+          "scope": "Starter 是付費方案，不代表列入 CLI 活動",
+          "evidence": "現行方案表列「Starter」US$5／月、750 Studio 點／月；另有 Professional、Max、Team。舊證據曾記未列 Starter，切換日期未核。",
+          "accessed_time_range": "2026-12-03T11:11:14+08:00/2026-12-03T11:15:12+08:00"
+        },
+        {
+          "url": "https://developers.tripo3d.ai/en/blog/usd-pricing-launch",
+          "label": "Tripo 12/1 上線公告",
+          "scope": "美元顯示與餘額經濟價值分開",
+          "evidence": "「Your account balance value, top-up benefits and API usage costs do not change.」公告 2026-12-01；匿名價目只顯示美元。",
+          "accessed_time_range": "2026-12-03T11:11:14+08:00/2026-12-03T11:15:12+08:00"
+        },
+        {
+          "url": "https://developers.tripo3d.ai/en/blog/asset-retention-policy",
+          "label": "Tripo 生成資產保留公告",
+          "scope": "7 日內另存輸出與企業例外",
+          "evidence": "11/9 公告，自 2026-12-01 生成資產「for a maximum of 7 days」；過期不能用原 task_id 下載或串接，企業另約優先。",
+          "accessed_time_range": "2026-12-03T11:11:14+08:00/2026-12-03T11:15:12+08:00",
+          "effective_at": "2026-12-01"
         }
       ],
       "record_type": "watchlist",
@@ -47782,10 +47865,10 @@
       "priority_score": null,
       "priority_tier": null,
       "priority_note": "非機會紀錄（政策/待覆核），未評級",
-      "verification_scope": "2026-11-25 台北時間局部複核。核對 API 公開定價、預購門檻、任務扣點、12/1 移轉口徑及 Studio 分池。新戶起始餘額、舊索引主張及台灣付款待核。",
+      "verification_scope": "2026-12-03 台北時間局部複核：美元、預付、Studio 分池、CLI 具名贈額、一般入門與行銷贈額異文、帳務欄位、Rig Check、舊模型退場及資產期限。未驗台灣付款、登入顯示、入帳或呼叫。",
       "legal_status": "not_verified",
       "status": "unverified",
-      "cost_note": "開發者公開價目列 1 credit 為 US$0.01，最低預購額 US$1。Studio 點數另計。個別帳戶付款、稅費與初始贈額待核。"
+      "cost_note": "一般開發者先按預付預算，Stripe 加值 US$1 起。已有 Pro／Max／Team 先核對或申領活動點，不要為未列名的 Starter 或首把金鑰贈額付款。Rig Check 單項免費，不是免費生成。自動化流程另檢查 v2.5-20250123 退場與生成資產 7 日期限。"
     },
     {
       "id": "akashml-free-credit-unconfirmed",
@@ -58314,7 +58397,7 @@
     {
       "id": "meshy-free-monthly-hundred-download-conflict",
       "title": "Meshy Free：每月100點與10次無貼圖Meshy 6 Lite下載",
-      "summary": "Meshy Free免卡、每月100 credits及10次無貼圖Meshy 6 Lite下載，兩者每月1日00:00 UTC重置且點數不結轉；單一並行、低優先序、無API。官方定價與下載說明現已一致；Meshy 6/7、T2.5、貼圖或3D Agent模型下載須付費。Free輸出CC BY 4.0可商用但須署名。台灣帳戶資格未核。",
+      "summary": "Meshy Free 每月 100 點，可下載 10 個無貼圖 Meshy 6 Lite 模型，兩者於每月 1 日 00:00 UTC 重置且點數不結轉。Free 可用內建測試金鑰在網頁 Playground 試 Image to 3D，但不能自建金鑰或接自己的程式；應先確認目標模型能否下載，不把試跑或月點數當成 API 額度。免費輸出採 CC BY 4.0，使用須署名。台灣帳戶資格未核。",
       "categories": [
         "FREE",
         "QUALIFICATION"
@@ -58339,8 +58422,8 @@
       "valuation_scenario": null,
       "cancellation": null,
       "usable_duration": "定價頁稱每月額度；每月首日00:00 UTC重置（台灣08:00）；方案未列截止日",
-      "access_risk": "本輪僅確認Help Center的Free不可下載；先前定價頁下載欄位本輪未能讀取，下載權益仍不可當成可領承諾。",
-      "verified_at": "2026-11-23T15:28:00+08:00",
+      "access_risk": "能在 Playground 試跑不等於能由自己的程式呼叫。免費下載只涵蓋無貼圖 Meshy 6 Lite；其他模型、貼圖或 3D Agent 產物不能用加點解鎖免費下載。",
+      "verified_at": "2026-12-03T11:09:22+08:00",
       "discovered_at": "2026-10-25T06:46:32+08:00",
       "announcement_at": null,
       "previous_limit": null,
@@ -58348,11 +58431,11 @@
       "next_review_at": "2026-12-08T09:00:00+08:00",
       "priority": "watch",
       "eligibility": {
-        "service_availability": "本輪Help Center仍列Free每月100 credits、單一並行工作、低優先序、無API及不可下載；未重讀定價頁。",
+        "service_availability": "Free 有網頁工具與限 Image to 3D 的 Playground；不可自行管理 API key、查 Usage 或 Request Logs。",
         "account_eligibility": "Free免信用卡；官方條款要求至少14歲或所在地法定最低年齡，未滿18歲需監護人許可。",
         "billing_country": "免費層US$0且免卡；付費方案和購點付款支援台灣狀態未核。",
         "identity_residency": "未找到明列台灣或完整服務地區清單；TWD本地化價格不構成台灣資格證明。",
-        "terms_restrictions": "Free API不可用；定價列10次Meshy 6 Lite下載但Help Center稱不能下載，未澄清前不宣稱可下載。免費輸出依CC BY 4.0且需署名；非Enterprise輸入輸出可能用於訓練。",
+        "terms_restrictions": "自帶程式的 API 金鑰須付費方案；Free 每月可下載 10 個無貼圖 Meshy 6 Lite 模型，Meshy 6／7、T2.5、有貼圖輸出及 3D Agent 不在免費下載範圍。免費輸出採 CC BY 4.0，須署名。",
         "taiwan_note": "官方未列台灣可用性或排除；維持Unknown，未註冊、未操作付款。"
       },
       "unknowns": [
@@ -58384,6 +58467,18 @@
           "scope": "交叉確認10次下載及曾付費模型例外",
           "evidence": "Last updated 2026-10-24T00:51:07Z. Confirms ten monthly untextured Meshy 6 Lite downloads; Pro-or-higher-generated models remain unlimited-downloadable after downgrading to Free; newly generated models follow Free rules.",
           "accessed_at": "2026-11-23T15:28:00+08:00"
+        },
+        {
+          "url": "https://docs.meshy.ai/en/api/developer-platform",
+          "scope": "Free Playground 與獨立 API 金鑰的分界",
+          "evidence": "「On the Free plan, you can try only Image to 3D in the Playground, through a built-in key for testing. Free accounts can't create or manage API keys」。Pro、Premium、Ultra、Studio、Enterprise 有自有 API key。",
+          "accessed_time_range": "2026-12-03T11:07:24+08:00/2026-12-03T11:09:22+08:00"
+        },
+        {
+          "url": "https://help.meshy.ai/en/articles/15696428-what-is-included-on-the-free-plan",
+          "scope": "Free 網頁下載與 API 方案",
+          "evidence": "「10 downloads per month for untextured models generated with Meshy 6 Lite」「The Free plan is limited to the Meshy web app.」具名 Playground 文件說明網頁內可試跑，不開放自有 API key。",
+          "accessed_time_range": "2026-12-03T11:07:24+08:00/2026-12-03T11:09:22+08:00"
         }
       ],
       "record_type": "watchlist",
@@ -58397,7 +58492,7 @@
       "priority_score": null,
       "priority_tier": null,
       "priority_note": "非機會紀錄（政策/待覆核），未評級",
-      "verification_scope": "2026-11-23 15:28 實讀 Meshy Help Center 方案說明，確認 Free 方案每月 100 點及 10 次無貼圖 Meshy 6 Lite 下載維持；主定價頁目前受 Cloudflare 403 阻擋。"
+      "verification_scope": "2026-12-03 台北時間局部複核：具名 Free Playground、API 金鑰門檻、月點數、下載條件及 CC BY 4.0；台灣帳戶、測試金鑰扣點與登入後介面未實測。"
     },
     {
       "id": "elevenlabs-free-monthly-tenk",
@@ -107282,7 +107377,7 @@
     {
       "id": "digiknow-ai-video-workflow-webinar-2026",
       "title": "鼎新知識學院：12/8 免費 AI 影音快製力線上講座",
-      "summary": "鼎新知識學院於台灣時間 12/8 15:00–16:00 舉辦免費線上講座。鍾曉雲示範以 Google Flow、Claude、NotebookLM 與 YouTube Create 串接影音企劃、腳本、素材、配音及剪輯。須經就享知報名，主辦預計於活動前兩小時把直播連結簡訊寄到報名手機。",
+      "summary": "鼎新知識學院 12/8 15:00–16:00（台灣時間）免費直播，示範 Google Flow、Claude、NotebookLM 與 YouTube Create。ACCUPASS 頁是導流公告，須至就享知報名；直播連結由主辦預計於活動前兩小時以簡訊寄送。報名可獲導讀包與工具包連結，不代表送示範工具帳號或額度。",
       "record_type": "opportunity",
       "status": "conditional",
       "verification": "Official",
@@ -107307,17 +107402,17 @@
       "benefit_cost_ratio": null,
       "valuation_scenario": null,
       "discovered_at": "2026-11-25T05:08:45+08:00",
-      "verified_at": "2026-11-29T08:07:22+08:00",
+      "verified_at": "2026-12-03T11:10:06+08:00",
       "announcement_at": null,
       "deadline_at": null,
       "expires_at": "2026-12-08T16:00:00+08:00",
       "review_cadence": "daily",
-      "next_review_at": "2026-11-30T08:07:22+08:00",
+      "next_review_at": "2026-12-04T09:00:00+08:00",
       "usable_duration": "2026-12-08 15:00–16:00（台灣時間）線上直播。",
       "setup_cost_basis": "主辦的 ACCUPASS 公告明示講座免費，示範工具的獨立費用未核。",
       "cancellation": null,
-      "access_risk": "需在就享知完成報名並提供可收簡訊的手機門號。公開活動頁顯示報名入口，實際收件、剩額和停收時刻待核。",
-      "verification_scope": "2026-11-29 台北時間局部複核。就享知活動頁、公開活動資料及主辦 ACCUPASS 核對場次、免費、公開按鈕與簡訊方式。個別受理、容量及停收待核。",
+      "access_risk": "不要依 ACCUPASS 的通用購票提示付款或等站內票券。依主辦指示至就享知報名並留可收簡訊的門號；有報名按鈕不代表仍有席次。",
+      "verification_scope": "2026-12-03 台北時間局部複核：主辦的免費報名與導流說明、簡訊、公開活動資料及匿名頁的報名按鈕；會員內表單、席次及實際收件未核。",
       "eligibility": {
         "service_availability": "繁體中文線上直播，活動前由主辦發送連結。",
         "account_eligibility": "需登入就享知報名，並填可接收簡訊的手機門號。",
@@ -107334,16 +107429,16 @@
         {
           "url": "https://www.digiknow.com.tw/activity/f082f53964ed4",
           "label": "就享知主辦活動頁",
-          "scope": "主辦公開活動頁與報名按鈕",
-          "evidence": "頁面顯示立即報名，活動於 12/8 15:00–16:00 線上舉行。 較早紀錄：主辦用 12/8 15:00 至 16:00 辦線上直播，介紹影音流程與四項工具，頁上提供立即報名入口，直播連結於活動前兩小時以簡訊發送。",
-          "accessed_at": "2026-11-29T08:07:22+08:00"
+          "scope": "就享知公開活動頁及匿名報名按鈕",
+          "evidence": "匿名瀏覽見「立即報名」按鈕。頁面列 12/8 15:00–16:00 與活動前兩小時簡訊；未送件或核實錄取。",
+          "accessed_at": "2026-12-03T11:10:06+08:00"
         },
         {
           "url": "https://www.accupass.com/event/2611170251501417089090",
           "label": "鼎新知識學院 ACCUPASS 公告",
-          "scope": "主辦活動公告的費用與簡訊流程",
-          "evidence": "主辦列線上直播及免費報名，觀看連結於活動前兩小時以簡訊寄發。 較早紀錄：主辦列線上直播、報名免費，須至就享知報名，列課前導讀包及工具包連結。",
-          "accessed_at": "2026-11-29T08:07:22+08:00"
+          "scope": "主辦公告與平台通用購票提示的適用範圍",
+          "evidence": "平台通用提示「After purchase completed」；具名主辦說明「按鈕會開啟就享知活動資訊頁」「線上直播，免費報名」，直播連結以簡訊寄送。導讀包與工具包是連結；公告未承諾模型用量。",
+          "accessed_time_range": "2026-12-03T11:07:24+08:00/2026-12-03T11:09:22+08:00"
         },
         {
           "url": "https://api-nest.digiknow.com.tw/api/digi-acts/view?uuid=f082f53964ed4",
@@ -110083,7 +110178,7 @@
     {
       "id": "lccnet-december-ai-workshops-2026",
       "title": "聯成電腦 12 月免費體驗講座｜Excel、Canva、Codex 與手機 AI",
-      "summary": "聯成電腦 11/26 公告 24 間分校合計 47 場免費實體體驗講座，含 AI 與一般數位主題，零基礎可報名。已排日期的場次落在 12/1 至 12/29，基隆另兩場日期未定。主辦頁有選場表單，各場額滿為止。",
+      "summary": "聯成電腦 11/26 公告 24 間分校合計 47 場免費實體體驗，零基礎可報名。45 場列 12/1 至 12/29，基隆另兩場未定。表單仍列已過的 12/1 場次，能選到不代表可入場；選未來場次並等分校確認。嘉義 12/14 兩場各 90 分鐘。",
       "status": "application_based",
       "record_type": "opportunity",
       "verification": "Official",
@@ -110101,7 +110196,7 @@
       ],
       "quota_classification": "UNKNOWN",
       "limited_confirmed": true,
-      "quota_details": "各場名額有限。主辦公布的是 47 場的課程總數，未列各場席次。",
+      "quota_details": "47 是選單列出的場次總數（含兩場未定），不是剩餘席次。各場額滿為止，表單不顯示即時席次。",
       "setup_cost_usd": 0,
       "recurring_cost_usd": 0,
       "benefit_cost_ratio": null,
@@ -110109,15 +110204,16 @@
       "savings_usd": null,
       "effort_minutes_max": null,
       "cancellation": null,
-      "setup_cost_basis": "主辦公告列體驗講座費用全免，每場一小時。",
+      "setup_cost_basis": "主辦公告列體驗講座費用全免；未承諾提供示範工具的帳號或點數。",
       "usage_type": "免費實體體驗講座",
-      "usable_duration": "已排日期為 2026-12-01 至 2026-12-29，每場 1 小時。基隆兩場列日期未定。",
+      "usable_duration": "已排日期 2026-12-01 至 2026-12-29，詳見各場時刻。多數 1 小時，嘉義 12/14 兩場各 90 分鐘；基隆兩場日期未定。",
+      "access_risk": "只選尚未開始的場次；表單仍列過去場次，送出不等於即時確認席次。先等分校聯繫再出門。",
       "announcement_at": "2026-11-26",
       "discovered_at": "2026-11-29T06:10:02+08:00",
       "deadline_at": null,
       "review_cadence": "daily",
-      "next_review_at": "2026-11-30T06:05:00+08:00",
-      "verification_scope": "2026-11-29 台北時間核對主辦公告、各場表及公開選場表單。核對費用、零基礎及額滿規則。實際受理、分校動態席次與未定場次日期待核。",
+      "next_review_at": "2026-12-04T09:00:00+08:00",
+      "verification_scope": "2026-12-03 台北時間局部複核：主辦費用、場次表、匿名選單與過期場次仍列、嘉義時長例外；實際受理、分校動態席次和未定日期待核。",
       "eligibility": {
         "service_availability": "台灣多地分校實體上課，場地及授課工具依公開課表。",
         "account_eligibility": "主辦公告零基礎可報名。以公開表單選場和提供聯絡資料，主辦表示將聯繫。",
@@ -110130,7 +110226,7 @@
         "各場即時席次、精確停收時間、個別報名受理",
         "基隆兩場課程日期及需自備設備或付費工具情形"
       ],
-      "verified_at": "2026-11-29T06:10:02+08:00",
+      "verified_at": "2026-12-03T11:08:17+08:00",
       "sources": [
         {
           "url": "https://www.lccnet.com.tw/lccnet/article/details/2743",
@@ -110138,6 +110234,13 @@
           "scope": "主辦公告、場次表及報名入口",
           "evidence": "11/26 公告 24 間分校、47 場、一小時且免費，零基礎可報名。各場額滿為止，公開表單可選場次，主辦將聯繫。",
           "accessed_at": "2026-11-29T06:09:45+08:00"
+        },
+        {
+          "url": "https://www.lccnet.com.tw/lccnet/article/details/2743",
+          "label": "主辦課表與匿名選場表單",
+          "scope": "實際場次、時長及表單不代表席次",
+          "evidence": "「每場名額有限，額滿為止」「我們將有專人聯繫」。匿名選單有 47 個場次（不計提示項），仍列 12/1 三重。嘉義 12/14 18:40–20:10、20:10–21:40 各 90 分鐘，與頁首通稱每場一小時不同。",
+          "accessed_at": "2026-12-03T11:08:17+08:00"
         }
       ],
       "priority_score": 19.6,
@@ -111690,29 +111793,140 @@
       "priority_score": 14.1,
       "priority_tier": "C",
       "priority_note": "官方來源·需符合條件·費用未知·台灣未標記·時間未知"
+    },
+    {
+      "id": "tencent-hy-3d-global-native-api-first-activation",
+      "title": "騰訊混元 3D Global 原生 API：首啟 200 點，國際站須綁卡",
+      "summary": "Tencent HY 3D Global 國際帳戶首次啟用原生服務，官方列一次性 200 credits／使用者，自啟用起一年。專業版 Normal 不加額外選項列 25 點／次，可規劃最多 8 次；不是已結束的 1,000 點活動，也不是 TokenHub 試用。國際站綁卡有 US$1 暫時預授權；未預購且未開產品後付費，用盡或到期會報帳務錯誤，不自動轉後付。台灣門號、卡片及開通仍待核。",
+      "record_type": "opportunity",
+      "status": "conditional",
+      "verification": "Official",
+      "legal_status": "not_verified",
+      "categories": [
+        "FREE",
+        "QUALIFICATION"
+      ],
+      "views": [
+        "free",
+        "developer"
+      ],
+      "taiwan": "Unknown",
+      "regions": [
+        "Global / country eligibility unverified"
+      ],
+      "setup_cost_usd": null,
+      "recurring_cost_usd": 0,
+      "setup_cost_basis": "US$1 暫時預授權，驗證成功後取消，不是永久費用；未核台灣帳戶是否另有開通要求。",
+      "cost_note": "免費包沒有固定月費。若自行購買，1,000 點預付包 US$15；若主動開產品後付費，US$0.02／點、日結。帳戶綁卡後預設自動還款屬另一設定，可能扣已產生的應付款。",
+      "usage_type": "一次性 200 credits／使用者，自原生服務首次啟用起一年",
+      "quota_classification": "HIGH BUT LIMITED",
+      "limited_confirmed": true,
+      "quota_details": "英文具名帳務列專業版 Normal 25 點、Geometry 15 點，Express 基本 15 點；PBR 等選項可能加點。中文通用價目 Normal 正文 20 點、表格 25 點，先用英文具名帳務的 25 點規劃，不當作實際扣點保證。",
+      "usable_benefit_usd": null,
+      "savings_usd": null,
+      "benefit_cost_ratio": null,
+      "effort_minutes_max": null,
+      "usable_duration": "自首次啟用起一年；官方未列此原生免費包的固定申領截止。",
+      "access_risk": "先確認領到原生免費包，再送生成任務。要控制支出，保留產品後付費關閉、確認未有預付抵扣，並另看 Billing Center 的帳戶自動還款。不要把 TokenHub 凍結金額或舊活動資格套進本案。",
+      "discovered_at": "2026-12-03T11:11:14+08:00",
+      "verified_at": "2026-12-03T11:11:14+08:00",
+      "review_cadence": "weekly",
+      "next_review_at": "2026-12-10T09:00:00+08:00",
+      "eligibility": {
+        "service_availability": "官方文件及 FAQ 列硬性免費包規則，入口為國際站 Tencent HY 控制台，不是 TokenHub。",
+        "account_eligibility": "須完成騰訊雲國際帳戶開通並首次啟用該服務；付款與驗證設定依帳戶。",
+        "billing_country": "綁卡會預授權 US$1，成功後取消，官方列通常 1–5 個工作日退回；不支持虛擬卡或禮品卡，台灣發卡行未實測。",
+        "identity_residency": "個人用實際所在地，註冊地關聯門號與驗證且不能更改；需實名時，個人證件須由帳戶註冊地主管機關核發。",
+        "terms_restrictions": "免費包優先扣、用完或到期不自動轉產品後付；新戶綁卡後的帳戶自動還款不等於開通此產品後付。",
+        "taiwan_note": "Unknown：國際站有個人開通規則，但未驗台灣帳戶、門號、付款、具體實名要求或入帳。"
+      },
+      "unknowns": [
+        "台灣門號、證件、發卡行支援，以及原生服務是否另需實名或帳戶餘額",
+        "中英文價格正文與表格的 Normal 20／25 點差異，以及帳戶對應計量",
+        "200 點的介面入帳與首次啟用時點未實測"
+      ],
+      "verification_scope": "2026-12-03 台北時間局部核對：原生首啟 200 點和一年效期、非自動轉後付、舊活動與 TokenHub 分流、國際站綁卡及預授權。未註冊、加卡、領取、送出推論或驗台灣個案。",
+      "sources": [
+        {
+          "url": "https://www.tencentcloud.com/document/product/1284/75281?lang=en",
+          "label": "Tencent HY 3D Global 專用帳務",
+          "scope": "200 點、原生 API 首啟期限、預付與後付",
+          "evidence": "「200 credits/user」「valid for 1 year」；「it will not automatically switch to postpaid」；Normal 25 點。頁面 Last updated 2026-05-08，非福利生效日。",
+          "accessed_time_range": "2026-12-03T11:07:24+08:00/2026-12-03T11:09:22+08:00"
+        },
+        {
+          "url": "https://www.tencentcloud.com/document/product/1284/75301?lang=en",
+          "label": "Tencent Hunyuan 3D FAQ",
+          "scope": "首啟自動配發而非舊活動申領",
+          "evidence": "「After the first-time activation … a free quota will be automatically issued」；自啟用起一年失效。",
+          "accessed_time_range": "2026-12-03T11:07:24+08:00/2026-12-03T11:09:22+08:00"
+        },
+        {
+          "url": "https://www.tencentcloud.com/document/product/378/17985",
+          "label": "國際帳戶註冊",
+          "scope": "註冊地、不換區及綁卡預授權",
+          "evidence": "「the account registration location cannot be changed」「the system will issue a 1.00 USD pre-authorization」；驗證成功取消。9/24 之後註冊者綁預設付款方式會自動開啟還款。",
+          "accessed_time_range": "2026-12-03T11:07:24+08:00/2026-12-03T11:09:22+08:00"
+        },
+        {
+          "url": "https://www.tencentcloud.com/document/product/555/31994",
+          "label": "國際站 Auto-payment",
+          "scope": "已有應付款如何扣款",
+          "evidence": "「automatically deduct the amount due」；「You can enable or disable it at any time」。這是還款，不是免費包用盡自動開啟產品後付。",
+          "accessed_time_range": "2026-12-03T11:07:24+08:00/2026-12-03T11:09:22+08:00"
+        },
+        {
+          "url": "https://www.tencentcloud.com/document/product/378/10495",
+          "label": "國際站個人實名規則",
+          "scope": "證件與帳戶註冊地一致",
+          "evidence": "政府核發的 ID、passport、driver's license 或 work permit，須來自「the jurisdiction where the account is registered」。未提供本服務台灣核准保證。",
+          "accessed_time_range": "2026-12-03T11:07:24+08:00/2026-12-03T11:09:22+08:00"
+        },
+        {
+          "url": "https://www.tencentcloud.com/pricing/hunyuan",
+          "label": "混元中文價目",
+          "scope": "佐證首啟 200 點；保留 Normal 內文與表格異文",
+          "evidence": "「200积分/用户」；Normal 內文為「消耗20积分」，表格為「25.00」，英文具名 Global 帳務列 25。不同欄位，不採低值作預算。",
+          "accessed_time_range": "2026-12-03T11:07:24+08:00/2026-12-03T11:09:22+08:00"
+        },
+        {
+          "url": "https://www.tencentcloud.com/act/pro/hunyuan",
+          "label": "舊 1,000 點活動規則",
+          "scope": "排除把歷史活動當作現行首啟額",
+          "evidence": "活動主視覺列「1,000 credits for $0, available only on event day」；一般活動規則最遲「June 30, 2026 (23:59:59)」且未列時區。不是本卡 200 點的來源。",
+          "accessed_time_range": "2026-12-03T11:07:24+08:00/2026-12-03T11:09:22+08:00"
+        }
+      ],
+      "priority_score": 15.8,
+      "priority_tier": "C",
+      "priority_note": "官方來源·需符合條件·費用未知·台灣未標記·時間未知·有資格門檻"
     }
   ],
-  "latest_research_at": "2026-12-03T10:12:04+08:00",
+  "latest_research_at": "2026-12-03T11:15:12+08:00",
   "last_research_run": {
-    "started_at": "2026-12-03T10:05:53+08:00",
-    "completed_at": "2026-12-03T10:12:04+08:00",
+    "started_at": "2026-12-03T11:05:52+08:00",
+    "completed_at": "2026-12-03T11:15:12+08:00",
     "reviewed_ids": [
-      "gdg-devfest-changhua-2026",
-      "ai-collective-taiwan-gemini-build-night-2026",
-      "nthu-taica-generative-text-image-mooc-2026",
-      "sentry-for-good-sponsored-nonprofit-oss"
+      "tripo-api-free-credits-index-mismatch",
+      "meshy-free-monthly-hundred-download-conflict",
+      "digiknow-ai-video-workflow-webinar-2026",
+      "lccnet-december-ai-workshops-2026"
     ],
-    "new_ids": [],
+    "new_ids": [
+      "tencent-hy-3d-global-native-api-first-activation"
+    ],
     "attempted_failed_ids": [],
     "unreviewed_existing_count": 1310
   },
-  "generated_at": "2026-12-03T10:12:04+08:00",
+  "generated_at": "2026-12-03T11:15:12+08:00",
   "reviewed_ids": [
-    "gdg-devfest-changhua-2026",
-    "ai-collective-taiwan-gemini-build-night-2026",
-    "nthu-taica-generative-text-image-mooc-2026",
-    "sentry-for-good-sponsored-nonprofit-oss"
+    "tripo-api-free-credits-index-mismatch",
+    "meshy-free-monthly-hundred-download-conflict",
+    "digiknow-ai-video-workflow-webinar-2026",
+    "lccnet-december-ai-workshops-2026"
   ],
   "attempted_failed_ids": [],
-  "new_ids": []
+  "new_ids": [
+    "tencent-hy-3d-global-native-api-first-activation"
+  ]
 }
