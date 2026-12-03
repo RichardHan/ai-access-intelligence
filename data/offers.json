@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-03T14:12:41+08:00",
-  "scope": "2026-12-03 14:05–2026-12-03 14:12 Asia/Taipei：局部複核 3 筆、新增 0 筆、整筆追查失敗 0 筆；其餘 1,312 筆既有紀錄未完成本輪複核。Codegeist 免費參賽不送 Forge LLM 點數；Rovo 測試可先確認 Forge demo 站，並分別查看組織及開發者帳務。",
+  "updated_at": "2026-12-03T15:13:29+08:00",
+  "scope": "2026-12-03 15:05–2026-12-03 15:13 Asia/Taipei：局部複核 3 筆、新增 1 筆、整筆追查失敗 0 筆；其餘 1,312 筆既有紀錄未完成本輪複核。Amazon Translate 的 12 個月試用列在 Paid plan，不是 Free plan 權益；新增 Google Cloud Translation 的 NMT 文字月額，須啟用帳務。",
   "offers": [
     {
       "id": "qoder-developer-pass-ultra-oss",
@@ -88191,15 +88191,13 @@
     },
     {
       "id": "amazon-translate-free-tier-2-million-chars-twelve-months",
-      "title": "Amazon Translate 免費層：每月 200 萬字元，自首次翻譯請求起 12 個月",
-      "summary": "Standard 與 Batch Document Translation 每月各 200 萬字元、為期 12 個月，自第一次翻譯請求起算，用量跨所有 AWS 區域合計、未用完不累積；超量標準翻譯 US$15／百萬字元。即時文件翻譯（Text/HTML、Docx）完全沒有免費額度，Active Custom Translation 每月 50 萬字元、僅 2 個月。另每帳戶 200 GB 免費平行資料儲存。官方語言表列 Chinese (Traditional) zh-TW，同語言互譯不計費；端點表無台北。",
+      "title": "Amazon Translate｜Paid plan 才列 12 個月試用，每月 200 萬字元",
+      "summary": "台灣開發者走 AWS 簡化註冊時，Free plan 不支援 Translate；AWS 將每月 200 萬字元、12 個月的試用列在 Paid plan，不是新戶通用抵用金。定價頁列標準文字與批次文件，自首次翻譯請求起算；勿把兩列相加。啟用前先在帳務確認資格與適用用量類型。即時文件不含在這項試用。",
       "categories": [
-        "FREE",
         "HIGH-QUOTA",
-        "EASY-EFFORT"
+        "QUALIFICATION"
       ],
       "views": [
-        "free",
         "quota",
         "developer"
       ],
@@ -88209,26 +88207,24 @@
         "Global"
       ],
       "quota_classification": "HIGH BUT LIMITED",
-      "usage_type": "12 個月限時、每月字元數額度（含空白字元）",
-      "effort_minutes_max": 20,
-      "effort_basis": "需 AWS 帳戶與呼叫一次 translate 以啟動 12 個月起算；分析者估計 ≤20 分鐘，未實際開通。",
-      "usable_duration": "自首次翻譯請求起 12 個月；每月重置、不累積。",
-      "cancellation": "無訂閱；停止呼叫即不再計費，超量自動按 US$15／百萬字元計。",
-      "access_risk": "只有 Standard 與 Batch Document Translation 享 200 萬字元；即時文件翻譯沒有免費額度，容易被誤認為同享；額度不累積；批次文件按字元計而非頁數，含格式字元；平行資料儲存超過 200 GB 另計。",
+      "usage_type": "Paid plan 具名試用：每月字元額度，另有按量計費",
+      "effort_minutes_max": null,
+      "usable_duration": "定價列首次翻譯請求起 12 個月；各月跨 AWS 區域合計、不累積。不同於舊制自開戶起算的通用 12 個月層，或現行 Free plan 最長 6 個月。",
+      "cost_note": "超額或不可抵用的標準文字／批次文件牌價 US$15／百萬字元；即時文件 Text/HTML 為 US$15、DOCX 為 US$30／百萬字元，均不含於定價表的免費層。Active Custom Translation 列 US$60／百萬字元及每月 50 萬字元、2 個月試用；新戶實際適用性待核。",
+      "cancellation": "停止用量需確認排程及批次工作已停止；S3 等相關資源的帳務另查。",
+      "access_risk": "Paid plan 對無試用、不能抵用或超出可用抵用金的用量按量收費；S3、資料傳輸、稅費另核。不要把兩種翻譯用量或 AWS 通用抵用金當成同一筆免費額度。",
       "eligibility": {
-        "service_availability": "Translate 為區域性 API；端點表列 ap-northeast-1（東京）、ap-southeast-1（新加坡）、ap-east-1（香港）等，無台北。",
-        "account_eligibility": "需 AWS 帳戶；官方寫「within 12 months, starting from the date of your first translation request」，未限定必須為新客戶。",
-        "billing_country": "AWS Free Tier FAQ 排除清單只有中國 ZHY／BJS 與 GovCloud；台灣未列排除，註冊國家白名單未逐一核對。",
+        "service_availability": "AWS 簡化註冊在 Paid plan 清單列 Translate。台灣聯絡地址預配雪梨專案；Translate 有雪梨端點但無台北端點。批次文件等功能須另核區域。",
+        "account_eligibility": "AWS 機器學習免費方案表明列 Paid plan 的 12 個月試用；Free plan 沒有這項試用。既有、升級或舊制帳戶不可假設會取得或重新起算，請看實際用量類型。",
+        "billing_country": "AWS 新專案區域表具名列台灣。個別付款驗證、可用抵用金及其效期依帳戶。",
         "identity_residency": "官方頁未列居住地或身分限制；仍受 AWS 通用條款與出口管制，未逐條核。",
-        "terms_restrictions": "只有 Standard 與 Batch Document Translation 享 200 萬字元；Real-Time Document Translation 無免費額度；ACT 50 萬字元僅 2 個月；同語言互譯不計費；額度跨區合計。",
-        "taiwan_note": "Yes（條件式）：排除清單不含台灣，支援繁體中文 zh-TW；但即時文件翻譯與 ACT 另有（或沒有）額度，且 12 個月額度在新 free plan 的適用性未確認。"
+        "terms_restrictions": "定價在標準文字與批次文件兩列印相同的每月 200 萬字元，官方未證實可相加。即時文件不享這項試用；同語言互譯不計費。",
+        "taiwan_note": "Yes（條件式）：AWS 列台灣聯絡地址可取得雪梨專案，Translate 支援繁中 zh-TW。仍須選可用 Translate 的 Paid plan 並核對試用資格，不是台灣專屬優惠或本地資料駐留。"
       },
       "unknowns": [
-        "12 個月額度屬 short-term trial 或 always free、新 free plan 是否適用",
-        "Batch Document Translation 的字元計算是否含格式標記",
-        "台灣帳單國家白名單與亞太端點延遲",
-        "免費額度與 200 GB 平行資料儲存的計費先後順序",
-        "超量稅費與匯率換算"
+        "新開或升級的 Paid 帳戶是否在 Billing → Free Tier 顯示 Translate、起訖與 usage type；標準文字與批次文件是否共池",
+        "Translate 各 SKU 能否抵用個別 AWS 通用 credits、抵用金到期及稅費",
+        "舊制帳戶是否仍可首次啟動服務試用；Active Custom Translation 及平行資料儲存對現行帳戶的帳務"
       ],
       "sources": [
         {
@@ -88246,17 +88242,47 @@
         {
           "url": "https://docs.aws.amazon.com/general/latest/gr/translate-service.html",
           "scope": "可用區域端點（無台北）",
-          "evidence": "端點表列 ap-northeast-1（Tokyo）、ap-southeast-1（Singapore）、ap-east-1（Hong Kong）等，全文無 Taipei。",
-          "accessed_at": "2026-11-10T11:22:30+08:00"
+          "evidence": "端點表列 Sydney、Tokyo、Singapore、Hong Kong 等，未列 Taipei。",
+          "accessed_at": "2026-12-03T15:08:46+08:00"
+        },
+        {
+          "url": "https://aws.amazon.com/free/machine-learning/",
+          "scope": "現行方案與具名試用",
+          "evidence": "Amazon Translate：「12-month free trial with the Paid plan. The trial includes: 2 million characters per month」；同表對 Polly 另寫「Use credits … Free and Paid plan」。",
+          "accessed_at": "2026-12-03T15:09:29+08:00"
+        },
+        {
+          "url": "https://docs.aws.amazon.com/accounts/latest/reference/supported-services-sign-up-new.html",
+          "scope": "簡化註冊的產品存取",
+          "evidence": "「AWS services included in the Paid Plan of our new AWS experience」下列 Amazon Translate；Free Tier 清單未列。適用簡化註冊，不是 advanced 路徑的服務清單。",
+          "accessed_at": "2026-12-03T15:08:07+08:00"
+        },
+        {
+          "url": "https://docs.aws.amazon.com/accounts/latest/reference/project-regions.html",
+          "scope": "台灣聯絡地址的專案區域",
+          "evidence": "「Countries where Regional resources are provisioned in Asia Pacific (Sydney) (ap-southeast-2)」列「Taiwan | TW」，不等於試用保證。",
+          "accessed_at": "2026-12-03T15:08:46+08:00"
+        },
+        {
+          "url": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/free-tier.html",
+          "scope": "Free／Paid 試用與帳務",
+          "evidence": "「Paid plan accounts might have Short-term trial and Always Free offerings active. Free account plan only have Always Free offerings active.」Paid plan 超額或服務不適用 credits 時按量付費。",
+          "accessed_at": "2026-12-03T15:07:52+08:00"
+        },
+        {
+          "url": "https://aws.amazon.com/free/legacy/free-tier-faqs/",
+          "scope": "舊制與兩種起算",
+          "evidence": "Legacy 適用 2025-07-15 前開戶；「12 months free」從帳戶啟用起一年，短期試用則可從首次使用服務起算。不能據此宣告 Translate 試用已全數過期。",
+          "accessed_at": "2026-12-03T15:08:46+08:00"
         }
       ],
-      "review_cadence": "monthly",
+      "review_cadence": "weekly",
       "next_review_at": "2026-12-10T10:00:00+08:00",
       "verification": "Official",
       "record_type": "opportunity",
       "legal_status": "not_verified",
       "setup_cost_usd": 0,
-      "recurring_cost_usd": 0,
+      "recurring_cost_usd": null,
       "benefit_cost_ratio": null,
       "usable_benefit_usd": null,
       "savings_usd": null,
@@ -88268,11 +88294,11 @@
       "expires_at": null,
       "previous_limit": null,
       "discovered_at": "2026-11-10",
-      "verified_at": "2026-11-10T11:22:30+08:00",
-      "verification_scope": "2026-11-10 11:21–11:22 逐字讀 Translate 定價頁（200 萬字元／月×12 個月、起算點、跨區合計、四種型態的免費與否、超量單價、200 GB 平行資料儲存）、語言表（zh-TW、同語言不計費）、端點表。未註冊 AWS、未發送翻譯請求；未核批次字元計量細節與 free plan 適用性。",
-      "priority_score": 24.6,
+      "verified_at": "2026-12-03T15:09:29+08:00",
+      "verification_scope": "2026-12-03 台北時間局部複核：Paid 試用／Free 存取分流、台灣專案區域、定價起算與即時文件排除。未登入、升級、呼叫 API 或驗個別帳單。",
+      "priority_score": 18.8,
       "priority_tier": "S",
-      "priority_note": "官方來源·需符合條件·免費·台灣Yes·≤20分鐘"
+      "priority_note": "官方來源·需符合條件·零設定費·台灣Yes·時間未知·有資格門檻"
     },
     {
       "id": "google-cloud-vision-free-tier-1000-units-monthly",
@@ -105380,7 +105406,7 @@
     {
       "id": "taipei-ywca-her-way-ai-intro-2026",
       "title": "台北 YWCA「用 AI 把可能變更多」｜12/16 免費入門課",
-      "summary": "台北基督教女青年會 12/16 18:30–20:00 免費 AI 入門課，會員及非會員皆可事先報名。限 50 人，額滿為止。",
+      "summary": "台北基督教女青年會 12/16 18:30–20:00 免費 AI 入門課，會員及非會員皆可事先報名，限 50 人。主辦課程頁現列女青大廈 3 樓（青島西路 7 號），不是先前列的臺北市婦女館；出發前核對報名通知。",
       "record_type": "opportunity",
       "status": "application_based",
       "verification": "Official",
@@ -105405,16 +105431,16 @@
       "quota_classification": "HIGH BUT LIMITED",
       "limited_confirmed": true,
       "usage_type": "一次性實體 AI 入門課",
-      "quota_details": "主辦公告上限 50 人，開放報名中，實際剩餘席次待核。",
-      "usable_duration": "2026-12-16 18:30–20:00，臺北市婦女館（臺北市萬華區艋舺大道 101 號 3 樓）。",
-      "access_risk": "主辦可以場地啟用情形調整時地，並預告通知。公開頁顯示開放報名，完成收件及實際席次待核。",
+      "quota_details": "主辦列 50 人、額滿為止，公開頁標開放報名，未公布剩席。「有名額通知我」不代表候補或保留席位。",
+      "usable_duration": "2026-12-16 18:30–20:00，女青大廈 3 樓教室（臺北市中正區青島西路 7 號）。",
+      "access_risk": "主辦可調整時地並提前通知。11/29 曾列臺北市婦女館，12/03 公開頁改見女青大廈，確切變更時間未知；請以報名通知重核。未操作報名或核實剩席。",
       "deadline_at": null,
       "expires_at": null,
       "announcement_at": null,
       "discovered_at": "2026-11-24T11:10:04+08:00",
-      "verified_at": "2026-11-29T08:06:31+08:00",
+      "verified_at": "2026-12-03T15:08:36+08:00",
       "review_cadence": "daily",
-      "next_review_at": "2026-11-30T08:06:31+08:00",
+      "next_review_at": "2026-12-04T15:08:36+08:00",
       "eligibility": {
         "service_availability": "台北基督教女青年會主辦實體課。",
         "account_eligibility": "會員與非會員均可事先報名。",
@@ -105424,19 +105450,19 @@
         "taiwan_note": "Yes：台灣民眾可依主辦規則報名，非會員也可參加。"
       },
       "unknowns": [
-        "剩餘名額與平台帳號需求",
+        "剩餘名額、非會員是否須建帳號、通知是否有候補效力",
         "固定收件截止及課程工具額度"
       ],
       "sources": [
         {
           "url": "https://newcourse.ywca-taipei.org.tw/course/6ABC88884E648",
           "label": "台北 YWCA 課程頁",
-          "scope": "主辦頁的新場地、時段與報名條件",
-          "evidence": "12/16 18:30–20:00 於臺北市婦女館舉行。主辦列開放報名、非會員 NT$0、50 人額滿為止。 較早紀錄：主辦頁列開放報名、非會員 NT$0、50 人額滿止。公開立即報名按鈕連接到課程購物車流程，班址仍列待確認通知。",
-          "accessed_at": "2026-11-29T08:06:31+08:00"
+          "scope": "公開狀態、場地、名額與非會員費用",
+          "evidence": "12/03 文字與 Chrome 實頁均見「女青大廈 3樓教室」（中正區青島西路7號）、「開放報名中」、「50人，額滿為止」、非會員 $0。未按報名。較早紀錄：11/29 讀到臺北市婦女館（艋舺大道 101 號 3 樓）；更早版班址待通知，立即報名連到購物車流程。",
+          "accessed_at": "2026-12-03T15:08:36+08:00"
         }
       ],
-      "verification_scope": "2026-11-29 台北時間局部複核。主辦課程頁核對更新後場地、免費、日期、會員與非會員報名及 50 人上限。實際席次、帳戶流程及停收時刻待核。",
+      "verification_scope": "2026-12-03 台北時間局部複核：場地欄與正文、日期、非會員費用及 50 人上限。未確認席次、候補或結帳帳號。",
       "priority_score": 20.8,
       "priority_tier": "S",
       "priority_note": "官方來源·申請審核制·免費·台灣Yes·時間未知"
@@ -110479,7 +110505,7 @@
     {
       "id": "nutn-service-ai-practical-training-2027",
       "title": "國立臺南大學服務業 AI 實戰人才培育｜兩梯免學費，最高 NT$50,000 獎勵金",
-      "summary": "國立臺南大學開設服務業 AI 創新應用實戰人才培育班。2027 年 1 月起兩梯各 33 人，錄取者免學費、免預繳，上課日供午餐。限 18–35 歲、具副學士以上的待業青年或應屆畢業生，通過兩階段評核可申請最高 NT$50,000。校方公告 12/28 截止，表單須登入 Google，實際收件及剩餘名額待核。",
+      "summary": "國立臺南大學兩梯服務業 AI 班各收 33 人，錄取者免學費、免預繳。限開訓日滿 18–35 歲、具副學士以上的待業青年或應屆畢業生。最高 NT$50,000 分兩階段；未完成第二階段原則上須繳回先領的 NT$20,000。12/28 截止，表單須登入 Google；校方列 246 小時，商發署另列 240 小時。",
       "record_type": "opportunity",
       "status": "application_based",
       "verification": "Official",
@@ -110506,38 +110532,39 @@
       "quota_classification": "HIGH BUT LIMITED",
       "limited_confirmed": true,
       "usage_type": "兩梯實體政府補助職訓，每梯含 126 小時 AI 課程及 120 小時企業實作",
-      "quota_details": "主辦列每梯 33 人，依資格審查、書審與面談遴選。實際剩餘席次待核。",
-      "cost_note": "錄取後免學費和預繳，上課日供午餐。各階段出席率須達 90%。第一階段測驗達 80 分，可依規定申請 NT$20,000。第二階段須完成專題報告、公開發表並通過聯合評核，可依規定申請 NT$30,000。應屆畢業生領取前還須取得畢業證書。",
-      "usable_duration": "第一梯 2027/1/13–3/18，第二梯 2027/1/25–3/30，均 246 小時。地點為臺南大學府城校區及合作企業。",
+      "quota_details": "每梯 33 人，依資格審查、書審與面談遴選。未公布剩席、備取或額滿提早停收規則。",
+      "cost_note": "錄取後免學費、免預繳，上課日供午餐。各階段出席率須達 90%。第一階段測驗達 80 分可依規定先領 NT$20,000；第二階段完成專題、公開發表且通過聯合評核可申請 NT$30,000。應屆須取得畢業證書且達完訓及評核條件才可領。未完成第二階段須繳回先領金額；因提前就業退訓且經主辦認定不可歸責者例外。",
+      "usable_duration": "第一梯 2027/1/13–3/18，第二梯 2027/1/25–3/30，臺南大學府城校區及合作企業。校方列每梯 246 小時，商發署列 240 小時；排班與評核時數向校方確認。",
       "deadline_at": "2026-12-28",
       "expires_at": null,
       "announcement_at": "2026-11-23",
       "discovered_at": "2026-11-29T08:07:11+08:00",
-      "verified_at": "2026-11-29T08:09:02+08:00",
+      "verified_at": "2026-12-03T15:10:41+08:00",
       "review_cadence": "daily",
-      "next_review_at": "2026-11-30T08:09:02+08:00",
-      "access_risk": "校方和商發署均公開列招生。匿名讀取報名表回 HTTP 401 並顯示 Google 登入，登入後收件及剩席待核。",
-      "verification_scope": "2026-11-29 台北時間局部核對校方招生須知、市府轉知、商發署開放班次、表單登入門檻。核對公開的條件、梯次、期限、學費與獎勵金。未登入或送件。",
+      "next_review_at": "2026-12-04T15:10:41+08:00",
+      "access_risk": "校方與市府均只列 12/28 截止日期。匿名開啟報名表轉 Google 登入，不能判定登入後是否仍收件或有剩席。",
+      "verification_scope": "2026-12-03 台北時間局部核對校方繳回條款、商發署課時、市府公告日期精度及匿名表單登入。未登入或送件，未核認定個案與剩席。",
       "eligibility": {
         "service_availability": "臺南大學府城校區及合作企業，按梯次實體上課。",
         "account_eligibility": "主辦指定 Google 表單。錄取依資格、書面與面談三階段遴選，以 Email 通知。",
         "billing_country": "錄取者由政府補助學費，免預繳。獎勵金以新臺幣公告，實際給付依評核。",
         "identity_residency": "開訓日滿 18–35 歲，副學士以上，待業或應屆畢業。排除在職與自營者。主辦要求身分與學歷文件。",
-        "terms_restrictions": "每人限參與一次，培訓期間不得同時領其他政府人才培訓補助。退訓可能須繳回已發獎勵，依主辦認定。",
+        "terms_restrictions": "通常每人限參與一次，不得同時接受其他政府人才培訓補助。經主辦認定因不可歸責因素退訓者原則上免繳回並可再申請；其他退訓須繳回且不得再申請。",
         "taiwan_note": "Yes：符合資格並能配合臺南實體課程的台灣申請人可依公告參與。"
       },
       "unknowns": [
-        "表單登入後實際收件、12/28 停收時刻與剩餘名額",
-        "國籍或居留個案及獎勵金實際核發"
+        "表單登入後實際收件、12/28 停收時刻與剩席",
+        "商發署 240 小時與校方 246 小時的計算差異、出席評核的時數母體",
+        "應屆適用學年、國籍或居留個案及實際核發"
       ],
       "priority_score": 20.8,
       "priority_tier": "S",
       "sources": [
         {
           "url": "https://phpweb4.nutn.edu.tw/ilt/wordpress/?page_id=4596",
-          "scope": "校方招生日期、條件、費用及獎勵金",
-          "evidence": "校方列 116 年度招生，12/28 截止，每梯 33 人，錄取免學費或預繳，兩階段獎勵各 NT$20,000 和 NT$30,000，須符合出席及評核。",
-          "accessed_at": "2026-11-29T08:07:11+08:00"
+          "scope": "校方招生、課時、階段獎勵與繳回",
+          "evidence": "「報名截止：115 年 12 月 28 日（星期一）」；「每梯次招收 33 人，完整培訓 246 小時」；「後續若未完成第二階段培訓，須繳回已領取的第一階段獎勵金」，提前就業且經認定不可歸責除外。較早查閱另記免學費與預繳、階段獎勵 2 萬／3 萬。",
+          "accessed_at": "2026-12-03T15:10:41+08:00"
         },
         {
           "url": "https://economic.tainan.gov.tw/News_Content.aspx?n=5141&s=8848169&sms=10078",
@@ -110547,9 +110574,15 @@
         },
         {
           "url": "https://serv.gcis.nat.gov.tw/AOCAI/courses/youth",
-          "scope": "商發署青年計畫開放班次",
-          "evidence": "公開開放班次區有國立臺南大學兩梯，開課日期 2027/1/13、1/25，均連到同一校方招生頁。",
-          "accessed_at": "2026-11-29T08:09:02+08:00"
+          "scope": "商發署兩梯與課時列表",
+          "evidence": "開課 2027-01-13、2027-01-25 的國立臺南大學兩梯各列「時數：240小時」，均連同一校方招生頁。",
+          "accessed_at": "2026-12-03T15:10:29+08:00"
+        },
+        {
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSfhT1aHqQYDlqZEko4JDloao7iWV8ZmytMDQ9WvY2dYr_KctQ/viewform",
+          "scope": "校方指定表單的登入門檻",
+          "evidence": "匿名 Chrome 轉 accounts.google.com，落地頁「Sign in」。未登入或填答；不能據此判定停收。",
+          "accessed_at": "2026-12-03T15:08:36+08:00"
         }
       ],
       "priority_note": "官方來源·申請審核制·免費·台灣Yes·時間未知·有資格門檻"
@@ -111991,27 +112024,116 @@
       "priority_score": 15.8,
       "priority_tier": "C",
       "priority_note": "官方來源·需符合條件·費用未知·台灣未標記·時間未知·有資格門檻"
+    },
+    {
+      "id": "google-cloud-translation-monthly-500k-chars",
+      "title": "Google Cloud Translation｜Basic／Advanced 共用每月 50 萬 NMT 字元抵免",
+      "summary": "已有作用中 Cloud Billing 的台灣開發者，可評估用 NMT 翻譯繁中純文字。Basic v2 與 Advanced v3 共用每月最多 US$10 抵免（標準 NMT 前 50 萬字元），不累積，不是新戶 US$300 試用額。需啟用帳務；付費帳戶超額按量收費。不要把文字額度算進 LLM、AutoML 或 DOCX／PPT／PDF 文件。",
+      "record_type": "opportunity",
+      "status": "conditional",
+      "verification": "Official",
+      "legal_status": "not_verified",
+      "categories": [
+        "FREE",
+        "HIGH-QUOTA"
+      ],
+      "views": [
+        "free",
+        "quota",
+        "developer"
+      ],
+      "setup_cost_usd": 0,
+      "recurring_cost_usd": 0,
+      "benefit_cost_ratio": null,
+      "usable_benefit_usd": null,
+      "savings_usd": null,
+      "taiwan": "Yes",
+      "regions": [
+        "Global"
+      ],
+      "quota_classification": "HIGH BUT LIMITED",
+      "limited_confirmed": true,
+      "usage_type": "產品定價中的每月用量抵免",
+      "usable_duration": "每月最多 US$10，按合格用量抵免，不累積；產品價目未列新戶限制或固定結束日。",
+      "cost_note": "零費用只指 NMT 抵免範圍。付費帳戶超額按量計費；Advanced 的 DOCX／PPT／PDF 預設 NMT 文件牌價 US$0.08／頁。LLM 另計輸入及輸出字元。",
+      "access_risk": "50 萬字元不是停用門檻；預設每日字元上限不限。可在專案設定日用量上限，不等於帳單硬上限。呼叫前確認版本、模型及 SKU；多目標語言的批次翻譯按目標數倍計。",
+      "eligibility": {
+        "service_availability": "NMT 語言表列 Chinese (Traditional) zh-TW；語言支援不代表資料留在台灣。",
+        "account_eligibility": "須有啟用帳務的 Google Cloud 專案、啟用 Cloud Translation API 並準備驗證憑證。產品月額不是 US$300 新戶試用。",
+        "billing_country": "Cloud Billing 自助自動付款表列 Taiwan／TWD／信用卡或簽帳卡，個別付款資格與合約價另核。",
+        "identity_residency": "產品定價未列學籍、組織身分或新戶限制；仍依帳務資格。",
+        "terms_restrictions": "Basic 與 Advanced 的 NMT 抵免共用，不是各 50 萬。格式化文件排除；Advanced 表又將 XLSX 列於字元計價段，是否可抵待核。",
+        "taiwan_note": "Yes（條件式）：台灣列在帳單付款表，定價未列此月額的台灣排除；未驗個別帳戶或本地處理區域。"
+      },
+      "unknowns": [
+        "XLSX 是否在抵免內、實際匯總層級與月底重置時區",
+        "Free Trial 帳戶實際折抵順序、個別合約價與 TWD 稅費"
+      ],
+      "verified_at": "2026-12-03T15:10:12+08:00",
+      "discovered_at": "2026-12-03T15:08:46+08:00",
+      "review_cadence": "monthly",
+      "next_review_at": "2027-01-03T15:10:12+08:00",
+      "verification_scope": "2026-12-03 台北時間核對 NMT 定價、共用抵免、文件範圍、啟用帳務、台灣付款與繁中支援。未開專案、未呼叫 API。",
+      "priority_tier": "S",
+      "priority_score": 22.3,
+      "sources": [
+        {
+          "url": "https://cloud.google.com/products/translate/pricing",
+          "scope": "月額、共用、模型與文件",
+          "evidence": "NMT：「First 500,000 characters per month」「Free (applied as $10 credit every month)」。註腳：「Credit usage applies collectively to both Cloud Translation - Basic and Cloud Translation - Advanced」「does not roll over」「does not apply to formatted document translations」。Advanced NMT 的 DOCX/PPT/PDF 另列 US$0.08／頁；XLSX 列於文字段。",
+          "accessed_at": "2026-12-03T15:08:46+08:00"
+        },
+        {
+          "url": "https://docs.cloud.google.com/translate/docs/setup",
+          "scope": "帳務、API 啟用與用量控制",
+          "evidence": "「You must enable billing to use Cloud Translation」「Project usage is charged to the linked billing account」；預設日字元上限不限。",
+          "accessed_at": "2026-12-03T15:10:04+08:00"
+        },
+        {
+          "url": "https://docs.cloud.google.com/translate/docs/languages",
+          "scope": "NMT 繁體中文語言碼",
+          "evidence": "Neural Machine Translation model 表列「Chinese (Traditional) | zh-TW」。",
+          "accessed_at": "2026-12-03T15:08:56+08:00"
+        },
+        {
+          "url": "https://docs.cloud.google.com/billing/docs/resources/currency",
+          "scope": "台灣帳單幣別與付款方式",
+          "evidence": "Cloud Billing 自助付款表逐字「Taiwan | TWD | credit/debit card」。",
+          "accessed_at": "2026-12-03T15:09:29+08:00"
+        },
+        {
+          "url": "https://docs.cloud.google.com/free/docs/free-cloud-features",
+          "scope": "通用新戶試用不同於產品月額",
+          "evidence": "US$300 Welcome credit 為 90 天，須符合新客與付款驗證；未升級而用完或期滿會關帳、停資源。通用用量表未列 Cloud Translation，產品月額依翻譯定價，不能假設所有 Free Tier 條款自動適用。",
+          "accessed_at": "2026-12-03T15:09:29+08:00"
+        }
+      ],
+      "priority_note": "官方來源·需符合條件·免費·台灣Yes·時間未知"
     }
   ],
-  "latest_research_at": "2026-12-03T14:12:41+08:00",
+  "latest_research_at": "2026-12-03T15:13:29+08:00",
   "last_research_run": {
-    "started_at": "2026-12-03T14:05:52+08:00",
-    "completed_at": "2026-12-03T14:12:41+08:00",
+    "started_at": "2026-12-03T15:05:53+08:00",
+    "completed_at": "2026-12-03T15:13:29+08:00",
     "reviewed_ids": [
-      "atlassian-codegeist-2026-developer-hackathon",
-      "cjcu-google-ai-creative-workshop-2026",
-      "wistron-compute-donation-third-cohort-2027h1"
+      "amazon-translate-free-tier-2-million-chars-twelve-months",
+      "taipei-ywca-her-way-ai-intro-2026",
+      "nutn-service-ai-practical-training-2027"
     ],
-    "new_ids": [],
+    "new_ids": [
+      "google-cloud-translation-monthly-500k-chars"
+    ],
     "attempted_failed_ids": [],
     "unreviewed_existing_count": 1312
   },
-  "generated_at": "2026-12-03T14:12:41+08:00",
+  "generated_at": "2026-12-03T15:13:29+08:00",
   "reviewed_ids": [
-    "atlassian-codegeist-2026-developer-hackathon",
-    "cjcu-google-ai-creative-workshop-2026",
-    "wistron-compute-donation-third-cohort-2027h1"
+    "amazon-translate-free-tier-2-million-chars-twelve-months",
+    "taipei-ywca-her-way-ai-intro-2026",
+    "nutn-service-ai-practical-training-2027"
   ],
   "attempted_failed_ids": [],
-  "new_ids": []
+  "new_ids": [
+    "google-cloud-translation-monthly-500k-chars"
+  ]
 }
