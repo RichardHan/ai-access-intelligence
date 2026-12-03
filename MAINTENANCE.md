@@ -10291,3 +10291,25 @@ R 為 10 個已實質更新的局部複核 ID，整筆核實、整筆追查失�
 3. `xiaomi-mimo-tts-limited-free-api` 12/10 查付費 FAQ 或 `support-mimo@xiaomi.com` 公開答覆，待零餘額、台灣付款、期限或商用。`lets-go2-ai-ocr-launch-six-hundred-pages` 12/10 查上線，至 12/28 日查展延，結束後低頻。國臺圖等座位系統公告或櫃檯書面答覆；一般穩定案月輪替。
 
 口徑：既有實查 4 IDs；3 筆局部且實質列 R、1 筆只交接仍在 U；整筆核實、僅日期、整筆失敗、新增、移除均 0。R／A／attempted 互斥，U=N−R，失敗若有仍在 U，同 ID 去重。無已定位的新政策生效，歷史不變。主模型 `openai-codex/gpt-6.2-sol`，omp `task` 三位唯讀 `scout`；完成兩位均 `litellm/deepseek-flash-gmi:medium`，圖書館 worker 逾時取消、主 agent 補讀官方 PDF。用 `read`、`web_search`、公開 HTTP、Python、GitHub CLI；未登入供應商、送件、付款或呼叫推論。發布閘門為 `make check`、`make check-ui`、逐 ID diff、代表卡及篩選、同 SHA Frontend QA／Pages 與公開內容。
+
+## 2026-12-03 08:05–08:14 Asia/Taipei｜N=1,313 · R=5 · A=0 · U=1,308 · attempted=0
+
+起始 08:05:51：main、origin/main 及遠端 main 均為 a43af4b28ee4ade795498730d5b85b32433ee71a。無 AGENTS.md、開放 PR、主線保護或生效規則；Pages 從 main 根目錄發布，前版 QA 46994358177、Pages 46994355274 成功。08:08:28 取得同 shell 維護鎖，編輯前四路徑雜湊未漂移，保留既有未追蹤 omp-maintenance-prompt.md。
+
+起始索引：1,094 機會／50 政策／169 觀察；歷史 3,363 件／1,236 IDs。排除結束狀態 1,154 筆，其中複核日已到 181、高風險 234、交集 75。本輪風險口徑為：七日內或已過硬期限（27）、暫時不限量（2）、狀態含 conflict／unverified／restrict（107）、REGION-LOCKED（36）、或 cost_note／billing_note／eligibility／setup_cost_basis／risks 含自動扣／續／加值／轉付費（88）的聯集；文字僅供選案，不表示已證實扣款。首來源網域前列國科會 22、AWS 17、Kaggle 16；機會台灣資格 Unknown 720。探索跨校、非既有 PI 的學生算力入口。前輪 Routeway、MiMo、Go2 和 StackOne 的資料未刷新，沿各自已列證據觸發條件追查。
+
+**主問題：**台灣一般民眾能否用公開入口報名 12/19 JCMIT 免費聽會，還是現有表單只收論文作者或須另走核准？原卡「官網列一般民眾可免費聽會，報名截止日為 12/14」；暫判免費一般報名仍存在，反證會是大會目前連向只有作者欄、停收或要求另行送件的入口。
+
+- **JCMIT**（tw-jcmit-medical-ai-conference-2026）：[大會](https://jcmit2026.medinfo.org.tw/)列「一般民眾」「免報名費(論文錄取者需繳納註冊費用)」「2026 年 12 月 14 日（一）」。渲染後「前往報名」與舊短址導向同一 Google Forms；[現行表](https://forms.gle/iUud1NQ8miJtdCVG8)有「一般與會者 Attendee」「一般與會者免交註冊費」及提交控制。匿名實看職稱／單位必填、投稿編號與發票地址不必填，身分證字號僅供積分申請。大會動態公告渲染成功，未見停收；未擅推收件成功、席位或不用確認。純聽眾不用投稿、匯款；無任職單位先問填法。
+- **產投 173101**（wda-photography-association-ai-brand-workflow-173101）：[班網](https://ojt.wda.gov.tw/ClassSearch/Detail?OCID=173101&plantype=1)仍招生，40 人班，11/29 報名 34 → 12/3 公開 39，明示「已報名人數不等於錄訓人數」，不能推為 1 席。[承訓單位](https://www.tpqc.com.tw/173101-ai-creative/)寫「學員僅需自付$1,642 元」，[勞發署方案](https://course.taiwanjobs.gov.tw/about/recommended)則是開訓日審在職投保，先繳全額 8,210，結訓合格後申領，三年最高 10 萬。先確認席位、投保及個人補助餘額。
+- **Codex**（codex-students-credits）：[學生條款](https://help.openai.com/en/articles/20001147-codex-credits-for-students-terms-of-service)「An API key alone is not eligible」；US$100 / 2,500 點只入 ChatGPT，Free 可參加。[日文申領頁](https://chatgpt.com/ja-JP/codex/students/)仍明列美加學籍且在美加居住，排除日本 180 天是開放日本申領的解釋。[通用第 4 條](https://openai.com/policies/service-credit-terms/)標 11/12 更新、日本「on or after November 13, 2026」，學生 FAQ 卻寫「after」；當日核發以官方釐清或帳戶列示到期日確認。公開申領入口到登入牆，無個案資料，不是假設台灣可領，也不把通用條款日期當學生資格生效日。
+- **Miro**（miro-nonprofit-thirty-percent-all-paid-plans-ai）：[Help 資格](https://help.miro.com/hc/en-us/articles/360026839633-Miro-for-non-profits)現行 Starter／Business 年繳合計 44%，[活動 FAQ](https://miro.com/npo/)約 50% 說的是 Team／Consultant；不推定實付。一般 Starter／Business 每席 25／50 點共池。[AI 帳務](https://help.miro.com/hc/en-us/articles/19756209116178-Miro-AI-credits)說期中立即按比例收費；[加購](https://help.miro.com/hc/en-us/articles/28897507989138-Purchase-and-manage-add-ons)同發票且自動續期，通用資格段與具名方案步驟有差異，具名 AI 說明及定價均列付費 Starter／Business。加購專頁 28898524631058 導向登入，不證明折扣可抵。定價 FAQ 的 Free 10／月、AI Help 25／月屬其他方案問題，未作本案額度更新；等 Free 具名一致說明再核。
+- **算力探索**：既有 nchc-iservice-academic-individual-compute 更新：[iService FAQ](https://iservice.nchc.org.tw/nchc_service/nchc_service_qa.php?target=16)「由申請者提出申請，申請通過後即為該計畫的計畫主持人」，推薦學生不必先有 PI；仍須蓋章、審核並購買，H200 學術 NT$60／GPU 小時、企業與個人 NT$150，儲存另計。這是既有 9/1 條件的釐清，TWCC 鏡像不另立案。[元智](https://ai.yzu.edu.tw/index.php/tw/ai-03)為既有 yzu-ai-center-h200-hpc-trial-watch，限本校生與具名計畫／競賽、費用未列；等校方發布收費、展延或擴資格。[政大](https://cc.nccu.edu.tw/p/426-1001-119.php?Lang=zh-tw)為既有 nccu-ai-compute-service-trial；研究生可由校內 PI 加入，不能單獨申請，等正式費率或試營運終止公告。屏科大官方申請表有計畫主持人必填及付費 H200，排除為免費個人機會。國網教學免費額度由教師等提出，新進研究人員免費額度標暫停，無另立新案理由。
+
+**下輪依決策價值：**
+
+1. tw-jcmit-medical-ai-conference-2026 至 12/14 日查現行報名表及大會最新消息，確認提前停收、候補、截止鐘點與無任職單位填法；沒有公告時，以大會公開信箱 jcmit.tw.conf@gmail.com 為下一入口。不以送出表單測試收件。
+2. wda-photography-association-ai-brand-workflow-173101 至 12/14 18:00 日查班網；若報名數達上限仍不可當作錄訓滿額，下一入口承訓單位，需實際招生／備取及補助餘額。兩件活動期滿不再每日排入。
+3. miro-nonprofit-thirty-percent-all-paid-plans-ai：先看 Miro 具名 AI 加購 Help 是否公開或非營利折扣碼是否列可折 SKU、台灣證明；未見變動不重寫價目。codex-students-credits 月輪替，若 OpenAI 更新合格地區或 on／after 邊界，優先核日文申領頁、Help 與通用條款。nchc-iservice-academic-individual-compute 維持 12/30 月輪替，待 iService 訂購 FAQ 或新公告說明學生發票、低額試用或新免費配額。
+
+五筆既有局部且實質列 R；探索另比對既有元智、政大，不刷新兩筆日期，仍在 U。全筆、僅日期、新增、移除、整筆失敗均為 0；R／A／attempted 互斥，U=N−R（整筆失敗若有仍列 U），來源按 ID 去重。未證實這五筆有新生效的政策，政策歷史不動。主 session openai-codex/gpt-6.2-sol；omp task 三位唯讀 scout 均完成，實際 litellm/deepseek-flash-gmi:medium，A/B 未有可用時計，刊載時間以主 agent 觀察。用 read、web_search、公開 HTTP、匿名 Chrome Playwright、Python 及 GitHub CLI；未登入供應商、未送件或付款。發布閘門：make check、make check-ui、逐 ID diff、匿名代表卡與篩選、同 SHA CI／Pages 與公開內容。
