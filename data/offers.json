@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-03T19:13:22+08:00",
-  "scope": "2026-12-03 19:05–2026-12-03 19:13 Asia/Taipei：局部複核 2 筆、新增 1 筆、整筆追查失敗 0 筆；其餘 1,316 筆既有紀錄未完成本輪複核。國科會卓越領航擇優核定，研究學者延攬是部分補助，兩者都不直接配發算力。國網中心另有政府與法人付費 GPU 路徑。",
+  "updated_at": "2026-12-04T07:20:37+08:00",
+  "scope": "2026-12-04 07:13–2026-12-04 07:20 Asia/Taipei：局部複核 3 筆、新增 0 筆、整筆追查失敗 0 筆；其餘 1,316 筆既有紀錄未完成本輪複核。台灣本地機構不符 Claude Corps；通過核驗的非營利 Team 另有第一方 API 月額，不能抵雲端 Marketplace 帳單。",
   "offers": [
     {
       "id": "qoder-developer-pass-ultra-oss",
@@ -56303,8 +56303,8 @@
     },
     {
       "id": "claude-nonprofits",
-      "title": "Claude for Nonprofits：Team US$8／人／月，合格機構折扣最高75%",
-      "summary": "Claude非營利Team Standard US$8/人/月、至少2席（最低US$16/月未稅）；Access US$3/人/月僅限總部位於世界銀行低/中所得經濟體的合格非營利組織。世界銀行FY2027將台灣列高所得，台灣總部組織不符合US$3 Access地區條件；Standard國際等同資格仍須Goodstack/Anthropic審核。政府、政治活動、高等教育及醫療系統有排除，非所有公益機構均合格。",
+      "title": "Claude for Nonprofits：Team Standard US$8／人／月，另含 API 月額",
+      "summary": "台灣總部的非營利組織可先查 Standard 的國際等同資格：US$8／人／月、最低 2 席（US$16／月未稅），仍須 Goodstack 核驗。台灣不符 US$3 Access 的低／中所得地區條件。核准且滿 7 天的付費 Nonprofit Team 可連結 Claude Console：每個 Standard 席每月 US$20、Premium 席 US$100，全組織共用上限 US$500；兩個 Standard 席合計 US$40／月。限第一方 Claude Platform，不抵 Bedrock、互動式 Claude Code 或聊天超額；Enterprise 不適用這筆月額。",
       "categories": [
         "LOW-COST",
         "VALUE-DEAL",
@@ -56324,43 +56324,46 @@
       ],
       "verification": "Official",
       "usage_type": null,
-      "quota_classification": "UNKNOWN",
-      "limited_confirmed": null,
+      "quota_classification": "HIGH BUT LIMITED",
+      "limited_confirmed": true,
       "usable_benefit_usd": null,
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
       "cancellation": null,
       "usable_duration": null,
-      "access_risk": "資格須由Goodstack/Anthropic審核；使用額度有限；價格、方案可調整且未含稅",
-      "verified_at": "2026-11-23T13:08:00+08:00",
+      "access_risk": "不要把席次價當作 API 支出上限。Console 自動加值若已開啟，按已購餘額門檻觸發，即使贈額還有也可能扣款；由業務開票的組織超額照常計費。無其他餘額、未啟用自動加值且非業務開票時，贈額用完後 API 停止。",
+      "verified_at": "2026-12-04T07:17:59+08:00",
       "discovered_at": "2026-10-25T03:45:32+08:00",
       "announcement_at": "2025-12-02",
       "previous_limit": null,
       "review_cadence": "monthly",
-      "next_review_at": "2026-12-07T13:08:00+08:00",
+      "next_review_at": "2027-01-04T09:00:00+08:00",
+      "quota_note": "Team Primary Owner／Owner 在網頁組織設定 → Billing 將一個 Claude Console 組織連結至方案；Console 端也須具文件所列帳務角色。不另綁 Console 付款卡即可領用，訂閱仍收費。每帳期發放、年繳仍按月，不結轉；適用 Messages API、Batch、Playground、Managed Agents、Agent SDK，不抵互動式 Claude Code、Claude 應用的額外用量或雲端平台帳單。",
       "priority": "watch",
       "eligibility": {
         "service_availability": "Claude Team 折扣：Nonprofit Standard US$8/人/月；Nonprofit Access US$3/人/月限世界銀行低／中所得國家總部之組織；Enterprise 需洽銷售。最低 2 席，使用額度限制仍適用；已驗證非營利預裝 Claude for Nonprofits plugin，Team 內含 Claude 與 Claude Code。",
         "account_eligibility": "註冊501(c)(3)及國際等同非營利組織、K–12公私立學校、特定使命型醫療機構可申請；Team為2–150席，由Goodstack核驗；Enterprise洽銷售核驗，實際核准由官方決定。",
         "billing_country": "台灣列世界銀行FY2027高所得經濟體，台灣總部組織不符合US$3 Access低/中所得地區條件；Standard標價US$8/人/月，最低2席，未含稅。台灣付款未核。",
-        "identity_residency": "官方承認501(c)(3)的international equivalents；未明列台灣之法律身分、地區或在台付款條件。",
+        "identity_residency": "Anthropic 承認 501(c)(3) 的國際等同組織；Goodstack 通用指引的 Taiwan 列 Social Association、Public Endowed Foundation，不保證這兩類組織個別獲核准或可用指定付款方式。",
         "terms_restrictions": "Team至少2席且使用量限制適用；政府機關、政治活動、高等教育機構及醫療系統排除；優惠持續以維持非營利資格為條件。法律/監管結論未核。",
-        "taiwan_note": "台灣總部組織不符合Access US$3所得地區條件；Standard的國際等同資格、Goodstack核驗與付款仍Unknown。這是方案條款判斷，不是法律意見。"
+        "taiwan_note": "台灣在 Claude 應用與 API 的服務地區內，也有 Goodstack 通用核驗類型；US$3 Access 不適用台灣總部，Standard 先走 Anthropic 指定核驗，實際核准與結帳未驗。不是 Claude Corps 的 US$2,500。"
       },
       "unknowns": [
         "台灣法人/非營利組織是否被Anthropic/Goodstack認定為國際等同及申請結果",
         "台灣付款方式、稅額及實際checkout價格",
-        "各方案確切用量限制、Enterprise價格與取消/續費流程"
+        "各方案確切聊天用量、Enterprise 個別 API 合約、價格與取消／續費流程",
+        "台灣 Nonprofit Team 帳戶實際顯示的 API credits、合格席位及生效時點",
+        "Console 角色清單不一致：Help Center 列 Owner／Admin／Billing；開發文件列 Admin 或 Billing。只有 Owner 角色者先確認權限。"
       ],
       "sources": [
         {
           "url": "https://claude.com/solutions/nonprofits",
           "label": "官方來源：本次局部複核",
-          "scope": "僅核實以下所列主張",
-          "evidence": "逐字「Nonprofit standard — $8/user Per month」「Nonprofit access — $3/user Per month. For nonprofits based in low- or middle-income countries」「2-150 seats」「verifying nonprofit status with Goodstack」。",
+          "scope": "非營利席次價格、國際等同身分、Goodstack 與 Enterprise 核驗",
+          "evidence": "「Nonprofit standard … $8/user Per month」「Nonprofit access … $3/user … For nonprofits based in low- or middle-income countries」「2-150 seats」「registered 501(c)(3) organizations and their international equivalents」。方案頁列 Claude 與 Claude Code，不列 Console 月度贈額。",
           "accessed_time_range": "2026-11-02T18:06:00+08:00–2026-11-02T18:09:00+08:00",
-          "accessed_at": "2026-11-23T13:08:00+08:00"
+          "accessed_at": "2026-12-04T07:15:30+08:00"
         },
         {
           "url": "https://www.anthropic.com/news/claude-for-nonprofits",
@@ -56374,9 +56377,9 @@
           "url": "https://datahelpdesk.worldbank.org/knowledgebase/articles/906519-world-bank-country-and-lending-groups",
           "label": "世界銀行FY2027所得分類",
           "scope": "台灣屬高所得，僅供Access方案地區門檻判定",
-          "evidence": "2026-10-26查閱：High-income economies表列Taiwan, China；不表示Standard資格或法律結論。",
+          "evidence": "FY2027 的 High-income economies 逐字列 Taiwan, China；僅判定 Access 地區門檻，不表示 Standard 資格或法律結論。",
           "accessed_time_range": "2026-10-26T18:48:18+08:00",
-          "accessed_at": "2026-11-23T13:08:00+08:00"
+          "accessed_at": "2026-12-04T07:17:05+08:00"
         },
         {
           "url": "https://academy.claude.com/tutorials/getting-started-with-claude-for-nonprofits",
@@ -56385,6 +56388,34 @@
           "evidence": "2026-10-26查閱：政府、政治活動、高等教育及醫療系統排除；須持續符合非營利資格。",
           "accessed_time_range": "2026-10-26T18:48:18+08:00",
           "accessed_at": "2026-11-23T13:08:00+08:00"
+        },
+        {
+          "url": "https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans",
+          "label": "Claude Help Center｜折扣 Team 的月度 API 額度",
+          "scope": "Nonprofit Team 金額、角色、領取、限制與超額",
+          "evidence": "「Discounted Team plans (Nonprofit, Scientists)」「$20 USD per Standard seat and $100 USD per Premium seat」「pooled into one monthly balance, capped at $500」；「Free, Pro, and Enterprise plans aren't eligible」。須滿 7 天、連結一個 Console 組織，領用不需另在 Platform 加卡。排除 Bedrock、Vertex AI、Foundry、互動式 Claude Code、Claude 應用額外用量及 linked billing 的第三方應用。",
+          "accessed_at": "2026-12-04T07:16:11+08:00"
+        },
+        {
+          "url": "https://platform.claude.com/docs/en/about-claude/api-credits-for-subscribers",
+          "label": "Claude Platform 文件｜點數順序與自動加值",
+          "scope": "專用 API 贈額、續發、權限與自動加值觸發",
+          "evidence": "「Auto-reload is based only on your purchased balance. It reloads when that balance reaches your threshold, even if included credits remain.」此文件列 Console 角色「Admin or Billing」，Help Center 多列 Owner。",
+          "accessed_at": "2026-12-04T07:17:05+08:00"
+        },
+        {
+          "url": "https://goodstack.org/nonprofit-definitions#Taiwan",
+          "label": "Goodstack｜台灣的一般核驗類型",
+          "scope": "核驗服務商的通用類型，不是 Anthropic 的個案核准",
+          "evidence": "Taiwan：「Registered as a (i) Social Association, (ii) Public Endowed Foundation.」Anthropic 專用驗證入口轉到動態表單，未取得合作方案國別內容。",
+          "accessed_at": "2026-12-04T07:17:30+08:00"
+        },
+        {
+          "url": "https://www.anthropic.com/legal/supported-regions",
+          "label": "Anthropic｜產品與 API 支援地區",
+          "scope": "Claude 服務地區，非公益優惠核驗",
+          "evidence": "文首涵蓋「our apps … our API and developer platform」，支援地區列「Taiwan」。",
+          "accessed_at": "2026-12-04T07:17:59+08:00"
         }
       ],
       "record_type": "opportunity",
@@ -56405,10 +56436,10 @@
         }
       ],
       "legal_status": "not_verified",
-      "priority_score": 14.9,
+      "priority_score": 16.1,
       "priority_tier": "C",
       "priority_note": "官方來源·需符合條件·費用未知·台灣未標記·≤30分鐘·有資格門檻",
-      "verification_scope": "2026-11-23 13:08 實讀 Anthropic 官方支援文檔（https://support.anthropic.com/en/articles/9355757-does-anthropic-offer-discounts-for-nonprofits），確認非營利機構優惠與科研團隊支援政策有效。"
+      "verification_scope": "2026-12-04 局部複核：非營利定價、折扣 Team 月額、排除與加值規則、Goodstack 通用類型、服務地區與世界銀行所得；未核台灣個別組織資格、結帳或發票。"
     },
     {
       "id": "chatgpt-teachers-us",
@@ -59067,7 +59098,7 @@
       "id": "aws-nonprofit-techsoup-budget-tiers",
       "title": "AWS非營利抵用額：台灣三級贈額，另收行政費，不抵 Marketplace",
       "summary": "台灣科技濃湯三個AWS商品頁中，小型（node/7472）與大型（node/9325）以正文明列「提供給臺灣合格的非營利組織和公共圖書館」，中型（node/9324）同句未寫「臺灣」但同屬台灣科技濃湯目錄；三頁公布分級：年度預算低於US$10M給US$1,000等值點數（行政處理費NT$3,155）、US$10M–50M給US$2,000（NT$6,309）、US$50M以上給US$5,000（NT$15,773），行政費不退。每會計年度（7/1–隔年6/30）一筆、點數約12個月或至用盡；教育機構不適用，且須先有綁定信用卡的AWS帳戶，點數用完或到期後按標準費率計費。US$5,000僅為最高級距，非人人可得。",
-      "cost_note": "台灣申請有不可退的 NT$3,155／6,309／15,773 行政費；未換算美元。AWS 非營利點數排除 Marketplace 費用；以 Marketplace 計費的 Claude Platform on AWS 不可抵。AWS Activate 的 Bedrock 第三方模型特例不適用本案。",
+      "cost_note": "行政費 NT$3,155／6,309／15,773 不退。台灣非營利條款排除 Marketplace 及適用的交易稅；不合格服務即使尚有餘額也照常收費。Claude Platform on AWS 按 Marketplace 的 CCU 後付，不可抵；通用條款的授權例外及 Activate 的 Bedrock 第三方模型特例不可借用。",
       "categories": [
         "QUALIFICATION",
         "HIGH-QUOTA"
@@ -59093,14 +59124,14 @@
       "savings_usd": null,
       "valuation_scenario": null,
       "cancellation": "額度用盡或期滿後一般AWS服務按帳戶正常計費；須管理資源",
-      "usable_duration": "AWS §10(a) 以收到代碼或入帳較早者起算一年；台灣商品頁以寄發起算、連結條款 §1.3 又寫代碼套用起算。請核對獲配點數在 Billing → Credits 的實際到期日。",
-      "access_risk": "未確認特定 Bedrock 費用前勿按零元編列。若列帳為 AWS Marketplace，本非營利點數不適用；其他費用先核 Credits 的 Applicable products，並向 AWS 確認模型、賣方及計費項。",
-      "verified_at": "2026-12-01T17:11:04+08:00",
+      "usable_duration": "AWS §10(a) 以收到代碼或入帳中較早者起算一年；AWS 計畫 FAQ 寫收到點數至少一年，台灣商品頁以寄發起算、連結條款 §1.3 另寫套用代碼起算。向 AWS 確認，並核對獲配點數在 Billing → Credits 的 Duration 與剩餘額度。",
+      "access_risk": "未確認特定 Bedrock 費用前勿按零元編列。Marketplace 權限與模型的 Marketplace product ID 可供辨識通路，但不證明這筆贈額會抵哪個費項。按模型、端點、賣方與計量核對 Credits 的 Applicable products；Marketplace 費項不抵。",
+      "verified_at": "2026-12-04T07:18:23+08:00",
       "discovered_at": "2026-10-25T07:47:23+08:00",
       "announcement_at": null,
       "previous_limit": null,
       "review_cadence": "daily",
-      "next_review_at": "2026-12-02T17:11:04+08:00",
+      "next_review_at": "2026-12-05T09:00:00+08:00",
       "priority": "watch",
       "eligibility": {
         "service_availability": "AWS官方計畫頁稱全球開放並導向各地TechSoup夥伴；techsoup.global國別清單列Taiwan；台灣科技濃湯目錄有三個AWS商品（小／中／大三級）。",
@@ -59114,15 +59145,15 @@
         "「臺灣合格的非營利組織」具體法律形式清單與應備文件（台灣頁未列）",
         "NT$行政費的美元等值與是否另加營業稅",
         "指定的非 Marketplace Bedrock 模型、賣方與計量是否列在這筆贈額的 Applicable products；未操作帳戶或驗證實際帳單",
-        "台灣條款與 AWS §10(a) 的起算表述不同；以分配到該帳戶的 Duration 與 AWS 書面確認為準",
+        "AWS 通則、計畫 FAQ、台灣商品頁與台灣條款起算表述不同；以分配到該帳戶的 Duration 與 AWS 書面確認為準",
         "中型／大型商品是否需各自獨立審核"
       ],
       "sources": [
         {
           "url": "https://aws.amazon.com/government-education/nonprofits/nonprofit-credit-program/",
-          "scope": "AWS 計畫 FAQ：Marketplace、贈額耗盡與一般資格",
-          "evidence": "「It is not valid for any fees or charges for … AWS Marketplace」；贈額用盡或到期「your account will be charged for services as you use them」。｜2026-11-16 較早紀錄：全球計畫最高 US$5,000、每會計年度一筆、教育機構不適用。",
-          "accessed_at": "2026-12-01T17:09:39+08:00"
+          "scope": "AWS 計畫 FAQ：Marketplace、贈額耗盡、效期與一般資格",
+          "evidence": "「It is not valid for any fees or charges for … AWS Marketplace」；贈額用盡或到期「your account will be charged for services as you use them」。FAQ 另寫「at least one year from the time you receive the credit」。｜2026-11-16 較早紀錄：全球計畫最高 US$5,000、每會計年度一筆、教育機構不適用。",
+          "accessed_at": "2026-12-04T07:15:30+08:00"
         },
         {
           "url": "https://page.techsoup.org/amazon-web-services-for-nonprofits",
@@ -59157,14 +59188,14 @@
         {
           "url": "https://www.techsouptaiwan.org/node/5773",
           "scope": "台灣合作入口連結的非營利專用條款",
-          "evidence": "§1.1 排除「AWS Marketplace」，不合格服務按標準費率；§1.2 限「activities directly associated with your stated nonprofit mission」；§1.3 效期寫「one year from the date we apply the Credit code to your AWS account」。",
-          "accessed_at": "2026-12-01T17:09:39+08:00"
+          "evidence": "§1.1 排除「AWS Marketplace」，不合格服務按標準費率；§1.2 限「activities directly associated with your stated nonprofit mission」；§1.3 效期寫「one year from the date we apply the Credit code to your AWS account」；§1.6 點數不抵適用的「sales, use, gross receipts, or similar transaction based taxes」。",
+          "accessed_at": "2026-12-04T07:16:11+08:00"
         },
         {
           "url": "https://aws.amazon.com/awscredits/",
           "scope": "AWS 通用贈額條款（2026-09-24 版）§1、§2、§10(a)",
-          "evidence": "§1 限「specific Services designated」且未獲授權時排除 Marketplace。§10(a) 非營利點數以收到代碼或入帳「earlier」起算一年，僅供「AWS accounts registered with the nonprofit institution’s domain name」。",
-          "accessed_at": "2026-12-01T17:09:39+08:00"
+          "evidence": "§1 限「specific Services designated」；通用「Unless authorized by us」不能覆蓋本案專用條款的排除。§10(a) 非營利點數以收到代碼或入帳「earlier」起算一年，僅供「AWS accounts registered with the nonprofit institution’s domain name」。",
+          "accessed_at": "2026-12-04T07:18:23+08:00"
         },
         {
           "url": "https://aws.amazon.com/activate/terms/",
@@ -59175,14 +59206,14 @@
         {
           "url": "https://docs.aws.amazon.com/claude-platform/latest/userguide/billing.html",
           "scope": "Claude Platform on AWS 的實際計費路徑",
-          "evidence": "「uses AWS Marketplace as a billing backend for consumption-based metering」；AWS 開月帳單，按用量後付。不是對所有 Bedrock 模型計費方式的主張。",
-          "accessed_at": "2026-12-01T17:09:39+08:00"
+          "evidence": "「uses AWS Marketplace as a billing backend for consumption-based metering」；AWS 開月帳單，按用量後付，計量「Claude Consumption Units (CCUs) at $0.01 USD per CCU」。不是對所有 Bedrock 模型計費方式的主張。",
+          "accessed_at": "2026-12-04T07:15:53+08:00"
         },
         {
           "url": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/useconsolidatedbilling-credits.html",
           "scope": "帳務 Console 的實際適用範圍與到期日入口",
           "evidence": "Credits 詳細頁列「Applicable products — The AWS services that the credit can be applied to」及「Duration」；Application history 顯示抵扣服務、產品及金額。",
-          "accessed_at": "2026-12-01T17:11:04+08:00"
+          "accessed_at": "2026-12-04T07:16:11+08:00"
         },
         {
           "url": "https://www.techsouptaiwan.org/node/9324",
@@ -59195,6 +59226,13 @@
           "scope": "台灣大型非營利AWS商品（本輪新取得正文）",
           "evidence": "「本方案贊助一年 5,000 美元等值的 AWS 點數」，適用年度執行預算US$50M以上，行政處理費NT$15,773（G-57470）。",
           "accessed_at": "2026-11-16T13:16:32+08:00"
+        },
+        {
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-access.html",
+          "label": "Amazon Bedrock｜模型取得與 Marketplace product ID",
+          "scope": "查模型是否從 Marketplace 取得，不證這筆非營利贈額可核銷",
+          "evidence": "「Models from the following providers aren't sold through AWS Marketplace and don't have product keys」；指定模型請查 model card 的「Marketplace product ID」。模型存取與帳戶的抵扣清單是兩回事。",
+          "accessed_at": "2026-12-04T07:17:59+08:00"
         }
       ],
       "record_type": "opportunity",
@@ -59210,7 +59248,7 @@
       "priority_note": "官方來源·需符合條件·費用未知·台灣Yes·時間未知·有資格門檻",
       "last_review_attempt_at": "2026-11-08T09:20:00+08:00",
       "last_review_attempt_reason": "TechSoup台灣商品與AWS資格頁回傳Incapsula驗證防護，未能核實台灣實際抵用金額與資格",
-      "verification_scope": "2026-12-01 台北時間局部複核：小型商品／行政費、台灣非營利條款、AWS 贈額通則／效期起點、Marketplace 排除、Activate 特例、Claude Platform on AWS 計費及 Billing 檢查入口。中／大型級距沿用 11/16 證據；未申請、付款或操作帳戶。"
+      "verification_scope": "2026-12-04 局部複核：AWS 與台灣科技濃湯效期及交易稅、Marketplace 排除、Claude Platform on AWS 計量、Bedrock 模型入口與帳務核對。分級與行政費沿用原證據；未操作帳戶或確認具名費項可抵。"
     },
     {
       "id": "brave-search-api-free-monthly",
@@ -103312,21 +103350,21 @@
     },
     {
       "id": "anthropic-claude-corps-fellowship-and-nonprofit-credits",
-      "title": "Anthropic Claude Corps：非營利組織全額資助 12 個月 AI Fellow 與 $2,500 Claude 點數（個人年薪 $85,000）",
-      "summary": "Anthropic 攜手 CodePath 與 Social Finance 推出之國家級 AI 公益部署計畫（Claude Corps）。雙軌開放：(1) 非營利機構（Host）：免付任何薪資費用，由計畫全額出資進駐一名全職 12 個月受訓 AI Fellow 協助構建 AI 系統，Anthropic 並直接向該非營利機構核發最高 $2,500 美元 Claude 點數；(2) 早期職涯個人（Fellow）：由 CodePath 正式聘僱，享有全額年薪 $85,000 美元、完整醫療/牙科/401(k)福利、搬遷補助、舊金山 Basecamp 實體培訓及高額 Claude token 預算。不限學歷背景。",
+      "title": "Claude Corps：美國 501(c)(3) 才能申請 host，每位 Fellow 最高 US$2,500 授權與 API 額度",
+      "summary": "台灣本地非營利組織不符 host 資格，即使已訂 Claude for Nonprofits。美國 501(c)(3) 且已是非營利 Team／Enterprise 客戶的合格 host 可申請第三梯；入選後每機構一次性 US$10,000 執行補助，每位 Fellow 最高 US$2,500 是 Claude 授權與 API 額度合計，不是全額 API 點數或現金。個人第三梯另行招募，截止 2027-02-28（未列時刻或時區）；須已有全期美國工作權且不需雇主協助，不按國籍排除。",
       "record_type": "opportunity",
       "status": "application_based",
       "verification": "Official",
       "legal_status": "not_verified",
       "categories": [
-        "FREE",
-        "QUALIFICATION"
+        "QUALIFICATION",
+        "REGION-LOCKED"
       ],
       "views": [
-        "free"
+        "regional"
       ],
-      "setup_cost_usd": 0,
-      "recurring_cost_usd": 0,
+      "setup_cost_usd": null,
+      "recurring_cost_usd": null,
       "effort_minutes_max": 180,
       "effort_basis": "分析者估計：線上 Fellowship 申請表填寫、經歷陳述、技術審查與配對面試約 180 分鐘作業",
       "taiwan": "No",
@@ -103336,45 +103374,81 @@
       "usage_type": null,
       "quota_classification": "HIGH BUT LIMITED",
       "limited_confirmed": true,
-      "usable_benefit_usd": 87500,
+      "usable_benefit_usd": null,
       "benefit_cost_ratio": null,
       "savings_usd": null,
-      "valuation_scenario": "受助非營利機構零成本取得一位全職 12 個月 AI Fellow（年薪 $85,000 全由主辦方出資）外加 $2,500 美元 Claude 點數；獲選個人則獲聘一年 $85,000 年薪與全額福利及培訓。",
-      "cancellation": "全額資助專案，無商業訂閱扣款風險；受助機構隨時可終止主辦合作。",
-      "cost_note": "Host 機構完全免負擔 Fellow 薪資與福利；個人申請免費用。",
-      "usable_duration": "12 個月全職 Fellowship（各梯次依公告時程展開）。",
-      "access_risk": "限美國境內非營利組織與具備美國免贊助合法工作身分之早期職涯個人（全職工作經驗小於 2 年）；競爭激烈。",
-      "verified_at": "2026-11-23T16:28:00+08:00",
+      "valuation_scenario": null,
+      "cancellation": "提前結束安置須聯絡 CodePath，由其與機構及 Fellow 處理。Claude 授權、額度與實施補助按各合作協議，不假設可隨時終止或免續約。",
+      "cost_note": "Fellow 年薪 US$85,000 與福利由計畫透過 CodePath 負擔；host 須已有合格訂閱，另投入主管工時、設備與系統存取。對 host 的補助、個人的薪資與產品額度不可相加估值。",
+      "usable_duration": "全職 12 個月；個人第三梯預計 2027 年 8 月開始。",
+      "access_risk": "只為取得 API 額度的台灣本地機構，不應為了申請 Corps 購買 Team 或 Enterprise。個人須完成指定課程、提出實作成果及公益參與經驗；F-1 CPT／OPT／STEM OPT、TN、H-1B1 等不合格。",
+      "verified_at": "2026-12-04T07:15:53+08:00",
       "discovered_at": "2026-11-23T16:28:00+08:00",
-      "announcement_at": null,
+      "announcement_at": "2026-06-11",
       "previous_limit": null,
-      "review_cadence": "weekly",
-      "next_review_at": "2026-11-30T09:00:00+08:00",
+      "review_cadence": "daily",
+      "next_review_at": "2026-12-05T09:00:00+08:00",
       "deadline_at": null,
       "eligibility": {
-        "service_availability": "Anthropic 官方計畫專頁線上開放申請，梯次常態審查與配對。",
-        "account_eligibility": "個人須年滿 18 歲、全職工作經驗小於 2 年，具備美國免雇主贊助之合法工作身分；非營利機構須為美國具社會使命之法人實體。",
-        "billing_country": "美國（US$ 經費與點數核發）。",
-        "identity_residency": "限美國境內合法工作身分，目前不支援台灣本土機構或無美簽工作身分者（Taiwan: No）。",
-        "terms_restrictions": "Fellow 與 CodePath 簽署 12 個月聘僱合約，非 Anthropic 直接長期員工；需遵守 host 機構保密規範。",
-        "taiwan_note": "美國本土 AI 公益計畫，限美國境內非營利機構及具備美國工作授權之個人申請。"
+        "service_availability": "Host 表單寫第一、二梯已停收，後續送件只審第三梯；未列第三梯 host 截止。個人第三梯走另一個招募入口，依 2027-02-28 日期收件。",
+        "account_eligibility": "Host 須為美國 501(c)(3)、已是 Claude for Nonprofits Team 或 Enterprise 客戶，且須有主管與指導人；公開表單要求 EIN 與 Claude 組織 ID。個人須在開梯時滿 18 歲；當期個人 FAQ 不設硬性年資上限、無學位要求，仍以職涯起步者為主。",
+        "billing_country": "美國 host 依計畫協議管理授權、額度與補助。US$2,500 是每位 Fellow 的授權與 API 額度上限，不是所有 host 的獨立 API 錢包。US$10,000 按 host、不是按人。",
+        "identity_residency": "Host FAQ 明文排除美國境外組織。個人須有涵蓋全期、不靠雇主贊助或協助的美國工作權，並願視配對需要在美國搬遷；台灣國籍本身不是排除條件。",
+        "terms_restrictions": "Fellow 由 CodePath 聘用，入選後與 host 配對。通常需到場或混合工作；第三梯可有遠距配對但不保證，也不取消美國工作權要求。",
+        "taiwan_note": "台灣本地機構不符 Corps host 資格；個人資格看美國工作授權等條件，不按國籍一概排除。"
       },
       "unknowns": [
-        "未來是否擴展至美國境外非營利機構或國際公民",
-        "各梯次確切錄取人數與錄取率"
+        "第三梯 host 的最終申請日期、時區、Claude 授權與 API 的實際分配、入帳及效期。",
+        "Host 表單將第二梯開始列為 2027 年 1 月，Host／Fellow FAQ 列 3 月；實際開始日待核。個人職缺寫有政府機關可作安置場域，不足以推翻公開 host 資格。",
+        "個人第三梯 2027-02-28 未列截止時刻或時區；美國境外 host 若未有新申請規則，維持不合格。"
       ],
-      "verification_scope": "2026-11-23 16:28 實讀 Anthropic 官方 Claude Corps 專頁與 FAQ，確認非營利機構免薪資進駐 12 個月 AI Fellow 外加 $2,500 Claude 點數（個人年薪 $85,000）方案。",
+      "verification_scope": "2026-12-04 局部複核：計畫公告、host／fellow FAQ、第三梯表單、資格、資助單位、申請期限與衝突。未驗實際送件、核准或額度入帳。",
       "sources": [
         {
           "url": "https://www.anthropic.com/claude-corps",
           "scope": "Anthropic Claude Corps 計畫架構與申請入口",
-          "evidence": "2026-11-23 16:28 實讀確認：全額資助 12 個月進駐非營利機構，主辦方支付薪資福利，並提供受助機構 $2,500 Claude 點數。",
-          "accessed_at": "2026-11-23T16:28:00+08:00"
+          "evidence": "總覽仍列「Cohort 3 applications are open」及 fellows「embed inside nonprofits around the US」。｜2026-11-23 16:28 較早卡片記為受助機構最多 US$2,500 Claude 點數；本輪以 host FAQ 釐清為每位 Fellow 的授權與 API 合計上限。",
+          "accessed_at": "2026-12-04T07:15:30+08:00"
+        },
+        {
+          "url": "https://www.anthropic.com/claude-corps/host",
+          "label": "Anthropic｜Claude Corps host FAQ",
+          "scope": "機構所在地、訂閱門檻、額度與執行補助",
+          "evidence": "「US-based nonprofit. You’re a 501(c)(3) nonprofit.」「You’re a Claude for Nonprofits Team or Enterprise customer.」「Organizations based outside the United States are not currently eligible for Claude Corps.」「Up to $2,500 in Claude licenses and API credits per fellow.」「A one-time grant per host organization」為 US$10,000。最多四位 Fellow，機構投入主管工時及設備。",
+          "accessed_at": "2026-12-04T07:15:30+08:00"
+        },
+        {
+          "url": "https://form.typeform.com/to/X0apETWF",
+          "label": "Claude Corps｜機構申請表單",
+          "scope": "公開 host 表單、資料與梯別",
+          "evidence": "「your organization's EIN」「your organization’s Claude.ai (Team/Enterprise) and/or Claude Console Organization ID(s)」「Applications for Cohort 1 & Cohort 2 are now closed. All applications submitted now will be considered for Cohort 3.」第二梯開始，表單列 January 2027，FAQ 列 March 2027；未提交。",
+          "accessed_at": "2026-12-04T07:15:53+08:00"
+        },
+        {
+          "url": "https://www.anthropic.com/claude-corps/fellow",
+          "label": "Anthropic｜Claude Corps fellow FAQ",
+          "scope": "個人工作授權、年資、薪資與第三梯日期",
+          "evidence": "「authorized to work in the US without employer sponsorship」「Yes. We don’t set a limit on years of experience.」「The deadline for Cohort 3 is February 28, 2027」「a salary of $85,000 per year」。期限屬個人第三梯。",
+          "accessed_at": "2026-12-04T07:15:30+08:00"
+        },
+        {
+          "url": "https://job-boards.greenhouse.io/claudecorps/jobs/4402649009",
+          "label": "Claude Corps｜第三梯個人招募",
+          "scope": "第三梯實際職缺與申請先備",
+          "evidence": "「deadline of February 28, 2027」「Proof of completion must be submitted with your application」「You have built something」「Demonstrated experience in community, nonprofit, or public-interest work.」職缺介紹亦提 government agencies 藉安置參與，並非境外公開 host 入口。",
+          "accessed_at": "2026-12-04T07:15:53+08:00"
+        },
+        {
+          "url": "https://www.anthropic.com/news/claude-corps",
+          "label": "Anthropic｜2026-06-11 計畫公告",
+          "scope": "公告日及原始年資措辭，不覆蓋當期 FAQ",
+          "evidence": "公告寫「under two years of full-time work experience」；當期個人 FAQ 明寫不設硬性上限。公告把其他國家列為可複製模式的目標，非已擴大資格。",
+          "accessed_at": "2026-12-04T07:15:30+08:00"
         }
       ],
-      "priority_score": 14.8,
-      "priority_tier": "C",
-      "priority_note": "官方來源·申請審核制·免費·台灣No·較費工/未知·有資格門檻"
+      "priority_score": 5.8,
+      "priority_tier": "D",
+      "priority_note": "官方來源·申請審核制·費用未知·台灣No·較費工/未知·區域限定·有資格門檻"
     },
     {
       "id": "moea-cda-commercial-services-ai-smart-transformation-grant",
@@ -112531,27 +112605,25 @@
       "priority_note": "官方來源·申請審核制·費用未知·台灣Yes·時間未知·有資格門檻"
     }
   ],
-  "latest_research_at": "2026-12-03T19:13:22+08:00",
+  "latest_research_at": "2026-12-04T07:20:37+08:00",
   "last_research_run": {
-    "started_at": "2026-12-03T19:05:53+08:00",
-    "completed_at": "2026-12-03T19:13:22+08:00",
+    "started_at": "2026-12-04T07:13:26+08:00",
+    "completed_at": "2026-12-04T07:20:37+08:00",
     "reviewed_ids": [
-      "nstc-science-vanguard-research-program-116",
-      "nstc-recruiting-research-scholars-grant-116"
+      "anthropic-claude-corps-fellowship-and-nonprofit-credits",
+      "aws-nonprofit-techsoup-budget-tiers",
+      "claude-nonprofits"
     ],
-    "new_ids": [
-      "nchc-iservice-government-legal-entity-compute"
-    ],
+    "new_ids": [],
     "attempted_failed_ids": [],
     "unreviewed_existing_count": 1316
   },
-  "generated_at": "2026-12-03T19:13:22+08:00",
+  "generated_at": "2026-12-04T07:20:37+08:00",
   "reviewed_ids": [
-    "nstc-science-vanguard-research-program-116",
-    "nstc-recruiting-research-scholars-grant-116"
+    "anthropic-claude-corps-fellowship-and-nonprofit-credits",
+    "aws-nonprofit-techsoup-budget-tiers",
+    "claude-nonprofits"
   ],
   "attempted_failed_ids": [],
-  "new_ids": [
-    "nchc-iservice-government-legal-entity-compute"
-  ]
+  "new_ids": []
 }
