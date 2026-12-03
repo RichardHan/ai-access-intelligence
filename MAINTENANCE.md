@@ -10552,3 +10552,25 @@ R 為 10 個已實質更新的局部複核 ID，整筆核實、整筆追查失�
 4. GitHub 按月：若計費表補 Student 點數、Education 更新 Pack、或更動沙盒產品費率／授權即提前核對。研華雲科大只在同場延期或公布回放時追查。
 
 口徑：6 筆既有成功局部且實質、全筆 0、僅維護 0、整筆失敗 0、移除 0；另新增 1 觀察，三項歷史事件不是三張政策卡。R／A／attempted 互斥；U=N−R，若有整筆失敗仍含於 U。主模型 `openai-codex/gpt-6.2-sol`；omp `task` 三個唯讀 `scout` 都已結束，回報模型 `litellm/deepseek-flash-gmi:medium`。主 agent 用 `read`、`web_search`、curl、Python、Chrome Playwright 及 Git/GitHub CLI 核對；未登入供應商或活動平台、送件、領取或付款。發布閘門為逐 ID 統計與差異、優先度重算、`make check`、`make check-ui`、卡片與專區實頁、同 SHA CI/Pages 及公開資料對照。
+
+## 2026-12-03 19:05–19:13 Asia/Taipei｜N=1,318 · R=2 · A=1 · U=1,316 · attempted=0
+
+基準 19:05:53：`main`、`origin/main` 與遠端為 `d38447d92f8500144fc730734651b227b4938305`，origin 為 RichardHan/ai-access-intelligence；無 AGENTS.md、開放 PR、主線保護或 ruleset。保留未追蹤 `omp-maintenance-prompt.md`。19:08:26 取得維護鎖，確認 HEAD 及四個維護檔雜湊未漂移。基準 Frontend QA 47084676910、Pages 47084674767 成功；Pages 自 main 根目錄部署，公開 JSON 基準為 18:12:23。
+
+基準 1,098 機會、50 政策、170 觀察，3,377 歷史事件涵蓋 1,239 ID。排除已結束後 1,157 筆：167 逾複核日、26 筆七日內期限（3 筆在冷卻）、407 高風險、84 既逾期且高風險。風險採聯集：七日期限 26、暫時不限量 2、狀態含 conflict／unverified／restrict 106、REGION-LOCKED 36、費用／資格／取消／存取欄自動扣續與轉付費字樣 290；重疊不累加、否定句也可能命中。首來源以國科會 22、AWS 17、Kaggle 16 居前；722 機會台灣資格 Unknown。逾期佇列先取兩筆會影響台灣機構預算和送件的同系列案；競賽輪替未刷新。18:12 批次的 NIEA、Cloudflare、GitHub 依原交接，不重做；17:15 的 AWS Rekognition、Google 證書與緯創 14:11 的聘任衝突亦不刷新。
+
+**主問題：**台灣研究團隊要編 AI 算力預算，能否把卓越領航公告金額或研究學者延攬當作現任研究者可直接申請、且保證的經費或算力？舊卡寫「4年總補助最高新臺幣6,000萬元」及「專款全額補助」。暫判兩者均是有條件的機構科研經費；另一解釋是年度須知另給全額或具名 GPU。查年度公告、附件、常設條文和實際算力定價後，兩者都不直接配發算力，不保證經費；雲端費能否列支另看核定項目。先問機構研發處的資格、內部截止與預算分類。
+
+- `nstc-science-vanguard-research-program-116`（局部、實質）：[年度 RFP](https://www.nstc.gov.tw/folksonomy/rfpDetail/9afcfb96-efee-404e-8163-eb59423e45c9?l=ch)只列「115年9月10日至115年12月14日」；[附檔](https://www.nstc.gov.tw/nstc/attachments/6d9b3f40-40e2-450a-a20b-0adf57e50c98)「申請機構須完成線上申請作業」，「依審查結果及預算額度擇優補助」，每案「年平均」及「為原則」，次年另考評。刪非官方的 23:59、四年保證總額、美元可用效益與未受支持的「主持人限一件」；不把表格匯率轉回虛構估值。[中山醫大](https://rd.csmu.edu.tw/p/16-1015-46035.php?Lang=zh-tw)「115.12.09前完成線上申請作業」僅適用該校。舊自然處明細 404，具名 RFP／PDF 補證；一般專題要點法規站原頁 500、curl 逾時、查詢變體 500，卡片只引用年度附件明列的條款編號。首見資料差異 19:07 左右，非政策生效日。
+- `nstc-recruiting-research-scholars-grant-116`（局部、實質）：[年度須知](https://www.nstc.gov.tw/nstc/attachments/f2da67b0-a96d-49cc-a722-fa4e4891762e)列機構「送達本會，方完成申請」、研究費由國科會「酌情審定」，不得核研究主持費。[作業要點](https://www.nstc.gov.tw/nstc/attachments/afd0ab07-c8c6-4c75-9584-05f73c0e65db)§7「各款補助項目為部分補助性質」，可由機構自籌；§3 分開執行期間的聘任排除與申請時的一般專題主持人／共同主持人資格排除。不是所有人都只能走博士條件；近三年成果與指定職歷另有一款。12/24 屬機構送達，學者先按機構截止交件。19:08 重核；要點標示 2022-10-13 修正，不把舊卡更正記成新改制。
+- `nchc-iservice-government-legal-entity-compute`（新機會、首次收錄非新政策）：[資格](https://iservice.nchc.org.tw/nchc_service/nchc_service_qa.php?target=16)「不含民間委託合作之研究計畫」「經審核通過後生效，購買額度後使用相關服務」；[費率](https://iservice.nchc.org.tw/nchc_service/nchc_service_qa.php?target=54)晶創26 政府與法人 NRQ H200／GB200 為 NT$60／100 每 GPU 小時、HFS NT$0.07／GB／日。另有保留佇列，非同價；中研院等先核對學術分類。與既有學生推薦、教師教學免費、大學已截止優惠及 RAP 試用均非同一取得路徑。
+- **探索僅兩候選：**上列 iService 收錄；RAC 記入 `nstc-general-research-project-grant-116` 的下輪核對，不另開卡。國網中心公開 FAQ 確認只涉台灣杉三號 CPU 優先資源、不含 GPU 或儲存，仍按一般費率；worker 在簡報找到 CM17／CM08 不直接核額度，尚未重核 116 年表單及兩專案可否用。數發部 115 算力已結束，`tw-moda-aipower-compute-grant` 是 `taiwan-adi-ai-compute-115` 的既知重複；僅 116 具名徵件才追查。116 年國網 AI 主機 RFI 是採購徵詢，不是研究者資源申請，不收錄。
+
+**下輪依決策價值：**
+
+1. `nstc-science-vanguard-research-program-116`：先看自然處年度 RFP 附件與[經費處理原則](https://law.nstc.gov.tw/LawContent.aspx?id=GL000059&kw)；後者本輪 500。換自然處具名公開 Q&A 或目標機構研發處的核銷指引，查雲端 GPU／模型 API 是否可列哪一科目、在國網中心或公有雲有無差別。徵期內日查；僅收到具名支出分類、確切送達時刻、延期或停收才更新。
+2. `nstc-recruiting-research-scholars-grant-116`：國科會公告及年度須知已讀；下一步查預定申請機構的研發處內部徵件與費用文件。12/10 回查，七日內日查；遇明示校內停收、具名經費或續聘條件才改。結束後僅新年次／延期觸發。
+3. `nstc-general-research-project-grant-116`：查 116 年[具名 RFP](https://www.nstc.gov.tw/folksonomy/rfpDetail/c8d1b079-d884-4df2-be6e-59a72a597ed7?l=ch)實際連到的 CM17／CM08、NCHC FAQ 的 RAC 附件；確認適用類型和是否必須編計算機使用費，勿把一般專題規則套到卓越領航或延攬。
+4. `nchc-iservice-government-legal-entity-compute`：按月核資格、晶創26 與 HFS；若官方刊出最低預購、非學研分類、NRQ／RQ 費率或新機房變化則提早。緯創屬另一個有期限的捐贈案，依原日查排程找是否承認非教授研究員，而不是借 iService 規則作答。
+
+口徑：R=2（兩筆均局部、均實質；全筆及僅維護 0），A=1（付費機會），整筆 failed=0，既有嘗試 2 個具名 ID；局部來源失敗不等於整筆失敗。R／A／attempted 互斥，U=N−R；無移除、無政策事件。主模型 `openai-codex/gpt-6.2-sol`；omp `task` 三個唯讀 scout 均完成，回報 `litellm/deepseek-flash-gmi:medium`。主 agent 用 `read`、`web_search`、curl／`pdftotext`、Python、Chrome Playwright、Git/GitHub CLI；未登入活動平台、送件、付款或領取。發布閘門：`tools/prioritize.py`、逐 ID 統計、`make check`、`make check-ui`、本輪卡片與免費篩選實頁、同 SHA CI／Pages、公開資料內容。
