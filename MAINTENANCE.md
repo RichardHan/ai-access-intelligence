@@ -10338,3 +10338,26 @@ R 為 10 個已實質更新的局部複核 ID，整筆核實、整筆追查失�
 3. `windmill-community-self-hosted-ai-agents` 月查版別文件、LICENSE 與定價；Cloud Free 的執行上限勿從自架推導，等公開 SKU 表或官方答覆。`activepieces-free-reset-source-conflict` 到 12/7 查具名 Free 重置說明與 CE 自架帳務；無改版不重讀同一份定價。JCMIT、產投 173101 仍按前輪限期與訊號；明確終了活動低頻或待新訊號。
 
 口徑：實查 3 筆既有核心案例，2 筆局部且實質列 R、1 筆只交接；探索另核兩筆既有作去重／分界，合計實查 5 個既有 ID。新增 1 機會、0 政策、0 觀察，移除、全筆、僅日期及整筆失敗均為 0。R／A／attempted 互斥，U=N−R，含只交接與若有的整筆失敗。無可定年的新政策切換，歷史不動。主 session `openai-codex/gpt-6.2-sol`；omp `task` 3 位唯讀 scout，兩位完成的實際模型皆 `litellm/deepseek-flash-gmi:medium`，Billing 逾時、回收已讀線索並取消，主 agent 完成其決定性來源查證。時間以主 agent 對錶，不代造 worker 時分。用 read、web_search、Python、Chrome Playwright、GitHub CLI；未登入供應商、送件、領取或付款。發布閘門：資料／前端、逐 ID 差異、本機代表卡與篩選、同 SHA Frontend QA／Pages、公開 JSON 與頁面。
+
+## 2026-12-03 10:05–10:12 Asia/Taipei｜N=1,314 · R=4 · A=0 · U=1,310 · attempted=0
+
+起始 10:05:53：`main`／`origin/main`／遠端 `main` 均為 `f7c0394687259a33035a3c78c60b3c5e7f725399`，origin 為 RichardHan/ai-access-intelligence。無 AGENTS.md、開放 PR、主線保護或生效分支規則。Pages 從 `main` 根目錄發布，前版 Frontend QA 47010060566、Pages 47010057829 成功。起始無鎖，10:06:12 由同 shell 取得；前輪維護者回覆不再寫檔。未追蹤 `omp-maintenance-prompt.md` 保留。
+
+起始索引：1,095 機會／50 政策／169 觀察；歷史 3,363 件／1,236 IDs。排除結束狀態後 1,155 筆，複核到期 187、高風險 242、交集 84，七日內未來硬期限 27。高風險沿用前輪聯集：七日內或已過硬期限（27）、暫時不限量（2）、狀態含 conflict／unverified／restrict（107）、REGION-LOCKED（36）、成本／帳務／資格／風險欄出現「自動」後 12 字內的扣／續／加值／轉付費（101）。首來源網域國科會 22、AWS 17、Kaggle 16；721 筆機會的台灣資格 Unknown。探索非 VC 開源維護者取得 AI 功能的入口。上輪 n8n、臺南新尖兵、Windmill 不重讀；工研院 2326100096 依 12/4 停收訊號；JCMIT、產投 173101 沿舊交接。
+
+**主問題：**台灣開發者想去 12/6 彰化 DevFest，官網仍有 RSVP，能不能領免費票或排候補？舊卡「官方頁仍顯示 RSVP，公開票種 50 席已用完，未啟用候補」。暫判不能；合理反例是取消釋位或加開候補。判別依據是票券可用量與候補值，不是 RSVP 文案。
+
+- `gdg-devfest-changhua-2026`（局部、實質）：[活動頁](https://gdg.community.dev/events/details/google-gdg-changhua-presents-devfest-changhua-2026/)「50 RSVP'd」「RSVP」仍在，匿名 Chrome 按鈕不可用；[票種 API](https://gdg.community.dev/api/event/google-gdg-changhua-presents-devfest-changhua-2026/ticket/) 只一筆 `total_count=50`、`quantity_claimed=50`、`waitlist_enabled=false`，內嵌 `available=0`；章節「Free registration」只證明價格。12/6 15:30 是活動結束（`sale_end_date_derived_from_event_end=true`），非獨立截止；補結束欄、維持暫停。無票者不要只看 RSVP 就前往。
+- `ai-collective-taiwan-gemini-build-night-2026`（局部、實質）：[主辦](https://luma.com/aic-ta-12-17)「Cost: Free」「Approval Required」「A live demo using Google AI Studio and the Gemini API」，未載金鑰或點數。[Google 帳務](https://aistudio.google.com/docs/billing) 免費層限「certain models」及個別速率；自備專案先核模型與帳務。40–50 是規模，不是剩席。
+- `nthu-taica-generative-text-image-mooc-2026`（局部、實質）：[教發中心](https://ctld.site.nthu.edu.tw/p/406-1217-317391,r12043.php?Lang=zh-tw) 直接連 471：「這些是自學課程，修完不會取得學分」。[課程](https://mooc.nthu.edu.tw/course/info/471) 免費、12/31 截止、履歷申請免費但不給成績單；報名起始 2026/01/15 與開課欄 2025/01/15 未同步。[TAICA](https://taicatw.net/for-student/) 正式學程經校內選課及 NTUCOOL，學程證明要求 15 學分且至少 8 聯盟認定。第三方工具未證實有贈額。
+- `sentry-for-good-sponsored-nonprofit-oss`（局部、實質；探索去重後更新既有卡）：[開源](https://sentry.io/for/open-source/)「Seer for 5 active contributors」「No term limit」，[贊助總頁](https://sentry.io/for/good/)「5 Seer active contributor seats」，501(c)(3) 只屬非營利路徑。開源可按專案申請，裁量制、台灣個案未核。[費用管理](https://docs.sentry.io/pricing/quotas/manage-seer-budget/) 一般 Team／Business「On December 8, 2026, Seer moves from active-contributor pricing to usage-based credits」。歷史只記一般帳務改制，公告發布日、切換時刻及時區不明。加值前核對組織的贊助權益，不假定取消五席或換點。
+- `yuanjhen-twnic-ai-brand-marketing-2026`（局部，只交接）：[主辦](https://host.com.tw/twproduct/2026event)「目前開放預約中」，匿名 Chrome 顯示「確認送出報名」，未送出。[ACCUPASS](https://www.accupass.com/event/2611030910341187569645) 仍排定，匿名渲染未見報名按鈕或票量，替代 `/event/register/2611030910341187569645` 回 404。60 是容量，非剩額；以主辦確認信為準。
+- 排除 JetBrains 作為新 AI 福利：[開源](https://www.jetbrains.com/community/opensource/) 給部分 IDE／All Products Pack，但 [FAQ](https://sales.jetbrains.com/hc/en-gb/articles/16544922728466-Is-JetBrains-AI-subscription-included-in-All-Products-Pack-or-dotUltimate) 明列「Free open-source licenses」不含配套 AI credits；獨立 AI Free 相容性未核，等排除條款改版。`github-copilot-free-teachers-maintainers` 同機制重複，[資格文件](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-teachers-and-os-maintainers) 仍列熱門 repo、每月重評及 Copilot settings；無台灣個案或免費 credits 新證據。兩件均不另立 ID。
+
+**下輪依決策價值：**
+
+1. `gdg-devfest-changhua-2026` 至 12/6 15:30 日查公開票種 API、具名釋位或候補；有新證據才重開，活動結束退出日查。`yuanjhen-twnic-ai-brand-marketing-2026` 至 12/9 查主辦停收、ACCUPASS 票種或售完，不送件測試。
+2. `sentry-for-good-sponsored-nonprofit-oss` 日查兩份贊助頁及 Seer Wallet 帳務，12/8 後找具名贊助 FAQ：新舊五席是否轉點、點數與週期、是否先加值或自動扣款；釐清後回月查。
+3. `ai-collective-taiwan-gemini-build-night-2026` 至 12/17 查 Luma 行前公告是否給金鑰、點數、停收或加開。`nthu-taica-generative-text-image-mooc-2026` 至 12/31 查 471 截止及履歷門檻；同名學分班看各校選課公告及 TAICA 當期清單。
+
+實查 6 個去重既有 ID：4 筆局部且實質列 R、1 筆只交接、1 筆探索重複在 U。R／A／attempted 互斥，U=N−R，含若有的整筆失敗；全筆、僅日期、新增、移除、整筆失敗均 0。另排除 JetBrains，不是整筆失敗。歷史附 1 件可定年公告，不是新增政策紀錄。主 session `openai-codex/gpt-6.2-sol`；omp `task` 三位唯讀 scout 均完成，實際模型 `litellm/deepseek-flash-gmi:medium`，刊載採主 agent 對錶。用 read、web_search、公開 HTTP、匿名 Chrome Playwright、Python、GitHub CLI；未登入供應商、送件、領取或付款。發布閘門：資料、前端、逐 ID diff 與實頁、同 SHA CI／Pages、公開內容。
