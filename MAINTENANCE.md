@@ -10720,3 +10720,28 @@ R=3（局部且實質），整筆核實、僅日期、整筆失敗均 0；另兩
 4. DigitalOcean 只在恢復官方具名申請／條款時查額度、SKU、個人資格；JetBrains 只在定價取消 OSS 排除時複查；GitHub 等公布人氣門檻或調整審查，穩定條件按月。
 
 R=3 均為局部且實質，整筆核實、僅日期與整筆追查失敗均 0；既有查核合計四個去重 ID，另有三個探索候選。R／A／attempted 互斥，U=N−R；無移除，一筆有證據的歷史增量。主模型 `openai-codex/gpt-6.2-sol`，三個 omp `task` scout；兩份完整回報為 `litellm/deepseek-flash-gmi:medium`，B 超時取回研究紀錄後終止，主 agent 補讀並裁決。以主 agent 實際時鐘入庫，不採用未核 worker 秒數。使用 `read`、`grep`、`web_search`、curl、Python、Chrome Playwright、Git/GitHub CLI；未登入福利平台、填表或付款。發布閘門：逐 ID 與 README 對帳、優先度重算、`make check`、`make check-ui`、案例／篩選實頁、同 SHA CI／Pages、公開 JSON 內容比對。
+
+## 2026-12-05 04:07–04:12 Asia/Taipei｜N=1,321 · R=4 · A=0 · U=1,317 · attempted=0
+
+**主問題：**台灣主持人編列 GEO-AI 經費時，能否用舊卡「全額補助」「每年 US$125,000–375,000」當具名徵件額度？初判為無具名來源的估計；另解是該梯附件另訂上限。當梯說明與通案經費規則不支持定額或全額承諾。
+
+**基準：**04:07:47，`main`／`origin/main`／遠端均 `3ef9f3591ad0ac505a1ac31c5cdbf92b21c09150`，origin `RichardHan/ai-access-intelligence`。無 AGENTS.md、開放 PR、主線保護或鎖；保留未追蹤 `omp-maintenance-prompt.md`。04:10:48 同殼上鎖，寫入前四檔雜湊未變。Pages 從 main 根目錄發布，公開 offers blob 與 HEAD 相同；初始 Frontend QA 47406600007、Pages 47406597071 成功。
+
+起始 1,101 機會、50 政策、170 觀察、3,387 歷史；非歷史 1,155、逾複核 189、七日內期限 26、含歷史已過截止 76、待重試 0。風險聯集 463、與逾複核交集 99：七日內截止 26、暫時不限量 2、狀態含 conflict／unverified／restrict 106、REGION-LOCKED 37、費用／帳務／取消／資格／風險／付款欄匹配自動扣續、加值、儲值、轉付費、超額收費 352（含否定句，非扣款證據）。首來源國科會 22、AWS 17、Kaggle 16；723 項機會台灣資格 Unknown。深科技附件 H、五股、GEAR 沿用前輪觸發；北科大、文大與臺菲近期已查，等具名訊號。
+
+- `nstc-natural-sciences-geo-ai-research-grant-116`：[徵案 §四、六](https://www.nstc.gov.tw/nstc/attachments/10dc2763-d029-435c-85ea-b3149c236dae)「獲推薦計畫將採分年核定或視審查情況逐年補助」；[作業要點](https://www.nstc.gov.tw/nstc/attachments/cd8ecbb0-aabd-4d0c-98f7-0fd899655365) VI「per actual needs」，XVI 依核定函。移除估值、全額、主持費數字；[通案公文](https://www.nstc.gov.tw/nstc/attachments/92f9ac9a-908f-4de7-9448-693b5af74707)只列 1/7 日期，刪推定 23:59。中文法規 reader 500、curl 10 秒逾時，改讀同修訂號官方英文 PDF；搜尋另一附件只回 octet-stream，改讀具名公告實際連檔。舊卡更正，非新政策。
+- `techorange-taiwan-robotics-conference-2026`：靜態首頁仍有「立即報名」，[伺服器階段](https://2026-taiwan-robotics-conference.techorange.com/api/forum/phase) 回 `closed` 與 12/4 00:00 台北時間。Chrome 顯示「報名截止」、表單不可見。[工作坊](https://www.surveycake.com/s/YNeO7)直讀外殼，代理與 Chrome 都見「【報名截止】」，時刻未知。12/9 活動仍在、09:20 開場；12/10 精華索取不重開實體席。US$15,000 Brev 合計僅給 15 支入選挑戰賽隊伍。
+- `tku-startkup-vibe-coding-hackathon-2026`：[報名頁](https://enroll.tku.edu.tw/course.aspx?cid=ASBX1212AI)兩處明寫「提供午餐，晚餐請自行安排」，工具等行前通知。3／30 是人次非錄取；[校曆](https://icalendar.az.tku.edu.tw/enrollinfo?id=ASBX1212AI)仍列 12/11 12:00。對象欄寫學生、通用說明「本校師生」不證教師資格；免報名費不等於工具全免。
+- `kaggle-google-agent-harness-pele-2027`：直讀前端殼，代理讀[規則](https://www.kaggle.com/competitions/physical-engineerings-last-exam/rules)頁首 Apache 2.0、B§5(a)「Apache 2.0 or MIT License」；[交件檢核及贊助表](https://www.kaggle.com/competitions/physical-engineerings-last-exam/overview/timeline)同時寫「8 official」與「bringing the total to 11 supported models」。Apache 2.0 符合兩種授權文字；MIT 及新增模型先問主辦。精確期限沿用前次，`/overview/description` CAPTCHA、API GET 401；新增生效日未知。
+- `google-ai-professional-certificate-tw-pro-3mo`：有查無改。[台灣頁](https://grow.google/intl/zh-TW_tw/ai-professional/)仍 1/1 且連 11/6 舊條款；[Coursera](https://www.coursera.org/google-certificates/google-ai)連 1/31 新版。未登入、不判個人能否兌換、不刷新時間。
+
+**探索：**校園身分、不成立公司。`azure-students`、`google-cloud-teaching-learning-credits`、`aws-educate-free-ai-learning` 已有紀錄。[Azure Starter](https://azure.microsoft.com/en-us/pricing/offers/ms-azr-0144p/)獨立 offer 列 Taiwan/TWD，明示「0 dollar spending limit」、只可用免費層；不是 US$100 學生版或新 AI 帳務福利，排除新增，待列付費 SKU／贈額再查。Google 教學帳務抵用不保證模型/GPU 配額或券面效期；AWS Educate 是實驗室。Student Rewards 台灣排除、研究計畫 `greater China` 模糊沿用舊核，不推定後者明文排除台灣；Skills 是學習點數。
+
+**下輪優先：**
+
+1. `nstc-natural-sciences-geo-ai-research-grant-116`：先問機構研發／主計內收日、雲端 GPU、第三方 API 可列科目及憑證；等國科會學門 `linyeh@nstc.gov.tw` 具名答覆、經費表或核定函。不把業務費通則當核銷承諾。第三議題航攝另循[分署評估附件](https://www.nstc.gov.tw/nstc/attachments/2d9d5e94-58c1-403a-937b-9adc067b704a)12/10 前提出，非 GEO-AI 截止。深科技另循附件 H。
+2. `tku-startkup-vibe-coding-hackathon-2026`：至 12/11 12:00 日查課號；等 `startkup.org@gmail.com` 釐清教職員、工具或額滿。`techorange-taiwan-robotics-conference-2026`：候補公告或 12/10 phase 轉精華才回查，客服 `service@fusionmedium.com`；結束表單不回每日佇列。
+3. `kaggle-google-agent-harness-pele-2027`：日查具名交件、贊助表及主辦答覆；等三個新 ID 進入交件清單或檢核說明，MIT 另問主辦，不重試 CAPTCHA／401。
+4. `google-ai-professional-certificate-tw-pro-3mo`：日追台灣 Grow href 或具名兌換條款，持碼者先核資格、續費及容量；無訊號不重讀整案。`google-cloud-teaching-learning-credits` 等新券面效期及 Vertex AI SKU；`azure-students` 等學生非 batch 配額。穩定案按月。
+
+R=4 皆實質局部；整筆核實、僅日期及整筆失敗皆 0。定向研究五個去重既有 ID，探索不計 R。R／A／attempted 互斥，U=N−R；無移除，新增兩筆歷史事件。主模型 `openai-codex/gpt-6.2-sol`；三個 omp `task` scout（`litellm/deepseek-flash-gmi:medium`）均完成。使用 `read`、`web_search`、curl、pdftotext、Python、Chrome Playwright、Git/GitHub CLI；未登入福利平台、申請、付款或排程。發布閘門：逐 ID／README 對帳、評分、`make check`、`make check-ui`、案例實頁與同 SHA CI／Pages 公開內容核對。
