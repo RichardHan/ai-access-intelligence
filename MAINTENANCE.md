@@ -10650,3 +10650,26 @@ R=5 均為局部且實質，無整筆核實、僅日期更新或整筆失敗。R
 4. `lemonfox-first-month-api-trial`／`agentql-trial-three-hundred-monthly-fifty-metered`：按月；公開 Paddle／Starter 帳務、具名支援答覆或自願提供的去識別化結帳能區分綁卡、硬停與稅費時提前。勞發署只跟新的、顯示遠距且仍收件的具名班。
 
 R=5（局部且實質），整筆核實、僅日期更新、整筆失敗 0；另有一筆定向既有核對未改資料，探索重複不進批次。R／A／attempted 互斥，U=N−R，含未完成與未入批既有 ID。一筆首見有證的歷史事件，無刪除。主模型 `openai-codex/gpt-6.2-sol`；omp `task` 三個唯讀 `scout` 均完成，回報 `litellm/deepseek-flash-gmi:medium`。使用 `read`、`web_search`、curl、Python、Chrome Playwright、Git/GitHub CLI。未登入福利平台、填表、付款或兌領。發布閘門為逐 ID／README 統計、優先度重算、`make check`、`make check-ui`、改動卡片及篩選實頁、同 SHA CI／Pages 與公開 JSON 對照。
+
+## 2026-12-05 01:07–01:15 Asia/Taipei｜N=1,320 · R=5 · A=1 · U=1,315 · attempted=0
+
+基準 01:07:49：`main`、`origin/main` 與遠端均 `08162fa20e7f3d9295e207e8b7d948984143eeab`；origin 為 RichardHan/ai-access-intelligence，無 AGENTS.md、開放 PR、主線保護規則或既有鎖。保留未追蹤 `omp-maintenance-prompt.md`。01:09:12 同殼上鎖，四個維護檔雜湊與 HEAD 未漂移。Pages 自 main 根目錄部署，前版公開資料 blob 與起始 HEAD 相同，Frontend QA 47243054915、Pages 47242937228 均成功。
+
+起始為 1,100 機會、50 政策、170 觀察，3,381 歷史事件／1,239 ID。佇列 1,158 未進歷史狀態，199 已到複核點、28 七日內到期、0 待重試；全庫含歷史 75 筆有已過截止點。高風險 502、與逾複核交集 106：七日期限 28、暫時不限量 2、狀態含 conflict／unverified／restrict 107、REGION-LOCKED 37、費用／資格／取消／存取／帳務等欄自動扣續、加值、儲值、轉付費或超額計費 396 的聯集（含否定句，只作選案訊號）。首來源以國科會 22、AWS 17、Kaggle 16 居前；723 筆機會台灣資格 Unknown。先處理三個過時點的既有窗口，再查較少覆蓋的非青年限定職訓。前輪 AOCAI、Microsoft 券、ILINK、AgentQL、Lemonfox 及同日 Gemini／公益一批不重讀；其餘缺口沿用各則交接（NIEA 候補／付款、SheerID 梯次、國科會 GPU 列支）。
+
+**主問題：**台灣失業青年過了中教大第四梯頁首的 12/5 00:00 還能送件嗎？亮出零元是否代表免預付？舊卡已記「補助生先繳 NT$10,000」與「校方班頁摘要顯示當日 00:00」，但未看午夜後入口。初判可能已停收；替代解釋是校方摘要時間是日期補零、台灣就業通仍收件。可區分的是具名停止／延期或主辦明示收件，不是登入頁或名單。學費用具名正式簡章與獨立政府明細交叉裁決。
+
+- `ntcu-nsp-semiconductor-ai-big-data-cohort-4-2026`（局部、實質）：[校方班頁](https://dce.ntcu.edu.tw/course_detail.php?sn=8246)午夜後仍「課程熱情招生中」，但 HTML 按鈕只指向一般 `login.php`。[政府明細](https://ttms.etraining.gov.tw/eYVTR/YipClassApply/Detail?UUID=37A18DFE95674611A45A1CD9A693E011)說「額滿為止」；[公開班表](https://ttms.etraining.gov.tw/eYVTR/YipClassApply)同 UUID 有 37 人，預設同時勾多種狀態，不能用列名推斷可送件，也不能拿報名人數判定剩額或已滿。[正式簡章](https://elite.taiwanjobs.gov.tw/Files/9140d2c1-9645-45f5-9f5f-278655894b2b.pdf)明列「應先行墊付」NT$10,000，後續審查不符負擔 NT$89,644；零元不適用。政府明細及簡章列「學歷：不限」及忠孝東路 901，[11/12 校方新聞](https://dce.ntcu.edu.tw/news_detail.php?sn=847)則列高中職以上、忠孝西路 802。改為先問校方是否受理與學歷、已送件者依報到通知核對地點。保留日期級政府期限與公開時刻衝突，不能斷言 00:00 是預設值。地點分歧是新找到的證據，不是搬遷公告，未寫政策生效日。
+- `hfu-nsp-kaohsiung-ai-data-automation-2026`（局部、實質）：同一 [TTMS UUID](https://ttms.etraining.gov.tw/eYVTR/YipClassApply/Detail?UUID=C5AA5663CF314E928359C7A9E4B9AD9C)及[現掛簡章](https://elite.taiwanjobs.gov.tw/Files/a1f4df31-574d-431f-8959-7f284b5769cd.pdf)改列「115/12/26」截止／額滿為止、12/27 甄試、12/28 至 2027/3/5 訓練；舊為 12/6、12/7、12/8 至 2027/2/3。維持計畫生先繳一萬元；不屬計畫者可依簡章電郵或傳真送表、錄取後繳 NT$70,000，非自動轉入。舊 PDF 以 `read`／curl 都是 404，校方分類頁 `read` 404；以現掛 PDF 補足，不刷新舊來源查閱日，未當成整筆失敗。改期首見與公告或生效日分開。
+- `ncu-nstc-robotics-talent-training-2026`、`tw-itsa-generative-ai-web-design-contest-2027`、`twtbia-ai-microbiome-precision-health-forum-2026`（三筆局部、實質）：[央大表單](https://forms.gle/BTVF7vSzagMeCJFz9)與[論壇表單](https://forms.gle/uVqsRtQpuNYEeLPM8)均「表單已不接受回覆」；前者 12/4 17:00 是招生頁公告時間，後者 17:30 是公告散場、不是申請截止。[ITSA 正式註冊頁](https://itsaaicontest.itsa.org.tw/register/register.php)「報名已結束，目前未開放註冊。」狀態頁仍可讀、不能推成重開；既有隊伍須等指導教師確認。三筆退出可行動專區，實際停收時刻不明，依新訊號回查。
+- `vac-vtc-ai-data-system-design-116-1`（局部重讀無資料變更、不刷新）：[班頁](https://eis.vac.gov.tw/ClassSearch/Result?CLASS_ID=30272051)仍「熱烈報名中」及 12/6，只列榮民等路徑；[雲林榮服處](https://www.vac.gov.tw/vac_service/yunlin/cp-3129-207241-111.html)一般民眾是有餘額方可電話自費，非無條件免費。公告不證民眾有席，115 年費用也不套用 116 年。
+- `wda-hualien-python-langchain-pretraining-167459`（新機會）：[職前訓練班頁](https://its.taiwanjobs.gov.tw/Course/Detail?ID=167459)「15歲(含)以上 ～不限」「學員自行負擔 8878 元」、12/22 23:00 截止、360 小時、花蓮日間實體；[班表](https://its.taiwanjobs.gov.tw/Course/JobType?q=080202)「招生中」。要求有就業意願的失業者，符合所列認定身分才能免訓練費，津貼另審；非產業新尖兵。以班號、主辦、名稱及 URL 核對兩份 JSON，非既有臺南 166783 或陽明交大兩梯。API 實習不當成學員可自行領用的額度。
+
+**探索去向及下輪優先：**
+
+1. `ntcu-nsp-semiconductor-ai-big-data-cohort-4-2026`：12/5 白天看[主辦消息](https://dce.ntcu.edu.tw/news_detail.php?sn=847)、具名甄試／報到通知或校方 04-2218-3285 書面答覆。有停止收件、延展、補件或最終教室時更新；原定日期過後按原期限結案，另保留已報者行前指引。不再讀通用登入頁推收件。
+2. `hfu-nsp-kaohsiung-ai-data-automation-2026`、`wda-hualien-python-langchain-pretraining-167459`：收件期日查具名班頁。高雄問截止時刻、尚餘席及切結書正式收件窗口；花蓮問 30 歲以上一般失業者在個案審查下的應備文件、實付及課內 API 帳號，兩者皆不把費用補助當 API 額度。`vac-vtc-ai-data-system-design-116-1` 至 12/6 看[職訓中心公告](https://www.vtc.gov.tw/newscontent.php?id=N002240)是否新增 116 年適用費表或民眾餘額；不重讀既有泛用 PDF 取代具名證據。
+3. 停收三案：央大僅遇候補、上傳指引或新梯次再查校方招生頁；ITSA 看 12/19 初賽前的主辦環境通知、1/25／2/23 分數衝突的新須知，與招生關閉分開；生技論壇只等主辦新場或會後資料。
+4. 探索後備（不新增觀察卡）：泰山 [167125](https://its.taiwanjobs.gov.tw/Course/Detail?ID=167125)是分署自辦零學費，主課綱是前端、未具名模型實作或存取權，等班方發布 AI 實作細目再評估。幼獅 [166792](https://its.taiwanjobs.gov.tw/Course/Detail?ID=166792)與五股 [167037](https://its.taiwanjobs.gov.tw/Course/Detail?ID=167037)是另兩班，非花蓮重複；未裁決其招生窗口、費用與 AI 教學比重，優先沿具名班級與分署 116 簡章追查，待班期／費用／資格一致再收。
+
+發布資料 01:12 截止；探索收尾至 01:15。R=5 均局部且實質；整筆核實、僅日期、整筆失敗皆 0，另有 VAC 一筆有查無改；既有嘗試合計 6 個去重 ID。R／A／attempted 互斥，U=N−R；一筆新機會、五筆歷史增量（四筆狀態／時程、一次新收錄）、無移除。主模型 `openai-codex/gpt-6.2-sol`；omp `task` 三個唯讀 scout，兩份完整回報顯示 `litellm/deepseek-flash-gmi:medium`；C 逾時取回工具記錄並停止，主 agent 自行完成去重及花蓮查核。使用 `read`、`web_search`、curl、Python、Chrome Playwright、Git/GitHub CLI；未登入受益服務、提交申請或付款。發布閘門：逐 ID 計數、優先度驗證、`make check`、`make check-ui`、實際卡片與台灣/免費/本輪篩選、同 SHA CI／Pages、公開 JSON 內容比對。
