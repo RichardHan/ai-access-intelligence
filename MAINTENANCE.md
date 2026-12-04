@@ -10696,3 +10696,27 @@ R=5（局部且實質），整筆核實、僅日期更新、整筆失敗 0；另
 4. `taiwan-nchc-ai-rap-platform-grant` 查國網當梯正式表單及申請期；Kaggle 等官方帳戶說明更新，TRC 等意願表改收當期配額，緯創等主辦明示身分或新梯。不重讀已 404 入口。中教大與 VAC 的現場／費表缺口沿用前筆觸發。
 
 R=3（局部且實質），整筆核實、僅日期、整筆失敗均 0；另兩個既有 ID 有查無改，定向研究共五個去重 ID。R／A／attempted 互斥，U=N−R；無移除或歷史增量。主模型 `openai-codex/gpt-6.2-sol`；三個 omp `task` 唯讀 `scout` 回報 `litellm/deepseek-flash-gmi:medium`。使用 `read`、`web_search`、curl、Python、Chrome Playwright、Git/GitHub CLI；未登入福利平台、提交或付款。發布閘門：逐 ID／README 對帳、優先度重算、`make check`、`make check-ui`、案例實頁、同 SHA CI／Pages 及公開資料比對。
+
+## 2026-12-05 03:07–03:12 Asia/Taipei｜N=1,321 · R=3 · A=0 · U=1,318 · attempted=0
+
+基準 03:07:49：`main`／`origin/main`／遠端皆 `88b98e7c48ab5e27b04868d295658470b7c46a68`，origin `RichardHan/ai-access-intelligence`；無 AGENTS.md、開放 PR、主線 ruleset 或鎖。保留未追蹤 `omp-maintenance-prompt.md`。03:09:07 同殼上鎖，寫入前四檔雜湊未變。Pages 從 main 根目錄部署，起始公開資料 blob 與 HEAD 一致；基準 Frontend QA 47396608250、Pages 47396607160 成功。
+
+起始 1,101 機會、50 政策、170 觀察、3,386 歷史事件。佇列非歷史 1,156、逾複核 192、七日內截止 27、待重試 0；含歷史 75 筆已有至少一個過去截止點。選案風險為七日期限 27、暫時不限量 2、狀態含 conflict／unverified／restrict 107、REGION-LOCKED 37，以及費用／帳務／取消／資格／存取／付款欄中出現自動扣續、加值、儲值、轉付費、超額收費等字樣 433 的聯集（含否定句，非實際扣費）：共 533，與逾複核交集 106。首來源國科會 22、AWS 17、Kaggle 16；723 項機會台灣資格 Unknown。優先已過複核且臨期的教學與活動窗口，不重讀上一輪深科技、清華、五股、GEAR，或前一輪已確認停收的三筆。
+
+**主問題：**台灣大專教師要報名北科大 12/8 工作坊，是否得先買 AI 付費方案？舊卡說「表單建議具三個月以上 AI 付費方案使用經驗，課費未公布」。初判是建議，另解是「適合對象」可能是實際審查門檻，須核 11/10 公文的參與對象與當梯表單必填證明。
+
+- `ntut-ai-teaching-modules-workshop-2026`（實質局部）：[原公文](https://info.tcu.edu.tw/hot_news/attch/1151117025/430323-11511755-1.pdf)「全國大專校院教師，限額500名」，12/7 11:00 或額滿關表；[主辦表單](https://forms.gle/gVDe8TW3Vw9wCoxv8)「達3個月以上經驗為宜」，US$20／月是舉例，未要求訂閱或帳單證明。不要先買；活動費沒有明列，不寫成免費。表單仍有提交控制項，但不保證受理或餘席。行政／助理選項不推翻教師資格，課中工具帳戶待核。表單暫定 12/7 寄 Meet，證明須至少在線 2.5 小時及填回饋；未重現舊卡「每週四下午」通知，移出現行指引、保留證據文字，不推定主辦已改通知政策。
+- `teema-taiwan-philippines-ai-smart-manufacturing-forum-2026`（實質局部／狀態）：[iEvents 場次](https://ievents.iii.org.tw/EventS.aspx?id=3619&t=0)仍列 12/8 及 12/4 23:59 截止；[送件入口](https://ievents.iii.org.tw/JoinPNew.aspx?id=3619&t=0)的文字擷取跟回場次，直接 curl 則讀到「活動已結束!!」後返回 EventS，不是仍可提交。[電電公會公告](https://www.teema.org.tw/education.aspx?infoid=54548)仍列 12/8，報名連結指向自己，邀請回覆 11/27 前。只結案新報名，不報活動取消；已獲確認按通知出席，未獲確認先問候補。公告截止與 12/5 首見關表分開；實際關表時刻未知。
+- `pccu-ewant-chatgpt-mooc-2026-fall`（實質局部）：[課號 17891](https://www.ewant.org/admin/tool/mooccourse/mnetcourseinfo.php?hostid=35&id=17891)仍開放一般學員選修，列 12/10 截止、免費 AI 工具作業、付費工具是進階示範。其所連[10/8 證書手冊](https://docs.google.com/presentation/d/15RRRSvqkrHoWYaSvpH6T5M6_C6H0gRvm/htmlpresent)第 9–14 張分開合作簽約高中職學生直接下載及一般證書「進行證書費用確認」後繳費；可用紅利折抵。簡報編輯頁只回外殼，以 HTML 版讀取；課頁 curl 403，以 reader 讀正文。一般學員可先免費修課，選證書前再看該課實收；不是 iPAS 證照，也不把手冊示例當價格。屬補證，不新增政策歷史。
+- `ntcu-adl-highschool-math-ai-workshop-2026`（局部核對、有查無改）：明德高中舊轉知 reader 回 404；[善化高中轉知](https://www.shsh.tn.edu.tw/Content/newsdetail.aspx?nsid=16416&ntid=27)仍列高中職、免費、12/9 日期級截止。[主辦表單](https://docs.google.com/forms/d/e/1FAIpQLSd5C8Q1AjMll4cmOkcFtHiUj37bM-Dvh2kEPiFlXMFkOd9UWA/viewform)僅核到第一頁及「繼續」，明寫因材網登入、錄取以通知為準，未證主辦發帳號、正式送件或席次，未刷新。
+
+**探索去向：**為無校園或新創身分的台灣獨立開源維護者查三條路徑。DigitalOcean [Credits for Projects](https://www.digitalocean.com/open-source/credits-for-projects) 經 reader、curl 都回首頁，[開源總覽](https://www.digitalocean.com/open-source)無公開額度申請；缺現行申請、可抵 SKU 及台灣資格，留交接觀察，不斷言官方已終止、不用新創／Secret 舊案代替。JetBrains [開源](https://www.jetbrains.com/community/opensource/)給的是 IDE 授權，[AI 定價](https://www.jetbrains.com/store/ai/?section=personal&billing=monthly)明列 complimentary OSS All Products Pack 不含方案附帶 AI credits；[另行試用](https://www.jetbrains.com/help/ai-assistant/jetbrains-ai-subscription.html)是一般 30 天 AI Pro 流程，適用 IDE 版本且可能需驗卡，不是開源贈點或 API 額度，已有獨立 AI Free 紀錄。[GitHub](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-teachers-and-os-maintainers)維護「popular」專案可獲 Copilot Pro、每月重審，與 `github-copilot-free-teachers-maintainers` 完全重複，不是模型 API credits。無新增。
+
+**下輪按決策價值：**
+
+1. `ntut-ai-teaching-modules-workshop-2026`：12/7 11:00 前日查具名主辦表單；先向公文／表單承辦 `emilywu89@mail.ntut.edu.tw` 核實無訂閱教師、行政助理是否可受理、課中是否須自備帳戶及有無活動費。有具名答覆、關表或展延再改；時點過後區分新案及已錄取會議連結。
+2. `teema-taiwan-philippines-ai-smart-manufacturing-forum-2026`：只在主辦增候補、現場名額或議程取消時回查電電公會／`thomaschang@iii.org.tw`。不要重試已結束的表單。`moea-sme-deep-tech-cross-domain-rd-grant-116` 附件 H 的 GPU／第三方 API 列支沿用上一輪優先。
+3. `pccu-ewant-chatgpt-mooc-2026-fall`：12/10 前日查具名課頁；欲買證書者向 `ewant@nycu.edu.tw` 報課號 17891，或從本人「成績與證書下載 → 我要申請證書」確認實收、折抵及下載日，未見具名費表不填金額。`ntcu-adl-highschool-math-ai-workshop-2026`：12/9 前日查具名表單及主辦 `sunny97@mail.ntcu.edu.tw` 的帳號／錄取通知，新回應才更新，不反覆讀明德 404。
+4. DigitalOcean 只在恢復官方具名申請／條款時查額度、SKU、個人資格；JetBrains 只在定價取消 OSS 排除時複查；GitHub 等公布人氣門檻或調整審查，穩定條件按月。
+
+R=3 均為局部且實質，整筆核實、僅日期與整筆追查失敗均 0；既有查核合計四個去重 ID，另有三個探索候選。R／A／attempted 互斥，U=N−R；無移除，一筆有證據的歷史增量。主模型 `openai-codex/gpt-6.2-sol`，三個 omp `task` scout；兩份完整回報為 `litellm/deepseek-flash-gmi:medium`，B 超時取回研究紀錄後終止，主 agent 補讀並裁決。以主 agent 實際時鐘入庫，不採用未核 worker 秒數。使用 `read`、`grep`、`web_search`、curl、Python、Chrome Playwright、Git/GitHub CLI；未登入福利平台、填表或付款。發布閘門：逐 ID 與 README 對帳、優先度重算、`make check`、`make check-ui`、案例／篩選實頁、同 SHA CI／Pages、公開 JSON 內容比對。
