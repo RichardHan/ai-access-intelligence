@@ -10793,3 +10793,27 @@ R=3，均為實質局部；整筆核實、僅日期及整筆追查失敗皆 0；
 4. `moe-library-aihub-seat-trial-free-paid-ai`：等國資圖讀享AI或服務空間須知明載市圖實體證毋須另核卡，並查看其他兩館是否公告圖像／簡報功能；不要靠登入頁推論。前輪 `wistron-compute-donation-third-cohort-2027h1` 的中研院非教授資格、深科技附件 H 與 Google AI 憑證衝突沿用既有入口。
 
 R=4 均實質局部；整筆核實、僅日期與整筆失敗皆 0；定向研究四個去重既有 ID，探索去重不計 R；R／A／attempted 互斥，U=N−R，無移除、歷史 +2。主模型 `openai-codex/gpt-6.2-sol`；三個 omp `task` 唯讀 scout，A 完整結果標 `litellm/deepseek-flash-gmi:medium`，B／C 超時回收工具紀錄後停止，主 agent 重讀決定性頁面及完成裁決。工具：`read`、`web_search`、curl、pdftotext、Python、Git／GitHub CLI；未登入福利平台、申請、付款或安排背景工作。發布閘門：優先度重算、逐 ID／README 對帳、`make check`、`make check-ui`、實際卡片／篩選、同 SHA CI／Pages 及公開內容核對。
+
+## 2026-12-05 07:07–07:11 Asia/Taipei｜N=1,321 · R=4 · A=0 · U=1,317 · attempted=0
+
+**主問題：**台灣專業開發者用 GoodMem Cloud 免卡試做概念驗證，能否把真實客戶資料交給 Auto-Optimizer？舊卡只說「範圍差異未解」；初判不能從免卡與行銷文案推定。另解為租戶專用模型不涉及共用模型，或有功能專屬合約例外。用產品 FAQ、Cloud 合約、個資附約、定價與工程說明區分。
+
+**基準：**07:07:47，`main`／`origin/main`／遠端 `119f420c9dd0a64e4fc7d914d23d9515c05d59d2`，origin `RichardHan/ai-access-intelligence`。無 AGENTS.md、開放 PR、主線保護／ruleset 或既有鎖；保留未追蹤 `omp-maintenance-prompt.md`。07:10:07 同殼上鎖，README、維護紀錄與兩 JSON 的 SHA-256 未變。Pages 由 main 根目錄發布，起始公開 JSON 與 HEAD blob 相同；前輪 Frontend QA 47436711069、Pages 47436709786 成功。
+
+起始 1,101 機會／50 政策／170 觀察，3,393 歷史／1,240 ID。依佇列非歷史 1,154、已到複核點 178、七日內截止點 25、待重試 0；含歷史 77 筆有已過的機器可讀截止點。選案風險聯集 525，與到複核點交集 96：七日期限 25、暫時不限量 2、狀態含 conflict／unverified／restrict 106、REGION-LOCKED 37、摘要／資格／費用／風險／取消／設定費依據／額度補充命中自動扣續、轉付費、加值、儲值、超額付費及英文同義詞 421；含否定句，僅為篩選訊號。首來源國科會 22、AWS 17、Kaggle 16；723 項機會台灣資格 Unknown。以到期客資／付費、台灣近期活動、高額舊徵案優先；前兩輪 Devin、Sloyd、Tactiq、智慧健康、Grok、桃園 GDG、退輔會等已核範圍不重查。
+
+- `goodmem-cloud-fourteen-day-no-card-trial`：[FAQ](https://goodmem.ai/resources/faq#security)「If you turn on the Auto-Optimizer … fine-tunes embedding and reranking models on your data」及「serve only your deployment」，並說資料可能跨區。[Cloud 條款](https://cloud.goodmem.ai/terms) §4.4 的「We do not use Customer Content to train, fine-tune, or develop machine-learning or AI models」與不供其他客戶改善是兩項承諾；[DPA](https://cloud.goodmem.ai/dpa) §3.3 對客戶個資重申限制，Annex III 又列調校次處理商。條款與 DPA 生效日均為 2026-06-22；FAQ 標 2026-11-07 查閱，非政策生效日。沒有找到租戶專用書面例外。先用合成／獲授權公開資料，真實客資等適用書面條款與具名資料流；§5.4 所列受管制資料另有簽署門檻。14 天免卡未變；[定價](https://goodmem.ai/pricing) US$15／月是起價，暫停仍計儲存，run cap 非帳戶上限，期滿可能刪除。
+- `nstc-115-smart-robotics-key-tech-grant`：[具名公告](https://www.nstc.gov.tw/eng/ch/detail/c36da027-c381-4efe-93fa-9c859170a7bd)「請於115年2月26日(星期四)前，備函送達本會，逾期不予受理」；「專題類-隨到隨審計畫」只是選單。[附件](https://www.nstc.gov.tw/nstc/attachments/32db8155-a76e-4640-8001-067c1c3f3143)原文確認 NT$2,000 萬是年度申請總經費上限，分兩階段、第二階段函請通過考評者另提且另定上限；配合款為參與方式例子，非公告的固定比例；原則不補助大型硬體設施或軟體。更正舊卡，不把本次發現當新停收，不填推定時刻。
+- `gdg-devfest-tainan-2026`：[主辦場次](https://gdg.community.dev/events/details/google-gdg-tainan-presents-devfest-tainan-2026-build-what-you-can-see/) 57 RSVP（舊 52）、會眾票 `used=45`（舊 40）、`total_count=150`、`available=10` 與單筆上限相同、`waitlist_enabled=false`。不推算真實餘票；活動必須登入與平台訪客旗標並存，依入口實際票券確認。
+- `kaohsiung-carbon-price-ai-forum-2026`：[主辦表單](https://docs.google.com/forms/d/e/1FAIpQLSf08PO5jqtFSVp7-0T86zdTrJHL50r6iMj_bX1FZBwAUokpFQ/viewform?usp=send_form)「報名成功與否以活動簡訊通知為主」，現場達安全上限恕不入場；「服務單位名稱/職稱」必填不代表已證實排除無單位者。[ACCUPASS](https://www.accupass.com/event/2611050253381390325750) 13:30–16:30 是含報到活動時段，通用票券提示不替代主辦流程。12/9 16:30 仍是活動結束，非報名截止。簡訊文案本輪首見，生效日未知。
+
+**探索去向：台灣獨立開源維護者的推論額度。**以計畫名、別名與入口比對兩 JSON，三條機制都未命中同計畫；Workers AI Free、Vercel Gateway 與 DigitalOcean Startups 為不同取得路徑。[Vercel OSS](https://vercel.com/open-source-program) 有 US$3,600／三年但已停收、排除 Marketplace；[Gateway 定價](https://vercel.com/docs/ai-gateway/pricing) 另列 Gateway 餘額，未證可互抵，[Starter Pack](https://oss-starter-pack.vercel.com/) 的 Agora／Tembo 等為另發福利。等開新梯並具名確認台灣資格與抵扣項目。[Cloudflare Alexandria](https://www.cloudflare.com/lp/project-alexandria/) 要求認可開源授權、非營利運作及付款方式，列 Workers／Pages／R2，不列 Workers AI；屬既有贊助擴充，不當新推論池，等書面列 Workers AI SKU。[DigitalOcean 舊額度路徑](https://www.digitalocean.com/open-source/credits-for-projects) 經 reader、curl 皆重導首頁；[OSS 索引](https://www.digitalocean.com/open-source) 無現行額度申請。等具名入口恢復並列推論範圍、付款及台灣。三者以本段交接觀察、不另添卡。
+
+**下輪按決策價值：**
+
+1. `goodmem-cloud-fourteen-day-no-card-trial`：重大衝突每日查具名訊號；優先由 [GoodMem 商務入口](https://goodmem.ai/contact-sales) 確認書面例外能否涵蓋 §4.4／DPA §3.3，以及試用啟用預設、次處理商所見資料、區域與衍生模型刪除期。FAQ、DPA 或 trust center 修文才重判；一般試用及台灣帳務按月。
+2. `kaohsiung-carbon-price-ai-forum-2026`：12/9 前查原表單、簡訊通知、無單位者實填指引及額滿公告；活動後移出每日。勿把活動結束當表單停收。
+3. `gdg-devfest-tainan-2026`：12/12 前每日看主辦 RSVP、公開票務與候補公告；只有具名停收／候補或實際入場規則才改結論，場次結束後退出每日。
+4. `nstc-115-smart-robotics-key-tech-grant`：已截止不日查，只等工程處具名新梯／展延，或承辦 `cctu@nstc.gov.tw` 明示新團隊入口。前輪 Devin 短窗、緯創第三屆資格、國資圖實體證等未解項沿用前輪入口。
+
+R=4 為成功局部複核且皆有實質內容；整筆核實、僅日期、整筆追查失敗、新增、移除、歷史新增均 0。R／A／attempted 互斥，U=N−R；探索候選與同 ID 的多次來源不重複計數。舊卡更正、條款衝突補證、活動快照及未定生效日文案不造政策變更事件。主模型 `openai-codex/gpt-6.2-sol`；三個 omp `task` 唯讀 scout 均完成，報告模型 `litellm/deepseek-flash-gmi:medium`。主編用 `read`、`web_search`、curl、pdftotext、Python 重讀官方；未登入福利平台、填表、付款或安排下一輪。發布閘門：優先度與逐 ID 對帳、`make check`、`make check-ui`、實際四卡與歷史篩選、同 SHA CI／Pages 及公開資料比對。
