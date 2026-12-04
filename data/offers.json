@@ -1,8 +1,89 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-04T07:20:37+08:00",
-  "scope": "2026-12-04 07:13–2026-12-04 07:20 Asia/Taipei：局部複核 3 筆、新增 0 筆、整筆追查失敗 0 筆；其餘 1,316 筆既有紀錄未完成本輪複核。台灣本地機構不符 Claude Corps；通過核驗的非營利 Team 另有第一方 API 月額，不能抵雲端 Marketplace 帳單。",
+  "updated_at": "2026-12-04T08:15:57+08:00",
+  "scope": "2026-12-04 08:05–2026-12-04 08:15 Asia/Taipei：局部複核 5 筆、新增 1 筆、整筆追查失敗 0 筆；其餘 1,314 筆既有紀錄未完成本輪複核。台灣 Google AI Plus 學生試用走個人帳戶驗證；非全職資格仍待確認，電信折扣與校園帳號是不同路徑。",
   "offers": [
+    {
+      "id": "chu-davinci-campus-ai-monthly-allowance",
+      "title": "中華大學達哥平台：校內帳號免費使用，一般額度每月約 NT$900",
+      "summary": "中華大學教職員生用校方 Office 365 帳號登入華大 DaVinci 生成式 AI 平台，預設使用額度每月約 NT$900；有課程需求的教師、因校務申請的教職員須另填表，分別約 NT$1,500、NT$2,500／月。這是校內平台用量，不是現金、Google AI Plus 或對外 API 抵用額。",
+      "record_type": "opportunity",
+      "status": "conditional",
+      "verification": "Official",
+      "legal_status": "not_verified",
+      "categories": [
+        "FREE",
+        "QUALIFICATION"
+      ],
+      "views": [
+        "free",
+        "education"
+      ],
+      "taiwan": "Yes",
+      "regions": [
+        "Taiwan"
+      ],
+      "setup_cost_usd": 0,
+      "recurring_cost_usd": 0,
+      "effort_minutes_max": null,
+      "usable_benefit_usd": null,
+      "savings_usd": null,
+      "benefit_cost_ratio": null,
+      "cost_note": "校方列教職員生免費使用；公告的每月新臺幣約值是平台配額，不能提領。",
+      "usage_type": "校內生成式 AI 助理平台",
+      "quota_classification": "HIGH BUT LIMITED",
+      "limited_confirmed": true,
+      "discovered_at": "2026-12-04T08:10:27+08:00",
+      "verified_at": "2026-12-04T08:12:11+08:00",
+      "review_cadence": "monthly",
+      "next_review_at": "2027-01-04T09:00:00+08:00",
+      "priority_tier": "S",
+      "priority_score": 20.8,
+      "priority_note": "官方來源·需符合條件·免費·台灣Yes·時間未知·有資格門檻",
+      "eligibility": {
+        "service_availability": "校方列教案、教材、出題、批改、課輔及學術寫作助理。公開入口顯示 Azure Active Directory 登入。",
+        "account_eligibility": "本校教職員生用 Office 365 校內帳號。額外額度表單只列課程教師及校務教職員。",
+        "billing_country": "校方列免費使用，平台額度以新臺幣約值表示。",
+        "identity_residency": "須有中華大學校內身分及帳號，不是任何台灣使用者均可用。",
+        "terms_restrictions": "校方說明組織外不能存取；平台額度不是個人可提領的 Azure 或 Google 抵用金。",
+        "taiwan_note": "Yes：限有校內帳號的中華大學教職員生。"
+      },
+      "unknowns": [
+        "帳戶實際餘額、重置時刻、是否結轉、模型扣抵表及超額後行為。",
+        "加額審核時程、名額及服務終止日。"
+      ],
+      "verification_scope": "2026-12-04 局部查核校方平台說明、免費工具彙集、公開登入與加額表單。核對校內帳戶、每月約值及加額受眾，未登入或送件。",
+      "sources": [
+        {
+          "url": "https://ai.chu.edu.tw/p/412-1072-3246.php?Lang=zh-tw",
+          "label": "中華大學 AI+ 體驗中心｜華大DaVinci生成式AI平台",
+          "scope": "校內帳號、配額層級及登入指引",
+          "evidence": "「本校教職員生在使用Office365登入平台後，依照情況予以額度匹配」；一般「每月共計約900台幣」，課程教師與校務教職員採申請制，分別約 1500、2500 台幣。",
+          "accessed_at": "2026-12-04T08:10:27+08:00"
+        },
+        {
+          "url": "https://ai.chu.edu.tw/p/412-1072-3264.php?Lang=zh-tw",
+          "label": "中華大學生成式AI助理大彙集",
+          "scope": "免費使用與舊 Gemini 優惠為不同欄位",
+          "evidence": "達哥欄列「本校教職員生免費使用」；同表 Gemini 一年免費標「2025/12/09前」且連到 Google 消費版，不是達哥平台的期限。",
+          "accessed_at": "2026-12-04T08:08:53+08:00"
+        },
+        {
+          "url": "https://forms.gle/Mtdv1MdUET7AzfGQA",
+          "label": "華大DaVinci平台額外需求開通申請表單",
+          "scope": "加額入口及可選身分",
+          "evidence": "表單列「有課程需求的教師」與「校務需求的教職員」，要求需求及校內帳號；未填欄位或送件。",
+          "accessed_at": "2026-12-04T08:12:11+08:00"
+        },
+        {
+          "url": "https://chudavinci-prod-ingress.azurewebsites.net/api/auth/signin",
+          "label": "達哥平台公開登入",
+          "scope": "登入入口，不是配額已入帳的證據",
+          "evidence": "文字擷取無正文；直接 GET 的 HTML 顯示「Sign in with Azure Active Directory」，未登入。",
+          "accessed_at": "2026-12-04T08:10:46+08:00"
+        }
+      ]
+    },
     {
       "id": "qoder-developer-pass-ultra-oss",
       "title": "Qoder Developer Pass Ultra：開源維護者可申請 20,000 點，按入帳時方案發放",
@@ -1284,7 +1365,7 @@
       ],
       "setup_cost_usd": null,
       "recurring_cost_usd": null,
-      "cost_note": "參加須成功支付新訂服務費；金額依所選服務。中獎後 AI 月租先扣款，次期或次次期才折，最多 NT$165／月，不保證高價方案全免。",
+      "cost_note": "參加須成功支付新訂服務費，即使未中獎仍須付。中獎後先扣款，次期或次次期最多折 NT$165／月：活動所例示的 NT$165 月租才全額折抵，不保證其他適用月租全免。",
       "effort_minutes_max": null,
       "usable_benefit_usd": null,
       "savings_usd": null,
@@ -1297,9 +1378,9 @@
       "deadline_at": "2026-12-31",
       "cancellation": "取消 Google AI 訂閱、代收未成功或改用其他付款方式，該期不折抵且不遞延。不要假定 12 個月後自動取消；開通前先核對期滿價格、續訂及取消方式。",
       "discovered_at": "2026-12-01T03:12:10+08:00",
-      "verified_at": "2026-12-01T03:12:36+08:00",
+      "verified_at": "2026-12-04T08:11:25+08:00",
       "review_cadence": "daily",
-      "next_review_at": "2026-12-02T03:12:36+08:00",
+      "next_review_at": "2026-12-05T08:11:25+08:00",
       "priority_tier": "S",
       "priority_score": 17.1,
       "priority_note": "官方來源·需符合條件·費用未知·台灣Yes·時間未知·有資格門檻",
@@ -1307,22 +1388,29 @@
         "service_availability": "從遠傳「訂閱趣」新訂並完成電信帳單代收扣款，依活動辦法自動取得抽獎資格。",
         "account_eligibility": "指定訂閱式服務（例如 Google One、Netflix）須在 2026-10-01 至 11-30 間未用帳單代收付費訂閱該服務；能否訂閱或體驗 Google AI 另由 Google One 判定。",
         "billing_country": "限以遠傳電信帳單代收完成扣款；得獎者亦須用同一付款方式訂閱適用月租型方案。",
-        "identity_residency": "條件是遠傳用戶及其帳單代收資格，非單憑台灣居住；公開條款未證實預付卡或企業門號能否參加。",
-        "terms_restrictions": "有欠繳通話或代收費用取消贈獎資格；不可與其他 Google AI 優惠併用、轉作其他服務或折現。",
+        "identity_residency": "依遠傳代收資格；遠傳 Google One 商品頁明列限月租型用戶，排除預付卡與安心講，不把這個商品規格套用到所有可參抽服務。",
+        "terms_restrictions": "欠繳通話或代收費用取消贈獎資格；折抵不能與其他 Google AI 優惠併用（含學生試用），不可轉作其他服務或折現。",
         "taiwan_note": "Yes：台灣遠傳用戶符合新訂及扣款條件可抽獎；是否能訂 Google AI 仍依 Google One 判定，並不保證中獎。"
       },
       "unknowns": [
-        "預付卡、企業與家用門號的帳單代收資格、實際登入後方案及第一筆扣款時點。",
+        "企業及家用門號和其他參抽商品的代收資格、登入後方案及首次扣款時點。",
         "參與總人數、個別中獎、Google One 帳戶適用性及折抵期滿後實際月租或續訂結果。"
       ],
-      "verification_scope": "2026-12-01 台北時間核對遠傳活動辦法及訂閱趣入口的 12 月活動、先扣款、資格回溯期、10 名、折抵上限及得獎者期限；未登入、訂購、付款或查個戶。",
+      "verification_scope": "2026-12-04 局部複核遠傳活動辦法及 Google One 商品頁：先扣後折、上限、禁止併用與該商品的代收門號限制；未登入、訂購或付款。",
       "sources": [
         {
           "url": "https://www.fetnet.net/content/cbu/tw/promotion/Digital-Service/payment/ott/index.html",
           "label": "遠傳歲末感謝祭活動辦法",
           "scope": "參加期間、付款、回溯條件、10 名、折抵方式及中獎後時程",
-          "evidence": "「新訂購任一服務並以電信帳單代收完成扣款」；指定訂閱式服務查「2026/10/1～11/30」代收付費紀錄，並須於「2026/12/1-12/31」代收扣款成功。「2027/1/20前抽出10位」「每月最高折抵金165元」；中獎者「最晚需於2027/1/31前」訂閱，扣款後「次期或次次期」折抵；未使用不遞延、不得與其他 Google AI 優惠併用。",
-          "accessed_at": "2026-12-01T03:12:10+08:00"
+          "evidence": "宣傳寫「全額免收月租費」，細則為「每月最高折抵金165元」與「本折抵優惠不得與Google AI其他優惠併用」。正文經同路徑 index.model.json 取得。較早紀錄：12 月新訂並成功扣款；指定服務查 2026/10/1～11/30 代收紀錄；2027/1/20 前抽 10 名、1/31 前訂閱，先扣款後次期或次次期折，不遞延。",
+          "accessed_at": "2026-12-04T08:08:41+08:00"
+        },
+        {
+          "url": "https://www.fetnet.net/content/cbu/tw/digital-services/OTT/google-one.html",
+          "label": "遠傳 Google One 商品頁",
+          "scope": "連回同一活動；限制本站 Google One 的代收門號",
+          "evidence": "「本服務目前僅支援本公司月租型用戶，暫不開放預付卡與安心講用戶使用，使用資格以本公司系統認定為準。」",
+          "accessed_at": "2026-12-04T08:11:25+08:00"
         },
         {
           "url": "https://www.fetnet.net/content/cbu/tw/digital-services/OTT.html",
@@ -32214,28 +32302,28 @@
       "cancellation": "試用期結束後原則上自動按屆時所在地標準月費續訂；台灣官方頁列 NT$165／月，非合約固定價。避免扣款須於試用結束前取消；專案條款寫試用期間取消後資格可能保留到期。取消後若超過免費儲存容量，須釋出空間或改購方案，才能儲存新檔。",
       "usable_duration": "成功兌換起算 12 個月；2026-12-31 是兌換期限，不是試用結束日。",
       "access_risk": "資格、容量及政策可能改變",
-      "verified_at": "2026-12-01T19:10:12+08:00",
-      "verification_scope": "2026-12-01 局部複核台灣公告、學生頁、兌換專案條款、說明中心及 Google One × YouTube 學生折扣段：確認 12/31 兌換、滿 12 個月後按標準價續訂；全職條件的適用優先序與個別 SheerID／結帳未驗。",
+      "verified_at": "2026-12-04T08:08:41+08:00",
+      "verification_scope": "2026-12-04 局部複核台灣公告、專案與通用條款、Google One 說明及 SheerID 文件規則。分開核對台灣涵蓋、學籍證明、帳號與付款切換；登入後的非全職判定與結帳未驗。",
       "discovered_at": "2026-10-23T17:05:46+08:00",
-      "announcement_at": null,
+      "announcement_at": "2026-08-20",
       "previous_limit": null,
       "review_cadence": "daily",
-      "next_review_at": "2026-12-02T19:10:00+08:00",
+      "next_review_at": "2026-12-05T08:08:41+08:00",
       "priority": "watch",
       "eligibility": {
         "service_availability": "Google台灣官方公告列一年免費Google AI Plus、Gemini Omni、相較無AI訂閱者2倍用量及400GB；學生優惠額度可能與一般付費會員不同且可因容量改變。",
-        "account_eligibility": "年滿18歲、就讀有支援Google AI方案的國家/地區高等教育機構、以SheerID驗證、使用個人Google帳戶與Google Payments合格付款方式。台灣官方公告指定台灣大專校院學生及學校專屬email；曾領免費學生方案或目前已有其他訂閱者須待原方案結束。家庭群組、企業、第三方/affiliate訂閱、受監督帳戶及學校Workspace帳戶排除。",
-        "billing_country": "Google台灣官方公告列期滿NT$165/月；報名須Google Payments帳戶及合格付款方式。",
+        "account_eligibility": "年滿 18 歲、就讀合資格高等教育機構，以同一個個人 Gmail 驗證並兌換；學校信箱可驗學籍，不能拿 Workspace 教育帳戶領。若須上傳，準備見全名、校名或校徽及目前在學日期的在學證明、課表或學費收據。Google 說明稱同帳戶文件驗證失敗 3 次後不能再試、每名學生限兌換一次。排除受監護帳戶、企業及條款所列家庭或合作通路訂戶。",
+        "billing_country": "須用 Google Payments 合格付款方式；Google 說明要求檢查 Google Play 或付款資料的地區與居住及就學地相符。原台灣公告列期滿 NT$165／月，非鎖價。",
         "identity_residency": "官方條款按就讀高等教育機構所在國家/地區判定方案；台灣官方公告明列台灣大專學生。",
-        "terms_restrictions": "不得轉讓/轉售，不能任意疊加優惠；非學校Workspace帳戶。試用期升付費方案即失去重享試用資格，其他延長試用切換會撤銷舊優惠；用量可變。期滿自動按所在地標準月費扣款，除非取消。",
+        "terms_restrictions": "不得轉讓、轉售或任意疊加。Google 說明列 Google Play 付費可直接切換、不必先取消；Apple、電信商等第三方須先取消，台灣公告另提醒原方案到期與兌換期限。個別切換生效日須確認。試用升付費後不能再領；期滿原則上按標準月費自動續訂。",
         "taiwan_note": "Google台灣官方8/20公告明列符合資格的台灣大專校院學生可領一年AI Plus；但台灣學生頁FAQ仍寫限美國大學生，與台灣公告/條款存在官方文案矛盾。台灣適用為公告層級核實，個人SheerID/結帳資格未核。"
       },
       "unknowns": [
-        "非全職、在職專班能否兌換台灣 12 個月試用：專案條款只寫在學，Google One × YouTube 促銷頁學生折扣段另列全職；等適用條款或 SheerID 就此梯次確認。",
+        "非全職／在職專班是否通過台灣梯次：專案條款及 SheerID 通用 FAQ 未列全職，但驗證方可依品牌限制學生類型，另一含延長試用的通用條款列全職。官方兌換入口轉登入；須 Google 或 SheerID 具名確認本梯次，未測個人審核。",
         "台灣學生頁 FAQ「18 歲以上符合資格的美國大學生」與台灣公告／說明中心（台灣在支援清單、試用段排除美國）矛盾仍在，個案 SheerID 與結帳結果未核",
         "官方三處排除名單不一致：說明中心 12 個月 AI Plus 試用段列「香港、澳門、突尼西亞和美國」，同頁一般資格段與 one.google.com 優惠條款只列「香港、澳門和突尼西亞」，美國是否排除無單一說法",
         "優惠條款排除名單於 2026-10-01 至 11-03 之間被靜默改寫（移除玻利維亞、阿爾巴尼亞、加拿大）且版本日未更新，官方未公告原因",
-        "台灣公告要求以「學校專屬電子郵件」驗證，說明中心要求登入個人 Gmail 帳號（學校帳戶不符合），兩段官方文字須併讀，實務流程未實測",
+        "台灣學生頁稱每年重驗；Google One 說明將每 12 個月重驗列在 Pro 學生折扣／YouTube 組合段，未將 12 個月 Plus 試用寫成可按年續領。",
         "優惠專屬 Gemini 各功能實際用量上限（公告僅稱「兩倍使用量上限」）"
       ],
       "sources": [
@@ -32262,17 +32350,24 @@
         },
         {
           "url": "https://support.google.com/googleone/answer/17422238?hl=zh-Hant",
-          "label": "本次查閱的相關官方來源",
-          "scope": "輔助本輪局部複核，具體核查主張見本輪來源說明",
-          "evidence": "2026-11-23 07:08 實讀確認：台灣大專學生享 1 年免費 Google AI Plus 至 2026-12-31，但 FAQ 第一條仍載「美國大學生」，條款衝突持續。",
-          "accessed_at": "2026-11-23T07:15:00+08:00"
+          "label": "Google One 學生優惠說明",
+          "scope": "分案文件、學籍佐證及帳務切換",
+          "evidence": "12 個月 Plus 段寫「現為高等教育機構學生」；文件要全名、校名或校徽及目前在學日期。Google Play 付費「不必先取消」；第三方（含行動電信業者）「必須先取消」。每年重驗 FAQ 指 Pro 學生折扣及 YouTube 組合。",
+          "accessed_at": "2026-12-04T08:06:47+08:00"
         },
         {
           "url": "https://one.google.com/offer/studentoffer8",
-          "label": "本次查閱的相關官方來源",
-          "scope": "輔助本輪局部複核，具體核查主張見本輪來源說明",
-          "evidence": "2026-11-23 07:08 實讀確認：台灣大專學生享 1 年免費 Google AI Plus 至 2026-12-31，但 FAQ 第一條仍載「美國大學生」，條款衝突持續。",
-          "accessed_at": "2026-11-23T07:15:00+08:00"
+          "label": "Google One 12 個月學生優惠專案條款",
+          "scope": "正式在學資格、第三方排除、兌換及續費",
+          "evidence": "Last updated: August 19, 2026。「Be a student enrolled at a higher education institution」「Offer expires and must be redeemed by December 31, 2026」；規定個人帳戶、SheerID、合格付款，排除現有第三方 Google One 及校方 Workspace，未寫全職。",
+          "accessed_at": "2026-12-04T08:06:47+08:00"
+        },
+        {
+          "url": "https://verify.sheerid.com/student-faq-b/",
+          "label": "SheerID Student FAQ（Google 說明內連）",
+          "scope": "通用文件規則與品牌可限制學生類型",
+          "evidence": "「currently enrolled in educational classes for which you can earn credit towards a diploma, degree or professional license」；「brands we work with will decide to limit the offer to only some types of students」。未列全職，不是本梯次個案證明。",
+          "accessed_at": "2026-12-04T08:06:47+08:00"
         },
         {
           "url": "https://support.google.com/googleone/answer/16548195?hl=zh-Hant",
@@ -32315,7 +32410,7 @@
       "priority_score": 19.1,
       "priority_tier": "S",
       "priority_note": "官方來源·官方條款有差異·零設定費·台灣Yes·≤30分鐘·區域限定·有資格門檻",
-      "cost_note": "台灣學生優惠為 12 個月 NT$0，註冊須有合格付款方式。台灣公告及學生頁列期滿 NT$165／月；正式條款寫屆時所在地標準月費，兌換前核對結帳金額並記下取消日期。",
+      "cost_note": "12 個月 NT$0，須有合格付款方式。Google Play 訂戶可直接切換，電信商或其他合作通路須先取消並確認到期日是否早於 2026-12-31。台灣公告列期滿 NT$165／月，按屆時標準價，請核對結帳與續費日。",
       "deadline_at": null,
       "expires_at": null,
       "expiry": {
@@ -76290,7 +76385,7 @@
     },
     {
       "id": "cht-google-ai-plus-first-year-free-2026",
-      "title": "中華電信×Google AI Plus：精采5G首年0元；100點須申辦並開通",
+      "title": "中華電信×Google AI Plus：指定 5G 首年免加值費，100 點已截止",
       "summary": "官方11/4公告：精采5G加值方案799/999資費搭Google AI Plus（400GB）首年0元、1399資費搭AI Plus（2TB）首年0元；購機／贈點／單門號為AI Plus首月0元或首月89元、AI Pro首月299元擇一；指定寬頻前6個月0元、第7–12個月264元。單租年約AI Plus 2TB為264元/月（原330）、AI Pro 5TB為529元/月（原650）。本輪補核：首年優惠卡期滿恢復原價，但卡片未列續租金額；NT$165／330／650 是其他單月租方案標價，不能直接當成首年卡的期滿價；精采5G加值方案主約12個月短租期，購機／贈點／單門號可選24/30/36/48個月；寬頻第13個月恢復原價。11/4至2027/1/31申辦開通送5GB流量，2026/11/30前完成再加贈Hami Point 100點。須綁5G或寬頻資費，非可獨立領取；AI方案本身結束日與名額未公告。 2026-11-14 重讀：活動頁首年優惠卡已同時列 799–999（400GB）與 1399（2TB）兩張，原「1399 僅見新聞稿附表」的來源落差已消除。",
       "record_type": "opportunity",
       "status": "conditional",
@@ -76305,7 +76400,7 @@
       ],
       "setup_cost_usd": null,
       "recurring_cost_usd": null,
-      "setup_cost_basis": "官方未列AI方案設定費；主要成本是須搭配的精采5G 799/999/1399資費或指定寬頻月租，未計入設定費欄。",
+      "setup_cost_basis": "首年只免 AI 加值費，須付指定 5G 資費；先確認同意書的期滿費。100 點已截止、5 GB 另至 2027-01-31，首次開通 30 點須另登錄。",
       "effort_minutes_max": 30,
       "effort_basis": "分析者估計門市／網路門市申辦與開通時間；不含門號審核與違約金評估",
       "taiwan": "Yes",
@@ -76319,30 +76414,30 @@
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
-      "verified_at": "2026-11-29T14:09:52+08:00",
+      "verified_at": "2026-12-04T08:08:30+08:00",
       "discovered_at": "2026-11-08T13:20:00+08:00",
       "announcement_at": "2026-11-04",
       "review_cadence": "daily",
-      "next_review_at": "2026-12-01T00:10:00+08:00",
-      "verification_scope": "2026-11-29 台北時間局部複核活動詳情、新聞稿、首年方案卡與開通指南。分列兩獎項期限、限量、適用方案、帳號與合約條件。舊 666 點抽獎的申辦期只到 2026/9/30；11/30 是舊案抽獎時程，非本活動福利。未核實個別受理或續租帳單。",
-      "usable_duration": "首年 0 元是配套折扣時間，起算及停止受理未核。100 點須 2026/11/4–11/30 申辦並開通；5GB 涵蓋 2026/11/4–2027/1/31。官方只列日期，未列時刻。",
-      "quota_details": "100 點與 5GB 各一次，可同時符合。序號最遲 2027/3/31 簡訊寄送一次，均至 2027/12/31 兌換；點數也於當日到期，須中華電信會員歸戶。5GB 可轉贈合格中華電信 4G／5G 月租門號，不適用預付卡。",
+      "next_review_at": "2026-12-05T08:08:30+08:00",
+      "verification_scope": "2026-12-04 局部複核首年卡、開通禮細則、導購及 11/4 新聞稿：100 點窗口已過，5 GB 與另案首次登錄禮分開，期滿價未核到同意書。",
+      "usable_duration": "首年 0 元為配套折扣期，起算與停止受理未核。100 點申辦並開通期已於 2026-11-30 截止；5 GB 至 2027-01-31，30 點首次開通登錄活動為 2026-10-01 至 2027-01-31，未列時刻。",
+      "quota_details": "5 GB 單次，可轉贈合格中華電信 4G／5G 月租門號；符合舊 100 點者可同時領舊辦法兩種獎項，最遲 2027-03-31 寄序號，至 2027-12-31 兌換。另案 30 點需首次開通及登錄，3 GB 依另一開通禮辦法，不保證可與 5 GB 同領。",
       "cancellation": "開通禮領取時須仍租用指定方案且無逾期欠款，退租可能失去資格或被追回。提前解約補貼看優惠同意書。舊通路 Google One 未到期者，先查取消與到期日再移轉，以免雙重扣款。",
       "cost_note": "Hami Point 100 點限量，須於 2026/11/4–11/30 完成指定方案申辦並開通，不是首年方案截止；一次性 5GB 另至 2027/1/31。首年 0 元只免 AI 加值費，不免電信主約。400GB 首年卡只寫期滿恢復原價；中華電信 7/2 的 1399／2TB 主約公告列原價 NT$330/月，但仍應以現行同意書核對。指定寬頻第 7–12 月 NT$264、第 13 月恢復原價。另售 2TB／5TB 超省年約價 NT$264／529，不能套用到首年卡；5G 購機／贈點／單門號另為首月 NT$0／89／299 三擇一。",
-      "access_risk": "只完成電信申辦不算開通。用申租通知簡訊登入個人 Google 帳號完成啟用；企業 Workspace 與教育帳號不支援。100 點為限量，獲贈依中華電信審查；勿為贈點先簽不確定的資費。",
+      "access_risk": "須從申租簡訊以個人 Google 帳號完成啟用，企業與教育帳號不支援。勿憑仍在線的 100 點文案簽約；30 點須首次開通並登錄。",
       "eligibility": {
         "service_availability": "台灣中華電信通路。精采 5G 首年價是指定新申辦、攜碼或可續約資費的加值服務；指定寬頻及單租年約另有條件。",
-        "account_eligibility": "依指定行動／寬頻資費受理，並以個人 Google 帳號完成開通；100 點及 5GB 共用活動辦法的指定清單。",
+        "account_eligibility": "依指定行動／寬頻資費受理並以個人 Google 帳號開通。5 GB 及舊 100 點有正式適用清單；另案 30 點須行動／寬頻客戶首次開通 Google One 並登錄。",
         "billing_country": "以台灣中華電信帳單計費；AI部分0元仍列於電信帳單，稅費依帳單處理。",
         "identity_residency": "須為中華電信可受理之客戶（台灣門號或寬頻）；官網未另列國籍限制。",
-        "terms_restrictions": "100 點限指定方案 11/30 內申辦並開通，且領取時仍有效租用、無逾期欠款。細則列指定 5G、寬頻、組合及超省年約，未列單月租，不能只憑單月租卡標籤認定。提前解約依各方案同意書。",
+        "terms_restrictions": "100 點已過 11/30 申辦及開通期限；既有獲贈者領取時須仍租用且無逾期欠款。5 GB 的正式清單未列單月租，勿只憑卡片標籤。提前解約依各方案同意書。",
         "taiwan_note": "Yes（條件式）：台灣電信通路方案，台灣客戶可申辦；但須先綁定5G或寬頻資費，並非無條件免費。"
       },
       "unknowns": [
         "首年0元主方案本身結束日與名額（新聞稿只保留隨時修正、暫停、終止權利）",
         "400GB 首年卡期滿價、1399／2TB 舊公告 NT$330 是否仍適用現行合約、兩卡首年起算日",
         "既有客戶能否加掛而不換資費，請查現行優惠同意書",
-        "100 點剩餘名額、11/30 截止時刻，以及單月租卡標籤與正式適用清單的差異",
+        "5 GB 單月租的卡片標籤與正式清單不一致；首次開通禮能否與 5 GB 同領須核對個案。",
         "個人申辦資格（證件、居留）與稅費",
         "適用法律與監管未核",
         "首年優惠卡是否適用付費年約提前解約補貼款條款及具體金額，須確認適用同意書"
@@ -76362,9 +76457,9 @@
         },
         {
           "url": "https://www.cht.com.tw/home/campaign/digitalservices/googleai?zone=3",
-          "scope": "導購頁的較窄文案及單月租卡標籤",
-          "evidence": "「11/30前開通加碼贈Hami Point 100點、5GB行動上網量」；此頁連往完整辦法。只用此摘要會漏掉 5GB 到 1/31 的窗口，也不能據此確認單月租可領。",
-          "accessed_at": "2026-11-29T14:08:16+08:00"
+          "scope": "導購已改為 5 GB 與首次開通登錄禮；非單月租資格的正式證據",
+          "evidence": "現列「116/1/31 前」開通贈 5 GB，另列「首次開通加碼」3 GB＋30 點（需登錄）。活動詳情分列 5 GB 及舊 100 點（11/30 止），另案 30 點細則說 3 GB 不是該案獎項。較早導購文案：「11/30前開通加碼贈Hami Point 100點、5GB行動上網量」。",
+          "accessed_at": "2026-12-04T08:08:30+08:00"
         },
         {
           "url": "https://www.cht.com.tw/zh-tw/home/cht/messages/2026/0702-1200",
@@ -103855,7 +103950,7 @@
     {
       "id": "tw-itsa-generative-ai-web-design-contest-2027",
       "title": "2027 ITSA 生成式 AI 應用網頁設計競賽：台灣大專生試辦賽，12/4 17:00 截止",
-      "summary": "成大資訊工程學系主辦的生成式 AI 網頁設計競賽。台灣大學部或專科部在學生每隊 1–2 人，須有 1 名大專在職指導教師，兩場競賽當日均須保有學籍。2026-12-04 17:00（台北）截止，12-19 線上初賽，2027-01-16 成大現場決賽。獲獎獎狀及決賽出席證明依簡章發放。",
+      "summary": "台灣大學部或專科部在學生每隊 1–2 人，可跨校，須有 1 名大專在職指導教師。2026-12-04 17:00（台北）前須送件或補件；主辦收到指導教師確認才正式取得資格。12/19 線上初賽，2027-01-16 成大決賽；12/2 主辦公告將決賽筆試改用主辦電腦離線作答，舊須知仍寫紙筆。",
       "record_type": "opportunity",
       "status": "conditional",
       "verification": "Official",
@@ -103881,14 +103976,14 @@
       "savings_usd": null,
       "valuation_scenario": null,
       "cost_note": "簡章列獎狀與證明，未列報名費或現金獎。",
-      "access_risk": "需指導教師簽署切結及後續回覆。待補件與審核未通過均要在 12/4 報名截止前修正。12/19 初賽作品 14:30 停止上傳，各隊員錄影另於 14:40–16:30 交，缺件視為無效。決賽須至成大。 附件列初賽使用 Windows 10／11 以上。決賽現場報到須出示學生證及含照片的有效身分證件正本。",
-      "verified_at": "2026-11-29T11:06:54+08:00",
+      "access_risk": "公開報名頁內文有相對網址誤指 404；從「註冊」按鈕或正式註冊頁進入。教師須簽切結及回覆，待補件或審核不通過須於 12/4 17:00 前修正。12/19 初賽作品 14:30 停止上傳，各隊員另於 14:40–16:30 交錄影。初賽要求 Windows 10／11 以上；決賽到場出示學生證及有照身分證件正本。",
+      "verified_at": "2026-12-04T08:10:04+08:00",
       "discovered_at": "2026-11-24T01:08:23+08:00",
       "announcement_at": "2026-11-09",
       "review_cadence": "daily",
-      "next_review_at": "2026-11-30T11:00:00+08:00",
+      "next_review_at": "2026-12-04T16:30:00+08:00",
       "deadline_at": "2026-12-04T17:00:00+08:00",
-      "verification_scope": "2026-11-29 台北時間局部複核。主辦與教育部計畫均列 12/4 17:00 截止。核對公開登入入口、指導教師條件及決賽分數公布日衝突。登入後送件與費用待核。",
+      "verification_scope": "2026-12-04 局部複核截止、公開註冊、補件及教師確認，並核對主辦 12/2 筆試新公告與舊須知、決賽分數日期衝突；未註冊或登入送件。",
       "eligibility": {
         "service_availability": "公開競賽網站於 11/9 公告開始報名。台灣線上初賽，成大台南校區實體決賽。",
         "account_eligibility": "隊伍代表驗證電子信箱，填表並上傳指導教師簽署的同意暨參賽切結書；主辦方收到指導教師確認回覆後才正式取得資格。",
@@ -103900,7 +103995,7 @@
       "unknowns": [
         "報名費、交通補助與現金獎未列，金額留空",
         "實際表單未登入，個別報名尚需主辦與指導教師確認",
-        "主辦須知與計畫轉載的決賽分數公告日不同，仍待主辦確認。"
+        "決賽分數主辦列 1/25、教育部轉載列 2/23；舊須知未同步 12/2 電腦筆試公告，賽前以主辦通知確認。"
       ],
       "sources": [
         {
@@ -103935,8 +104030,22 @@
           "url": "https://itsaaicontest.itsa.org.tw/register/index.php",
           "label": "ITSA 報名入口",
           "scope": "公開報名入口",
-          "evidence": "公開入口顯示須註冊取得帳號後報名。 較早紀錄：公開入口可讀，列待補件與審核不通過均須於 12/4 截止前補件或修正，逾期不受理。",
-          "accessed_at": "2026-11-29T11:06:54+08:00"
+          "evidence": "公開入口仍列隊伍審查；內文有一個相對網址回 404，實際「註冊」按鈕指向 /register/register.php，可讀；未送出。較早紀錄：待補件與審核不通過須於 12/4 截止前補件或修正。",
+          "accessed_at": "2026-12-04T08:08:30+08:00"
+        },
+        {
+          "url": "https://itsaaicontest.itsa.org.tw/register/register.php",
+          "label": "ITSA 正式帳號註冊頁",
+          "scope": "可讀的實際註冊入口，不代表送件成功",
+          "evidence": "表單列 E-Mail、密碼與確認密碼，且「註冊將會寄送認證信」。",
+          "accessed_at": "2026-12-04T08:08:30+08:00"
+        },
+        {
+          "url": "https://itsaaicontest.itsa.org.tw/news.php?id=20",
+          "label": "成大主辦 2026-12-02 筆試調整公告",
+          "scope": "具名更新只改 2027-01-16 決賽筆試",
+          "evidence": "「原訂筆試採紙筆作答方式，調整為使用電腦作答」；「僅限使用主辦單位提供之電腦及指定作答環境，禁止連接網際網路」。",
+          "accessed_at": "2026-12-04T08:09:48+08:00"
         },
         {
           "url": "https://itsaaicontest.itsa.org.tw/file/2027%E5%B9%B4%20ITSA%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E7%B6%B2%E9%A0%81%E8%A8%AD%E8%A8%88%E7%AB%B6%E8%B3%BD%28%E8%A9%A6%E8%BE%A6%E8%B3%BD%29%E7%AB%B6%E8%B3%BD%E9%A0%88%E7%9F%A5.pdf",
@@ -105429,9 +105538,9 @@
     },
     {
       "id": "ntu-google-ai-cross-disciplinary-workshop-2026",
-      "title": "臺大 Google AI 工作坊｜跨領域專案實作，12/4 中午截止",
-      "summary": "臺大教務處數位學習中心與 Google 合作的第五堂工作坊，12/10 09:30–12:30 於臺大實體免費上課，以中文練習串聯 Gems、Gemini Notebook、Canvas 與 Workspace Studio。主要面向臺大師生及行政同仁，12/4 12:00 截止，自備筆電和 Google 帳號。 臺大英文公告另列額滿提前關表。",
-      "status": "application_based",
+      "title": "臺大 Google AI 工作坊｜跨領域專案實作，已額滿停收",
+      "summary": "臺大與 Google 合作的第五堂工作坊，正式表單在原訂 2026-12-04 12:00 截止前已額滿停收，未公告候補。已送件者等 12/7 前的錄取信，再核對 12/10 09:30–12:30 的上課地點；主辦課頁列共同教學館 103。",
+      "status": "applications_closed",
       "categories": [
         "FREE",
         "QUALIFICATION"
@@ -105451,26 +105560,26 @@
       "deadline_at": "2026-12-04T12:00:00+08:00",
       "announcement_at": "2026-11-12",
       "discovered_at": "2026-11-24T10:11:18+08:00",
-      "review_cadence": "daily",
-      "next_review_at": "2026-12-02T05:08:24+08:00",
+      "review_cadence": "on_new_signal",
+      "next_review_at": null,
       "usable_duration": "2026-12-10 09:30–12:30，臺大校總區共同教學館 1 樓 103 未來教室，中文實體課。",
       "cost_note": "主辦課頁列免費，自備筆電及 Google 帳號。",
-      "access_risk": "主辦課頁與表單均列共同教學館 103、錄取於 12/7 前通知；先前的 12/2、12/5 口徑未在現行入口重現。AI 資訊網中文內文仍寫綜合教學館，出發前以錄取信確認地點。",
+      "access_risk": "表單已額滿停收；原定期限不是仍可送件的保證。中文資訊網早期內文寫綜合教學館，已報名者出發前以錄取信確認。",
       "eligibility": {
         "service_availability": "臺大校總區實體班。第五堂可單獨報名，主辦列課程與 Google 合作。",
         "account_eligibility": "表單列臺大教師、大學部、研究生、職員／助理及其他；校外個案受理待核。須自備 Google 帳號，校方帳號優先，個人帳號也可。",
         "billing_country": "主辦課頁列免費參與。",
         "identity_residency": "表單依身分類別及系所填寫，未列國籍或戶籍限制。",
         "terms_restrictions": "自備筆電，錄取者由主辦寄信確認。課程可單場報名。",
-        "taiwan_note": "臺大在台師生與行政人員可依主辦規則報名。校外其他身分須等主辦確認。"
+        "taiwan_note": "臺大師生與行政人員原可依規則報名，該場已停收；校外個案資格未核。"
       },
       "unknowns": [
         "校外人士能否錄取",
-        "總席次、剩餘名額與個案錄取",
+        "總席次、候補或加場未公布，確切關表時刻及個案錄取未知。",
         "AI 資訊網中文內文的地點差異與個別錄取信內容",
         "課程以外的付費帳戶與用量"
       ],
-      "verification_scope": "2026-12-01 台北時間局部複核：主辦課頁、公開表單與中英文資訊網的截止、通知及地點。表單第一頁未顯示停收，名額、後續受理及校外錄取仍未核。",
+      "verification_scope": "2026-12-04 局部複核主辦課頁、英文校方資訊與實際表單。表單在名義截止前已額滿關閉；未核確切關表時刻、候補、個案或活動現場。",
       "sources": [
         {
           "url": "https://www.dlc.ntu.edu.tw/2026/11/15/google-ai-05/",
@@ -105488,9 +105597,9 @@
         },
         {
           "url": "https://docs.google.com/forms/d/e/1FAIpQLSeYhoF_VrOPaVa69_mmDUi8ok8X_FgmijRGnQdVq6H9Au97iA/viewform",
-          "scope": "正式表單地點、身分選項與錄取通知",
-          "evidence": "表單列共同教學館 103、臺大師生與行政職類及其他。成功報名者於 12/7 前獲通知。｜較早紀錄：表單列共同教學館 103、自備筆電及 Google 帳號，身分欄含臺大教師、學生、職員／助理與其他；成功報名者於 12/7 前獲通知。",
-          "accessed_at": "2026-11-25T10:08:50+08:00",
+          "scope": "從主辦課頁可到達的實際表單收件狀態",
+          "evidence": "主辦短網址及原 viewform 均導向 /closedform，顯示「報名已額滿~ 請靜待佳音」。較早紀錄：表單列共同教學館 103、臺大師生與行政職類及其他；成功報名者 12/7 前獲通知。",
+          "accessed_at": "2026-12-04T08:06:47+08:00",
           "label": "臺大公開報名表"
         },
         {
@@ -105500,7 +105609,7 @@
           "evidence": "列 12/4 12:00 截止，達容量則提前關表，12/7 前通知成功報名者，地點為共同教學館 103。"
         }
       ],
-      "verified_at": "2026-12-01T05:08:24+08:00",
+      "verified_at": "2026-12-04T08:09:06+08:00",
       "verification": "Official",
       "legal_status": "not_verified",
       "record_type": "opportunity",
@@ -105508,9 +105617,9 @@
       "usable_benefit_usd": null,
       "benefit_cost_ratio": null,
       "savings_usd": null,
-      "priority_tier": "S",
-      "priority_score": 19.6,
-      "priority_note": "官方來源·申請審核制·免費·台灣Yes·時間未知·有資格門檻",
+      "priority_tier": "D",
+      "priority_score": 16.9,
+      "priority_note": "官方來源·新申請已截止·免費·台灣Yes·時間未知·有資格門檻",
       "limited_confirmed": true
     },
     {
@@ -112605,25 +112714,33 @@
       "priority_note": "官方來源·申請審核制·費用未知·台灣Yes·時間未知·有資格門檻"
     }
   ],
-  "latest_research_at": "2026-12-04T07:20:37+08:00",
+  "latest_research_at": "2026-12-04T08:15:57+08:00",
   "last_research_run": {
-    "started_at": "2026-12-04T07:13:26+08:00",
-    "completed_at": "2026-12-04T07:20:37+08:00",
+    "started_at": "2026-12-04T08:05:24+08:00",
+    "completed_at": "2026-12-04T08:15:57+08:00",
     "reviewed_ids": [
-      "anthropic-claude-corps-fellowship-and-nonprofit-credits",
-      "aws-nonprofit-techsoup-budget-tiers",
-      "claude-nonprofits"
+      "cht-google-ai-plus-first-year-free-2026",
+      "fetnet-year-end-ai-plus-one-year-raffle-2026",
+      "google-students-tw-plus",
+      "ntu-google-ai-cross-disciplinary-workshop-2026",
+      "tw-itsa-generative-ai-web-design-contest-2027"
     ],
-    "new_ids": [],
+    "new_ids": [
+      "chu-davinci-campus-ai-monthly-allowance"
+    ],
     "attempted_failed_ids": [],
-    "unreviewed_existing_count": 1316
+    "unreviewed_existing_count": 1314
   },
-  "generated_at": "2026-12-04T07:20:37+08:00",
+  "generated_at": "2026-12-04T08:15:57+08:00",
   "reviewed_ids": [
-    "anthropic-claude-corps-fellowship-and-nonprofit-credits",
-    "aws-nonprofit-techsoup-budget-tiers",
-    "claude-nonprofits"
+    "cht-google-ai-plus-first-year-free-2026",
+    "fetnet-year-end-ai-plus-one-year-raffle-2026",
+    "google-students-tw-plus",
+    "ntu-google-ai-cross-disciplinary-workshop-2026",
+    "tw-itsa-generative-ai-web-design-contest-2027"
   ],
   "attempted_failed_ids": [],
-  "new_ids": []
+  "new_ids": [
+    "chu-davinci-campus-ai-monthly-allowance"
+  ]
 }

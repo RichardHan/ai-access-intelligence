@@ -10598,3 +10598,29 @@ R 為 10 個已實質更新的局部複核 ID，整筆核實、整筆追查失�
 4. 延續 `nstc-general-research-project-grant-116` 的 CM17／CM08 及 RAC，和 `nstc-science-vanguard-research-program-116` 的雲端 GPU／模型 API 列支；依上一則交接精確入口，不套用公益雲端條款。NIEA 仍依上一輪查 12/4 付款界線與候補，不將付費頁在線當成仍有席。
 
 口徑：R=3（局部且實質；全筆與僅日期皆 0），A=0，整筆追查失敗=0，既有嘗試為三個發布 ID；探索重複不算新增，局部來源失敗不算整筆失敗。R／A／attempted 互斥，U=N−R；無移除或政策事件。主模型 `openai-codex/gpt-6.2-sol`，omp `task` 以 3 個唯讀 scout（`litellm/deepseek-flash-gmi:medium`）完成；主 agent 使用 `read`、`web_search`、curl、Python、Chrome Playwright 與 Git/GitHub CLI。未登入活動平台、申請、付款或兌領。發布閘門：優先度重算、逐 ID 統計、`make check`、`make check-ui`、三張卡與免費／台灣／本輪篩選、同 SHA CI／Pages 及公開 JSON 全檔對照。
+
+## 2026-12-04 08:05–08:15 Asia/Taipei｜N=1,319 · R=5 · A=1 · U=1,314 · attempted=0
+
+基準 `main`、`origin/main`、遠端同為 `903f36980f95da5e8f3b25d030a3175ef7eae145`。無 AGENTS、開放 PR、主線規則或既有鎖；保留未追蹤的 `omp-maintenance-prompt.md`，08:08:30 同殼上鎖。Pages 自 main 根目錄部署，基準公開 JSON 與本機同 SHA-1；前版 Frontend QA 47227510369、Pages 47227507918 均成功。
+
+起始 1,099 機會、50 政策、170 觀察；歷史 3,377 事件／1,239 ID。`tools/queue.py` 口徑可行動 1,158、到複核點 171、七日內到期 29、待重試 0；全庫 71 筆至少一個截止點已過（含歷史）。高風險 285，與逾複核交集 80：七日內期限 29、暫時不限量 2、狀態含 `conflict|unverified|restrict` 106、`REGION-LOCKED` 37、費用／資格／取消／存取欄位的自動扣續、加值、轉付費等字樣 149 的聯集（包含否定句，不是確認會扣款）。首來源國科會 22、AWS 17、Kaggle 16；722 筆機會台灣資格 Unknown。優先收斂兩個當日截止、三筆到複核點的 Gemini 取得／付款路徑；早班公益三筆與前夜國科會、iService 不刷新。具名台灣高教校內用量是探索缺口。
+
+**主問題：**台灣非全職大專生要為未來一年安排 Gemini 使用，能否兌換 12 個月 AI Plus，還是須用校園帳號或電信折扣？舊卡寫「正式專案條款要求在學，另一本官方促銷的學生折扣段限全職」。原判個人試用有台灣資格，但無法斷定在職專班；替代解釋是通用折扣的全職條文也會由 SheerID 在本梯次執行。最有鑑別力的是專案綁定的台灣核驗規則，而非其他方案或通用文件。
+
+- `google-students-tw-plus`（局部、實質）：[台灣公告](https://blog.google/intl/zh-tw/products/explore-get-answers/back-to-school-2026/)直接連 [studentoffer8](https://one.google.com/offer/studentoffer8)，逐字「Be a student enrolled at a higher education institution」，明列 2026-12-31 兌換、12 個月自兌換起算、合格付款及期滿標準月費；[通用折扣段](https://one.google.com/offer/freetrial?hl=zh-TW#youtube-terms)同時寫「延長試用期」及「全職學生」。[SheerID 通用 FAQ](https://verify.sheerid.com/student-faq-b/)要求目前修讀可得學分的課程，也說品牌可以只限部分學生，不證本梯次。用個人 Gmail 備全名、校名與可證明目前在學日期的資料；官方入口轉登入，未確認表單或結帳。[Google 說明](https://support.google.com/googleone/answer/17422238?hl=zh-Hant)區分 Google Play 直接切換、第三方須先取消；公告另提醒先看原訂閱到期，不能假定取消立刻生效。台灣 Gemini FAQ 的「美國大學生」仍與台灣公告及 Help 的 Plus 試用段不一致；其「每年重驗」也不能當作 Plus 可續領。未視為新政策。
+- `cht-google-ai-plus-first-year-free-2026`（局部、實質）：[現行細則](https://www.cht.com.tw/home/campaign/googleone/index.html)與 [11/4 新聞稿](https://www.cht.com.tw/zh-tw/home/cht/messages/2026/1104-1520)均限制 100 點須 11/30 前申辦並開通。舊「最新消息」仍放在 1/31 活動總窗下；5 GB 仍是另一期限，30 點須首次開通並登錄，3 GB 不屬 30 點活動獎項，勿預算必定疊加。首年卡均只載「期滿恢復原價」，不把單租或組合標價套用。
+- `fetnet-year-end-ai-plus-one-year-raffle-2026`（局部、實質）：[遠傳辦法](https://www.fetnet.net/content/cbu/tw/promotion/Digital-Service/payment/ott/index.html)靜態 HTML 只有摘要；以官網同路徑 `index.model.json` 取得完整正文。「每月最高折抵金165元」、10 名、先扣次期或次次期折、不能和其他 Google AI 優惠併用。[Google One 商品頁](https://www.fetnet.net/content/cbu/tw/digital-services/OTT/google-one.html)限月租型並排除預付卡、安心講；不外推到其他抽獎商品。沒中獎仍負擔新訂費，不能做學生免費試用的保證替代。
+- `ntu-google-ai-cross-disciplinary-workshop-2026`（局部、實質）：[主辦課頁](https://www.dlc.ntu.edu.tw/2026/11/15/google-ai-05/)仍列 12/4 12:00，其短址與[正式表單](https://docs.google.com/forms/d/e/1FAIpQLSeYhoF_VrOPaVa69_mmDUi8ok8X_FgmijRGnQdVq6H9Au97iA/viewform)均導向停收「報名已額滿~ 請靜待佳音」；首次觀察早於名義截止，精確關表時間未知。已送件者等 12/7 前通知，未公布候補。
+- `tw-itsa-generative-ai-web-design-contest-2027`（局部、實質）：[登記入口](https://itsaaicontest.itsa.org.tw/register/index.php)內文相對連結 404，原始 HTML「註冊」按鈕指向[可讀正式頁](https://itsaaicontest.itsa.org.tw/register/register.php)；補件須在 17:00 前，後續仍需教師確認。12/2 [具名變更](https://itsaaicontest.itsa.org.tw/news.php?id=20)寫「原訂筆試採紙筆作答方式，調整為使用電腦作答」，用主辦電腦且斷網；[舊須知](https://itsaaicontest.itsa.org.tw/role.php)未同步，與教育部轉載的分數日分歧也不變。
+
+**校園探索去向：**新增 `chu-davinci-campus-ai-monthly-allowance`：[校方條件](https://ai.chu.edu.tw/p/412-1072-3246.php?Lang=zh-tw)列校內教職員生月額約 NT$900、課程教師／校務教職員填表約 NT$1,500／2,500；[工具彙集](https://ai.chu.edu.tw/p/412-1072-3264.php?Lang=zh-tw)確認免費，當中的舊「一年免費 Gemini」另列 2025/12/09 並連消費版，排除重刊。公開 Azure AD 入口與[加額表](https://forms.gle/Mtdv1MdUET7AzfGQA)可讀，不代表任何個戶已獲額。慈濟大學 [5/19 採購公告](https://info.tcu.edu.tw/hot_news/news_2.asp?id=1150519036)證實 137 套、至 2027-05-18；只給一級主管和已申請的二級單位，3/31 調查已過，不列為新可領機會。元智 [資服處](https://www.yzu.edu.tw/admin/is/index.php/tw/news-tw/1150225-2)只證教職員 Fundamentals，同 `google-gemini-for-education-fundamentals-free` 路徑，不另開卡；臺中只有教師認證研習，不是席次。
+
+**按決策價值交接：**
+
+1. `google-students-tw-plus`：日查台灣 12/31 窗口內的重大條款；下一入口是 [SheerID 支援表](https://support.sheerid.com/en-US/help-center/contact-form)或 Google One 具名台灣書面答覆。登入牆及 SheerID 支援中心動態問答未補足資格；找「此梯次是否接受在職專班／進修部」或已遮蔽個資的合規實例，不再用通用頁推論。12/31 不補未知鐘點。
+2. `tw-itsa-generative-ai-web-design-contest-2027`：12/4 17:00 後看主辦報名頁或具名延期；初賽前看主辦環境公告，決賽前比對新版須知／賽前信的紙筆變更及 1/25 查分。`ntu-google-ai-cross-disciplinary-workshop-2026` 已停收，僅等主辦課程總覽出現候補、加場或改址。
+3. `cht-google-ai-plus-first-year-free-2026`、`fetnet-year-end-ai-plus-one-year-raffle-2026`：限時日查，只在現行同意書補首年續租／贈品並領、遠傳變更代收條件或公布 1/20 名單等訊號更新。勿把既有行銷句當成新政策。
+4. 校園 watchlist（交接，不新增觀察卡）：北科大 [雙階進擊 PDF](https://ief.ntut.edu.tw/var/file/129/1129/img/3880/823332188.pdf)提到 Education Plus，不保證所有學生有 Gemini；等[計網中心學生帳號頁](https://cnc.ntut.edu.tw/p/404-1004-2543.php)或具名校務公告確認進修部與啟用範圍。高雄 [Token Bank 公告](https://www.kcg.gov.tw/CityNews_Detail1.aspx?n=3A379BB94CA5F12D&ss=04A6565376377E0D)是多模型市級計畫，待教育局公布申請入口／學校分配及學生模型範圍。臺北市 7/2 議會工作報告與行政研習證實主管、行政配發，待教育局提供有效期、分配和正式校務入口；勿套用新北專案。慈濟等新梯、續約或學生具名授權；華大月查平台的配額、重置與超額政策。
+5. 上輪 `claude-nonprofits`／AWS TechSoup／Claude Corps 與國科會 GPU 列支仍依上輪精確入口，不重讀相同靜態稿；維持需當期查證的 NIEA 付款界線及候補。
+
+R=5 均為局部且實質，無整筆核實、僅日期更新或整筆失敗。R／A／attempted 互斥，U=N−R，失敗若有會包含在 U；既有嘗試為 5 個去重 ID。新增 1 機會、0 政策、0 觀察；3 筆附日期或首次觀察的政策歷史事件，無刪除。主模型 `openai-codex/gpt-6.2-sol`；omp `task` 三個唯讀 scout 實為 `litellm/deepseek-flash-gmi:medium`，全數完成；使用 `read`、`web_search`、curl、Python／pdftotext、Chrome Playwright 及 Git/GitHub CLI。未登入活動、報名、付款或兌領。發布閘門為逐 ID 統計、`make check`、`make check-ui`、六張卡及免費／台灣／本輪篩選、同 SHA CI／Pages 與公開資料比對。
