@@ -10673,3 +10673,26 @@ R=5（局部且實質），整筆核實、僅日期更新、整筆失敗 0；另
 4. 探索後備（不新增觀察卡）：泰山 [167125](https://its.taiwanjobs.gov.tw/Course/Detail?ID=167125)是分署自辦零學費，主課綱是前端、未具名模型實作或存取權，等班方發布 AI 實作細目再評估。幼獅 [166792](https://its.taiwanjobs.gov.tw/Course/Detail?ID=166792)與五股 [167037](https://its.taiwanjobs.gov.tw/Course/Detail?ID=167037)是另兩班，非花蓮重複；未裁決其招生窗口、費用與 AI 教學比重，優先沿具名班級與分署 116 簡章追查，待班期／費用／資格一致再收。
 
 發布資料 01:12 截止；探索收尾至 01:15。R=5 均局部且實質；整筆核實、僅日期、整筆失敗皆 0，另有 VAC 一筆有查無改；既有嘗試合計 6 個去重 ID。R／A／attempted 互斥，U=N−R；一筆新機會、五筆歷史增量（四筆狀態／時程、一次新收錄）、無移除。主模型 `openai-codex/gpt-6.2-sol`；omp `task` 三個唯讀 scout，兩份完整回報顯示 `litellm/deepseek-flash-gmi:medium`；C 逾時取回工具記錄並停止，主 agent 自行完成去重及花蓮查核。使用 `read`、`web_search`、curl、Python、Chrome Playwright、Git/GitHub CLI；未登入受益服務、提交申請或付款。發布閘門：逐 ID 計數、優先度驗證、`make check`、`make check-ui`、實際卡片與台灣/免費/本輪篩選、同 SHA CI／Pages、公開 JSON 內容比對。
+
+## 2026-12-05 02:07–02:11 Asia/Taipei｜N=1,321 · R=3 · A=0 · U=1,318 · attempted=0
+
+基準 02:07:47：`main`／`origin/main`／遠端皆 `8ca107ba162afdd5da6d379520dd26bd066cadb2`，origin `RichardHan/ai-access-intelligence`，無 AGENTS.md、開放 PR、主線保護或既有鎖；保留未追蹤 `omp-maintenance-prompt.md`。02:09:16 同殼上鎖、編輯前四檔雜湊不變。Pages 自 main 根目錄部署；前版公開資料 blob 等於起始 HEAD，QA 47385683294、Pages 47385681171 成功。
+
+起始 1,101 機會／50 政策／170 觀察，3,386 歷史事件／1,240 ID。未進歷史狀態 1,156、複核時間已到 194、7 日內到期 27、待重試 0；含歷史共 75 筆有已過截止點。選案風險 506、與已到複核交集 104：7 日期限 27、暫時不限量 2、狀態含 conflict／unverified／restrict 107、REGION-LOCKED 37、費用／資格／取消／存取／付款等欄命中自動扣續、加值、儲值、轉付費、超額收費或英語同義詞 400 的聯集（含否定文案，不當作實際扣費）。首來源以國科會 22、AWS 17、Kaggle 16 居前；723 項機會台灣資格 Unknown。選逾複核及臨期窗口；不重讀前輪中教大、華梵、三個停收案與花蓮職訓。
+
+**主問題：**台灣中小企業聯盟準備申請 116 年深科技 AI 研發補助；如果 12/7 17:30 前只上傳或暫存，能否靠 3 個工作天補件取得申請資格？舊卡的原句是「一律線上申請」及「資格文件缺漏可於 3 個工作天內補件」。初判補件只涵蓋已送案件；另一解讀是暫存後等通知也能補件。用當梯操作手冊的「已送出」條件及通知區分，而不是看舊公告是否在線。
+
+- `moea-sme-deep-tech-cross-domain-rd-grant-116`（實質局部）：[公告](https://www.sme.gov.tw/article-tw-2275-15216)及[入口](https://alliance.sbir.org.tw/)都列「115 年 12 月 7 日 17 時 30 分止，逾期申請者不予受理」。[本梯手冊](https://alliance.sbir.org.tw/www/files/system_operating_instructions_2027.pdf)第 11 頁「檢查完成，確認送出」，核對通知信、清單「已送出」與送件時間。第 12 頁補件由辦公室以 MAIL 通知；[10/14 核定須知](https://www.sme.gov.tw/files/15216/6EFD5BF5-B027-4719-9D95-79155AA59FC7)另說「以其文件齊備日為正式收件日」。未見延期。主導公司統一送件，至少兩家、最高 NT$900 萬／全案 50% 及自籌上限均未變。是分期撥款，不是 API 額度；入口否認收費代辦、履約保證金要求。個案可補正文件及 GPU／模型 API 列支未明。原規定的首次操作查證，不是新制，不增歷史事件。
+- `nthu-taica-intro-ai-public-mooc-2026`、`nthu-taica-key-technology-ai-public-mooc-2026`（兩筆實質局部）：[458](https://mooc.nthu.edu.tw/course/info/458)、[459](https://mooc.nthu.edu.tw/course/info/459) 報名 2025/09/01、開課 2025/09/08，均至 2026/12/31；「線上成績單不予申請」、AI 學習履歷免費。[清大教發中心](https://ctld.site.nthu.edu.tw/p/406-1217-317391,r12043.php?Lang=zh-tw)明示自學不授學分；[TAICA 學生專區](https://taicatw.net/for-student/)要走「校內選課系統」、校方匯入 NTUCOOL；學程證明 15 學分，其中至少 8 學分為聯盟認定。未證校內同名正式班、精確停收時刻或個別帳戶可報。
+- `ntpc-digital-academy-wugu-generative-ai-2026`、`google-gear-get-certified-special-edition-paa-2026`（局部核對、無資料變更）：五股[班表](https://ezlearn.ntpc.gov.tw/courses?college=5&page=1&perPages=12)仍是 12/6 00:00，不套新店同名班日期；[詳頁](https://ezlearn.ntpc.gov.tw/courses/detail/22358)「尚未公布錄取名單」不證後端收件。FAQ 的 2／6 次與 9/15 須知的 6 次仍無具名裁決。[GEAR 特別場](https://developers.google.com/program/gear/getcertified)仍「Apply by Dec 9」，第二步排除個人及學生信箱；免費 Standard／GEAR 35 學習點不能替代 Cloud 客戶員工的 Get Certified 申請。台灣個案與時區未證；未刷新兩筆時間。
+
+**探索：**無校園身分的台灣研究者或開源維護者。Kaggle GPU 文件已收 `kaggle-free-notebook-compute`，仍寫 P100 不推翻已記退役，不證 +886，`/docs/accounts` 404。[TRC About](https://sites.research.google/trc/about/)免費僅限 accepted，是既有 `google-tpu-research-cloud-free-quota`；`/apply/` 404 不能推翻現行意願表。[國網 iService](https://iservice.nchc.org.tw/nchc_service/nchc_service_qa.php?target=16)已收 `nchc-iservice-academic-individual-compute`，學生優惠與企業／個人方案均須買額度。[緯創](https://garageplus.asia/wistronpower)是 `wistron-compute-donation-third-cohort-2027h1`：開源成果是加分，不是獨立身分，學研表單匿名止於登入。AI RAP 無日期的舊宣傳不證舊試辦重開；現行收件缺口已有 `taiwan-nchc-ai-rap-platform-grant`，不新增卡。探索去重不計既有複核。
+
+**下輪按決策價值：**
+
+1. `moea-sme-deep-tech-cross-domain-rd-grant-116`：日查[系統](https://alliance.sbir.org.tw/)及[公告](https://sbir.sme.gov.tw/cross/notice)；12/7 17:30 後分開裁決新案停收與已送案補正。申請前需編列雲端費者，向 SBIR 辦公室 `sbir1@admail.csd.org.tw` 索取當梯附件 H，確認指定 GPU／第三方 API 帳單可列科目、憑證與境內研發限制；未見具名規則不承諾可核銷。
+2. 五股 `ntpc-digital-academy-wugu-generative-ai-2026`：12/6 00:00 後看班頁，候補、替代證件與季次問主辦 `(02)2960-3456` 分機 8763／8783。`google-gear-get-certified-special-edition-paa-2026`：至 12/9 日查具名特別場；台灣公司域及截止時區以 `gdp-support@google.com` 具名答覆或更新條款為證。
+3. 兩筆清華自學保留日期級 12/31，僅依校方具名消息改限期。欲拿學分者查[聯盟對應表](https://taicatw.net/courses-introduction/)及本校正式課號。一般穩定案按月；結束案僅新梯或候補訊號重查。
+4. `taiwan-nchc-ai-rap-platform-grant` 查國網當梯正式表單及申請期；Kaggle 等官方帳戶說明更新，TRC 等意願表改收當期配額，緯創等主辦明示身分或新梯。不重讀已 404 入口。中教大與 VAC 的現場／費表缺口沿用前筆觸發。
+
+R=3（局部且實質），整筆核實、僅日期、整筆失敗均 0；另兩個既有 ID 有查無改，定向研究共五個去重 ID。R／A／attempted 互斥，U=N−R；無移除或歷史增量。主模型 `openai-codex/gpt-6.2-sol`；三個 omp `task` 唯讀 `scout` 回報 `litellm/deepseek-flash-gmi:medium`。使用 `read`、`web_search`、curl、Python、Chrome Playwright、Git/GitHub CLI；未登入福利平台、提交或付款。發布閘門：逐 ID／README 對帳、優先度重算、`make check`、`make check-ui`、案例實頁、同 SHA CI／Pages 及公開資料比對。
