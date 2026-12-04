@@ -10745,3 +10745,27 @@ R=3 均為局部且實質，整筆核實、僅日期與整筆追查失敗均 0�
 4. `google-ai-professional-certificate-tw-pro-3mo`：日追台灣 Grow href 或具名兌換條款，持碼者先核資格、續費及容量；無訊號不重讀整案。`google-cloud-teaching-learning-credits` 等新券面效期及 Vertex AI SKU；`azure-students` 等學生非 batch 配額。穩定案按月。
 
 R=4 皆實質局部；整筆核實、僅日期及整筆失敗皆 0。定向研究五個去重既有 ID，探索不計 R。R／A／attempted 互斥，U=N−R；無移除，新增兩筆歷史事件。主模型 `openai-codex/gpt-6.2-sol`；三個 omp `task` scout（`litellm/deepseek-flash-gmi:medium`）均完成。使用 `read`、`web_search`、curl、pdftotext、Python、Chrome Playwright、Git/GitHub CLI；未登入福利平台、申請、付款或排程。發布閘門：逐 ID／README 對帳、評分、`make check`、`make check-ui`、案例實頁與同 SHA CI／Pages 公開內容核對。
+
+## 2026-12-05 05:07–05:15 Asia/Taipei｜N=1,321 · R=3 · A=0 · U=1,318 · attempted=0
+
+**主問題：**未募資的台灣新創正在編 Cursor 預算，能否申請 Grok 新創贈額並用它支付席位或推論？舊卡說「要求創投支持」「首頁橫幅列 Cursor，但 […] 合格服務定義只列 Grok、Grok Build、Grok Bot 與 Grok API」。初判不能把 Cursor 費用列為可抵；另解是獨立兌換或 Cursor 已改名。用有日期的舊新條款比資格、官方產品名稱比服務、用量與帳務文件比費項；同品牌不等於同帳單。
+
+基準 05:07:49：`main`／`origin/main`／遠端 `b95cf632505416327170b45e5db25fa486ee47dd`；origin `RichardHan/ai-access-intelligence`；無 AGENTS.md、開放 PR、主線保護／ruleset 或既有鎖。保留 `omp-maintenance-prompt.md`；05:10:24 同殼取得鎖，四檔基準雜湊未變。Pages 為 main 根目錄部署，公開資料與起始 blob 相同；Frontend QA 47419108690、Pages 47419106841 都成功。
+
+起始 1,101 機會、50 政策、170 觀察、3,389 歷史。非歷史 1,154；已過複核日或到點 185、七日內期限 25、含歷史過期截止點紀錄 77、待重試 0。風險聯集 498，與逾複核交集 99；成分為七日內期限 25、暫時不限量 2、狀態 conflict／unverified／restrict 106、REGION-LOCKED 37、費用／帳務／取消／資格／風險／付款欄出現自動扣續、加值、儲值、轉付費、超額計費等 392（含否定句，不代表真有扣款），只計非歷史。首來源網域以國科會 22、AWS 17、Kaggle 16 居首（非供應商欄）；723 項機會台灣資格 Unknown。從逾複核且當日前後截止的 GDG、VAC，加上到期付款／資格衝突 Grok、緯創選案。上一輪 GEO-AI、淡江、機器人年會、PELE 不重讀；深科技附件 H 與 Google AI 憑證兌換沿用前輪入口。
+
+- `grok-watch`（實質局部）：[10/7 前版 §3.2](https://spacexsi.com/legal/startup-program-terms/previous-2026-10-07) 只列「funding, investors」等因素；[10/27 現版 §3.2](https://spacexsi.com/legal/startup-program-terms) 改列「investors (if any)」並明寫「External funding or venture backing is not required to apply or be accepted.」這是可定位的條款文字變化，並非能定出實際受理開始日。§1.7 帳戶條件為「as made available to your Team Account」，§6.1 排除「third-party products or services … X Corp. services (including X Premium)」。[Cursor 首頁](https://cursor.com/)「Cursor is now Grok Build」，解消品牌對照；[Grok Build 定價](https://docs.grok.com/build/agents-window/models-and-pricing) 將 Premium 起第三方模型列預付餘額、Grok API 不進訂閱週池。駁回「更名就證明第一方模型在全部帳戶皆可抵」與「所有第三方路由皆另計」：Cost mode 的方案帳務有例外，但並非新創贈額適用證據。[API Console 帳務](https://docs.grok.com/console/billing) 月結預設停用，另有 Auto top-up，不保證任意帳戶零支出。先向主辦確認指定帳單行，不先採購／切換。主頁與表單 `x.ai/startups[/apply]` 本輪 05:08–05:10 reader 重導至 grok.com 遭 403，curl 亦 403；正式條款重導到 spacexsi.com 可讀，因此非整筆失敗。具日期的更名新聞 reader 與 curl 亦 403；採 Cursor 官網證明現名，不把搜尋索引的日期當生效日。
+- `gdg-devfest-taoyuan-2026-google-adk-workshop`（實質局部）：[活動頁公開票務](https://gdg.community.dev/events/details/google-gdg-taoyuan-presents-devfest-taoyuan-2026/#/purchase) 60 RSVP、General Admission `used=60`／`total_count=60`／`available=0`／`waitlist_enabled=false`，上次可用 6；因此先退出可行動專區。仍有 RSVP 及 `is_for_sale=true`，不是活動取消或永久停止；不用設定衍生的 16:30 當正式停收。只確認「現場將搭配官方提供的 Cloud Credits 使用」，金額與資格仍未知；未持票先詢問，不把 RSVP 數當實到。
+- `vac-vtc-ai-data-system-design-116-1`（實質局部）：[班號 30272051](https://eis.vac.gov.tw/ClassSearch/Result?CLASS_ID=30272051)「熱烈報名中」「115/10/05 ~ 115/12/06」；[116 年簡章](https://www.vtc.gov.tw/upload/news/NF202609151530590.pdf)前 4 次免費，第 5 次起酌收 20%，所列必考檢定自付；[自費附件](https://www.vtc.gov.tw/upload/news/NF202603131028550.pdf)一般民眾原則不逾 20% 且須有餘額；NT$50,556 屬 115 年同名課，附件明寫「116年度收費明細表將另行公告」。12/6 仍日期級，不填時刻；本班實收、餘額、檢定費未定。不新增政策事件，屬補證。
+- `wistron-compute-donation-third-cohort-2027h1`（有查無改）：具名第三屆公告列中研院及教授或研究員，[官網](https://garageplus.asia/wistronpower)資格區漏中研院，FAQ 仍要求教授；12/13 23:59 未變。同屆文字並存，不能猜實際受理。
+
+**探索：台灣未掛靠校園或創投的公益團隊。** [Google 非營利台灣資格](https://support.google.com/nonprofits/answer/3215869?hl=en&co=GENIE.CountryCode%3DTW)列 Social Association／Public Endowed Foundation，須 Goodstack 驗證；[Workspace](https://www.google.com/nonprofits/offerings/workspace/) 的 US$0 方案是 Workspace，未證 Vertex AI／Gemini API 贈額，排除新增；只有出現具名 Cloud 帳務福利才回查。[AWS Imagine Grant](https://aws.amazon.com/government-education/nonprofits/aws-imagine-grant-program/) 2026 已關、公布總部國不含台灣，重複 `aws-imagine-grant-ai-pathfinder-watch`，等新梯或新增地區。[Azure Nonprofits](https://www.microsoft.com/en-us/nonprofits/azure) 的 US$2,000／年重複 `azure-nonprofit-annual-two-k`；待 Microsoft 具名確認 Foundry Azure 計量 SKU 及台灣實扣，勿把 Marketplace 放進可抵預算。未驗到非正式公民團隊可直接申請的新增入口。
+
+**下輪按決策價值：**
+
+1. `grok-watch`、`cursor-watch`：每日追具名正式條款、主辦 `startups@x.ai` 的書面收件與費項答覆，查未募資台灣公司是否可送及指定 Grok Build 第一方用量、舊席位／新席位、第三方請求各在哪個帳戶扣。核准通知要有 Team Account、費項與效期。只有可讀的新公開表單、條款更新或主辦回覆再實查卡住的入口，不重試原 403；一般方案與教育方案按月。
+2. `gdg-devfest-taoyuan-2026-google-adk-workshop`：場次中若出現釋票或候補公告才更改收件；16:30 過後用主辦場次頁或社群公告結束每日追蹤，若有發放說明再補 Cloud Credits 面額與效期。
+3. `vac-vtc-ai-data-system-design-116-1`：12/6 查班號狀態，對 03-3321224 分機 701–703 核民眾餘額、116 年實收、檢定費和實際關表時刻。沒有具名新時刻，不改原日期精度。報名結束後移出每日佇列。
+4. `wistron-compute-donation-third-cohort-2027h1`：12/13 23:59 前只追主辦 `wen@epoch.org.tw`、第三屆 PDF／具名學研表單或 FAQ 修文；缺中研院非教授 PI、聘任證明與範本。其他穩定案按月；已結束案等新梯。
+
+R=3，均為實質局部；整筆核實、僅日期及整筆追查失敗皆 0；定向研究四個去重既有 ID，另三個探索候選不計 R。R／A／attempted 互斥，U=N−R，無移除，歷史 +2。主模型 `openai-codex/gpt-6.2-sol`；三個 omp `task` scout，兩份完成結果確認 `litellm/deepseek-flash-gmi:medium`，探索分支超時終止、主 agent 以官方三入口自行裁決。工具：`read`、`web_search`、curl、Python、Chrome Playwright、Git／GitHub CLI。未登入福利平台、申請、付款或安排背景工作。發布閘門：優先度重算、逐 ID 與 README 對帳、`make check`、`make check-ui`、實頁、同 SHA CI／Pages 與公開資料比對。
