@@ -10769,3 +10769,27 @@ R=4 皆實質局部；整筆核實、僅日期及整筆失敗皆 0。定向研�
 4. `wistron-compute-donation-third-cohort-2027h1`：12/13 23:59 前只追主辦 `wen@epoch.org.tw`、第三屆 PDF／具名學研表單或 FAQ 修文；缺中研院非教授 PI、聘任證明與範本。其他穩定案按月；已結束案等新梯。
 
 R=3，均為實質局部；整筆核實、僅日期及整筆追查失敗皆 0；定向研究四個去重既有 ID，另三個探索候選不計 R。R／A／attempted 互斥，U=N−R，無移除，歷史 +2。主模型 `openai-codex/gpt-6.2-sol`；三個 omp `task` scout，兩份完成結果確認 `litellm/deepseek-flash-gmi:medium`，探索分支超時終止、主 agent 以官方三入口自行裁決。工具：`read`、`web_search`、curl、Python、Chrome Playwright、Git／GitHub CLI。未登入福利平台、申請、付款或安排背景工作。發布閘門：優先度重算、逐 ID 與 README 對帳、`make check`、`make check-ui`、實頁、同 SHA CI／Pages 與公開資料比對。
+
+## 2026-12-05 06:07–06:12 Asia/Taipei｜N=1,321 · R=4 · A=0 · U=1,317 · attempted=0
+
+**主問題：**台灣個人開發者要在不付費的前提下續用 Devin Desktop／CLI 的 SWE-2 Flash Medium；促銷結束後，還能在 Free 額度內使用，還是一發請求就計費？舊卡同時寫「Free 可選 SWE-2 Flash Medium」與「免費窗口結束後 […] 依 token 計價」。初判是可選不等於免計量；另解為 Free 已納入基礎額度、付費標價只管超量，或該窗口已展延。分別查模型註記、達額文件與方案定價。
+
+**基準：**06:07:47，`main`／`origin/main`／遠端均 `867b0b4e757c2b0cb4a52e3ddc8bb9e4e0adc22a`，origin `RichardHan/ai-access-intelligence`。無 AGENTS.md、開放 PR、主線 ruleset 或起始鎖；保留未追蹤 `omp-maintenance-prompt.md`。06:09:16 同殼上鎖，四檔基準雜湊未變。Pages 自 `main` 根目錄發布；公開資料 blob 與起始 HEAD 相同，前一版 Frontend QA 47427514245、Pages 47427512740 成功。
+
+起始 1,101 機會／50 政策／170 觀察，3,391 歷史／1,240 ID。依佇列，非歷史狀態 1,154、`next_review_at` 到點 182、七日內期限 25、待重試 0；全庫含歷史 77 筆有已過的機器可讀期限。選案風險 557、與到複核點交集 101：25 筆七日期限、2 筆暫時不限量、106 筆狀態含 conflict／unverified／restrict、37 筆 REGION-LOCKED、458 筆摘要／帳務／風險／取消／資格等欄命中自動續扣、轉付費、加值、儲值、超額付費或英語同義詞的聯集；含否定句，只是篩選訊號。首來源國科會 22、AWS 17、Kaggle 16；723 項機會台灣資格 Unknown。優先逾複核的實際付費、資料存取及配合款風險；Grok、桃園 GDG、退輔會、GEO-AI、淡江和 PELE 已於前兩輪核，不重查；ILINK 已有近期截止／梯次核驗。
+
+- `devin-free-light-agent-quota`： [模型頁](https://docs.devin.ai/desktop/models)「SWE-2 Flash is free until December 4, 2026 at 18:00 UTC」及「SWE-2 Flash Medium is available on the Free plan」；標價是「token rates for extra usage」。[用量頁](https://docs.devin.ai/desktop/accounts/quota.md)「Free: Wait until your next daily or weekly reset」，加購列 Pro／Teams／Max；[定價](https://devin.ai/pricing)仍列 Free US$0 與輕量額度。故台北 12/5 02:00 後不再享免計量窗口，但合資格帳戶仍可在方案額度內使用 Medium，不是自動扣卡。無限僅對行內編輯與 Tab；SWE-2.1 至 12/8 PT 的 Desktop／CLI 窗不含 Ultrafast，也不承諾 Free 可選；Cloud Free mode 是另一權益。核模型選單、剩餘額度及重置，不把表列超量價寫成 Free 實扣。
+- `sloyd-guest-daily-plus-separated-pools`：[定價](https://www.sloyd.ai/pricing)「Billed yearly — $150 today」／「$500 today」，不再列黑五 US$120／360。Guest 改「A limited AI 3D generation allowance」，[Answers](https://www.sloyd.ai/sloyd-answers)仍「one AI 3D generation per day」；未證日池實際變更。付費進階圖像定價表列 w/Credits，Answers 仍稱不限量；Web 點數非 API 點數。Answers 稱可免權利金賣列印品，[條款 §6](https://www.sloyd.ai/terms-of-use)則「3D printing is allowed for personal use only」，商用須另議。新購依結帳及書面授權，不以公開價推舊單續費。
+- `tactiq-free-monthly-ten-transcripts-five-ai`：[會議額度](https://help.tactiq.io/en/articles/9530978-what-are-meeting-credits)「Waiting for your monthly reset doesn't unlock transcripts already in preview」；[封存說明](https://help.tactiq.io/en/articles/5504862-how-to-archive-transcripts-to-get-meeting-credits-back)「Only transcripts captured since your credits last refreshed return a credit」，封存 30 天自動刪除。不是曆月，也不能救已產生的超額預覽；重要會議前確認餘額，既有預覽需升級才能解鎖。[AI Help](https://help.tactiq.io/en/articles/9514873-how-tactiq-ai-credits-work)每場最多 1 點、依註冊日；[定價 FAQ](https://tactiq.io/buy)每次操作、月初重置，「既有稿可存取」未說包含超額預覽。未證統一政策或個人帳戶機制，不新增歷史。
+- `nstc-smart-health-industry-academia-consortium-grant`：[具名徵案](https://www.nstc.gov.tw/folksonomy/rfpDetail/103ba08e-132d-420a-a17b-650163a8beb7?l=ch)列隨到隨審、由學校或醫療機構送件；[附件](https://www.nstc.gov.tw/nstc/attachments/378e5ebf-2d8a-4bbb-9bbe-5a64ccaea808)用 curl／pdftotext 實讀，註 1「總經費=本會補助經費+企業配合款」，企業配合每年度至少 50%，設備、人事分別不逾配合款 60%、10%；參二「補助款以新臺幣 3 千萬元為上限，惟實際經費以本會核定為準」。撤掉「全額」、免費專區與折算美元效益，不改官方上限或申請狀態；系統之後仍需機構核章函送。修正舊卡，非政策變更。確切受理、年度與列支待核。
+
+**探索去向：**無校園或公司身分的公共圖書館讀者。[國資圖讀享AI](https://www.nlpi.edu.tw/StaticPage/readenjoyai)重複 `moe-library-aihub-seat-trial-free-paid-ai`；[11/30 法規公告](https://www.nlpi.edu.tw/Announcement/news?PageType=1&id=6a4b0f5a-a160-4223-9ec9-239bc96ed2ee)記 10/22 生效、仍限本館實體證，沒有解除與服務頁可用市圖證的分歧；等館方具名答覆市圖實體證能否直接預約，未重新入庫。[曉書](https://www.nlpi.edu.tw/StaticPage/ai-librarian)是館藏諮詢及趣味對話，不是自用模型帳戶、通用工作區或點數，若館方公布一般生成工具與使用規程再查。[林口長庚「AI易付卡」](https://www1.cgmh.org.tw/library/serv/myai168.html)須帶識別證至館內繳費，NT$100／1 萬點、兩年有效，面向同仁，排除此受眾；只在開放非同仁且有具名條款時回查。用名稱、主管機關、功能與入口比對兩份 JSON；未新增卡或觀察紀錄。
+
+**下輪按決策價值：**
+
+1. `devin-free-light-agent-quota`：日查模型說明至 SWE-2.1 窗口過後，重點是公開文件或 [Devin Support](https://devin.ai/support) 是否明列台灣個人 Free 可選 SWE-2.1、Flash Medium 扣哪個池及實際 Free 額度。無更新時不反覆讀首頁；不要操作實付。SWE-2.1 窗口結束後，Free 本身按月輪替。
+2. `sloyd-guest-daily-plus-separated-pools`：等 `support@sloyd.ai` 的商用列印書面授權、§6 改版或價格表與 Answers 一致；查 Guest 實際重置、付費圖像扣點、黑五舊單續費。`tactiq-free-monthly-ten-transcripts-five-ai`：等 `support@tactiq.io` 或具名更新釐清每次操作／每場及 Free 重置；若有個別帳戶，請持有人核 Plan Usage 和 Billing 的顯示，不提交會議資料。兩筆重大衝突按日追具名訊號。
+3. `nstc-smart-health-industry-academia-consortium-grant`：由校院研發／主計向公告產學處 (02)2737-7231 確認現行計畫類別可送、按哪一年度審與核定，並索雲端 GPU／第三方模型 API 的可列科目與憑證。一般按月、另遇年度公告或停收即查。
+4. `moe-library-aihub-seat-trial-free-paid-ai`：等國資圖讀享AI或服務空間須知明載市圖實體證毋須另核卡，並查看其他兩館是否公告圖像／簡報功能；不要靠登入頁推論。前輪 `wistron-compute-donation-third-cohort-2027h1` 的中研院非教授資格、深科技附件 H 與 Google AI 憑證衝突沿用既有入口。
+
+R=4 均實質局部；整筆核實、僅日期與整筆失敗皆 0；定向研究四個去重既有 ID，探索去重不計 R；R／A／attempted 互斥，U=N−R，無移除、歷史 +2。主模型 `openai-codex/gpt-6.2-sol`；三個 omp `task` 唯讀 scout，A 完整結果標 `litellm/deepseek-flash-gmi:medium`，B／C 超時回收工具紀錄後停止，主 agent 重讀決定性頁面及完成裁決。工具：`read`、`web_search`、curl、pdftotext、Python、Git／GitHub CLI；未登入福利平台、申請、付款或安排背景工作。發布閘門：優先度重算、逐 ID／README 對帳、`make check`、`make check-ui`、實際卡片／篩選、同 SHA CI／Pages 及公開內容核對。
