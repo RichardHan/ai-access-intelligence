@@ -10624,3 +10624,29 @@ R 為 10 個已實質更新的局部複核 ID，整筆核實、整筆追查失�
 5. 上輪 `claude-nonprofits`／AWS TechSoup／Claude Corps 與國科會 GPU 列支仍依上輪精確入口，不重讀相同靜態稿；維持需當期查證的 NIEA 付款界線及候補。
 
 R=5 均為局部且實質，無整筆核實、僅日期更新或整筆失敗。R／A／attempted 互斥，U=N−R，失敗若有會包含在 U；既有嘗試為 5 個去重 ID。新增 1 機會、0 政策、0 觀察；3 筆附日期或首次觀察的政策歷史事件，無刪除。主模型 `openai-codex/gpt-6.2-sol`；omp `task` 三個唯讀 scout 實為 `litellm/deepseek-flash-gmi:medium`，全數完成；使用 `read`、`web_search`、curl、Python／pdftotext、Chrome Playwright 及 Git/GitHub CLI。未登入活動、報名、付款或兌領。發布閘門為逐 ID 統計、`make check`、`make check-ui`、六張卡及免費／台灣／本輪篩選、同 SHA CI／Pages 與公開資料比對。
+
+## 2026-12-04 09:05–09:12 Asia/Taipei｜N=1,320 · R=5 · A=0 · U=1,315 · attempted=0
+
+起始 09:05:29：`main`、`origin/main`、遠端同為 `e2f93bd2d2cc5d51cb35ae3eb5c1f64a0907ead9`；origin 是 RichardHan/ai-access-intelligence。無 AGENTS、開放 PR、主線規則或現有鎖。保留未追蹤的 `omp-maintenance-prompt.md`；09:07:11 同殼上鎖，整合前 HEAD 及四維護檔雜湊未漂移。Pages 自 main 根目錄部署；基準公開 JSON blob 與本機相同，Frontend QA 47235756243、Pages 47235753859 成功。
+
+1,100 機會、50 政策、170 觀察；歷史 3,380 事件／1,239 ID。佇列口徑 1,158 筆未進歷史狀態、180 到複核點、28 七日內期限、0 待重試；全庫含歷史 71 筆有已過截止點。高風險 476，與到複核點交集 94：七日期限 28、暫時不限量 2、狀態含 conflict／unverified／restrict 106、REGION-LOCKED 37、費用／資格／取消／存取相關欄含自動扣續計費、加值、儲值或轉付費字樣 369 的聯集（含否定，僅為訊號）。首來源以國科會 22、AWS 17、Kaggle 16 居前；722 機會的台灣資格 Unknown。先查高風險及限時，再查兩筆 11/09 的 API 帳務。早班 Google Plus、電信、台大、ITSA 與公益雲額度不刷新；國科會列支、NIEA 候補及 SheerID 梯次依上一則交接。
+
+**主問題：**只能遠距的台灣服務業在職者要選補助實作課，12/4 的工研院餐飲班還收件且能只上線上嗎？舊卡稱「列 12/4 截止，未列時刻；線上報名須先登入，混成授課不代表可在表單選純線上」。暫判餐飲班仍可能受理，否則有另開班的零售路徑；替代解釋是總覽保留已停收連結，而「混成」只描述教學形式。用執行者班頁報名區、獨立梯次表單及政府總覽辨識，不用日期推停收鐘點。
+
+- `aocai-working-free-ai-courses-2026`（局部、實質，09:07–09:08）：[餐飲班](https://college.itri.org.tw/Lesson/LessonData/4665A6CA-82A0-4A6C-B2F7-28B2B11A6B9C)已顯示「報名截止」，正文仍寫「線上報名」、[政府總覽](https://serv.gcis.nat.gov.tw/AOCAI/courses/working)仍掛連結；以班頁報名區為準，實際關閉時刻未知。[零售表單](https://ievents.iii.org.tw/JoinPNew.aspx?t=0&id=3588)唯一有效參訓選項「線上參與」、應付 0，[簡章](https://ievents.iii.org.tw/EventS.aspx?t=0&id=3588)列 12/11 17:00、遴選後免費；是另一場，不是展延。臺北大安的頁首與正文、場次、總覽的臺中相衝，勿依頁首赴現場。[庫存班 2326100086](https://college.itri.org.tw/Lesson/LessonData/D71A55F2-5240-48E5-B144-73490E9A4AC1)「招生中」「報名截止日期：2026/12/06」，列為卡片下一個已核報名點；[市場班](https://college.itri.org.tw/Lesson/LessonData/05604949-128D-418E-8253-9A9482CB1448)另為 12/18，實體優先。工研院兩班未確認純遠距受理。
+- `moe-ilink-aiea-winter-2026-teacher-workshops`（局部、實質，09:10）：[官網](https://www.ilink-hss.org/AIEA)12/4 09:00 場於該鐘點後仍「報名中」，[公開表單](https://forms.gle/ViG5qCeBpJ3NL1K3A)內嵌 1204A/B、1205A/B 仍「參加」「不參加」。可見選項不等於仍收件；赴逢甲前先問名額。12/5 16:00 為公告課程結束，不是申請期限。頁面另列的 12/8 Meet 課是 `ntut-ai-teaching-modules-workshop-2026`；[北科大表單](https://forms.gle/gVDe8TW3Vw9wCoxv8)將付費使用經驗寫作「為宜」，不是門票，不以職稱選項推翻公文資格。
+- `microsoft-data-days-2026-free-exam-vouchers`（局部、實質，09:09–09:10）：[官方 FAQ](https://community.fabric.microsoft.com/kb/fbc_using_the_community/campaign-voucher-faq--support/5359758)「Voucher quantities are running low」「Submitting a request does not guarantee a voucher」「up to 2 weeks to arrive」。兌換是依私訊預約，不是應考；全額最晚 12/31（選較早者照原日）、半額 1/31，全額須先考練習 85%，但可先列已登記場次，仍須到兩場。現況及台灣資格待核，移除當成現行的 12/10 通用倒數與台灣實值估算，保留舊全額讀值與排除清單。全額短址與半額條款 HTTP 403；Get Certified、舊條款只剩通用介紹或空殼。FAQ 是局部成功；非已重核現行表單或變更生效日。
+- `agentql-trial-three-hundred-monthly-fifty-metered`（局部、實質，09:08）：[定價](https://www.agentql.com/pricing)仍列「no credit card required」只指 300 次試用，Starter 50 次／月，超額 US$0.02／次。[2026-04-21 生效條款](https://www.agentql.com/legal/terms-of-service)補 18 歲、內部業務用途、稅另計及線上續訂取消；是舊條款補讀，不是新改制。Starter 綁卡及台灣帳單待核，註冊止於 Clerk 帳戶頁。
+- `lemonfox-first-month-api-trial`（局部、實質，09:08–09:11）：[首頁](https://www.lemonfox.ai/)仍列「1 month for free」及 US$5／月含 10M；[1/29 官方轉錄指南](https://www.lemonfox.ai/blog/getting-api-key)稱 30 小時用完「new API calls will return an error」，「add a payment method」後切「pay-as-you-go plan」。[條款 §5](https://www.lemonfox.ai/terms)列兩種計費，[註冊](https://www.lemonfox.ai/signup)未見卡號欄，不證試用啟用免卡。可能是可選帳務，也可能指南和結帳未同步；沒實測，不保證硬停或月繳轉正。出版日不是政策生效日。
+- `ncu-nstc-robotics-talent-training-2026`（局部核對、無資料變更，09:10）：[校方](https://www.caic.ncu.edu.tw/robot-training/)及[表單](https://forms.gle/BTVF7vSzagMeCJFz9)仍列 12/4 17:00、20 人；仍無書審文件上傳欄，聯絡信箱非已確認交件入口。沿用前日證據與排程。
+
+**探索去向（零新增）：**勞發署 [FAQ](https://ojt.wda.gov.tw/QA)與[172037](https://ojt.wda.gov.tw/ClassSearch/Detail?OCID=172037&plantype=1)是既有 `taiwan-industry-talent-investment-ai-courses-2026`（`wda-ipt-ai-course-tuition-subsidy` 已併入）；樣本已停收、實體、先繳 NT$8,200，不能當遠距替代。[中小網大](https://smelearning.sme.gov.tw/classes_zone.php?zid=45)及[服務業財務課](https://smelearning.sme.gov.tw/class.php?course=18791)是既有 `smelearning-ai-zone-224-free-ai-courses` 的自學替代，非企業專案或同步班；讀到目錄 225 門，不為數字刷新。商研院 [12/24 B2B 班](https://edu.cdri.org.tw/xccourseapply/cont?xsmsid=0Q111362491633201815&sid=0Q124361408635798746)同 AOCAI，另明列待業者可參訓且實體優先；缺截止、收件及全程線上選項，等具名班表，不開新卡。資策會 3585／3588 已在母案，未見另個公開遠距補助入口。
+
+**下輪依決策價值：**
+
+1. `aocai-working-free-ai-courses-2026`：期限內日查 [3588 表單](https://ievents.iii.org.tw/JoinPNew.aspx?t=0&id=3588)，找停收、地點更正、線上簽到與結訓正式規則。12/6 前先查庫存班入口及官方聯絡窗口；依各班實際截止換母案最近日期。餐飲班僅在重開或候補訊號再查；不要重讀保留舊連結的總覽當受理證明。
+2. `microsoft-data-days-2026-free-exam-vouchers`：次日換 [Fabric FAQ](https://community.fabric.microsoft.com/kb/fbc_using_the_community/campaign-voucher-faq--support/5359758)所列主辦支援公告或具名台灣答覆。遇現行條款可讀、明示券發完或停止新申請才更新；暫按日查，不重讀既知頁框。
+3. `moe-ilink-aiea-winter-2026-teacher-workshops`、`ncu-nstc-robotics-talent-training-2026`：分別在 12/5 最後場或 12/4 17:00 名義截止前後查看主辦的候補、延後、書審上傳說明或表單關閉。場期過後只在加場、延時或新梯次重查。
+4. `lemonfox-first-month-api-trial`／`agentql-trial-three-hundred-monthly-fifty-metered`：按月；公開 Paddle／Starter 帳務、具名支援答覆或自願提供的去識別化結帳能區分綁卡、硬停與稅費時提前。勞發署只跟新的、顯示遠距且仍收件的具名班。
+
+R=5（局部且實質），整筆核實、僅日期更新、整筆失敗 0；另有一筆定向既有核對未改資料，探索重複不進批次。R／A／attempted 互斥，U=N−R，含未完成與未入批既有 ID。一筆首見有證的歷史事件，無刪除。主模型 `openai-codex/gpt-6.2-sol`；omp `task` 三個唯讀 `scout` 均完成，回報 `litellm/deepseek-flash-gmi:medium`。使用 `read`、`web_search`、curl、Python、Chrome Playwright、Git/GitHub CLI。未登入福利平台、填表、付款或兌領。發布閘門為逐 ID／README 統計、優先度重算、`make check`、`make check-ui`、改動卡片及篩選實頁、同 SHA CI／Pages 與公開 JSON 對照。
