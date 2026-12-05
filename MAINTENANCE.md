@@ -11107,3 +11107,19 @@ R=5 均有實質變更；全筆、僅維護日期、整筆追查失敗、新增�
 3. algolia-startups：月輪替或待具名申請表復現／條款版本修正；由 startups@algolia.com 問滿七年、優惠碼、續用前是否要求付款方式與台灣帳單。cerebras-trial 等 Console Limits 公告、Qwen 暫調到期或 inference-billing@cerebras.net 公開付款說明；不為驗證加卡。
 
 **口徑／發布閘門：**四個既有到期 ID 做有範圍的研究，三筆有實質資料修訂並列 R，另 Fireflies 只交接且屬 U。全筆、僅日期、整筆失敗、刪除及新增均 0；U=N−R，attempted 專指整筆失敗（屬 U，與 R/A 不重疊），不等同已查既有 ID。歷史 +1 不是政策卡。OMP task 三個唯讀 scout（litellm/deepseek-flash-gmi:medium），主模型 openai-codex/gpt-6.2-sol；三分支已結束，未採無卡必停或成大仍接件的推論。未登入研究服務、送件或付款。發布前跑逐 ID 對帳、評分、make check、make check-ui、代表卡片；發布後核對同提交 CI／Pages 及公開資料內容。
+
+## 2026-12-05 21:48–21:54 Asia/Taipei｜N=1,326 · R=1 · A=0 · U=1,325 · attempted=0
+
+**主問題：**台灣學生要選 Diffbot 免費資料 API，Students 是普通 Free 的宣傳還是另一方案？研究前暫判可能需另審並有不同額度；另一解釋是同一 Free 改名。舊卡原句「Free每月10,000共享credits、每分鐘5請求」且 Students 僅列未知。定價 FAQ「Diffbot for Students gives students and academic researchers Startup-tier access free of charge」及[學生頁](https://www.diffbot.com/resources/students)的獨立表單支持另一條申請途徑；但學生頁未列額度，不能把一般付費 Startup 的 250,000 點當作學生保證。
+
+**基準與選案：**21:48:50 台北時間起始 main／origin/main／遠端同為 `ffab36640a186b7b2132d5773af7ea7db7c2defb`，無開放 PR，保留未追蹤 `omp-maintenance-prompt.md`；21:50:04 取得回合鎖。Pages 自 main 根目錄發布；上一版 QA 47513786660／Pages 47513786130 成功。全庫 1,326 筆、歷史 3,404；全庫 next_review_at 嚴格到期 201。選案風險口徑：不限量、明列官方衝突或費用註記含自動扣款／續訂，共 86，與到期交集 43；含歷史與否定文字，僅用於選案。官方 queue 另依可行動狀態統計逾期 147、七日內截止 25（2 冷卻）。首來源 NSTC 22、AWS 17、Kaggle 16；學生 API 的個別資格與額度是本輪缺口。Reducto、Cerebras、Algolia 最近已核，未重查。
+
+**裁決：**`diffbot-free-monthly-tenk-shared-api-credits` 局部核實並實質修訂。Free [定價](https://www.diffbot.com/pricing)寫 10,000 credits／月、免卡、達額或限速 429；[限速文件](https://www.diffbot.com/docs/rate-limits)另列 5 calls／分鐘、NLP 500 calls／月及 DQL 400 entities／月，單一點數池不能視為無個別上限。[一般條款](https://www.diffbot.com/company/terms)仍要求付款資料，與 Free 定價不同，保留衝突。學生頁要求「Active student in college/university, or higher program」且滿 16 歲；[申請表](https://forms.gle/oj551BBuTLAvujmQ9)第一頁要求學校信箱、學校與城市國家，非學校信箱「may delay or disqualify your application」，表單又列高中及學術研究者；學生頁與表單適用範圍不完全一致。[付費入口](https://app.diffbot.com/plans/KG10/signup/)明寫「You will be billed $299 monthly」，不是學生表單。學生頁聲稱整套產品免費且表單列 Crawl，但一般 Startup 速率表對 Crawl 列 n/a；學生實際功能及超額是否扣費未解。官方未正面確認台灣資格，不以可填國家推論可核准。已知較早有學生方案，本次是補證，不宣稱政策在本輪生效；歷史不新增。
+
+**探索去向：**以台灣學生／學研開發者為缺口；Diffbot Students 是不同申請路徑但本輪整合進已列此疑問的既有卡，避免在學生額度、地域及帳務尚未釐清前製造一張看似已確認的獨立卡。Wiro 學生方案已有 `wiro-student-200-credit`，不重複。AWS Student Rewards、Codex 學生計畫的既有記錄有地域限制，不由服務可用性推論台灣優惠。未登入、送件或付款。
+
+**另查未改卡：**`tenbin-free-standard-trial-separate` 官方[企業 FAQ](https://help.tenbin.ai/biz/faq/)稱個人事業主亦可用 Standard／Biz，帳號分離不等於排除個體戶；[個人 FAQ](https://help.tenbin.ai/faq/)稱 Lite 停止新申請、舊戶續用，未確認停止生效日；80 點仍標 2026 年 10 月時點。`traversaal-olive-startup-twelve-months` [新創頁](https://traversaal.ai/startup)100 API calls／月與[一般方案](https://traversaal.ai/olive)Community 50 queries／月、Pro 250 queries／月單位不能互換，Full platform access 是否含 Pro 功能未知。兩筆未完成整筆裁決，只留交接、不計 R，不刷新核實時間。
+
+**下一輪依價值：**①`diffbot-free-monthly-tenk-shared-api-credits`：向學生頁所列 jerome@diffbot.com 或 sales@diffbot.com 詢問台灣學校、在學／高中與研究者資格、學生實際點數、Crawl、需卡及超額是否收費；取得具名答覆或學生條款更新時再判定是否獨立建卡，重大帳務疑義每日追蹤。②`tenbin-free-standard-trial-separate`：查企業 FAQ 的 Biz 轉 Standard 是否即扣、同卡與邀請席次，並向官方確認台灣與 Lite 停止日；新條款或下次月輪替觸發。③`traversaal-olive-startup-twelve-months`：向 support@traversaal.ai 確認 API call 與 query、Pro 功能及期滿／超額，月輪替或具名答覆觸發。④前輪 Fireflies 的共享／重置衝突與 Reducto 無卡超額仍待書面答覆，遵循前輪入口；已結束活動待新訊號。
+
+**口徑：**按 ID 去重，既有 3 筆有研究，R=1 為局部且實質、其餘 2 筆只交接；全筆核實、僅日期、整筆失敗 attempted、新增及刪除均 0，U=N−R=1,325，attempted 若有則屬 U。三個 omp task 唯讀 scout 均完成，模型 `litellm/deepseek-flash-gmi:medium`；主模型 `openai-codex/gpt-6.1-terra`。未登入研究服務、未送件或付款。
