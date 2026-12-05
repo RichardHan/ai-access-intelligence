@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-05T15:13:05+08:00",
-  "scope": "2026-12-05 15:06–2026-12-05 15:13 Asia/Taipei：局部複核 3 筆、新增 0 筆、整筆追查失敗 0 筆；其餘 1,322 筆既有紀錄未完成本輪複核。Weaviate Free 閒置會刪庫；OpenRouter 付費備援會計費；光華高工 AI 探險營報到時段有衝突。",
+  "updated_at": "2026-12-05T16:11:29+08:00",
+  "scope": "2026-12-05 16:06–2026-12-05 16:11 Asia/Taipei：局部複核 3 筆、新增 0 筆、整筆追查失敗 0 筆；其餘 1,322 筆既有紀錄未完成本輪複核。Agents API 沙箱不收回合間閒置運算費，按分鐘條件另查；高科大職訓須先繳自付額；逢甲 iLink 冬季工作坊已過原定時段。",
   "offers": [
     {
       "id": "wda-hualien-python-langchain-pretraining-167459",
@@ -13853,7 +13853,7 @@
     {
       "id": "openai-agents-api-public-beta-no-harness-fee",
       "title": "OpenAI Agents API公開Beta：不另收harness費，模型工具沙箱照價",
-      "summary": "Agents API 公開 Beta 向開發者提供受管 harness；官方公告仍寫「no additional fees for using the Agents API」，但模型 tokens、工具與 OpenAI 託管沙箱按標準價計費。定價文件另載 container 以「per 20-minute session per container」計價（1GB $0.03／4GB $0.12／16GB $0.48／64GB $1.92），且「Eligible container sessions will be billed by the minute, with a 5-minute minimum per session」。台灣在官方 supported countries 清單內。這不是免費 API 贈額。",
+      "summary": "OpenAI Agents API 公開 Beta 不另收 harness 費，模型、工具與託管沙箱照價。官方 2026-10-09 公告明列回合間閒置不收沙箱運算費；預熱在掛接 session 前也免費。定價仍以每容器 20 分鐘 session 列價，僅符合條件的 session 改按分鐘、最低 5 分鐘；不要假定自己的 Agents API 專案符合。台灣在 API 支援清單，這不是免費 API 額度。",
       "record_type": "opportunity",
       "status": "active_verified",
       "verification": "Official",
@@ -13878,17 +13878,17 @@
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
-      "verified_at": "2026-11-23T09:15:00+08:00",
+      "verified_at": "2026-12-05T16:10:51+08:00",
       "discovered_at": "2026-10-31T17:11:14+08:00",
       "announcement_at": "2026-09-10",
-      "review_cadence": "monthly",
-      "next_review_at": "2026-11-30T17:11:14+08:00",
+      "review_cadence": "daily",
+      "next_review_at": "2026-12-06T16:00:00+08:00",
       "priority_score": 19.3,
       "priority_tier": "S",
       "priority_note": "官方來源·已核實列明主張·費用未知·台灣Yes·時間未知",
-      "cancellation": "用量計費資源應依平台設定停止；未實測session與sandbox釋放或帳單。",
+      "cancellation": "官方沙箱指南建議用完刪除 session 以請求清理；關閉事件串流不會取消 session。未實測資源釋放或帳單。",
       "usable_duration": "public beta；未公開本次查核可確認的GA或Beta截止日期。",
-      "access_risk": "沒有平台或 harness 費，但沒有免費額度：模型、工具與沙箱 container 都按標準價計費，container 以分鐘計、每 session 最低 5 分鐘。Beta 隨時可能變更費制；台灣可用但需可計費帳戶。",
+      "access_risk": "預算先用標準 container 列價估算，不當成整筆帳單上限，也不先扣除未證的分鐘優惠。開啟託管沙箱前，以專案的成本明細或 OpenAI 書面答覆核對容器尺寸、計費單位及最低用量；模型、工具及第三方資源另算。",
       "eligibility": {
         "service_availability": "2026-09-10公告稱public beta available to all developers；現行overview與quickstart可讀。",
         "account_eligibility": "OpenAI Platform專案的application API key，須api.agents.read、api.agents.write及api.responses.write；請求需OpenAI-Beta: agents=v1（SDK自加）。",
@@ -13898,26 +13898,27 @@
         "taiwan_note": "Yes依官方API支援清單Taiwan及Beta對所有開發者公告；仍須帳戶、權限、模型與計費條件。"
       },
       "unknowns": [
-        "實際沙箱 session 的啟動與閒置計費結果",
+        "按分鐘計費的 eligible 判定條件、是否涵蓋指定 Agents API 開發者專案、5 分鐘最低計量如何套至多回合，以及超過單一列價區間如何計費",
         "Beta 結束日期與 GA 後費制",
         "台灣帳戶付款與速率限制實測",
         "未查官方法律監管來源"
       ],
-      "verification_scope": "2026-11-23 09:10 實讀 OpenAI Agents API 公告、Overview 與支援國家名單：公開 Beta 免收 harness 費，依模型與工具呼叫照價計費，支援國家包含 Taiwan。",
+      "verification_scope": "2026-12-05 台北時間局部複核：公開 Beta 無額外 harness 費、API 台灣服務支援、沙箱尺寸與費率基準、回合間閒置與預熱計費、分鐘條件。未登入、呼叫 API 或核個別帳單；key 權限沿用前查。",
+      "cost_note": "標準 Containers 列價每容器每 20 分鐘 session：1 GB US$0.03、4 GB US$0.12、16 GB US$0.48、64 GB US$1.92。Agents API 專頁只列 1／4（預設）／16 GB，不能用通用 64 GB 格推定可選。通用 changelog 自 2026-06-02 僅改符合條件的 session 為按分鐘，最低 5 分鐘且每分鐘費率不變；沒有公開判準證明本專案適用。",
       "sources": [
         {
           "url": "https://openai.com/index/introducing-the-agents-api/",
           "scope": "公開Beta及無額外harness費",
           "evidence": "2026-09-10公告：Agents API available in public beta to all developers；no additional fees for using the Agents API，只付tokens與tools費。",
           "accessed_time_range": "2026-10-31T17:08:00+08:00–2026-10-31T17:11:14+08:00",
-          "accessed_at": "2026-11-23T09:15:00+08:00"
+          "accessed_at": "2026-12-05T16:07:53+08:00"
         },
         {
           "url": "https://developers.openai.com/api/docs/guides/agents-api/overview",
           "scope": "底層模型、工具及沙箱計費",
           "evidence": "Pricing明列模型使用按API rates，OpenAI tools按standard rates，OpenAI-hosted sandboxes按standard container rates。",
           "accessed_time_range": "2026-10-31T17:08:00+08:00–2026-10-31T17:11:14+08:00",
-          "accessed_at": "2026-11-23T09:15:00+08:00"
+          "accessed_at": "2026-12-05T16:07:53+08:00"
         },
         {
           "url": "https://developers.openai.com/api/docs/guides/agents-api/quickstart",
@@ -13935,15 +13936,33 @@
         },
         {
           "url": "https://developers.openai.com/api/docs/pricing.md",
-          "scope": "container 計價粒度（2026-11-10 重讀）",
-          "evidence": "2026-11-10 07:19 實讀：「1 GB $0.03, 4 GB $0.12, 16 GB $0.48, 64 GB $1.92 per 20-minute session per container」；「Eligible container sessions will be billed by the minute, with a 5-minute minimum per session」。",
-          "accessed_at": "2026-11-23T09:15:00+08:00"
+          "scope": "API 定價：標準 session 列價和有條件的分鐘計費",
+          "evidence": "Containers 列 Hosted Shell and Code Interpreter：「1 GB $0.03, 4 GB $0.12, 16 GB $0.48, 64 GB $1.92 per 20-minute session per container」。另註「Eligible container sessions will be billed by the minute, with a 5-minute minimum per session」；未定義 eligible。較早紀錄：2026-11-10 07:19 與 11/23 亦見該列價和註腳。",
+          "accessed_at": "2026-12-05T16:07:53+08:00"
         },
         {
           "url": "https://developers.openai.com/api/docs/supported-countries.md",
-          "scope": "台灣是否在支援國家（2026-11-10 重讀）",
-          "evidence": "2026-11-10 07:19 實讀：清單逐字列「- Taiwan」。",
-          "accessed_at": "2026-11-23T09:15:00+08:00"
+          "scope": "API 服務支援地區，不證個別專案或付款",
+          "evidence": "API 清單列「- Taiwan」；較早紀錄：2026-11-10 07:19 與 11/23 同見 Taiwan。",
+          "accessed_at": "2026-12-05T16:08:12+08:00"
+        },
+        {
+          "url": "https://developers.openai.com/api/docs/changelog.md",
+          "scope": "通用容器分鐘計費與 Agents API 託管沙箱閒置計費的不同變更",
+          "evidence": "2026-06-02：「eligible container sessions will be billed per minute with a 5-minute minimum, instead of being billed at the full 20-minute session rate」；「The underlying per-minute rate will remain the same」。2026-10-09，API: v1/agents：「OpenAI-hosted sandbox compute is now billed during active turns. You no longer pay for idle time between turns.」兩條都未列時區或精確時刻。",
+          "accessed_at": "2026-12-05T16:10:51+08:00"
+        },
+        {
+          "url": "https://developers.openai.com/api/docs/guides/agents-api/environments/openai-hosted.md",
+          "scope": "Agents API 託管沙箱規格、費率對應及清理",
+          "evidence": "「Defaults to medium」；small 1 GB、medium 4 GB、large 16 GB。「OpenAI-hosted sandboxes use standard container rates. Model usage is billed separately」；「Closing an event stream does not cancel the task」。",
+          "accessed_at": "2026-12-05T16:08:12+08:00"
+        },
+        {
+          "url": "https://developers.openai.com/api/docs/guides/agents-api/environments/prewarmed.md",
+          "scope": "掛接 session 前的預熱例外",
+          "evidence": "「Pre-warming a sandbox is free, including container usage before attachment. Unattached pre-warmed sandboxes expire after 5 minutes.」掛接後標準定價適用；這 5 分鐘是未掛接環境效期，不是計費最低分鐘數。",
+          "accessed_at": "2026-12-05T16:08:23+08:00"
         }
       ]
     },
@@ -90476,9 +90495,9 @@
     {
       "id": "moe-ilink-aiea-winter-2026-teacher-workshops",
       "title": "教育部 iLink AIEA 冬季教師 AI 工作坊｜逢甲 12/4、12/5 四場",
-      "summary": "逢甲冬季教師 AI 工作坊最後一場原列 12/5 13:00–16:00。12/5 09:00 場已到開課時點，官網仍掛「報名中」；表單上限 40 名、iLink 團隊優先，沒證明還收件。未獲確認不要直接赴場；大專教師可另查北科大 12/8 線上研習，報名至 12/7 11:00，兩者是不同場次。",
+      "summary": "逢甲冬季教師 AI 工作坊已過原定時段，最後一場為 2026-12-05 13:00–16:00（台北）。主辦頁仍掛「報名中」，共用表單也仍可開啟，不代表可補報或候補；未證延期或實際舉行。大專教師可另查北科大 12/8 線上場（公告報名至 12/7 11:00）；AIEA 認證送審仍另依主辦規則。",
       "record_type": "opportunity",
-      "status": "conditional",
+      "status": "expired",
       "verification": "Official",
       "legal_status": "not_verified",
       "categories": [
@@ -90505,14 +90524,14 @@
       "cancellation": "未載取消規則；報名系統要求逐場報名並簽到簽退，缺席不會累計修課紀錄。",
       "usable_duration": "12/4、12/5 各 09:00–12:00、13:00–16:00（台北）。認證自核發起分別為 3 年及 4 年。",
       "access_risk": "表單寫報名人數上限 40 名，未說明計算單位。iLink 團隊優先。認證須另交專案並通過外審。",
-      "verified_at": "2026-12-05T11:09:06+08:00",
+      "verified_at": "2026-12-05T16:09:06+08:00",
       "discovered_at": "2026-11-11T01:42:00+08:00",
       "announcement_at": null,
-      "review_cadence": "daily",
-      "next_review_at": "2026-12-05T15:30:00+08:00",
+      "review_cadence": "on_new_signal",
+      "next_review_at": null,
       "deadline_at": null,
       "eligibility": {
-        "service_availability": "逢甲大學四場為實體工作坊；表單參加選項會留在已到開課時點的場次。受理、候補與席次須問主辦。",
+        "service_availability": "本卡是逢甲 12/4、12/5 實體四場；已過原定時段。北科大線上場與 AIEA 認證送審是不同入口。",
         "account_eligibility": "全國各級大專院校教師、助理、學生及社會大眾；課程也開放非 iLink 計畫之教師、助理、研究生。每門課須透過報名系統報名並簽到簽退。",
         "billing_country": "課費及認證費未公布。選購午餐以新臺幣現金支付。",
         "identity_residency": "台灣實體活動（台中逢甲大學），未列國籍限制。",
@@ -90524,26 +90543,26 @@
         "各場次停收時刻與非 iLink 申請者實際錄取順位",
         "是否提供線上替代及外審實際時程"
       ],
-      "verification_scope": "2026-12-05 台北時間局部複核：官網場次、已到開課時間仍顯示報名中、表單首頁與另列的北科大線上場。未送件，未確認後端受理、現場席次、認證費或實際舉行。",
+      "verification_scope": "2026-12-05 台北時間局部複核：最後一場原排時段已過、官網報名標籤與共用表單仍可開，另有北科大線上場及認證送審；未確認後端受理、延期、現場是否舉行或費用。",
       "sources": [
         {
           "url": "https://www.ilink-hss.org/AIEA",
           "scope": "逢甲時程及報名標籤；另列北科大線上梯",
-          "evidence": "12/5 上午「判斷力課堂(上)」排 09:00–12:00，查閱時已開課時段，仍顯示「(報名中)」；下午原排 13:00–16:00。同頁另列北科大 12/8 Google Meet 場，「報名時間自即日起至12/07（一）上午11:00止」。較早紀錄：12/4 上午及部分 11 月已過場次也保留報名標籤。",
-          "accessed_at": "2026-12-05T11:09:06+08:00",
+          "evidence": "「判斷力課堂(下)」逐字列「2026年12月05日（六）」「時間：13：00-16：00」，已過該時段仍掛「(報名中)」，未見展延。同頁另列北科大 12/8 場「報名時間自即日起至12/07（一）上午11:00止」及「認證審核申請（隨到隨審）」。較早紀錄：12/5 上午 09:00–12:00 場進行時段仍掛報名中，12/4 及部分已過 11 月場也保留標籤。",
+          "accessed_at": "2026-12-05T16:09:06+08:00",
           "label": "教育部 iLink AIEA"
         },
         {
           "url": "https://forms.gle/ViG5qCeBpJ3NL1K3A",
           "scope": "公開表單的場次選項與上限，非後端受理狀態",
-          "evidence": "首頁仍列「報名人數：上限40名」「以『iLink計畫團隊』優先報名，額滿即止」，並有非計畫選項及「繼續」；不等於確認收件。較早紀錄（12/4）：嵌入的四場仍列參加／不參加；11/29 曾見 11 月場額滿、代訂午餐 NT$120。",
-          "accessed_at": "2026-12-05T11:09:06+08:00",
+          "evidence": "最後原定時段後表單首頁仍可開，仍列「報名人數：上限40名」「以『iLink計畫團隊』優先報名，額滿即止」與「繼續」，沒有證實後端受理。較早紀錄：12/5 上午非計畫選項仍在；12/4 嵌入四場仍列參加／不參加；11/29 曾見 11 月場額滿、代訂午餐 NT$120。",
+          "accessed_at": "2026-12-05T16:09:06+08:00",
           "label": "主辦冬季工作坊表單"
         }
       ],
-      "priority_score": 15.6,
-      "priority_tier": "S",
-      "priority_note": "官方來源·需符合條件·費用未知·台灣Yes·時間未知·有資格門檻",
+      "priority_score": 12.9,
+      "priority_tier": "D",
+      "priority_note": "官方來源·優惠已到期·費用未知·台灣Yes·時間未知·有資格門檻",
       "expires_at": "2026-12-05T16:00:00+08:00"
     },
     {
@@ -111967,33 +111986,39 @@
       "quota_classification": "HIGH BUT LIMITED",
       "limited_confirmed": true,
       "announcement_at": null,
-      "verified_at": "2026-11-29T11:08:57+08:00",
+      "verified_at": "2026-12-05T16:09:06+08:00",
       "discovered_at": "2026-11-29T11:08:57+08:00",
       "review_cadence": "daily",
-      "next_review_at": "2026-11-30T11:00:00+08:00",
-      "verification_scope": "2026-11-29 台北時間局部複核。核對勞動部班別、招生簡章及校方公告的日期、時數、名額、資格、費用及補助。個別收件與即時席次待核。",
+      "next_review_at": "2026-12-06T16:00:00+08:00",
+      "verification_scope": "2026-12-05 台北時間局部複核：勞動部班別報名日與資格、簡章先繳／甄試、校方學習獎勵、計畫條文第八點兵役例外。未登入或送件，未核即時席次、個別資格或截止時刻。",
       "sources": [
         {
           "url": "https://ttms.etraining.gov.tw/eYVTR/YipClassApply/Detail?UUID=A027053AD460459A8530AB5CEAA65203",
           "scope": "勞動部青年職訓資源網課程明細",
-          "evidence": "12/25 截止、12/26 甄試。12/28 至 2027/3/3，上課 240 小時，預計 35 人，總費 NT$65,000、學員自付 NT$10,000。",
-          "accessed_at": "2026-11-29T11:08:57+08:00"
+          "evidence": "仍列「115/07/01 ～ 115/12/25」、12/26 甄試、12/28 報到，240 小時、預計 35 人、NT$65,000（自付 NT$10,000）。「請先登入台灣就業通會員後再提出申請」；35 人非即時席次，日期無鐘點。較早紀錄：11/29 日期、時數、費用相同。",
+          "accessed_at": "2026-12-05T16:08:12+08:00"
         },
         {
           "url": "https://elite.taiwanjobs.gov.tw/Files/2a6c477e-b49d-4d96-9a92-340213d1f7d3.pdf",
           "scope": "計畫招生簡章",
-          "evidence": "自費生 NT$65,000；計畫生先繳 NT$10,000。符合到課、結訓與就業保險條件後，可於結訓次日起 120 日內申請自付額補助。考照費未含。",
-          "accessed_at": "2026-11-29T11:08:57+08:00"
+          "evidence": "11-11 至 11-12：計畫生「需先繳交 1 萬元」，自費 NT$65,000 且「經本單位通知錄取後，始得繳納費用」。12/26 電訪、12/27 簡訊或 Email 通知；缺席達總時數 10% 無法領學習獎勵，自付額補助則分開看「2/3 以上」、結訓證書、90 日就保及 120 日申請。考照另計。較早紀錄：11/29 同見費用與訓後申請條件。",
+          "accessed_at": "2026-12-05T16:08:12+08:00"
         },
         {
           "url": "https://educationcenter.nkust.edu.tw/p/406-1205-108600,r11.php?Lang=zh-tw",
           "scope": "高科大招生及青年獎勵說明",
-          "evidence": "校方將 AI 與數據分析列出獨立班別，另說明有條件的學習獎勵每月最高 NT$8,000、合計最高 NT$16,000。",
-          "accessed_at": "2026-11-29T11:08:57+08:00"
+          "evidence": "AI 與數據分析為獨立班別，學習獎勵每月最高 NT$8,000、合計最高 NT$16,000。列符合計畫的應屆畢業生及進修部學生，排除日間部在學生、在職勞工等，個案以審核為準。較早紀錄：11/29 同見班別及獎勵金額。",
+          "accessed_at": "2026-12-05T16:08:12+08:00"
+        },
+        {
+          "url": "https://ttms.etraining.gov.tw/eYVTR/ePlaninfo/Index16?type=7",
+          "scope": "產業新尖兵通用計畫條文：訓字保及自付額補助兵役例外",
+          "evidence": "參訓對象列勞保限制「不含訓字保」。第八點另有「因服兵役致未能參加就業保險」：結訓次日起 120 日內上傳兵役證明等申請改自退役次日起計算，退役次日起 120 日內再上傳存摺等文件；須經分署審查。",
+          "accessed_at": "2026-12-05T16:09:06+08:00"
         }
       ],
       "title": "高科大產業新尖兵 AI 應用與數據分析師第 01 期｜12/25 截止",
-      "summary": "高科大建工校區產業新尖兵班，12/25 截止、12/26 電訪甄試。12/28 至 2027/3/3 共 240 小時，預計 35 人。計畫生為 15–29 歲本國籍待業青年，先繳 NT$10,000，符合結訓與就保條件可申請自付額補助。一般自費 NT$65,000，考照另計。",
+      "summary": "高科大建工校區 AI 職訓班，公告 12/25 截止、12/26 電訪、12/27 通知，35 人為預計名額。15–29 歲本國籍待業計畫生先繳 NT$10,000，結訓後符合到課及就保等規則才可申請補助；因服兵役無法及時投保，有文件與期限條件的例外。自費 NT$65,000，錄取後繳，考照另計；報名前先問收件與席次。",
       "deadline_at": "2026-12-25",
       "categories": [
         "VALUE-DEAL",
@@ -112006,19 +112031,19 @@
       "usage_type": "實體 AI 職訓名額",
       "quota_details": "預計 35 人。校方列學習獎勵每月最高 NT$8,000、合計最高 NT$16,000，依規則核發。",
       "usable_duration": "2026/12/28 至 2027/3/3，合計 240 小時。高科大建工校區日間訓練。",
-      "cost_note": "自費 NT$65,000，計畫生先繳 NT$10,000，考照另計。美元換算未列。",
-      "access_risk": "自付額補助須出席達三分之二、取得結訓證書且於結訓次日起 90 日內依法投保就業保險，120 日內申請。",
+      "cost_note": "計畫生先繳 NT$10,000，簡章未列繳費時點；自費 NT$65,000，錄取後繳。考照另計，美元換算未列。",
+      "access_risk": "自付額補助須出席至少三分之二及取得結訓證書，原則上結訓次日起 90 日內投保就保、120 日內申請。因服兵役無法投保者須在結訓次日起 120 日內附證申請改自退役次日起算，退役次日起 120 日內再交存摺等文件；不是自動展延。青年學習獎勵另受缺席達總時數 10% 即不發的限制。",
       "eligibility": {
         "service_availability": "高科大建工校區實體班，須經電訪甄試。",
         "account_eligibility": "計畫生須符合台灣就業通及課前評估要求。課程要求國中以上；校方另列自費管道。",
         "billing_country": "以新臺幣支付，計畫生自付額與自費生全額各依簡章。",
-        "identity_residency": "補助限 15–29 歲本國籍待業青年，訓練期間須維持計畫定義的待業身分。",
+        "identity_residency": "補助限開訓日 15–29 歲本國籍待業青年；訓練期間須維持資格，計畫排除日間部在學、在職或自營等，勞保限制不含訓字保。應屆畢業生與符合資格進修部學生依個案審核。",
         "terms_restrictions": "自付額補助與學習獎勵各有規則，個別核准結果依主管機關。",
         "taiwan_note": "Yes：符合本國籍、年齡、待業及甄試條件者可申請計畫班。"
       },
       "unknowns": [
         "實際受理、剩餘席次與 12/25 精確截止時刻",
-        "個別補助核准、考照費及課程工具費"
+        "計畫生繳費時點、個別身分或補助核准、考照費及課程工具費"
       ],
       "priority_score": 18.8,
       "priority_tier": "S",
@@ -113540,24 +113565,24 @@
       "priority_note": "非機會紀錄（政策/待覆核），未評級"
     }
   ],
-  "latest_research_at": "2026-12-05T15:13:05+08:00",
+  "latest_research_at": "2026-12-05T16:11:29+08:00",
   "last_research_run": {
-    "started_at": "2026-12-05T15:06:49+08:00",
-    "completed_at": "2026-12-05T15:13:05+08:00",
+    "started_at": "2026-12-05T16:06:49+08:00",
+    "completed_at": "2026-12-05T16:11:29+08:00",
     "reviewed_ids": [
-      "weaviate-cloud-free",
-      "openrouter-free-threshold",
-      "thu-khvs-ai-exploration-camp-2026"
+      "openai-agents-api-public-beta-no-harness-fee",
+      "nkust-youth-ai-data-analyst-2026-01",
+      "moe-ilink-aiea-winter-2026-teacher-workshops"
     ],
     "new_ids": [],
     "attempted_failed_ids": [],
     "unreviewed_existing_count": 1322
   },
-  "generated_at": "2026-12-05T15:13:05+08:00",
+  "generated_at": "2026-12-05T16:11:29+08:00",
   "reviewed_ids": [
-    "weaviate-cloud-free",
-    "openrouter-free-threshold",
-    "thu-khvs-ai-exploration-camp-2026"
+    "openai-agents-api-public-beta-no-harness-fee",
+    "nkust-youth-ai-data-analyst-2026-01",
+    "moe-ilink-aiea-winter-2026-teacher-workshops"
   ],
   "attempted_failed_ids": [],
   "new_ids": []

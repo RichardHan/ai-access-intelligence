@@ -11012,3 +11012,26 @@ R=5 均有實質變更；全筆、僅維護日期、整筆追查失敗、新增�
 4. `kimi-api-free-voucher-cn-locked`／Cloudflare Community Engineers：Kimi 等 API 平台發布 id 文件清單或 international 具名券；Cloudflare 等正式申請條件，非 Ambassadors 當期表。Tavily 扣款、Fireworks、成大 AFS 沿用前輪所列具名入口。
 
 **口徑與發布閘門：**R=3 均局部且實質；另 1 筆僅交接（不計 R）。全筆核實、僅維護日期、新增、刪除與整筆失敗均 0；R／A／attempted 互斥，U=N−R，整筆失敗若有則屬 U。歷史增 2 非新增政策卡。3 個 omp `task` 唯讀 scout 均已結束（litellm/deepseek-flash-gmi:medium），主模型 openai-codex/gpt-6.2-sol。主編以本地時計及重開決定性正文裁決；來源未登入、未送件、未付款。發布閘門：逐 ID 機器對帳、評分、make check、make check-ui、Playwright 卡片與公開 JSON、政策史核對。
+
+## 2026-12-05 16:06–16:11 Asia/Taipei｜N=1,325 · R=3 · A=0 · U=1,322 · attempted=0
+
+**主問題：**台灣開發者要決定是否用 OpenAI 託管沙箱跑 Agents API，能否把每個 session 當成按分鐘計費，又是否要付回合間閒置費？起判：舊卡摘要有「Eligible」，但風險列寫「container 以分鐘計、每 session 最低 5 分鐘」，缺了適用條件。另解是定價頁只是舊表、Agents API 已全面改為按分鐘；能區分的是具日期的 Agents API 計量公告、目前列價、以及是否明定 eligible。
+
+**基準與選案：**16:06:49 起始 `main`、`origin/main` 與遠端同為 `8e14be576971ec2376fc8382fba55f727868df52`；無開放 PR、主線規則或既有鎖，16:07:20 取得回合鎖；保留未追蹤 `omp-maintenance-prompt.md`。前版 Frontend QA 47493461929、Pages 47493460924 成功，公開 offers／history SHA-256 與起始版相符；Pages 從 main 根目錄發布。全庫 1,104 機會／50 政策／171 線索、3,399 歷史事件、84 筆至少一個機器可讀期限已過（含歷史）。官方 queue 1,152 可行動、159 複核逾期、25 七日內截止（6 筆冷卻未排）、39 筆 12 小時內已核。另以排除 paused 的 1,144 筆計，157 複核逾期、628 高風險、交集 94；高風險定義為七日內截止、暫不限量、狀態含 conflict／unverified／unknown、REGION-LOCKED、摘要／帳務／資格有扣款、綁卡、信用卡、自動續訂等用語的聯集，含否定句，僅選案。首來源網域以國科會 22、AWS 17、Kaggle 16 居前，仍有 677 筆行動機會的 Taiwan 資格未知；探索聚焦台灣大專學生／PI 取得 GPU 的公開途徑。
+
+**逐 ID 裁決：**
+
+- `openai-agents-api-public-beta-no-harness-fee`（16:07–16:10）：[9/10 上線公告](https://openai.com/index/introducing-the-agents-api/)「no additional fees for using the Agents API」只證無額外 harness 費；[Overview](https://developers.openai.com/api/docs/guides/agents-api/overview)列模型、工具及標準 container 費率。[changelog](https://developers.openai.com/api/docs/changelog.md) 在 10/09 的 v1/agents 條目寫「OpenAI-hosted sandbox compute is now billed during active turns. You no longer pay for idle time between turns.」；[預熱指南](https://developers.openai.com/api/docs/guides/agents-api/environments/prewarmed.md)「Pre-warming a sandbox is free, including container usage before attachment」，未掛接的 5 分鐘是效期。[定價](https://developers.openai.com/api/docs/pricing.md)仍列每容器每 20 分鐘 session；6/02 通用公告只改 eligible、最低 5 分鐘、不改每分鐘費率，未定義 eligible，也未證它涵蓋指定 Agents API 專案。標準列價可作估算基準，不是總費用上限。Agents API 專頁只列 1／4（預設）／16 GB；通用 64 GB 不是本入口的可選規格。台灣支援不等於專案適用。10/09 是首次找到的既有變更，不是本輪生效；局部查核，未核帳單。
+- `nkust-youth-ai-data-analyst-2026-01`（16:07–16:09）：[勞動部班別](https://ttms.etraining.gov.tw/eYVTR/YipClassApply/Detail?UUID=A027053AD460459A8530AB5CEAA65203)的「115/07/01 ～ 115/12/25」與 35 預計人數不證實際收件；[簡章](https://elite.taiwanjobs.gov.tw/Files/2a6c477e-b49d-4d96-9a92-340213d1f7d3.pdf)「需先繳交 1 萬元」；自費 65,000 為另一條、錄取後付。缺席達 10% 影響學習獎勵，不等於自付額補助的 2/3 門檻。[現行計畫第八點](https://ttms.etraining.gov.tw/eYVTR/ePlaninfo/Index16?type=7)另列「因服兵役致未能參加就業保險」的展算申請；須在結訓次日起 120 日內附證，退役次日起 120 日內另送文件，非免就保。勞保限制不含訓字保；「年齡不限」欄不能取代計畫生 15–29 歲。費用與日期未變，本輪補足資格、付款時間及例外，不另記政策變動。
+- `moe-ilink-aiea-winter-2026-teacher-workshops`（16:08–16:09）：[主辦頁](https://www.ilink-hss.org/AIEA)末場「判斷力課堂(下)」12/05 13:00–16:00 原定時段已過，仍顯示「報名中」且[表單](https://forms.gle/ViG5qCeBpJ3NL1K3A)首頁仍可開。未證停收時刻、實際授課或延期；只把此四場轉歷史。北科大 `ntut-ai-teaching-modules-workshop-2026` 12/8 線上場公告至 12/7 11:00 收件，AIEA 認證另採隨到隨審，兩者不隨逢甲場次結束；不刷新另一卡。
+
+**探索去向：**無可發布的新機會。[iService 特殊服務](https://iservice.nchc.org.tw/nchc_service/nchc_service_qa.php?target=57)「新進研究人員免費額度申請(暫停申請)」、一年限一次，沒有重開、額度或 GPU 主機資料；留本交接 watchlist，不另開卡。[HiPAC](https://event1.nchc.org.tw/2026/hipac/details.html) 的 8 片 H200 是 2026 決賽環境，未見下屆招募，留交接 watchlist，不當成學生長期額度。[晶創雲](https://iservice.nchc.org.tw/nchc_service/nchc_service_iic.php) 的帳號入口及 H200／H100 設備不證學術免費優惠，排除。TWAI 新戶試用、教學 CPU 免費、教師推薦的學生付費方案及 RAP 已有卡（`twai-cloud-free-trial`、`nchc-teaching-free-compute`、`nchc-iservice-academic-individual-compute`、`taiwan-nchc-ai-rap-platform-grant`／`taiwan-ai-rap-pilot`）；RAP 定價若只見前端外殼，等新版具名免費收件條款或主辦公告，不重刷舊入口。
+
+**下輪優先（無新排程）：**
+
+1. `openai-agents-api-public-beta-no-harness-fee`：重大帳務缺口每日查具名文件變更。用 [OpenAI 支援](https://help.openai.com/en/articles/6614161-how-can-i-contact-support)書面問台灣自助 API 專案之 eligible、5 分鐘最低用量與跨回合／區間計量，或以經同意且去識別的既有 [Usage → Cost data（按 Line item）](https://help.openai.com/en/articles/20001072-exporting-monthly-usage-details-from-the-api-usage-dashboard)對照 session 時段；不為查證付費。得書面適用範圍再改卡，穩定後回月輪替。
+2. `nkust-youth-ai-data-analyst-2026-01`、`ntut-ai-teaching-modules-workshop-2026` 與 `thu-khvs-ai-exploration-camp-2026`：限時每日，先看 12/07 11:00 北科大具名表單，再看光華場與高科大。高科大問班別窗口洪先生（07-3814526#17018）確認即時收件／席次、12/25 鐘點、計畫生繳費時點；公告未列鐘點，不能當午夜。光華仍照前輪的表單與到場時間觸發條件。
+3. `moe-ilink-aiea-winter-2026-teacher-workshops`：原梯停止日輪；逢主辦復辦公告、具名新表單或證明延期才查。標籤、舊表單不算訊號。新進 PI 等 iService 快訊取消「暫停申請」並公布主機；HiPAC 等國網中心下一屆活動頁，再核 GPU 及個人／組隊資格。無新訊號不重查兩梯歷史。
+4. `openrouter-free-threshold`、`tavily-startups` 保留前輪具名帳務入口；不要重讀已排除的入口，或將時間戳刷新當成新證據。Google AI 證書、Weaviate 與 Kimi 依前輪細項，不單為時間重查。
+
+**口徑與發布閘門：**R=3 均為有實質修正的局部複核；全筆、僅日期、整筆失敗、刪除、資料列新增均 0，U=N−R。R／A／attempted 互斥，attempted 專指整筆失敗且屬 U；三筆成功皆是實際追查，來源重讀不加筆數。兩筆追加歷史事件不是新增政策卡。omp `task` 三個唯讀 scout 均結束（`litellm/deepseek-flash-gmi:medium`），主模型 `openai-codex/gpt-6.2-sol`；以主編實際來源查閱與台北時鐘為準。未登入服務、未送件、未付款。驗證入口：評分、逐 ID 對帳、`make check`、`make check-ui`、Playwright 代表卡片和台灣捷徑、CI／Pages 同 SHA 與公開內容核對。
