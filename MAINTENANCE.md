@@ -10840,3 +10840,28 @@ R=4 為成功局部複核且皆有實質內容；整筆核實、僅日期、整�
 4. `nstc-115-smart-healthcare-key-tech-grant`：原梯已結束，只等 [工程處](https://www.nstc.gov.tw/eng/ch) 具名新梯或展延；如另開徵，向公告承辦 (02)2737-7371 查新團隊及當年度經費，並核機構內截止。前輪 GoodMem 書面例外、緯創非教授 PI、國資圖實體證等未解項沿用既有入口。
 
 定向 3 個既有 ID 均為實質局部複核，0 整筆、0 僅日期、0 整筆失敗；另 1 筆新觀察，無移除。R／A／attempted 互斥，U=N−R；同 ID 多來源不重算。E9881 是舊卡更正、Google 與 Kimi 是既有／首次觀察到的公開說明，未定位變更生效日，政策歷史不增不改。主模型 `openai-codex/gpt-6.2-sol`；三個 omp `task` 唯讀 scout，B 完整結果確認 `litellm/deepseek-flash-gmi:medium`，A／C 超時回收工具紀錄後停止，由主編重開決定性資料裁決。工具：`read`、`web_search`、curl、pdftotext、Python、Git／GitHub CLI。未登入福利平台、填表、安裝、上傳、付款或排程。
+
+## 2026-12-05 09:07–09:11 Asia/Taipei｜N=1,322 · R=3 · A=1 · U=1,319 · attempted=0
+
+**主問題：**台灣個人開發者規劃免卡搜尋與 AI 用量，不綁 Google／GitHub 能否把每月 1,000 點排入預算？舊卡標題直列「每月 1,000 點」，正文已指出文件差異。初判不能承諾；另解是比較頁把新戶綁定加碼誤套月贈。區分依據是具名發放規則，或合資格未綁帳戶在次月的 Billing `grant`，不是總餘額。
+
+**基準：**09:07:48，`main`／`origin/main`／遠端同為 `5a41a64daae611a8abe40922a0112b964a1d099f`；origin `RichardHan/ai-access-intelligence`，無 AGENTS.md、開放 PR、保護或套用主線規則，保留未追蹤 `omp-maintenance-prompt.md`。09:10:22 同殼上鎖，README、維護紀錄與兩份 JSON 雜湊未變。Pages 由 `main` 根目錄發布，起始公開 JSON 與 HEAD blob 相同；起始 Frontend QA 47453208572、Pages 47453208097 成功。
+
+1,101 機會、50 政策、171 觀察，歷史 3,393 筆／1,240 ID。佇列非歷史 1,153 筆，180 已到複核點、25 有七日內期限、0 待重試；全庫 79 筆含已過機器可讀截止點。高風險聯集 533、與已到複核點交集 102：七日期限 25、暫不限量 2、狀態含 conflict／unverified／restrict 107、REGION-LOCKED 37、摘要／資格／風險／費用／取消／額度等命中自動續扣、轉付費、加值、儲值或超額計費及英文同義詞 431（含否定句，只供選案）。首來源以國科會 22、AWS 17、Kaggle 16 為多，677 項可行動機會的台灣資格 Unknown。從逾複核的付款、API 授權、七日內本地申請入手，不用 Kaggle 單一類型佔滿。早班 Google 兌換條款、Kimi 文件型態、E9881、Seeing AI 及近輪 GoodMem、台南 DevFest 等既查範圍不重讀。
+
+- `serpkite-free-search-api-credits`（局部）：[帳務](https://serpkite.com/docs/credits-and-billing)「1,000 credits every month for verified accounts」從「the 1st of the month after you sign up (00:00 UTC)」起；[供應商比較頁](https://serpkite.com/compare/free-serp-api) 2026-10-29 更新，警語「The monthly grant needs a linked GitHub or Google account」。[定價](https://serpkite.com/pricing) 新戶預算用完降至 250＋最多 250，不影響有資格的月贈；[Spend controls](https://serpkite.com/docs/spend-controls)「Nothing is charged until you complete the checkout」，Auto-recharge 是信件，不是扣款。[10/28 v1.12.1](https://serpkite.com/changelog#v1.12.1) 確曾列 500 點／日，[現行錯誤](https://serpkite.com/docs/errors)及[限速](https://serpkite.com/docs/rate-limits)明文「No daily limit applies at the moment」，不是無限額度；五次／秒和餘額硬牆仍在。未找到取消日期、台灣帳戶實領或單純電子郵件是否足夠；worker 找到的 `/docs/account` 為 404，正確 [`/docs/endpoints/account`](https://serpkite.com/docs/endpoints/account) 只可查餘額，應用 Billing 歸因月贈。
+- `lg-exaone-25-api-free-noncommercial`（局部）：[11/9 新聞](https://www.lgresearch.ai/news/view?seq=755) 說「service development and research」；同日生效的[韓文 API 條款](https://docs.exaone.ai/ko/terms/terms-of-service) §2.1「비상업적 이용 권한」、§2.6 另授權權重不替代該 API 條款，§7.8「이용자는 타인의 개인정보를 포함한 입력값을 입력하여서는 안 됩니다.」。非商用測試也不能送他人個資，退出訓練不是例外。英文 FAQ 的 reader 只取到聯絡方式，curl 原頁找到「Default API rate limit: 100 calls per day」與免費說明；[Showroom](https://showroom.exaone.ai/en/terms) 的地區限制仍在。商用授權、較高限量、免費期及台灣例外未知；既有條款補證，不是新限制。
+- `ntpc-digital-academy-sanchong-ai-music-2026`（局部）：[上午 22365](https://ezlearn.ntpc.gov.tw/courses/detail/22365) Chrome 1280、390 寬度均「報名人數已滿」；[下午 22366](https://ezlearn.ntpc.gov.tw/courses/detail/22366) 的公開按鈕在桌面開「我要報名」與三種方式，在手機寬度卻先開「無法報名，請聯繫承辦人員！」。與 11/29 兩班均額滿的快照不同，12/5 首見分流，未證釋位、候補或生效時間。[清單](https://ezlearn.ntpc.gov.tw/college/5?page=3) 的 12/12 00:00 是名義截止，現場規則只在有空位時適用。網頁擷取漏掉按鈕，改查 HTML 並實際渲染點擊公開對話框，未登入、未送件。
+
+**探索去向：**台灣聽障／重聽讀者可免訂閱使用的裝置端字幕。用名稱、別名、機型、功能與入口比對兩 JSON；Lookout、手機聽寫與雲端 Azure Speech F0 是不同取得機制。新增 `google-pixel-live-caption-traditional-chinese`：[Android 說明](https://support.google.com/accessibility/android/answer/9350862?hl=zh-Hant) 實列「繁體中文」與「所有字幕處理作業只會在裝置上進行」，[台灣 Pixel 10](https://store.google.com/tw/product/pixel_10_specs?hl=zh-TW) 明列即時字幕，不外推到全部 Android、通話翻譯或實際辨識效果。兩個不同候選留在交接、不另建卡：[Apple 台灣矩陣](https://www.apple.com/tw/ios/feature-availability/) iOS 27 列「國語 (台灣)」，[使用手冊](https://support.apple.com/zh-tw/guide/iphone/iphe0990f7bb/ios) 列 iPhone 11 或更新；下輪核版本差異和通話保留／提示。[Windows](https://support.microsoft.com/zh-tw/accessibility/windows/use-live-captions-to-better-understand-audio) 列 22H2+ 繁中（台灣）語音辨識；24H2+ Copilot+ PC 的翻譯輸出另限英文與簡中，待用獨立功能資料與台灣配置補證，不能把繁中辨識當翻譯。
+
+**下輪按決策價值：**
+
+1. `serpkite-free-search-api-credits`：每日只看具名變更訊號。向 `support@serpkite.com` 查未綁 OAuth、僅驗電郵的台灣帳戶是否發月贈、免費點數期限，以及日上限取消日；可在有授權的現有帳戶看次月 1 日 UTC 00:00 的 Billing `grant`，不購包或新建重複帳戶。
+2. `ntpc-digital-academy-sanchong-ai-music-2026`：12/12 00:00 前日查兩寬度原入口或官方承辦 (02)2960-3456 分機 8763／8783，問下午班是否實收、可否免帳密、是否候補；滿班或活動明確結束後退出每日。
+3. `lg-exaone-25-api-free-noncommercial`：有具名政策更新才重新比對用語，重大權限衝突每日查訊號；`api-support@lgresearch.ai` 的書面授權或 Showroom 新地區名單才足以重判企業與台灣。既有 100 次及免費期按月輪替。
+4. `google-pixel-live-caption-traditional-chinese`：按月比對語言表／硬體更新，遇裝置或通話 App 宣告支援再分機型；若有自願台灣使用者，只用非敏感本地音訊確認語言下載、離線與省電行為。
+
+程式化統計口徑：R=3 均為實質局部；整筆核實、僅日期、整筆追查失敗皆 0。A=1 機會，R／A／attempted 互斥，U=N−R，同 ID 多來源不重算，無移除。SerpKite 日限額差異未定位取消時間，三重是公開流程快照，LG 為既有條款補讀，Pixel 為首次收錄非新上線，故政策歷史不增不改。
+
+主模型 `openai-codex/gpt-6.2-sol`；三位 omp `task` 唯讀 scout 超時後回收研究軌跡並全部停止，未取得可確認的最終模型回條。主編親讀決定性來源；工具為 `read`、`web_search`、curl、Python／Playwright、Git／GitHub CLI。未登入福利、建立帳戶、提交、付款或排程。發布閘門：優先度重算、逐 ID 對帳、`make check`、`make check-ui`、實際新舊四卡與篩選、同 SHA CI／Pages 及公開 JSON 核對。
