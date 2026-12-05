@@ -11035,3 +11035,27 @@ R=5 均有實質變更；全筆、僅維護日期、整筆追查失敗、新增�
 4. `openrouter-free-threshold`、`tavily-startups` 保留前輪具名帳務入口；不要重讀已排除的入口，或將時間戳刷新當成新證據。Google AI 證書、Weaviate 與 Kimi 依前輪細項，不單為時間重查。
 
 **口徑與發布閘門：**R=3 均為有實質修正的局部複核；全筆、僅日期、整筆失敗、刪除、資料列新增均 0，U=N−R。R／A／attempted 互斥，attempted 專指整筆失敗且屬 U；三筆成功皆是實際追查，來源重讀不加筆數。兩筆追加歷史事件不是新增政策卡。omp `task` 三個唯讀 scout 均結束（`litellm/deepseek-flash-gmi:medium`），主模型 `openai-codex/gpt-6.2-sol`；以主編實際來源查閱與台北時鐘為準。未登入服務、未送件、未付款。驗證入口：評分、逐 ID 對帳、`make check`、`make check-ui`、Playwright 代表卡片和台灣捷徑、CI／Pages 同 SHA 與公開內容核對。
+
+## 2026-12-05 17:06–17:15 Asia/Taipei｜N=1,325 · R=3 · A=1 · U=1,322 · attempted=0
+
+**主問題：**台灣失待業者或即將離職者如何報陽明交大半導體與 AI 職前班第 07 期，報名時仍在保是否阻擋、何時才需自付？舊卡寫專案表「仍只列第 06 期」、總覽日期不同。暫判一般線上走 167553，專案表可能是身分分流，也可能仍是舊班未同步。簡章第 5／6 頁、同班號政府班頁及表單選項能區分。結果是同班兩路；專案是仍在保時的代辦，不豁免甄試前退保。學生自付額一致，總費及政府負擔仍有差異。
+
+**基準：**17:06:49 起始 `main`、`origin/main`、遠端同為 `3635b1b9a81644816d8a9094e3fcca1ac0f3e357`，無開放 PR 或主線規則，17:07:53 取得鎖。保留未追蹤 `omp-maintenance-prompt.md`。Pages 自 `main` 根目錄發布，起始 QA 47498295795、Pages 47498294826 已成功，公開兩份 JSON 雜湊同起始版。1,104 機會／50 政策／171 線索、3,401 歷史事件；84 筆有已過機讀期限（皆歷史）。Queue 1,151 可行動、157 複核逾期、25 七日內截止（5 冷卻未排）。排除 paused 後 1,143 筆，154 複核逾期、725 高風險、交集 106；風險為七日內截止、暫不限量、狀態含 conflict／unverified／unknown、REGION-LOCKED、摘要／帳務／取消／資格含扣款、綁卡、自動續訂、超額等詞的聯集（含否定，只供排序）。首來源國科會 22／AWS 17／Kaggle 16；677 筆可行動機會台灣資格未知。先查逾期且影響自付／地區的案例，再核近截止的北科大。Agents API 基本閒置、高科大先繳及逢甲場次已近輪查過，不刷新；無新訊號的賽事留輪替。
+
+**逐筆：**
+
+- `nycu-mol-semiconductor-ai-pretraining-167553-2027`（17:08）：[班頁](https://its.taiwanjobs.gov.tw/Course/Detail?ID=167553)列 2027/1/8 10:00 截止、40 名、1/13 甄試。[簡章](https://base.stem.lasercenter.nycu.edu.tw/storage/backend/courses/de0b1bff07ccd00f80e1926f6bbe7ac4.pdf)「若學員在報名期間尚未退保，可另外於以下表單填寫報名資料」。[專案表](https://forms.gle/E1cLkbK2XyDvECDE8)現列第 07 期，寫「勞保最晚須於甄試前一天退保」，當日須帶證；[參訓說明](https://base.stem.lasercenter.nycu.edu.tw/about/class-pre-training-rules)另一短網址到同表。一般線上須當下已退保、非自願離職先取得公立就服機構推介；兩路都須註冊台灣就業通，截止前回查報名成功。第 6 頁「收到通知信後，開訓前繳交」；符合免繳身分者最遲開訓日備證。封面總費 NT$67,500／政府 NT$55,000，費用節 NT$62,500／政府 NT$50,000，兩處學員 NT$12,500。總覽現與班頁及簡章同列 2027/01/25–04/14；第 06 期的 11/27 別當訓練日。本次為首次看到入口差異，歷史只記觀察，不填生效日；未驗後端收件、錄取或個案減免。
+- `tinyfish-startup-monthly-refresh`（17:08–17:09）：[方案](https://www.tinyfish.ai/startups)額度未變；兩層窗口到期，Tier 2 未明定所指窗口。[條款](https://www.tinyfish.ai/terms)「Usage deducts from Promotional Balance first, then from Purchased Balance」；贈額與自購額同 Wallet，只有未另訂效期才預設 12 個月。[錯誤文件](https://docs.tinyfish.ai/error-codes.md)「Runs are never cut off mid-flight」；TinyAgent 402 不會停掉已開始的工作，關自動加值仍可有欠款。一般免費 Search／Fetch 與新戶贈額已有 `tinyfish-search-fetch-free-wallet-eight-once`，不重複。試 `/billing` 404，改採條款及錯誤文件，非整筆失敗。
+- `kimi-api-free-voucher-cn-locked`（17:08–17:10）：[大陸券](https://www.kimi.com/help/kimi-api/api-free-trial)仍限大陸門號新戶並實名，K3 不適用。[國際排錯](https://platform.kimi.ai/docs/guide/troubleshooting.md)「accounts, balances, and keys on platform.kimi.ai are isolated from other regional Kimi platforms」。舊 `platform.moonshot.ai` 本次轉址國際平台、國際 API base URL 仍是 `api.moonshot.ai/v1`；[模型指南](https://platform.kimi.ai/docs/guide/kimi-k3-1-pro-quickstart.md#access-requirements)寫「after a successful top-up (minimum $1)」，僅證 K3.1 Pro API，不外推 Playground。台灣籍可用實名證件、台灣付款及註銷範圍仍未知。計入新的分流證據，不當成本輪政策變更。
+- `ntut-ai-teaching-modules-workshop-2026`（17:09，僅交接）：[公文](https://info.tcu.edu.tw/hot_news/attch/1151117025/430323-11511755-1.pdf)「全國大專校院教師，限額500名」；[同一報名表](https://forms.gle/gVDe8TW3Vw9wCoxv8)有「行政人員／助理」，不證具資格或有席；付費經驗「為宜」非門檻。原主張未變，不刷新。
+
+**探索去向：**新增 `greptile-open-source-repository-review`；[介紹](https://www.greptile.com/open-source)限定公開、OSI 授權、非商業，說至少 50 星可符合；[正式申請](https://www.greptile.com/pricing/open-source)列 50 星以上自動核准，要求 repo、管理與安裝權和非商業確認。合格 repo 有 Plus／Apex／TREX；未公布上限、效期或台灣帳戶條件。與 `greptile-starter-free-monthly-fifty-code-review` 的個人月點數不同。[Graphite 定價](https://graphite.com/pricing)免費 Hobby 只列個人 repo 與有限 AI，舊開源活動頁及替代入口 404，存檔只證歷史；留交接 watchlist，等具名 GitHub 組織 repo 開源條款與申請入口。GitHub Copilot 維護者和 Gemini Code Assist 分別對應 `github-copilot-free-teachers-maintainers`、`gemini-code-assist-retired`，不重複立卡。
+
+**下輪優先（不建立排程）：**
+
+1. `nycu-mol-semiconductor-ai-pretraining-167553-2027`：限時及費用差異日查班頁、校方總覽與具名簡章修訂。用 `lasercenter@nycu.edu.tw`／03-5712121#56092 確認特殊代辦截點、適用政府負擔／總費、收件及退保證明。修訂、正式通知或近 1/8 觸發重查，不測送件。
+2. `ntut-ai-teaching-modules-workshop-2026`：12/7 11:00 前後看具名表單及公告；行政助理資格、費用和接收回覆洽 `emilywu89@mail.ntut.edu.tw`。原梯結束後，待延期或復辦再核。高科大與光華場沿用前輪具名入口、勿把時鐘當證據。
+3. `tinyfish-startup-monthly-refresh`：付款疑義先按日看條款修訂；用 `accelerator@tinyfish.ai` 或經同意的核准通知確認 Tier 2 window、台灣公司及在途硬停，穩定後回月輪替，不為查證扣款。`kimi-api-free-voucher-cn-locked` 待公開實名證件清單、`api-service@moonshot.ai` 具名答覆或券規則改版，不重讀無關註銷。
+4. `greptile-open-source-repository-review`：月輪替核申請規則與 [聯絡入口](https://www.greptile.com/contact)，等待未滿 50 星處理方式、台灣帳務和審查上限；非 OSS repo 不套用開源承諾。
+
+**口徑與發布閘門：**R=3 都是局部且實質；另 1 筆只交接。A=1 機會；全筆、僅日期、刪除、整筆失敗、政策卡與觀察線索新增均 0。U=N−R；attempted 專指整筆失敗、屬 U，與 R、A 不重疊；按 ID 去重。政策歷史多 1 筆入口觀察，不是新增政策卡。omp `task` 唯讀 scout A／B 完成（`litellm/deepseek-flash-gmi:medium`），C 超時停止，取回去重及 Graphite 路徑，未採未交件判斷；主模型 `openai-codex/gpt-6.2-sol`。主編以重讀及本地台北時計裁決，未登入研究服務、送件或付款。驗證入口：逐 ID 對帳、評分、`make check`、`make check-ui`、代表卡片、CI／Pages 同提交及公開 JSON 核對。

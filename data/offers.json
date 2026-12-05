@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-05T16:11:29+08:00",
-  "scope": "2026-12-05 16:06–2026-12-05 16:11 Asia/Taipei：局部複核 3 筆、新增 0 筆、整筆追查失敗 0 筆；其餘 1,322 筆既有紀錄未完成本輪複核。Agents API 沙箱不收回合間閒置運算費，按分鐘條件另查；高科大職訓須先繳自付額；逢甲 iLink 冬季工作坊已過原定時段。",
+  "updated_at": "2026-12-05T17:15:48+08:00",
+  "scope": "2026-12-05 17:06–2026-12-05 17:15 Asia/Taipei：局部複核 3 筆、新增 1 筆、整筆追查失敗 0 筆；其餘 1,322 筆既有紀錄未完成本輪複核。陽明交大第 07 期專案表單已列班別；Kimi 大陸券不跨平台；TinyFish 在途工作可能超支；Greptile 開源審查另有入口。",
   "offers": [
     {
       "id": "wda-hualien-python-langchain-pretraining-167459",
@@ -47611,14 +47611,15 @@
       "valuation_scenario": null,
       "cancellation": "期滿Search／Fetch仍免費，Agent／Browser／Monitor按使用付費；即使未開自動加值，超出wallet仍可能產生負餘額並向已存付款方式收費，須確認用量與停用。",
       "usable_duration": "Tier1六個月；Tier2限速優惠12月、半價24月",
-      "access_risk": "審核不保證；wallet超支可形成負餘額，若有已存付款方式可能扣款；Tier2贈額確切期限依個別通知。",
-      "verified_at": "2026-11-23T09:15:00+08:00",
-      "verification_scope": "2026-11-23 09:10 實讀 Tinyfish Startups 官方方案與 FAQ：Tier 1 每月 $100 錢包額度持續 6 個月（不結轉），審核制每週批次處理。",
+      "access_risk": "同一 Wallet 先扣贈額再扣自購餘額。TinyAgent 的 402 是起跑前檢查，已開始的工作不會因餘額不足中途停下。即使未開自動加值，負餘額也可能從下次儲值或已存付款方式收回。不要把贈額當成硬預算。",
+      "verified_at": "2026-12-05T17:09:25+08:00",
+      "verification_scope": "2026-12-05 台北時間局部複核：兩層額度、錢包餘額扣抵次序、TinyAgent 402 前置檢查及在途超支。未驗台灣資格、個案效期或帳單。",
+      "cost_note": "新創細則寫贈額於適用 window 結束到期；只有優惠未指定期限時，一般條款才預設自發放起 12 個月。Tier 2 的 12 個月限速優惠與 24 個月半價不能當成 US$500 贈額效期。",
       "discovered_at": "2026-10-24T12:07:50+08:00",
       "announcement_at": null,
       "previous_limit": null,
-      "review_cadence": "monthly",
-      "next_review_at": "2026-11-30T18:07:17+08:00",
+      "review_cadence": "daily",
+      "next_review_at": "2026-12-06T17:00:00+08:00",
       "priority": "watch",
       "eligibility": {
         "service_availability": "公開來源可讀，未驗台灣帳戶",
@@ -47647,15 +47648,21 @@
           "scope": "兩層wallet、適用產品與審核",
           "evidence": "2026-10-30實讀future網址回傳的本頁canonical正文：Search／Fetch本來免費，wallet可用於Agent／Browser／Monitor；兩tier四倍限速為120 searches/min、600 Fetch URLs/min，期間分別6／12月。細則稱credits於window末到期，但Tier2 US$500未單獨定義window，保留精確效期缺口。",
           "accessed_time_range": "2026-10-30約18:06–18:07 Asia/Taipei（批次；未逐頁獨立記秒）",
-          "accessed_at": "2026-11-23T09:15:00+08:00"
+          "accessed_at": "2026-12-05T17:09:01+08:00"
         },
         {
           "url": "https://www.tinyfish.ai/terms",
           "label": "TinyFish服務條款",
           "scope": "負餘額、已存付款方式及促銷期限",
-          "evidence": "2026-10-30實讀官方條款（2026-08-17生效）：促銷餘額先扣，未指定期限預設12月；用量延遲或進行中工作可造成負餘額，可由下次top-up扣除或向已存付款方式收費。Auto-reload另需啟用；不啟用並不免除超支責任。",
+          "evidence": "2026-08-17 生效條款，逐字「Your Wallet may hold two kinds of balance」「Usage deducts from Promotional Balance first, then from Purchased Balance」。沿用 2026-10-30 查核：未指定期間贈額預設 12 月；在途作業及延遲可使餘額為負，由下次 top-up 或已存付款方式回收；auto-reload 另需啟用。",
           "accessed_time_range": "2026-10-30約18:06–18:07 Asia/Taipei（批次；未逐頁獨立記秒）",
-          "accessed_at": "2026-11-23T09:15:00+08:00"
+          "accessed_at": "2026-12-05T17:09:01+08:00"
+        },
+        {
+          "url": "https://docs.tinyfish.ai/error-codes.md",
+          "scope": "TinyAgent 402 前置檢查與在途負額",
+          "evidence": "「Runs are never cut off mid-flight: a run already in progress finishes even if it takes the balance negative」。Search／Fetch 日額用罄且 wallet spending 關閉時回 429；「Adding funds alone does not enable wallet spending」。沒有從錯誤碼推定新創層超額單價。",
+          "accessed_at": "2026-12-05T17:09:25+08:00"
         }
       ],
       "record_type": "opportunity",
@@ -54759,16 +54766,16 @@
       "valuation_scenario": null,
       "cancellation": "API帳號FAQ明寫不支援帳號註銷；一般Kimi條款§2.3則寫可隨時註銷並依另行協議，條款亦稱特定協議優先。API與一般帳號的實際註銷範圍未核，不保證可刪除API帳號或退還餘額。",
       "usable_duration": "領取後3個月有效",
-      "access_risk": "中國大陸手機號及實名門檻；K3不適用新戶券；企業認證須同名銀行帳號及統一社會信用代碼並接受打款驗證。帳號註銷FAQ與一般條款適用差異待釐清，不以換IP或帳號交易取得資格。",
-      "verified_at": "2026-11-23T01:12:07+08:00",
+      "access_risk": "中國大陸門號及實名是人民幣 15 元券門檻；不能轉到國際站。國際 K3.1 Pro API 最低須成功儲值 US$1 才解鎖。大陸平台 K3 不適用原券；企業驗證須同名銀行帳號及統一社會信用代碼。未核台灣個案，不以換 IP 或帳號交易申領。",
+      "verified_at": "2026-12-05T17:10:19+08:00",
       "discovered_at": "2026-10-25T01:10:00+08:00",
       "announcement_at": null,
       "previous_limit": null,
       "review_cadence": "weekly",
-      "next_review_at": "2026-11-30T17:00:00+08:00",
+      "next_review_at": "2026-12-12T17:00:00+08:00",
       "priority": "watch",
       "eligibility": {
-        "service_availability": "官方API概覽現列platform.kimi.com為入口，按量計費、無訂閱制，與Kimi會員/Code API不同。舊moonshot網域是否仍可用及API base URL未核，不能因未被提及就判定失效。",
+        "service_availability": "中國大陸入口 platform.kimi.com；國際入口 platform.kimi.ai，API base URL 是 https://api.moonshot.ai/v1。舊 platform.moonshot.ai 網站轉址國際入口。兩區帳戶、餘額與金鑰不共用，並與 Kimi 會員及 Kimi Code 分開。",
         "account_eligibility": "限中國大陸手機號註冊並完成實名認證的新用戶。",
         "billing_country": "券以人民幣計價；本頁未列可接受付款國家/付款工具，領券未列必須充值。",
         "identity_residency": "個人實名須登入用戶中心，未列可接受證件；企業需名稱、同名銀行帳號、統一社會信用代碼及平台隨機打款驗證。台灣籍持大陸門號者、台灣登記公司個案資格未核。",
@@ -54779,15 +54786,15 @@
         "個人實名可接受的證件種類、台灣籍持大陸門號及台灣企業個案資格",
         "API 帳號是否可註銷：API FAQ 寫「不支持账号注销」，一般條款 §2.3 允許註銷且 Specific Agreement 優先，但沒有任何文件界定 API 帳號屬哪一邊",
         "券可用的完整模型清單、活動結束日與登入後實際發券",
-        "API 充值可接受的付款國家／工具、API base URL 與舊 moonshot 網域現況",
-        "一般站點條款自述適用大陸境內使用者、境外導向 kimi.ai；API 境外資格與法律限制未核"
+        "大陸平台可用的充值工具、台灣個案在國際平台的付款與券規則",
+        "一般站點條款自述適用大陸境內使用者、境外導向 kimi.ai；不同於 API 實際准入或法律結論"
       ],
       "sources": [
         {
           "url": "https://www.kimi.com/help/kimi-api/api-free-trial",
           "scope": "新客資格、券額、效期、K3排除及用盡扣款",
           "evidence": "2026-11-15實讀條件不變：國內手機號新戶、實名後人民幣15元券、發放後3個月、K3不可用需另充值、先扣券後充值餘額、零餘額403。較早紀錄：適用國內手機號註冊新用戶；實名後發放15元代金券，自發放3個月內有效。自動優先抵API消耗；券不可用Kimi K3，需充值。券盡扣充值餘額，餘額零返回403。未列國籍、實名證件、信用卡或台灣接受性。 2026-11-16 複核：逐字「适用对象：国内手机号注册的新用户」「赠送金额：注册即赠送 15 元代金券」「领取条件：完成实名认证后发放」「有效期：…3 个月内有效」「代金券余额优先于充值余额扣减」「如余额为零，API 请求将返回 403 错误」。",
-          "accessed_at": "2026-11-23T01:12:07+08:00"
+          "accessed_at": "2026-12-05T17:09:01+08:00"
         },
         {
           "url": "https://www.kimi.com/en/help/kimi-api/api-free-trial",
@@ -54812,6 +54819,24 @@
           "scope": "一般站點條款的適用範圍及註銷措辭；不是已核API專用協議",
           "evidence": "頁名Kimi Terms of Services；Last Updated2026-11-05，Effective2026-11-12。適用大陸境內使用者，境外指kimi.ai；specific agreements優先。§2.3可隨時註銷依Account Cancellation Agreement；與API FAQ不支援註銷有範圍差異待核。§2/4禁虛假、批量、轉讓/出借/出租帳戶。未把站點範圍或制裁條款當台灣法律結論。 2026-11-16 複核：瀏覽器渲染條款：Effective Date 2026-11-12、Last Updated 2026-11-05；「These Terms of Service apply to users located within the mainland of the People's Republic of China」；「Where a Specific Agreement conflicts with this Agreement, the Specific Agreement shall prevail」；§2.3「You may cancel your account at any time … set out in the Kimi Account Cancellation Agreement」；全文無 platform.kimi.com／API 字樣。",
           "accessed_at": "2026-11-23T01:12:07+08:00"
+        },
+        {
+          "url": "https://platform.kimi.ai/docs/guide/troubleshooting.md",
+          "scope": "國際平台帳戶、餘額與金鑰隔離",
+          "evidence": "「accounts, balances, and keys on platform.kimi.ai are isolated from other regional Kimi platforms」；API、Kimi Code、會員也不能互用餘額及金鑰。",
+          "accessed_at": "2026-12-05T17:09:01+08:00"
+        },
+        {
+          "url": "https://platform.kimi.ai/docs/get-your-api-key.md",
+          "scope": "國際 API 入口及 base URL",
+          "evidence": "Quickstart 指向 platform.kimi.ai 並列 base_url https://api.moonshot.ai/v1；另以 HTTP 實讀舊 platform.moonshot.ai 最終到達 platform.kimi.ai。轉址不證台灣帳戶資格。",
+          "accessed_at": "2026-12-05T17:10:19+08:00"
+        },
+        {
+          "url": "https://platform.kimi.ai/docs/guide/kimi-k3-1-pro-quickstart.md#access-requirements",
+          "scope": "國際 K3.1 Pro API 解鎖",
+          "evidence": "「it is unlocked after a successful top-up (minimum $1)」。只適用該指南所列模型，不外推 Playground 或其他優惠。",
+          "accessed_at": "2026-12-05T17:09:18+08:00"
         }
       ],
       "record_type": "watchlist",
@@ -54825,7 +54850,7 @@
       "priority_score": null,
       "priority_tier": null,
       "priority_note": "非機會紀錄（政策/待覆核），未評級",
-      "verification_scope": "2026-11-23 01:12 實讀官方權益與帳號說明，確認新用戶 15 元券嚴格限大陸手機號且實名認證，排除 Kimi K3，帳號不支持注銷。"
+      "verification_scope": "2026-12-05 台北時間局部複核：大陸券條件、國際帳戶／餘額／金鑰隔離、入口與 K3.1 Pro 解鎖；未重驗實名證件、帳號註銷及實際扣款。"
     },
     {
       "id": "azure-free-account-200-30d",
@@ -112075,8 +112100,8 @@
       "quota_classification": "HIGH BUT LIMITED",
       "limited_confirmed": true,
       "discovered_at": "2026-11-29T12:08:20+08:00",
-      "verified_at": "2026-11-29T12:08:20+08:00",
-      "next_review_at": "2026-11-30T12:00:00+08:00",
+      "verified_at": "2026-12-05T17:08:42+08:00",
+      "next_review_at": "2026-12-06T17:00:00+08:00",
       "review_cadence": "daily",
       "sources": [
         {
@@ -112084,55 +112109,55 @@
           "label": "台灣就業通班級 167553",
           "scope": "班別、時程、名額與學員自付額",
           "evidence": "開放期間 2026/11/28 00:00 至 2027/1/8 10:00。1/25–4/14 訓練 231 小時，40 人。學員 NT$12,500、政府 NT$55,000。",
-          "accessed_at": "2026-11-29T12:07:40+08:00"
+          "accessed_at": "2026-12-05T17:08:03+08:00"
         },
         {
           "url": "https://base.stem.lasercenter.nycu.edu.tw/storage/backend/courses/de0b1bff07ccd00f80e1926f6bbe7ac4.pdf",
           "label": "陽明交大第 07 期招生簡章",
-          "scope": "課程日期、資格、補助與退費",
-          "evidence": "第 07 期封面列 1/25–4/14、總費 NT$67,500、政府 NT$55,000；內文費用節另列 NT$62,500、政府 NT$50,000。均列學員 NT$12,500。特定失業者依規定檢具文件得免自付。",
-          "accessed_at": "2026-11-29T12:07:40+08:00",
+          "scope": "兩種入口、自付時點及總費差異",
+          "evidence": "第 5 頁一般線上報名須失業且退保；「若學員在報名期間尚未退保，可另外於以下表單填寫報名資料」。第 6 頁「收到通知信後，開訓前繳交」，合格特定失業者最遲開訓當日附證可免。較早紀錄（11/29）：封面總費 NT$67,500／政府 NT$55,000，第 6 頁 NT$62,500／政府 NT$50,000，重讀仍並存；兩處自付均 NT$12,500。",
+          "accessed_at": "2026-12-05T17:08:03+08:00",
           "announcement_at": "2026-11-23"
         },
         {
           "url": "https://base.stem.lasercenter.nycu.edu.tw/about/class-pre-training",
           "label": "陽明交大班期總覽",
-          "scope": "校方的期限、甄試與日期歧異",
-          "evidence": "第 07 期列 1/8 10:00 截止、1/13 10:00 甄試、40 人、NT$67,500。同區訓練日期卻列 2026/11/27 至同日。",
-          "accessed_at": "2026-11-29T12:07:40+08:00"
+          "scope": "第 07 期確認時程，與第 06 期分開",
+          "evidence": "第 07 期現列訓練 2027/01/25–04/14、1/8 10:00 截止、1/13 10:00 甄試、40 人、NT$67,500，連結班號 167553。較早紀錄（11/29）第 07 期訓練欄曾見 2026/11/27；現頁 11/27 只在第 06 期報名截止欄。無修訂日期。",
+          "accessed_at": "2026-12-05T17:08:03+08:00"
         },
         {
           "url": "https://forms.gle/E1cLkbK2XyDvECDE8",
           "label": "簡章指定特殊報名表",
-          "scope": "仍只顯示第 06 期選項",
-          "evidence": "第 07 期簡章指向此表供報名時仍在保者採特殊流程。公開班別選項只顯示第 06 期，第 07 期受理待確認。",
-          "accessed_at": "2026-11-29T12:08:20+08:00"
+          "scope": "專案表單已列第 07 期及退保時點",
+          "evidence": "班別必填欄已列「半導體與AI應用專業人才養成班第 07期」。逐字「勞保最晚須於甄試前一天退保，並且甄試當天攜帶勞保退保證明以便查核」；須先註冊就業通會員。校方參訓說明另一短網址到同一表。較早紀錄（11/29）：公開班別只列第 06 期。首次觀察差異，更新時點未知，未送件。",
+          "accessed_at": "2026-12-05T17:08:42+08:00"
         }
       ],
       "status": "terms_conflict",
       "title": "陽明交大半導體與 AI 職前班第 07 期｜1/8 10:00 截止",
-      "summary": "陽明交大與勞動部桃竹苗分署第 07 期，台灣就業通班級 167553。2027/1/8 10:00 截止，1/13 甄試，錄訓 40 人。台灣就業通及簡章列 1/25–4/14、231 小時，校方總覽的訓練欄另列 2026/11/27。一般學員自付 NT$12,500；特定失業者依證件及條件得免自付。",
+      "summary": "第 07 期（班號 167553）2027/1/8 10:00 截止。已退保的失業者走台灣就業通；報名時仍在保者可走已列第 07 期的校方專案表單，但須於 1/13 甄試前一天退保、當日帶證明，參訓期間須失業。一般自付 NT$12,500，收到通知後才在開訓前繳；合格免繳者須依期限備證。校方總覽、政府班頁及簡章現均列 2027/1/25–4/14、231 小時。",
       "deadline_at": "2027-01-08T10:00:00+08:00",
       "expires_at": null,
       "announcement_at": "2026-11-23",
-      "verification_scope": "2026-11-29 台北時間局部複核。核對台灣就業通、校方第 07 期總覽、簡章及特殊表單的日期、資格、名額與費用差異。實際送件、免自付與錄取待核。",
+      "verification_scope": "2026-12-05 台北時間局部複核第 07 期一般／專案入口、退保時點、非自願離職推介、訓練日期與學員自付通知；未驗總費統一口徑、送件或個案核准。",
       "usage_type": "實體與遠距職前訓練，231 小時",
       "quota_details": "一般訓練招生名額 40 人。個別資格及錄取依甄試。",
-      "usable_duration": "台灣就業通及簡章列 2027/1/25 至 4/14；校方總覽的訓練日期與兩者不同。實體在新竹陽明交大，遠距依課表。",
-      "cost_note": "政府平台及簡章封面列總費 NT$67,500、政府 NT$55,000；簡章內頁另列總費 NT$62,500、政府 NT$50,000。兩處列一般學員自付 NT$12,500。費用以新臺幣列示。",
+      "usable_duration": "台灣就業通、校方總覽及簡章均列 2027/1/25–4/14；實體在新竹陽明交大，遠距依課表。",
+      "cost_note": "一般學員自付 NT$12,500，收到通知後開訓前才繳款。簡章封面列總費 NT$67,500／政府 NT$55,000，與校方總覽總費及政府平台補助相符；同份簡章第 6 頁另列 NT$62,500／NT$50,000，學員自付額相同，補助額與比例待校方統一。",
       "cancellation": "簡章列已繳費者可於開訓前申請退費；過期原則不退，停辦除外。",
-      "access_risk": "特殊報名表公開選項仍只列第 06 期。第 07 期資格認定及特殊受理應由校方確認，個別繳費依正式通知。",
+      "access_risk": "專案表單不等於錄取，也不允許在職參訓。先註冊台灣就業通，在截止前確認會員專區顯示報名成功；仍在保者先向校方確認承辦代辦與退保文件。",
       "eligibility": {
         "service_availability": "新竹陽明交大實體及指定遠距課程。",
-        "account_eligibility": "主要對象為 15 歲以上、具工作意願且技能不足的失待業者，須完成台灣就業通報名及甄試。",
-        "billing_country": "一般自付 NT$12,500。特定失業者須依簡章於開訓日或之前出示身分證明文件。",
+        "account_eligibility": "主要對象為 15 歲以上、具工作意願且技能不足的失待業者。台灣就業通一般線上報名須當下失業退保；仍在保者依校方專案表單報名，須於甄試前一天退保、當天帶證，參訓期間須失業。",
+        "billing_country": "一般自付 NT$12,500，依通知於開訓前繳。就保自願／非自願離職等合格失業者須最遲於開訓日備妥身分證明文件並獲認定，才可免繳。",
         "identity_residency": "簡章列中華民國國籍失待業者及其他指定身分與證明。一般報名的待業與退保依簡章辦理。",
-        "terms_restrictions": "非自願離職等申請類別依簡章檢附文件，部分需公立就業服務機構推介。",
+        "terms_restrictions": "非自願離職者須在截止前至公立就業服務機構做職訓諮詢、適訓評估並取得職業訓練推介單；專案表單不是推介單的替代。",
         "taiwan_note": "Yes：台灣符合失待業、身分文件及甄試條件者可申請。"
       },
       "unknowns": [
-        "正式課程日期與總費差異的統一口徑",
-        "第 07 期特殊表單受理、實際提交及剩餘席次",
+        "簡章封面與費用節的政府負擔及總費待校方統一",
+        "專案代辦收件時點、實際送件及剩餘席次",
         "個別費用減免、錄取及其他學習支出"
       ],
       "priority_note": "官方來源·官方條款有差異·費用未知·台灣Yes·時間未知·有資格門檻"
@@ -113563,27 +113588,101 @@
       "priority_score": null,
       "priority_tier": null,
       "priority_note": "非機會紀錄（政策/待覆核），未評級"
+    },
+    {
+      "id": "greptile-open-source-repository-review",
+      "title": "Greptile 開源計畫：合格公開專案可申請免費 AI PR 審查",
+      "summary": "非商業社群維護者可用公開 GitHub／GitLab repo 申請，須用 OSI 核准授權且有安裝 app 的管理權。正式申請頁列 50 星以上自動核准；介紹 FAQ 以至少 50 星描述資格，未滿 50 星不要預期核准。合格專案可用 Plus／Apex 審查及 TREX；不是個人 Starter 的每月 50 點，也不等於審查無限。",
+      "record_type": "opportunity",
+      "status": "application_based",
+      "verification": "Official",
+      "legal_status": "not_verified",
+      "categories": [
+        "FREE",
+        "QUALIFICATION"
+      ],
+      "views": [
+        "free",
+        "developer"
+      ],
+      "setup_cost_usd": null,
+      "recurring_cost_usd": 0,
+      "effort_minutes_max": null,
+      "taiwan": "Unknown",
+      "regions": [],
+      "usage_type": "合格開源 repository 的 AI PR 審查",
+      "quota_classification": "UNKNOWN",
+      "usable_benefit_usd": null,
+      "benefit_cost_ratio": null,
+      "savings_usd": null,
+      "discovered_at": "2026-12-05T17:09:33+08:00",
+      "verified_at": "2026-12-05T17:09:54+08:00",
+      "announcement_at": null,
+      "review_cadence": "monthly",
+      "next_review_at": "2027-01-05T17:00:00+08:00",
+      "cost_note": "合格 repository 的免費審查不是 Starter 月點數或 Pro 14 天試用；未公布是否須付款資料或超額規則。",
+      "eligibility": {
+        "service_availability": "公開 GitHub 或 GitLab repository。",
+        "account_eligibility": "由 repository 擁有者或管理員申請，須有安裝 app 的權限並填 repo 網址。",
+        "billing_country": "未列國家清單或台灣帳務資格。",
+        "identity_residency": "OSI 核准授權、非商業社群專案而非商業產品的一部分。",
+        "terms_restrictions": "50 星以上自動核准仍須符合其餘資格。低於 50 星能否人工核准、審查額度與效期未公布。",
+        "taiwan_note": "Unknown：台灣維護者可先核對公開資格與申請入口，未驗台灣帳戶核准。"
+      },
+      "unknowns": [
+        "未滿 50 星能否人工核准",
+        "審查／TREX 上限、效期、付款資料及組織內非 OSS repo 計費",
+        "台灣組織個案資格與實際啟用"
+      ],
+      "verification_scope": "2026-12-05 台北時間讀官方計畫 FAQ、申請表與定價：核對 repo、授權、星數、管理權、免費功能及 Starter 分流；未登入送件，未驗帳單或台灣帳戶。",
+      "sources": [
+        {
+          "url": "https://www.greptile.com/open-source",
+          "scope": "非商業、授權、星數、功能與管理員資格",
+          "evidence": "「Public GitHub or GitLab repositories with at least 50 stars and an OSI-approved license can qualify」「not part of a commercial product」；合格 repo 包含 Plus／Apex 與 TREX，需有權安裝 app。",
+          "accessed_at": "2026-12-05T17:09:33+08:00"
+        },
+        {
+          "url": "https://www.greptile.com/pricing/open-source",
+          "scope": "正式申請入口及 50 星自動核准",
+          "evidence": "「Projects with 50+ stars are approved automatically」；公開表單有 repo 網址、owner/admin 可裝 app、非商業社群專案確認。未送出。",
+          "accessed_at": "2026-12-05T17:09:54+08:00"
+        },
+        {
+          "url": "https://www.greptile.com/pricing",
+          "scope": "個人 Starter 與 OSS 專案別",
+          "evidence": "Starter「1 active developer」「50 free credits per month」；另列「Free for OSS projects」「qualified non-commercial projects with an OSI-approved license」。",
+          "accessed_at": "2026-12-05T17:09:33+08:00"
+        }
+      ],
+      "priority_tier": "C",
+      "priority_score": 14.6,
+      "priority_note": "官方來源·申請審核制·費用未知·台灣未標記·時間未知·有資格門檻"
     }
   ],
-  "latest_research_at": "2026-12-05T16:11:29+08:00",
+  "latest_research_at": "2026-12-05T17:15:48+08:00",
   "last_research_run": {
-    "started_at": "2026-12-05T16:06:49+08:00",
-    "completed_at": "2026-12-05T16:11:29+08:00",
+    "started_at": "2026-12-05T17:06:49+08:00",
+    "completed_at": "2026-12-05T17:15:48+08:00",
     "reviewed_ids": [
-      "openai-agents-api-public-beta-no-harness-fee",
-      "nkust-youth-ai-data-analyst-2026-01",
-      "moe-ilink-aiea-winter-2026-teacher-workshops"
+      "nycu-mol-semiconductor-ai-pretraining-167553-2027",
+      "tinyfish-startup-monthly-refresh",
+      "kimi-api-free-voucher-cn-locked"
     ],
-    "new_ids": [],
+    "new_ids": [
+      "greptile-open-source-repository-review"
+    ],
     "attempted_failed_ids": [],
     "unreviewed_existing_count": 1322
   },
-  "generated_at": "2026-12-05T16:11:29+08:00",
+  "generated_at": "2026-12-05T17:15:48+08:00",
   "reviewed_ids": [
-    "openai-agents-api-public-beta-no-harness-fee",
-    "nkust-youth-ai-data-analyst-2026-01",
-    "moe-ilink-aiea-winter-2026-teacher-workshops"
+    "nycu-mol-semiconductor-ai-pretraining-167553-2027",
+    "tinyfish-startup-monthly-refresh",
+    "kimi-api-free-voucher-cn-locked"
   ],
   "attempted_failed_ids": [],
-  "new_ids": []
+  "new_ids": [
+    "greptile-open-source-repository-review"
+  ]
 }
