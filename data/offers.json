@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-05T12:15:20+08:00",
-  "scope": "2026-12-05 12:07–2026-12-05 12:15 Asia/Taipei：局部複核 5 筆、新增 0 筆、整筆追查失敗 0 筆；其餘 1,320 筆既有紀錄未完成本輪複核。AICU 首呼叫贈點不代表一般新戶可免卡發鑰；火山大陸站與 BytePlus 國際版的試用及付款條件分開。",
+  "updated_at": "2026-12-05T13:15:33+08:00",
+  "scope": "2026-12-05 13:06–2026-12-05 13:15 Asia/Taipei：局部複核 3 筆、新增 0 筆、整筆追查失敗 0 筆；其餘 1,322 筆既有紀錄未完成本輪複核。Clean APIs Free 兩池耗盡才回 402；有預付餘額時超額仍會扣餘額，官方未裁決 Free 的實際限流。",
   "offers": [
     {
       "id": "wda-hualien-python-langchain-pretraining-167459",
@@ -82325,15 +82325,15 @@
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
-      "cancellation": "退款政策列首次付費訂閱可於 7 日內申請，續訂與換方案不適用，平台技術故障致無法使用除外。定價 FAQ 的描述較廣。帳戶狀態良好時，未用預付餘額可在儲值後 14 日內申請原路退款，扣不可退金流費。已用 tokens 不退。",
+      "cancellation": "定價 FAQ 寫所有付費方案 7 日保證，但退款政策只列首次付費訂閱，續訂與換方案不適用（平台技術故障致無法使用除外）；服務條款 §6 另將方案費按比例退款限於重大交付失敗且無法補救。三處未同步，依賴退款前宜向官方確認。未用預付餘額在帳戶狀態良好時可於儲值後 14 日內申請退款，扣不可退金流費；已消耗 tokens 不退。",
       "usable_duration": "每月 0.5M tokens 重置（頁面標「Forever — no card required」）；額度與模型陣容可隨時調整。",
-      "access_risk": "第三方中轉：條款自承不建置或託管模型、模型名稱可能與上游不同，營運主體僅「Operated by Clean APIs」，註冊地與上游轉售授權無法驗證；prompt 經不明第三方，勿傳機密。限流數字官方自相矛盾（Free 60 vs 80，比較表付費欄位也與方案卡全面不符），容量規劃應以方案卡 60 請求／分為保守下限。",
-      "verified_at": "2026-11-29T12:07:20+08:00",
+      "access_risk": "第三方閘道不建置或託管上游模型；營運主體、註冊地與轉售授權未核，不宜傳送機密。60 和 80 RPM 都不是已核實的吞吐下限；既有帳戶先從 Dashboard → Usage → Rate Limits 或正常回應的 X-RateLimit 標頭核對 RPM 與 TPM，再做容量承諾。429 附 Retry-After，與額度及餘額耗盡的 402 不同。",
+      "verified_at": "2026-12-05T13:09:25+08:00",
       "discovered_at": "2026-11-09T09:13:23+08:00",
       "announcement_at": null,
       "previous_limit": null,
       "review_cadence": "daily",
-      "next_review_at": "2026-11-30T12:00:00+08:00",
+      "next_review_at": "2026-12-06T13:10:00+08:00",
       "eligibility": {
         "service_availability": "官方定價與條款均未提國家或地區，無白名單亦無排除清單，無法判定台灣可用性。",
         "account_eligibility": "需 email 註冊；須年滿 16 歲或所在國數位同意年齡（取較高者）；一人或一組織一個帳號。",
@@ -82347,37 +82347,59 @@
         "模型是否為宣稱的上游版本（無獨立指紋驗證）",
         "轉售上游模型存取是否獲授權（合法性未核）",
         "台灣是否可註冊與付款（文件未提）",
-        "免費層限流 60 或 80 請求／分（方案卡與比較表衝突），比較表付費方案限流全面不符何者為現行值",
-        "7 日退款保證是否僅限首次（定價頁 all paid plans 與退款政策頁 first-time only 不同調）",
+        "Free 實際 RPM／TPM：60 與 80 RPM 衝突，100,000 TPM 僅比較表；官方文件只指向帳戶實值。",
+        "付費前需確認退款依據：定價 FAQ all paid plans、退款政策 first-time only 與服務條款 §6 的按比例退款條件不同。",
         "免費額度是否會隨方案調整取消"
       ],
       "sources": [
         {
           "url": "https://cleanapis.com/pricing",
-          "scope": "免費池、限流與預付餘額",
-          "evidence": "Free 每月 50 萬 tokens、免卡；方案卡 60 請求／分、比較表 80；用完額度後扣既有餘額，零餘額回 402。",
-          "accessed_at": "2026-11-29T12:07:20+08:00",
+          "scope": "Free 月池、卡片和比較表限流、餘額與退款摘要",
+          "evidence": "「Forever — no card required」「0.5M tokens / month」「60 requests / min」；同頁 Free 比較列為 80 RPM／100,000 TPM。「With an empty balance you get a clear 402 instead of a surprise invoice.」退款 FAQ 仍寫「7-day money-back guarantee on all paid plans」。較早 2026-11-29 查閱亦列每月 50 萬、免卡、60／80 衝突及零餘額 402。",
+          "accessed_at": "2026-12-05T13:08:01+08:00",
           "label": "Clean APIs 定價"
         },
         {
           "url": "https://cleanapis.com/terms",
-          "scope": "多重帳號與轉售限制、文件生效日（2026-11-14 重讀）",
+          "scope": "帳戶年齡與轉售限制；§4 兩池耗盡時在上游推論前拒絕；§6 方案費按比例退款",
           "evidence": "2026-11-14 重讀：仍「Effective 23 August 2026」；「Resell or redistribute API access without a written agreement with us.」；「Work around rate limits, token accounting, or billing, including by registering multiple accounts.」；「You must be at least 16, or the age of digital consent in your country, whichever is higher.」；全文仍無國家或地區白名單／排除清單。｜較早紀錄：「Creating multiple accounts to obtain extra free allowances is a breach of these terms.」「Resell or redistribute API access without a written agreement with us.」（較早 accessed_at：2026-11-10T16:36:00+08:00）",
-          "accessed_at": "2026-11-23T03:08:00+08:00"
+          "accessed_at": "2026-12-05T13:08:01+08:00",
+          "effective_at": "2026-08-23"
         },
         {
           "url": "https://cleanapis.com/refund",
           "scope": "首次訂閱與餘額退款",
-          "evidence": "首次付費訂閱 7 日。續訂與換方案不適用，平台技術故障致無法使用除外。未用餘額可自儲值起 14 日內申請，帳戶需狀態良好，原路扣除不可退金流費；已用 tokens 不退款。",
-          "accessed_at": "2026-11-29T12:07:20+08:00",
+          "evidence": "「7-day money-back guarantee on all first-time paid subscription plans」；「does not apply to renewals or plan changes unless a technical failure on our platform prevented you from using the service」。與 2026-11-29 讀值一致：未用餘額 14 日內可申請退款，須帳戶狀態良好，扣不可退金流費，已用不退。服務條款 §6 另列「Plan fees are refundable pro rata only if we materially fail to deliver the service and cannot remedy it.」",
+          "accessed_at": "2026-12-05T13:08:01+08:00",
           "label": "Clean APIs 退款政策",
           "effective_at": "2026-08-23"
+        },
+        {
+          "url": "https://cleanapis.com/docs/authentication",
+          "label": "Clean APIs 認證與限流",
+          "scope": "RPM、TPM、429 與帳戶實際限流查詢",
+          "evidence": "「Two independent limits apply per minute, based on your plan」；429 帶 Retry-After；402 為 insufficient_funds。實值指向「Dashboard → Usage → Rate Limits」，標頭範例不是 Free 規格。",
+          "accessed_at": "2026-12-05T13:08:13+08:00"
+        },
+        {
+          "url": "https://cleanapis.com/docs/chat-completions",
+          "label": "Clean APIs Chat Completions",
+          "scope": "對話 API 計費順序",
+          "evidence": "「Free plan allowance is consumed first, then your USD balance.」服務條款 §4 另列兩池用完即「refused with HTTP 402 before reaching a model」。",
+          "accessed_at": "2026-12-05T13:08:13+08:00"
+        },
+        {
+          "url": "https://cleanapis.com/register",
+          "label": "Clean APIs 註冊",
+          "scope": "公開註冊頁，不含送件後驗證",
+          "evidence": "閱讀器只取到頁尾，直接讀原站 HTML 200 找到姓名、Email、密碼及 Create account；未提交，不能證明台灣可開戶。",
+          "accessed_at": "2026-12-05T13:09:25+08:00"
         }
       ],
       "record_type": "opportunity",
       "status": "terms_conflict",
       "legal_status": "not_verified",
-      "verification_scope": "2026-11-29 台北時間局部複核。核對免費方案、限流衝突及退款政策。實際限流、台灣帳戶及付款方式待核。",
+      "verification_scope": "2026-12-05 台北時間局部複核：公開註冊表單、免卡月池與預付餘額、402／429 區別、官方限流及退款衝突。未登入，未核台灣註冊或結帳、實際限流或退款裁決。",
       "vpn_research": {
         "status": "not_verified",
         "additional_cost_usd": null,
@@ -82388,7 +82410,7 @@
       "priority_note": "官方來源·官方條款有差異·免費·台灣未標記·≤10分鐘",
       "deadline_at": null,
       "expires_at": null,
-      "cost_note": null
+      "cost_note": "僅試用且保持預付餘額為零，月池用完時請求在送往模型前以 402 拒絕；有餘額時超額會直接扣預付款。這不證明付費訂閱不會續扣。"
     },
     {
       "id": "mux-video-free-ai-robots-units",
@@ -107619,7 +107641,7 @@
     {
       "id": "ntcu-adl-highschool-math-ai-workshop-2026",
       "title": "中教大因材網免費高中生數學互動探究與 AI 工作坊",
-      "summary": "國立臺中教育大學因材網數學素養團隊辦理全國高級中等學校學生免費線上工作坊，12/12 10:00–12:00（台北）實作互動數學試題和 AI 學習歷程。報名到 12/9，會議室連結由主辦寄發，錄取以通知為準。",
+      "summary": "國立臺中教育大學因材網數學素養團隊辦理全國高級中等學校學生免費線上工作坊，12/12 10:00–12:00（台北）實作互動數學試題和 AI 學習歷程。主辦表單仍顯示電子郵件欄與「繼續」，公告報名至 12/9，未列鐘點。會議連結與錄取依主辦通知。",
       "record_type": "opportunity",
       "status": "application_based",
       "verification": "Official",
@@ -107654,8 +107676,8 @@
       "expires_at": "2026-12-12T12:00:00+08:00",
       "announcement_at": "2026-10-28",
       "discovered_at": "2026-11-24T18:09:55+08:00",
-      "verified_at": "2026-11-29T12:08:10+08:00",
-      "next_review_at": "2026-11-30T12:00:00+08:00",
+      "verified_at": "2026-12-05T13:08:13+08:00",
+      "next_review_at": "2026-12-06T13:10:00+08:00",
       "review_cadence": "daily",
       "eligibility": {
         "service_availability": "全國線上活動，主辦以郵件寄發會議室連結。",
@@ -107667,10 +107689,10 @@
       },
       "unknowns": [
         "招生名額、截止時刻及剩餘席次",
-        "實際送件與錄取",
+        "公開表單可見第一步；未實送，無法保證可送件或錄取",
         "其他 AI 工具名稱、帳戶及用量"
       ],
-      "verification_scope": "2026-11-29 台北時間局部複核。核對善化高中轉知與主辦表單的截止、免費資格、Google Meet、簽到和問卷。實際收件與席次待核。",
+      "verification_scope": "2026-12-05 台北時間局部複核：主辦公開表單第一步、善化高中轉知的 12/9 截止及免費學籍範圍。未送出、未核截止鐘點與席次；明德轉知舊鏈 404，保留較早公文讀值。",
       "sources": [
         {
           "url": "https://www.mdhs.ntpc.edu.tw/p/404-1000-22025.php",
@@ -107682,16 +107704,16 @@
         {
           "url": "https://docs.google.com/forms/d/e/1FAIpQLSd5C8Q1AjMll4cmOkcFtHiUj37bM-Dvh2kEPiFlXMFkOd9UWA/viewform",
           "label": "主辦報名表",
-          "scope": "會議工具、實作及時數證明",
-          "evidence": "公開表單列 Google Meet、教育部因材網登入、錄影及全程參與、簽到和滿意度調查等時數證明條件。",
-          "accessed_at": "2026-11-29T12:07:40+08:00"
+          "scope": "報名入口及截止、會議工具、實作及時數證明",
+          "evidence": "「即日起至115年12月9日（三）止」，顯示「電子郵件」和「繼續」；「報名成功與否以錄取通知為準」。較早 2026-11-29 查閱的 Google Meet、因材網登入、錄影、簽到和問卷條件仍在。",
+          "accessed_at": "2026-12-05T13:08:01+08:00"
         },
         {
           "url": "https://www.shsh.tn.edu.tw/Content/newsdetail.aspx?nsid=16416&ntid=27",
           "label": "善化高中轉知",
           "scope": "適用學生、費用、截止及活動時間",
-          "evidence": "列全國高級中等學校學生、全程免費、12/9 截止、12/12 10:00–12:00 線上。",
-          "accessed_at": "2026-11-29T12:08:10+08:00",
+          "evidence": "「活動對象：全國高級中等學校學生」「活動費用：全程免費」，列 12/9 截止與 12/12 10:00–12:00 線上，與 2026-11-29 讀值一致。",
+          "accessed_at": "2026-12-05T13:08:13+08:00",
           "announcement_at": "2026-10-29"
         }
       ],
@@ -109767,7 +109789,7 @@
     {
       "id": "scu-ewant-ai-chatbot-mooc-2026-fall",
       "title": "東吳大學｜打造屬於自己的 AI 聊天機器人（2026 秋季班）",
-      "summary": "東吳大學吳政隆的公開線上課教自然語言處理、多輪對話與 LINE 串接，無先備要求。TaiwanLIFE 與 ewant 列同一秋季班，12/18 報名及上課截止。一般修課免費，選購修課通過證明 NT$250。",
+      "summary": "東吳大學吳政隆的公開線上課教自然語言處理、多輪對話與 LINE 串接，無先備要求。TaiwanLIFE 與 ewant 同列秋季班，12/18 報名及上課截止。一般修課免費；兩站同列選購修課通過證明 NT$250，皆指向 TaiwanLIFE 證書流程。公務平台的 28 小時是認證時數，不是課程長度或付費證書。",
       "record_type": "opportunity",
       "status": "conditional",
       "verification": "Official",
@@ -109798,19 +109820,19 @@
       "quota_details": null,
       "usable_duration": "2026/09/14–12/18，14 小時、8 週。報名與上課均至 12/18，時刻未列。",
       "discovered_at": "2026-11-25T15:10:58+08:00",
-      "verified_at": "2026-11-29T11:07:41+08:00",
+      "verified_at": "2026-12-05T13:09:25+08:00",
       "announcement_at": null,
       "deadline_at": "2026-12-18",
       "expires_at": null,
       "review_cadence": "daily",
-      "next_review_at": "2026-11-30T11:00:00+08:00",
+      "next_review_at": "2026-12-06T13:10:00+08:00",
       "priority_tier": "S",
       "priority_score": 19.6,
       "cancellation": null,
       "eligibility": {
         "service_availability": "TaiwanLIFE 與 ewant 有同一班的公開課程及報名入口。實際收件依登入後狀態。",
         "account_eligibility": "無先備要求，對課程有興趣的學員都可參與。登入平台帳戶選課。",
-        "billing_country": "TaiwanLIFE 課程頁列選購證明 NT$250，與一般修課分開。",
+        "billing_country": "兩站課程簡介同列選購證明 NT$250，連到同一 TaiwanLIFE 付費證書系統說明；未驗證帳號或修課進度互通。修課入口不等於證書結帳。",
         "identity_residency": "台灣一般民眾可按平台公開流程選課。",
         "terms_restrictions": "修課 60 分及格。證明發放與公務學習認證依各平台規定。",
         "taiwan_note": "Yes。台灣一般民眾可依公開選課流程報名線上課。"
@@ -109819,30 +109841,30 @@
         "報名截止時刻、登入後實際選課與名額。",
         "第三方平台實作的費用、額度及帳戶要求。"
       ],
-      "verification_scope": "2026-11-29 台北時間局部複核。核對 ewant 的公開選課入口、14 小時與 12/18 截止。TaiwanLIFE 擷取回 503，本輪沿用舊證書費證據。登入後實際受理待核。",
+      "verification_scope": "2026-12-05 台北時間局部複核：兩站課程、12/18 截止、同一 NT$250 證書說明、TaiwanLIFE 暫停付款方式、e等公務園＋認證與課程時數的差別。未登入、未驗證選課、跨站進度或付款。",
       "sources": [
         {
           "url": "https://taiwanlife.org/admin/tool/mooccourse/mnetcourseinfo.php?hostid=13&id=4416",
           "label": "TaiwanLIFE 東吳大學課號 4416",
           "scope": "報名、無先備、日期、內容與證明費",
-          "evidence": "吳政隆授課，標一般報名、無先備，9/14–12/18，12/18 截止。修課通過證明列 250 元。",
-          "accessed_at": "2026-11-25T15:13:28+08:00",
+          "evidence": "原站 HTML 列「報名學習」「報名截止日期：2026/12/18」；簡介列「本課程修課通過證明費用：250元」，指向 TaiwanLIFE 證書說明。2026-11-25 同列無先備，9/14–12/18。",
+          "accessed_at": "2026-12-05T13:09:25+08:00",
           "deadline_at": "2026-12-18"
         },
         {
           "url": "https://www.ewant.org/admin/tool/mooccourse/mnetcourseinfo.php?hostid=12&id=18265",
           "label": "ewant 東吳大學課號 18265",
           "scope": "東吳大學 ewant 公開課程及日期",
-          "evidence": "課程頁有 Enroll 入口，列 14 小時／8 週，報名及開課區間均至 12/18。 較早紀錄：列同名同講師同期間的秋季班，14 小時、8 週，12/18 日期截止。",
-          "accessed_at": "2026-11-29T11:07:41+08:00",
+          "evidence": "同講師與梯次，「Registration deadline：2026/12/18」「14Hours/8Weeks (Current Running)」，證明 250 元連 TaiwanLIFE 同一說明；直取原站 HTML 回 403，閱讀器可讀。較早 2026-11-29 有 Enroll 入口。",
+          "accessed_at": "2026-12-05T13:08:01+08:00",
           "deadline_at": "2026-12-18"
         },
         {
           "url": "https://elearn.hrd.gov.tw/info/10047504",
           "label": "e等公務園＋同課程入口",
           "scope": "一般民眾資格、日期及課程長度",
-          "evidence": "政府平台列任何人可報名，一般民眾適用，TaiwanLIFE 開課，9/14–12/18，課程長度 840 分鐘。另列認證時數 28 小時。",
-          "accessed_at": "2026-11-25T15:13:28+08:00"
+          "evidence": "「報名身分 任何人」「開課平台 TaiwanLIFE臺灣全民學習平臺」「課程長度 840 分鐘」「認證時數 28.0 小時」。較早 2026-11-25 亦列本梯 9/14–12/18。",
+          "accessed_at": "2026-12-05T13:09:14+08:00"
         },
         {
           "url": "https://taiwanlife.org/mod/forum/discuss.php?d=1935",
@@ -109855,9 +109877,17 @@
           "url": "https://taiwanlife.org/mod/forum/discuss.php?d=1984",
           "label": "TaiwanLIFE 證書付款公告",
           "scope": "暫停 ATM 及超商付款期間",
-          "evidence": "平台 11/20 公告，2026/11/23–2027/01/04 暫停證書 ATM 轉帳及超商繳費，期間可刷信用卡。",
-          "accessed_at": "2026-11-25T15:13:28+08:00",
+          "evidence": "11/20 公告：「停用期間：2026/11/23(一)～2027/1/4(一)」，ATM／超商停用只適用 TaiwanLIFE 付費證書，「仍可使用信用卡付費申請證書」。與 2026-11-25 讀值一致。",
+          "accessed_at": "2026-12-05T13:08:13+08:00",
           "announcement_at": "2026-11-20"
+        },
+        {
+          "url": "https://taiwanlife.org/mod/forum/discuss.php?d=1927",
+          "label": "TaiwanLIFE 付費證書流程",
+          "scope": "選購證明須通過課程、登入並另行申請",
+          "evidence": "兩個課程簡介的證書連結均到此頁；「請先登入」並申請「您已通過課程之證書」。頁列一般信用卡／ATM／超商流程，現行暫停另見 11/20 公告。",
+          "accessed_at": "2026-12-05T13:08:30+08:00",
+          "announcement_at": "2020-03-25"
         }
       ],
       "priority_note": "官方來源·需符合條件·免費·台灣Yes·時間未知"
@@ -113396,28 +113426,24 @@
       "priority_note": "非機會紀錄（政策/待覆核），未評級"
     }
   ],
-  "latest_research_at": "2026-12-05T12:15:20+08:00",
+  "latest_research_at": "2026-12-05T13:15:33+08:00",
   "last_research_run": {
-    "started_at": "2026-12-05T12:07:46+08:00",
-    "completed_at": "2026-12-05T12:15:20+08:00",
+    "started_at": "2026-12-05T13:06:50+08:00",
+    "completed_at": "2026-12-05T13:15:33+08:00",
     "reviewed_ids": [
-      "aicu-evaluation-ap",
-      "volcengine-ark-1111-token-giveaway-watch",
-      "byteplus-modelark-free-inference-500k",
-      "nkust-youth-ai-agent-automation-2026-01",
-      "codex-oss-six-months"
+      "cleanapis-free-500k-tokens-month",
+      "ntcu-adl-highschool-math-ai-workshop-2026",
+      "scu-ewant-ai-chatbot-mooc-2026-fall"
     ],
     "new_ids": [],
     "attempted_failed_ids": [],
-    "unreviewed_existing_count": 1320
+    "unreviewed_existing_count": 1322
   },
-  "generated_at": "2026-12-05T12:15:20+08:00",
+  "generated_at": "2026-12-05T13:15:33+08:00",
   "reviewed_ids": [
-    "aicu-evaluation-ap",
-    "volcengine-ark-1111-token-giveaway-watch",
-    "byteplus-modelark-free-inference-500k",
-    "nkust-youth-ai-agent-automation-2026-01",
-    "codex-oss-six-months"
+    "cleanapis-free-500k-tokens-month",
+    "ntcu-adl-highschool-math-ai-workshop-2026",
+    "scu-ewant-ai-chatbot-mooc-2026-fall"
   ],
   "attempted_failed_ids": [],
   "new_ids": []
