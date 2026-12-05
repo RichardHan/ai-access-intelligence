@@ -10913,3 +10913,29 @@ R=4 皆為有實質欄位變更的局部複核，A=1 機會；全筆、僅日期
 4. `microsoft-windows-live-captions-taiwan-traditional-chinese`：按月或在語言表、Windows 更新公告新增翻譯輸出／語言套件時重查；若有自願讀者，以不敏感本地音訊查受管／ARM64 裝置是否能下載及離線使用，勿把 x64 手動套件表當作 ARM64 禁用證據。
 
 R=3 均為實質局部複核，A=1 機會；全筆核實、僅日期、整筆追查失敗均 0。R／A／attempted 互斥，U=N−R；同 ID 多來源去重、未刪 ID；新增 1 筆歷史事件不等於新增政策卡。三個 omp `task` 唯讀 scout 均完成，runtime 確認 `litellm/deepseek-flash-gmi:medium`；主模型 `openai-codex/gpt-6.2-sol`。主編親讀決定性來源，使用 `read`、curl、Python／Playwright、Git／GitHub CLI；不取用 worker 推測的時鐘。未登入福利平台、送件、執行外部訓練程式、付款或建立排程。發布閘門為衍生分數及逐 ID 對帳、`make check`、`make check-ui`、四卡實際畫面及篩選、同 SHA CI／Pages 與公開內容。
+
+## 2026-12-05 12:07–12:15 Asia/Taipei｜N=1,325 · R=5 · A=0 · U=1,320 · attempted=0
+
+**主問題：**沒有付款卡或預算的台灣個人開發者，能否拿到 AICU 金鑰並用首次贈點評估 API？起判是一般正式金鑰和語音端點有不同門檻；另一解是首頁 14 日表示仍有一般免卡試用。用具日期的切換公告、現行發鑰／帳務入口及例外方案區分。
+
+**基準：**12:07:46 `main`、`origin/main` 及遠端 HEAD 同為 `394ed5af24ca82f1e70133874f89e3dd3dcc01ee`，origin `RichardHan/ai-access-intelligence`，無 AGENTS.md、開放 PR、主線保護或規則；未追蹤 `omp-maintenance-prompt.md` 保留。公開 JSON 與基準檔同雜湊；基準 Frontend QA 47472470102、Pages 47472469284 成功。12:09:30 同一 shell 取得鎖，寫前四檔雜湊吻合。起始 1,104 機會／50 政策／171 觀察，歷史 3,395 事件／1,240 ID。佇列非歷史 1,155、複核已到點 171、七天內截止 26（7 冷卻）、待重試 0；全庫 81 筆有已過的機器可讀期限。非歷史高風險聯集 692、與到複核點交集 113；分項 26／2／149／37／585 為七日截止、暫不限量、衝突／未核／受限等狀態、REGION-LOCKED、摘要／費用／資格命中自動扣款／綁卡／加值／超額等詞（包括否定句）。677 筆非歷史機會台灣資格 Unknown；首來源前三為國科會 22、AWS 17、Kaggle 16。到期選 AICU、火山、高科大；再追國際版與開源維護者資助入口，未重讀上午 Fireworks／iLink／北大／Windows 的已查範圍。
+
+**逐 ID 裁決（均局部）：**
+
+- `aicu-evaluation-ap`：首頁「試用金鑰 14 日」與舊 β 時程仍在同段；[9/14 修正公告](https://api.aicu.ai/news/260914)「New keys require a registered card」，10/21 09:00 JST 起正式期，10/31 舊 α／β 停用。[現行入門](https://api.aicu.ai/docs/api-reference/)的「Your first API call grants $10 worth of AP to a new account」須先取鑰；`aicu_test_` 只寫可詢問，無公開核發承諾。[商用指南](https://api.aicu.ai/docs/starting-commercial-service/)列正式金鑰「server-issued once a card is on file」，頁首 9/23 舊日期以改期公告裁決。[10/15 語音](https://api.aicu.ai/news/261015)「Text, images and video are not affected」只限該語音門檻；綁卡不即扣款，沒開自動加值時餘額歸零即停。[贊助活動](https://api.aicu.ai/docs/hackathons/)免卡限核准活動參與者，最長 14 日，未確認台灣當期場次。[套組資料](https://api.aicu.ai/v1/stripe/packages) `units_per_usd=10000`、`validity_days=180`，與 [10/22 生效條款](https://api.aicu.ai/terms)吻合；FAQ 15,000／90 日、9/21 公告 24 個月不作現行購買依據。美元 Pack S 公開列 US$10（100,000 AP）；贈點看儀表板。發鑰、帳務均轉登入；推測的 10/21 單篇網址 404，改由更新索引找 9/14 公告；worker 的中文站 522 由 API 網域補足。[事故頁](https://api.aicu.ai/status)說首次登入要驗年齡及居住國，台灣未確定。非本輪新政策。
+- `volcengine-ark-1111-token-giveaway-watch`：[行銷頁](https://www.volcengine.com/activity/ai618)仍掛 11.11，「累计超过2500万，具体以页面展示为准」；[現行規則](https://docs.volcengine.com/docs/zh/acitvity-rule/mega-sale.md)是「AI 普惠季」「2026年12月31日 23:59:59（北京时间）」「中国大陆用户」。舊 11.11 的 11/30 只留歷史；HTML 最近更新 12/1 11:09（無時區）不是生效時刻，首次觀察寫入歷史。不把付費截止套到試用。[註冊](https://docs.volcengine.com/docs/account-related/account-registration-process?lang=zh)「必需项」+86、海外手機「不支持」；[實名](https://docs.volcengine.com/docs/account-related/basic-introduction?lang=zh)不支援海外個人。僅有台灣門號的新戶不要拿此額度排預算；非所有台灣人或企業的法律判定。解除免費篩選標記。
+- `byteplus-modelark-free-inference-500k`：[一般文件](https://ai.byteplus.com/ark/region:ap-southeast-1/docs/free-inference-quota.md)「Register and authenticate」；[具名活動條款 §1.1／2.1–2.3](https://docs.byteplus.com/en/docs/legal/termsandconditions_modelark_free-token_campaign)要求「enterprise information submission」，500k 或實發額，可能有期限；開通模型後若沒防護，超額連 Playground 都會計費。[防扣費模式](https://ai.byteplus.com/ark/region:ap-southeast-1/docs/free-tokens-only-mode.md)可涵蓋合格個人帳戶但預設關閉、關閉後不能重開、不防插件。不能用模式資格證明活動資格。Taiwan Yes→Unknown 僅改優惠欄，保留一般服務地區 Taiwan。正文外殼以產品官方 Markdown 替代。首次找到條款，非新政策。
+- `nkust-youth-ai-agent-automation-2026-01`：[勞動部班頁](https://ttms.etraining.gov.tw/eYVTR/YipClassApply/Detail?UUID=8E017AC3811943F2BC1DF3537EF2677C)仍列 12/22、需登入、預計 25 人；[簡章](https://elite.taiwanjobs.gov.tw/Files/05784880-1700-4d20-b938-cf8c26f3d89a.pdf)計畫先繳 NT$10,000，自費 NT$70,000。校頁閱讀器 404，同 URL curl 取回 200 和正文，仍報名中，但校頁 08:30、簡章與首堂 09:00；繳費前確認收件與報到時間。[勞動部 10/28 公告](https://www.wda.gov.tw/News_Content.aspx?n=31&s=19491)列符合條件每月 NT$8,000 學習獎勵金，不是入學折抵；116 年指定班工具訂閱補助是另一回事，未證本班適用。
+- `codex-oss-six-months`：[專案基金表單](https://openai.com/form/codex-open-source-fund/)「projects receiving grants up to $25,000 in API credits」推翻「全部額度未公布」，不是 Pro 自帶額度。[方案條款 §5](https://learn.chatgpt.com/docs/codex-for-oss-terms)仍列 API、Security「optional, additional Program benefits」。保留穩定 ID 與 null 估值，未確認台灣個案，不是新政策。
+
+**探索去向：**Codex 基金併既有卡；Claude OSS、CNCF Claude、GitHub Copilot 與 Ona OSS 各有既有卡，只去重不刷新。Patch the Planet 留交接觀察：[Trail of Bits](https://trailofbits.com/patch-the-planet/)核到專案受選才給六個月 Pro，未見台灣及核發條款；不是自由領取。排除 [GitHub Secure Open Source Fund](https://github.com/open-source/github-secure-open-source-fund)：明用 [Sponsors 支援名單](https://docs.github.com/en/sponsors/getting-started-with-github-sponsors/about-github-sponsors)，名單未列台灣，和 Copilot 維護者免費入口不同。
+
+**下輪按決策價值（不建立排程）：**
+
+1. `aicu-evaluation-ap`：條件衝突每日／新訊號；向 `api@aicu.ai` 查一般 `aicu_test_`／14 日是否可免卡、台灣卡片及首贈 AP 效期；新版發鑰指南、具名答覆或經同意的去識別帳戶畫面才更新。不要重跑 404 或為研究註冊。
+2. `byteplus-modelark-free-inference-500k`／`volcengine-ark-1111-token-giveaway-watch`：有效活動或條件衝突每日；向 `support@byteplus.com`／具名活動條款確認台灣個人能否交企業資料、一般試用是否另有資源包；Model Activation／Billing Center 是有授權帳戶的下一證據。火山查 12/31 後有無新梯；舊 11.11 停止每日。
+3. `nkust-youth-ai-agent-automation-2026-01`：截止前追具名班頁及主辦 07-6011000 轉 32604，確認 08:30 到場、餘席、截止鐘點及工具補助指定班；新版簡章／承辦書面觸發，原梯截止後待新訊號。
+4. `moe-ilink-aiea-winter-2026-teacher-workshops`：12/5 16:00 後查延場，北科大 12/7 入口另追。`fireworks-glimmer-sft` 在促銷窗內找具名帳務答覆，不重讀已同步文檔當作新發現；`ntpu-generative-ai-intro-cohort-2-2027` 待新版簡章。Windows／Apple 按月或有版本化語言表再查。
+5. `codex-oss-six-months` 按月或基金條款更新時查台灣及效期；Patch the Planet 有申請條款才建卡、GitHub Sponsors 列 Taiwan 才重判排除。
+
+R=5 均有實質變更；全筆、僅維護日期、整筆追查失敗、新增均 0，未刪 ID。R／A／attempted 互斥，U=N−R；同 ID 多來源不重計，新增 1 條歷史不等於新增政策卡。三個 omp `task` 唯讀 scout 已完成，實際 `litellm/deepseek-flash-gmi:medium`；主模型 `openai-codex/gpt-6.2-sol`。主編用本地時鐘與 `read`／curl 核實；驗證入口為逐 ID 對帳、`make check`、`make check-ui`、Playwright 代表卡片、Git／GitHub CLI 核同 SHA CI 與公開內容。未登入福利平台、送件、付款或建立排程。
