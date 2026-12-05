@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-05T13:15:33+08:00",
-  "scope": "2026-12-05 13:06–2026-12-05 13:15 Asia/Taipei：局部複核 3 筆、新增 0 筆、整筆追查失敗 0 筆；其餘 1,322 筆既有紀錄未完成本輪複核。Clean APIs Free 兩池耗盡才回 402；有預付餘額時超額仍會扣餘額，官方未裁決 Free 的實際限流。",
+  "updated_at": "2026-12-05T14:11:31+08:00",
+  "scope": "2026-12-05 14:06–2026-12-05 14:11 Asia/Taipei：局部複核 4 筆、新增 0 筆、整筆追查失敗 0 筆；其餘 1,321 筆既有紀錄未完成本輪複核。Tavily 新創額度未經書面同意不得疊加，也不豁免付款義務；TMBA 表單與兩案國科會舊徵件已停止收件。",
   "offers": [
     {
       "id": "wda-hualien-python-langchain-pretraining-167459",
@@ -35243,19 +35243,17 @@
     },
     {
       "id": "tavily-startups",
-      "title": "Tavily新創：最高10萬 API credits，六個月",
-      "summary": "面向打造 agents/LLMs 的早期 VC-backed 新創，核准最多 100,000 Tavily API credits、使用期六個月，不是 US$100,000、每月額度或保證金額。公開頁未列公司 email、網站或募資文件為明確必要件；申請表、付款、超額及免費池疊加未核。2026-11-10 重讀：FAQ 資格句只寫「Early-stage, VC backed startups.」，先前的「通常 pre-seed 至 Series A」措辭已不在頁面。",
+      "title": "Tavily 新創：最多 10 萬 API credits，不等於免卡或超額免費",
+      "summary": "早期 VC-backed 新創打造 AI agents 或 LLM 應用，可滾動申請。核准最多 100,000 Tavily API credits（非美元或每月額度），實發額度與適用帳戶以書面通知為準。通常自啟用起六個月；未經書面同意不得疊加其他優惠或額度，補助不豁免付款義務。未錄取 10,000 credits 僅見活動 FAQ，未公布效期與帳務細則。",
       "categories": [
-        "FREE",
         "QUALIFICATION",
         "HIGH-QUOTA"
       ],
       "views": [
-        "free",
         "quota",
         "developer"
       ],
-      "setup_cost_usd": 0,
+      "setup_cost_usd": null,
       "recurring_cost_usd": null,
       "effort_minutes_max": 40,
       "effort_basis": "分析者估計，已具資格且不含候補等待",
@@ -35270,34 +35268,35 @@
       "savings_usd": null,
       "valuation_scenario": null,
       "cancellation": null,
-      "usable_duration": "核准六個月",
-      "access_risk": "資格、容量及政策可能改變",
-      "verified_at": "2026-11-23T09:15:00+08:00",
+      "usable_duration": "除核准通知另有約定，自所列啟用日起六個月；未用額度不展延。",
+      "cost_note": "一般 Researcher 每月 1,000 credits，免卡且不開 Pay As You Go 就不扣款；一般 Pay As You Go 為 US$0.008／credit。補助不能套用 Researcher 的免卡及硬停規則。",
+      "access_risk": "先向 Tavily 確認台灣公司受理，再以核准通知及 Billing 確認實發額度、帳戶、服務、超額處理及期滿方案；不要以未核准資助承諾零支出。",
+      "verified_at": "2026-12-05T14:09:35+08:00",
       "discovered_at": "2026-10-23T19:59:06+08:00",
       "announcement_at": null,
       "previous_limit": null,
-      "review_cadence": "monthly",
-      "next_review_at": "2026-11-30T13:06:59+08:00",
+      "review_cadence": "daily",
+      "next_review_at": "2026-12-06T14:10:00+08:00",
       "priority": "watch",
       "eligibility": {
         "service_availability": "公開方案，具體地區條件未完整核實",
-        "account_eligibility": "需符合方案條件，個人未核",
-        "billing_country": "未知",
+        "account_eligibility": "早期 VC-backed 新創，打造 agents 或 LLM 應用，通常 pre-seed 至 Series A。Tavily 可個案例外或要求補件，可能要求公司名稱、網站、募資階段及投資人等資料。",
+        "billing_country": "補助條款未列台灣付款方式或是否需綁卡。",
         "identity_residency": "未知",
-        "terms_restrictions": "一般平台條款允許內部商業用途及客戶應用整合，但禁止轉售或共享API key、隱藏身分及繞過額度；AI Functionality輸入輸出可能供訓練或改善。VPN不能替代資格。",
-        "taiwan_note": "Unknown；不是可領或禁止結論"
+        "terms_restrictions": "限核准通知指定帳戶及服務（未指定服務時限一般可用 Tavily API）。不可抵過往帳款、折現或轉讓；未經書面同意不得疊加。一般平台禁止轉售或共享 API key；AI Functionality 輸入輸出可能用於訓練或改善。VPN 不能替代資格。",
+        "taiwan_note": "Unknown：專屬條款列出口管制及制裁合規，未明列台灣公司受理或排除。"
       },
       "unknowns": [
-        "個人資格、台灣帳戶／付款／身份條件及實際節省",
-        "補助免卡、超額、期末是否轉付費及普通免費額疊加；一般訂閱24小時取消與一般終止30天條文適用關係"
+        "台灣公司個案受理、綁卡、超額是否硬停、期滿方案與一般 Researcher 月池如何計量",
+        "未錄取 10,000 credits 的核發資格、效期、疊加及扣款；申請表實際必填欄位"
       ],
       "sources": [
         {
           "url": "https://www.tavily.com/startups",
           "label": "官方來源",
-          "scope": "100,000 API credits 單位、六個月與早期 VC-backed 資格；非美元金額、非台灣個人核驗",
-          "evidence": "2026-10-25 19:48 Asia/Taipei 實讀官方 FAQ：最多 100k Tavily API credits／六個月，rolling 審核；舊紀錄 US$100K 為單位誤植",
-          "accessed_at": "2026-11-23T09:15:00+08:00"
+          "scope": "方案 FAQ 的金額、資格、滾動審核與未獲錄取額度",
+          "evidence": "FAQ：「Early-stage, VC backed startups.」「100k Tavily API credits for 6 months」「If you are not accepted, we'll give you 10k free credits to get started!」；舊紀錄 US$100K 為單位誤植。FAQ 未解釋未錄取額度細則。",
+          "accessed_at": "2026-12-05T14:08:20+08:00"
         },
         {
           "url": "https://www.tavily.com/terms",
@@ -35305,9 +35304,27 @@
           "evidence": "允許內部商業用途與客戶應用整合，禁止分享API key及規避配額；一般訂閱自動續訂、至少提前24小時取消，另有一般終止30天文字；AI Functionality輸入輸出可能用於訓練或改善。上述付費條款是否適用補助未核。",
           "accessed_time_range": "2026-10-31T13:09:42+08:00/2026-10-31T13:09:59+08:00",
           "accessed_at": "2026-11-23T09:15:00+08:00"
+        },
+        {
+          "url": "https://www.tavily.com/startup-program-terms",
+          "scope": "Tavily for Startups Program Terms §§2–6、10、15；頁面標最後更新 2026-10-31",
+          "evidence": "§3：「typically from pre-seed through Series A」。§6：「up to 100,000 Credits, and the actual allocation will be stated in the Acceptance Notice」；除通知另訂，從 Activation Date 起六個月；「Benefits may not be combined with other discounts, credits, or offers unless Tavily approves in writing」；「The Program does not waive payment obligations」。未規範未錄取的 10,000 credits。",
+          "accessed_at": "2026-12-05T14:09:35+08:00"
+        },
+        {
+          "url": "https://help.tavily.com/articles/8298987937-billing-credits-usage-limits",
+          "scope": "一般 Researcher 帳務，非補助條款",
+          "evidence": "Researcher 1,000 credits／月：「doesn't require a credit card, and you will not be charged unless you turn on pay-as-you-go.」",
+          "accessed_at": "2026-12-05T14:08:58+08:00"
+        },
+        {
+          "url": "https://www.tavily.com/pricing",
+          "scope": "標準按量費率及 Researcher 與新創補助的分流",
+          "evidence": "Pay As You Go 為 US$0.008／credit；Researcher 每月 1,000 credits、No credit card required；Building a startup 另導到具名補助。",
+          "accessed_at": "2026-12-05T14:09:35+08:00"
         }
       ],
-      "verification_scope": "2026-11-23 09:09 實讀 Tavily for Startups 頁與條款：100,000 API credits（6 個月效期）維持，資格明確要求為 Early-stage, VC backed startups，未通過者贈 10k credits。",
+      "verification_scope": "2026-12-05 台北時間局部複核：具名條款核對 VC 資格、指定帳戶、額度上限、效期、疊加限制及不豁免付款義務，再比對一般 Researcher／Pay As You Go；未錄取 10,000 只核到 FAQ，個案帳務與台灣核准未驗證。",
       "record_type": "opportunity",
       "vpn_research": {
         "status": "not_verified",
@@ -35315,9 +35332,9 @@
         "eligibility_note": "VPN僅是網路情境；不授予身分、居住、門號或帳單資格。未推薦或操作跨區繞限制。"
       },
       "status": "conditional",
-      "priority_score": 18.1,
-      "priority_tier": "B",
-      "priority_note": "官方來源·需符合條件·零設定費·台灣未標記·≤40分鐘·有資格門檻",
+      "priority_score": 14.6,
+      "priority_tier": "C",
+      "priority_note": "官方來源·需符合條件·費用未知·台灣未標記·≤40分鐘·有資格門檻",
       "legal_status": "not_verified"
     },
     {
@@ -103363,10 +103380,10 @@
     },
     {
       "id": "nstc-115-ai-drug-discovery-acceleration-grant",
-      "title": "國科會 115年度 人工智慧賦能加速藥物開發計畫：單一整合型 AI 新藥篩選與軟體開發補助（最高補助3,000萬元/年）",
+      "title": "國科會 115 年度人工智慧賦能加速藥物開發計畫｜原徵件已截止",
       "summary": "國家科學及技術委員會（NSTC）生物科學及技術研究發展處與工程技術研究發展處共同推動 115 年度「人工智慧賦能加速藥物開發計畫」（學門代碼：生科處 B90D004 人工智慧驅動藥物開發、工程處 E9882 人工智慧賦能加速藥物開發計畫-AI軟體）。補助結合跨領域與跨產業資源，運用 AI 技術（如分子設計、靶點預測、生物活性模擬及 ADMET 特性預測）加速癌症、神經退化與代謝疾病新藥研發，目標於 4 年內推動至新藥臨床試驗申請（IND）階段。計畫採單一整合型，合作型每年上限 3,000 萬元，藥物開發或軟體技術型每年上限 1,000 萬元。",
       "record_type": "opportunity",
-      "status": "application_based",
+      "status": "applications_closed",
       "verification": "Official",
       "legal_status": "not_verified",
       "categories": [
@@ -103387,45 +103404,56 @@
       "usage_type": null,
       "quota_classification": "HIGH BUT LIMITED",
       "limited_confirmed": true,
-      "usable_benefit_usd": 937500,
+      "usable_benefit_usd": null,
       "benefit_cost_ratio": null,
       "savings_usd": null,
-      "valuation_scenario": "多年期科研專案全額補助（4年期），合作型每案每年最高補助新臺幣 3,000 萬元（約合 US$937,500/年），單一整合型各案最高 1,000 萬元/年，全額支持 AI 新藥先導物開發與本土軟體研發。",
+      "valuation_scenario": null,
       "cancellation": "依國科會專題研究計畫作業要點及合約考評退場機制辦理，分年考核及核定經費。",
-      "cost_note": "政府專案全額補助研發經費（含研究主持費、專任/兼任研究助理、臨床前試驗與生醫計算耗材設備費）。",
-      "usable_duration": "4年期整合型計畫；線上隨到隨審／一般策略專案計畫受理。",
+      "cost_note": "機構計畫經費；公告金額是核定上限，不是個人可領額度或全額補助保證。",
+      "usable_duration": "公告規劃兩階段、共四年；本次徵件截止為 2026/02/03。",
       "access_risk": "限台灣公私立大專院校及公立學術研究機構專任研究人員；須為單一整合型計畫；須包含場域專家共同主持人；須具技術合作與臨床前落地驗證；未獲補助案件不受理申覆。",
-      "verified_at": "2026-11-23T13:08:00+08:00",
+      "verified_at": "2026-12-05T14:10:27+08:00",
       "discovered_at": "2026-11-23T13:08:00+08:00",
-      "announcement_at": null,
+      "announcement_at": "2025-12-15",
       "previous_limit": null,
-      "review_cadence": "weekly",
-      "next_review_at": "2026-11-30T09:00:00+08:00",
-      "deadline_at": null,
+      "review_cadence": "on_new_signal",
+      "next_review_at": null,
+      "deadline_at": "2026-02-03",
       "eligibility": {
-        "service_availability": "線上受理系統透過國科會學術研發服務網線上填寫造冊送出。",
+        "service_availability": "原案經學術研發服務網由機構造冊送國科會；本次公告期限已過。",
         "account_eligibility": "符合國科會補助專題研究計畫作業要點規定之合格專任科研人員。",
-        "billing_country": "無個人費用；全額政府科研專案經費補助。",
+        "billing_country": "經費以新臺幣核定，個案審查；非個人給付。",
         "identity_residency": "限台灣合法立案之公私立大專院校及公立學術研究機構專任人員（Taiwan: Yes）。",
         "terms_restrictions": "學門代碼須選 B90D004 或 E9882；單一整合型計畫；須有產學合作與 IND 導向里程碑；未獲補助不受理申覆；嚴守科研誠信。",
         "taiwan_note": "中華民國國科會官方重點專案補助，限台灣合格科研機構專任人員申請。"
       },
       "unknowns": [
-        "個別申請案實際核定金額依生科處及工程處審查委員會評定之經費額度分年核撥",
-        "生醫資料庫授權與臨床前試驗合作協議依各校簽約規定執行"
+        "後續階段何時徵件、是否接受未參與第一階段的新團隊；個別案件核定金額"
       ],
-      "verification_scope": "2026-11-23 13:08 實讀國科會 115 年度人工智慧賦能加速藥物開發計畫徵求公告，確認聚焦生醫 AI 新藥與軟體，合作型每年上限 3,000 萬元，期程 4 年。",
+      "verification_scope": "2026-12-05 台北時間局部複核：主辦公告、公告列表及英文附件確認 115 年度原徵件公告日、截止日、機構送件、兩階段及款項上限；未確認後續梯次收件。",
       "sources": [
         {
           "url": "https://www.nstc.gov.tw",
           "scope": "國科會生科處與工程處 115 年度專案計畫徵求公告與 AI 藥物開發重點",
           "evidence": "2026-11-23 13:08 實讀確認：學門代碼 B90D004/E9882，整合型計畫 4 年期，合作型每年上限 3,000 萬元，推動新藥至 IND 階段。",
           "accessed_at": "2026-11-23T13:08:00+08:00"
+        },
+        {
+          "url": "https://www.nstc.gov.tw/eng/ch/detail/cdd8a6a6-3bfc-4949-99d0-3c536a0db189",
+          "scope": "國科會具名徵件公告（列表發布 2025-12-15，公告頁更新 2026-07-03）",
+          "evidence": "「收件截止日期：115年2月3日(星期二)，逾期不予受理。」另列說明會日期，非送件期限。",
+          "accessed_at": "2026-12-05T14:10:27+08:00"
+        },
+        {
+          "url": "https://www.nstc.gov.tw/nstc/attachments/64c2c5a8-87b3-418d-9b98-ee1857508440",
+          "scope": "國科會英文徵件附件：截止、機構時間、期程與金額",
+          "evidence": "§V：「Application Deadline February 3, 2026 (Tuesday)」「Late submissions will not be accepted.」四年分兩階段；最高金額依類別與年度核定。",
+          "accessed_at": "2026-12-05T14:09:47+08:00"
         }
       ],
-      "priority_score": 23.8,
-      "priority_tier": "S",
-      "priority_note": "官方來源·申請審核制·免費·台灣Yes·較費工/未知·有資格門檻"
+      "priority_score": 18.1,
+      "priority_tier": "D",
+      "priority_note": "官方來源·新申請已截止·免費·台灣Yes·較費工/未知·有資格門檻"
     },
     {
       "id": "kaggle-stanford-rna-3d-folding-challenge",
@@ -103496,10 +103524,10 @@
     },
     {
       "id": "nstc-next-gen-ai-research-program",
-      "title": "國科會 邁向新世代前瞻人工智慧研究專案計畫：主權/永續/安全/行動 AI 主題研究卓越與突破核心技術補助（最高 500 萬元/年）",
+      "title": "國科會 114 年度前瞻人工智慧研究專案｜原徵件已截止",
       "summary": "國家科學及技術委員會（NSTC）前瞻及應用科技處配合「AI 智慧島」政策與臺灣人工智慧卓越中心（Taiwan AICoE）規劃，推動「邁向新世代前瞻人工智慧研究專案」計畫。補助學研團隊研發百工百業智慧轉型所需之核心 AI 技術，分為「主題研究卓越計畫」（整合型，聚焦主權 AI、永續 AI、安全 AI、行動 AI 四大主軸，包含 3 至 5 件子計畫，每件子計畫每年以 500 萬元為原則）與「突破性核心技術計畫」（個別型，尋求打破現有框架之頂尖原創技術，每年上限 500 萬元）。計畫生命週期要求落實可信賴 AI 評估機制。",
       "record_type": "opportunity",
-      "status": "application_based",
+      "status": "applications_closed",
       "verification": "Official",
       "legal_status": "not_verified",
       "categories": [
@@ -103520,45 +103548,62 @@
       "usage_type": null,
       "quota_classification": "HIGH BUT LIMITED",
       "limited_confirmed": true,
-      "usable_benefit_usd": 625000,
+      "usable_benefit_usd": null,
       "benefit_cost_ratio": null,
       "savings_usd": null,
-      "valuation_scenario": "多年期科研專案全額補助，整合型計畫每年補助總額最高可達新臺幣 1,500–2,500 萬元（約合 US$500,000–780,000/年），個別型每年最高 500 萬元，支持前瞻 AI 演算法與算力研究。",
+      "valuation_scenario": null,
       "cancellation": "依國科會專題研究計畫作業要點及合約考評退場機制辦理，分年考核及核定經費。",
-      "cost_note": "政府專案全額補助研發經費（含主持費、專任/兼任研究助理、研究設備與耗材費）。",
-      "usable_duration": "多年期科研專案；透過國科會學術研發服務網一般策略專案計畫受理。",
-      "access_risk": "限台灣公私立大專院校及公立學術研究機構專任研究人員；須簽署遵守科研倫理與可信賴 AI 基本原則；整合型須 3–5 件子計畫；未獲補助案件不受理申覆。",
-      "verified_at": "2026-11-23T14:08:00+08:00",
+      "cost_note": "補助金額由國科會審查核定；不是個人或企業的通用 API 額度。",
+      "usable_duration": "原案預定自 2025/11/01 起全程至多四年；徵件另在 2025/07/18 截止。",
+      "access_risk": "限符合國科會作業要點的申請機構及主持人；產學合作不是公司直接申請的入口。成大校內 2025/07/17 09:00 為較早的機構期限。",
+      "verified_at": "2026-12-05T14:10:21+08:00",
       "discovered_at": "2026-11-23T14:08:00+08:00",
-      "announcement_at": null,
+      "announcement_at": "2025-05-26",
       "previous_limit": null,
-      "review_cadence": "weekly",
-      "next_review_at": "2026-11-30T09:00:00+08:00",
-      "deadline_at": null,
+      "review_cadence": "on_new_signal",
+      "next_review_at": null,
+      "deadline_at": "2025-07-18",
       "eligibility": {
-        "service_availability": "線上受理系統透過國科會學術研發服務網線上填寫造冊送出。",
-        "account_eligibility": "符合國科會補助專題研究計畫作業要點規定之合格專任科研人員。",
-        "billing_country": "無個人費用；全額政府科研專案經費補助。",
-        "identity_residency": "限台灣合法立案之公私立大專院校及公立學術研究機構專任人員（Taiwan: Yes）。",
+        "service_availability": "114 年度收件已截止；未確認同名後續徵案。",
+        "account_eligibility": "原徵件須符合國科會補助專題研究計畫作業要點之申請機構與主持人資格。",
+        "billing_country": "新臺幣計畫經費，非個人給付。",
+        "identity_residency": "台灣具資格的學研機構及主持人；實際機構資格依國科會核定。",
         "terms_restrictions": "學門代碼須選前瞻處 P31 系列；符合主權 AI、永續 AI、安全 AI、行動 AI 或突破性核心技術；需落實可信賴 AI 自評；嚴守科研誠信。",
         "taiwan_note": "中華民國國科會官方重點專案補助，限台灣合格科研機構專任人員申請。"
       },
       "unknowns": [
-        "個別申請案實際核定金額依前瞻處審查委員會評定之經費額度分年核撥",
-        "可信賴 AI 自評指標與管考依 AICoE 當年度最新發布規範執行"
+        "未確認 115／116 年度是否另有同名新梯；新公告發布前不沿用 114 年度額度與門檻"
       ],
-      "verification_scope": "2026-11-23 14:08 實讀國科會前瞻處邁向新世代前瞻人工智慧研究專案計畫徵求說明，確認聚焦主權/永續/安全/行動 AI，整合型每年每案上限 500 萬元，期程多年期。",
+      "verification_scope": "2026-12-05 台北時間局部複核：AICoE 公告、清大保留的國科會 PDF、成大校內公告確認梯次、兩種截止日、申請方式與每件子計畫金額；國科會原徵件網址回 410，未確認新梯。",
       "sources": [
         {
           "url": "https://www.nstc.gov.tw",
           "scope": "國科會前瞻處專案計畫徵求公告與前瞻 AI 研究重點",
           "evidence": "2026-11-23 14:08 實讀確認：主題研究卓越與突破核心技術專案，聚焦四大 AI 核心技術，每件子計畫每年補助上限 500 萬元。",
           "accessed_at": "2026-11-23T14:08:00+08:00"
+        },
+        {
+          "url": "https://www.twaicoe.org/news/114%E5%B9%B4%E8%A8%88%E7%95%AB%E5%BE%B5%E6%B1%82%E5%85%AC%E5%91%8A",
+          "scope": "臺灣人工智慧卓越中心 114 年度公告，2025-05-26 發布",
+          "evidence": "「徵求期間：即日起自114年7月18日止」；預定執行自 114 年 11 月 1 日開始，全程至多四年。",
+          "accessed_at": "2026-12-05T14:08:58+08:00"
+        },
+        {
+          "url": "https://rd.nthu.edu.tw/userfiles/files/20250527093713900.pdf",
+          "scope": "清大研發處保留之國科會 1140516_V3 公告 §伍",
+          "evidence": "選「專題類-隨到隨審計畫」但仍須「於114年7月18日…前線上提出計畫申請案，並備函送達本會，逾期不予受理」；整合型金額按子計畫計算，個別型每年上限 500 萬元。",
+          "accessed_at": "2026-12-05T14:09:35+08:00"
+        },
+        {
+          "url": "https://ord.ncku.edu.tw/news-1139.html",
+          "scope": "成大校內收件 2025-07-17 09:00，非國科會截止日",
+          "evidence": "「於校內截止期限114年7月17日(星期四)早上9:00前」完成線上作業，研發處彙整再函送。",
+          "accessed_at": "2026-12-05T14:08:58+08:00"
         }
       ],
-      "priority_score": 23.8,
-      "priority_tier": "S",
-      "priority_note": "官方來源·申請審核制·免費·台灣Yes·較費工/未知·有資格門檻"
+      "priority_score": 18.1,
+      "priority_tier": "D",
+      "priority_note": "官方來源·新申請已截止·免費·台灣Yes·較費工/未知·有資格門檻"
     },
     {
       "id": "kaggle-arc-prize-agi-abstract-reasoning",
@@ -110250,9 +110295,9 @@
     {
       "id": "tmba-ipas-ai-planner-member-training-2026",
       "title": "TMBA iPAS AI 應用規劃師初級培訓｜12/18 台中會員廠商優惠",
-      "summary": "台灣工具機暨零組件工業同業公會 12/18 09:00–16:00 在台中中科開設 iPAS AI 應用規劃師初級培訓。會員廠商每家最多 3 人免上課費，非會員每人 NT$6,000。考照須自行報名。",
+      "summary": "12/18 09:00–16:00 在台中中科的 TMBA iPAS 初級培訓，主辦表單於 2026/12/05 已不接受回覆。未報名者先洽主辦確認是否候補，不要直接付款。原費率為會員廠商每家最多 3 人免課費、非會員每人 NT$6,000；考照須另行報名。",
       "record_type": "opportunity",
-      "status": "application_based",
+      "status": "applications_closed",
       "verification": "Official",
       "legal_status": "not_verified",
       "categories": [
@@ -110274,47 +110319,47 @@
       "expires_at": "2026-12-18T16:00:00+08:00",
       "announcement_at": "2026-11-12",
       "discovered_at": "2026-11-25T18:08:08+08:00",
-      "verified_at": "2026-11-29T12:07:40+08:00",
-      "next_review_at": "2026-11-30T12:00:00+08:00",
-      "review_cadence": "daily",
+      "verified_at": "2026-12-05T14:09:10+08:00",
+      "next_review_at": null,
+      "review_cadence": "on_new_signal",
       "sources": [
         {
           "url": "https://www.tmba.org.tw/zh-TW/news/info/2583",
           "label": "TMBA 主辦課程公告",
           "scope": "時段、地點、會員費率與考照",
           "evidence": "12/18 09:00–16:00 台中中科。會員廠商每家最多 3 人免費；非會員每人 NT$6,000；考照另行報名。",
-          "accessed_at": "2026-11-29T12:07:40+08:00",
+          "accessed_at": "2026-12-05T14:08:49+08:00",
           "announcement_at": "2026-11-12"
         },
         {
           "url": "https://docs.google.com/forms/d/e/1FAIpQLScQ0aZOQAniH1fdtaQps_yuqRWb6ZVAXJ_cZTgYKkxIhpL50g/viewform?usp=send_form",
           "label": "TMBA 主辦公開報名表",
-          "scope": "公司與聯絡欄位",
-          "evidence": "公開表單的公司名稱、部門、職稱及公司電話為必填。表單重列 12/18 時段與差別費率；未填送。",
-          "accessed_at": "2026-11-29T12:07:40+08:00"
+          "scope": "主辦表單實際停止收件，非活動取消",
+          "evidence": "公告短網址與既存長網址皆抵達 closedform：「表單已不接受回覆」。較早紀錄 2026-11-29：公司名稱、部門、職稱及公司電話為必填，未填送。",
+          "accessed_at": "2026-12-05T14:09:10+08:00"
         }
       ],
-      "priority_tier": "S",
-      "priority_score": 17.3,
+      "priority_tier": "D",
+      "priority_score": 14.6,
       "usage_type": "一次性企業實體培訓",
       "quota_details": "會員廠商免費名額每家最多 3 人。全班總名額未公布。",
       "usable_duration": "2026/12/18 09:00–16:00 台北時間，朝陽科大育成中心（中科）訓練教室，台中市西屯區科園路 21 號。報名截止日未列。",
       "cost_note": "會員廠商每家最多 3 人免課費。非會員每人 NT$6,000，無月費。iPAS 考照另向認證主辦方報名。",
-      "access_risk": "公開表單要求公司名稱、部門、職稱及公司電話。實際收件、剩餘名額與會員認定依主辦確認。",
+      "access_risk": "主辦表單不再收件；是否能候補洽 TMBA 呂先生，04-23507586、sam@tmba.org.tw。仍在線的公告及活動日期不代表報名開放。",
       "eligibility": {
         "service_availability": "台中實體課程，校外中科訓練教室。",
-        "account_eligibility": "面向在職人員，公開表單設公司名稱、職稱及聯絡欄位。是否受理無公司者須洽主辦。",
+        "account_eligibility": "原梯面向在職人員；11/29 表單曾要求公司資料，12/05 已不收件。候補與是否受理無公司者須洽主辦。",
         "billing_country": "會員廠商每家最多 3 人免費，非會員 NT$6,000。付款方式未公布。",
         "identity_residency": "實體到場。會員身份由主辦認定。",
         "terms_restrictions": "此為證照培訓，考照須自行報名。",
         "taiwan_note": "Yes：可在台中到場且符合主辦受理條件者適用。免費限符合所列會員規則。"
       },
-      "verification_scope": "2026-11-29 台北時間局部複核。核對公會公告及公開表單的會員免費名額、非會員費用、必填公司資料與課程時段。總名額、付款及實際收件待核。",
+      "verification_scope": "2026-12-05 台北時間局部複核：核對主辦表單停收、時段、會員費率與考照另行報名。未知停收時刻、原因及候補。",
       "unknowns": [
-        "報名截止、總名額、剩餘席次及實際收件",
+        "表單停收的確切時刻與原因、總名額及是否候補",
         "無公司者的受理條件、付款方式與考照費"
       ],
-      "priority_note": "官方來源·申請審核制·費用未知·台灣Yes·時間未知·有資格門檻"
+      "priority_note": "官方來源·新申請已截止·費用未知·台灣Yes·時間未知·有資格門檻"
     },
     {
       "id": "nknu-youth-ai-edge-computing-2026-01",
@@ -113426,24 +113471,26 @@
       "priority_note": "非機會紀錄（政策/待覆核），未評級"
     }
   ],
-  "latest_research_at": "2026-12-05T13:15:33+08:00",
+  "latest_research_at": "2026-12-05T14:11:31+08:00",
   "last_research_run": {
-    "started_at": "2026-12-05T13:06:50+08:00",
-    "completed_at": "2026-12-05T13:15:33+08:00",
+    "started_at": "2026-12-05T14:06:48+08:00",
+    "completed_at": "2026-12-05T14:11:31+08:00",
     "reviewed_ids": [
-      "cleanapis-free-500k-tokens-month",
-      "ntcu-adl-highschool-math-ai-workshop-2026",
-      "scu-ewant-ai-chatbot-mooc-2026-fall"
+      "tavily-startups",
+      "tmba-ipas-ai-planner-member-training-2026",
+      "nstc-next-gen-ai-research-program",
+      "nstc-115-ai-drug-discovery-acceleration-grant"
     ],
     "new_ids": [],
     "attempted_failed_ids": [],
-    "unreviewed_existing_count": 1322
+    "unreviewed_existing_count": 1321
   },
-  "generated_at": "2026-12-05T13:15:33+08:00",
+  "generated_at": "2026-12-05T14:11:31+08:00",
   "reviewed_ids": [
-    "cleanapis-free-500k-tokens-month",
-    "ntcu-adl-highschool-math-ai-workshop-2026",
-    "scu-ewant-ai-chatbot-mooc-2026-fall"
+    "tavily-startups",
+    "tmba-ipas-ai-planner-member-training-2026",
+    "nstc-next-gen-ai-research-program",
+    "nstc-115-ai-drug-discovery-acceleration-grant"
   ],
   "attempted_failed_ids": [],
   "new_ids": []

@@ -10964,3 +10964,27 @@ R=5 均有實質變更；全筆、僅維護日期、整筆追查失敗、新增�
 5. `scu-ewant-ai-chatbot-mooc-2026-fall`：12/18 前核報名按鈕是否下架、登入後時間與進度互通問 [TaiwanLIFE 聯絡入口](https://taiwanlife.org/local/mail/contactus.php)；認證需採認時向公務平台核報名與完課條件。證書付款管道在 2027/01/04 後查新公告，勿將結束日期自行當作恢復確認。
 
 **口徑與發布閘門：**R=3 均為有實質欄位變更的局部複核；全筆核實、僅維護日期、整筆追查失敗、新增與刪除皆 0。R／A／attempted 互斥；U=N−R，若有整筆失敗會屬 U；多來源不重計，探索去重不算 R。政策史未改。三個 omp `task` 唯讀 scout 已完成，實際 `litellm/deepseek-flash-gmi:medium`；主模型 `openai-codex/gpt-6.2-sol`。主編重開決定性官方來源並用本地時鐘記錄；以逐 ID 對帳、評分、`make check`、`make check-ui`、Playwright 代表卡片、Git／GitHub CLI 核對同 SHA CI、部署及公開資料。未登入、送件、付款或安排背景工作。
+
+## 2026-12-05 14:06–14:11 Asia/Taipei｜N=1,325 · R=4 · A=0 · U=1,321 · attempted=0
+
+**主問題：**台灣早期 VC-backed 團隊能否把 Tavily 核准或未錄取的額度列為不會觸發扣款的 API 預算？起判是補助不等於付費訂閱；另一解是核發後形成獨立帳務。具名條款支持不預設疊加或免付款，未決定補助帳戶的硬停／續費；一般 Researcher 才有不開 Pay As You Go 即不扣款的直接說明。
+
+**基準：**14:06:48 `main`／`origin/main`／遠端均為 `64fe304cead0bba5b8c6292b5499336c013ce277`；origin `RichardHan/ai-access-intelligence`，無開放 PR 或主線規則，Pages 自 `main` 根目錄發布。基準 QA 47483144290、Pages 47483143721 成功，公開 JSON 與本機同 SHA-256。保留 `omp-maintenance-prompt.md`；14:08:20 取得鎖並核對四檔雜湊。全庫 1,104 機會／50 政策／171 線索、3,396 歷史事件（1,240 ID）。非歷史 1,155，複核逾期 165，七日內截止 26、待重試 0；全庫已過機器可讀期限 81。非歷史高風險聯集 599、與逾期交集 102：七日截止／暫不限量／疑義狀態／REGION-LOCKED／摘要費用資格中的扣款或綁卡詞分別 26／2／139／38／473（含否定句，只作選案）。首來源集中國科會、AWS、Kaggle；678 筆非歷史機會台灣資格未知。跳過近期已查的 Clean APIs、兩案台灣課程、AICU、BytePlus、火山及無新訊號的一般輪替賽事。Fireworks 帳務、成大 AFS 當期收件仍待前輪指定入口。
+
+**逐 ID 裁決：**
+
+- `tavily-startups`：[專屬條款](https://www.tavily.com/startup-program-terms)（頁標最後更新 2026-10-31，不當成生效日）§3 仍寫「typically from pre-seed through Series A」，非硬性分界；§6 寫「up to 100,000 Credits」「unless the Acceptance Notice states otherwise」自指定啟用日起六個月，限通知所列帳戶／服務；「Benefits may not be combined … unless Tavily approves in writing」「The Program does not waive payment obligations」。[行銷 FAQ](https://www.tavily.com/startups)未錄取給 10k，無核發、期限或扣款細則；不能搬用核准規則。[帳務 FAQ](https://help.tavily.com/articles/8298987937-billing-credits-usage-limits)限 Researcher「you will not be charged unless you turn on pay-as-you-go」；[定價](https://www.tavily.com/pricing)列一般 US$0.008／credit，均不證補助帳戶類型。Billing 直取為外殼、替代讀法只到登入牆。台灣與設定費維持無正面確認（費用由 0 改 null），退出免費專區，保留高額度分類。首次找到具名條款，不證政策在本輪改變。14:08–14:09 查閱。
+- `tmba-ipas-ai-planner-member-training-2026`：[主辦公告](https://www.tmba.org.tw/zh-TW/news/info/2583)仍有連結、「會員廠商免費(每家最多3人)」及考照另報；[短鏈](https://forms.gle/ceEMLUnVgNNcJX3X6)及長鏈均到「表單已不接受回覆」，curl 證實轉址。12/18 課程日期不是報名期限；不填推定的截止，改為停止新申請，政策史記首次觀察，生效時刻未知。14:08–14:09 查閱。
+- `nstc-next-gen-ai-research-program`：國科會原 `rfpDetail/b4266468-620f-4a8d-8878-dd18ee0ccd96` 以 reader、curl 取用皆 HTTP 410；改讀 [AICoE 公告](https://www.twaicoe.org/news/114%E5%B9%B4%E8%A8%88%E7%95%AB%E5%BE%B5%E6%B1%82%E5%85%AC%E5%91%8A)及[清大保留的國科會 PDF](https://rd.nthu.edu.tw/userfiles/files/20250527093713900.pdf)：114/07/18 前線上送案並備函送達，「隨到隨審計畫」僅系統選單。[成大](https://ord.ncku.edu.tw/news-1139.html)另有 114/07/17 09:00 校內期限。整合型 500 萬為每件子計畫估算基準，個別型才是單案年度上限。成果頁不是新徵件；未證同名新梯。14:08–14:10 查閱。
+- `nstc-115-ai-drug-discovery-acceleration-grant`：舊卡寫隨到隨審；[具名公告](https://www.nstc.gov.tw/eng/ch/detail/cdd8a6a6-3bfc-4949-99d0-3c536a0db189)「115年2月3日…逾期不予受理」，英文附件以 PDF 文字確認同日、機構送件及四年分兩階段。說明會與執行日期不是送件期限；尚未確認後續階段能否收新團隊。與前案均補正已截止的原卡，不新增政策變更。14:08–14:10 查閱。
+
+**探索去向：**台灣自籌新創經育成夥伴領額度，未找到具名可行動新入口。[AWS](https://aws.amazon.com/startups/credits/) Founders 自籌可直申、Portfolio 需 Org ID，重複 `aws-activate`；[Google](https://cloud.google.com/startup) Start 最高 US$2,000 級無須已募資，但要求近期計畫尋求 VC，重複 `google-cloud-startups`；[Microsoft](https://learn.microsoft.com/en-us/startups/microsoft-for-startups/overview)直接申請及推薦碼加速，重複 `azure-startups`。[AWS Meet Taipei 舊頁](https://pages.awscloud.com/aws-activate-meettaipei-signup.html)標題 US$25,000、內文 US$1,000，無當期具名條款，排除；三筆既有卡均不刷新。
+
+**按決策價值交接（不建立排程）：**
+
+1. `tavily-startups`：重大付款疑義每日看有無修訂。以 `support@tavily.com` 給台灣法人的具名答覆，或經同意且去識別的 Acceptance Notice 加 Billing 畫面，確認綁卡、超額硬停、期滿方案、未錄取 10k 核發／效期。不要再刷登入牆，不為查證付款。
+2. `tmba-ipas-ai-planner-member-training-2026`：停收後只在 TMBA 呂先生（`sam@tmba.org.tw`／04-23507586）公布候補、另開表單或加開時重查；未知停收時刻與原因。
+3. `nstc-next-gen-ai-research-program`／`nstc-115-ai-drug-discovery-acceleration-grant`：各待 AICoE 或國科會前瞻處同名新梯、及生科／工程處下一階段具名徵件；先核新團隊資格與機構函送日，不重掃 410。
+4. `aws-activate`：輪替時比對台灣入口與全球 Founders、Portfolio；等台灣育成夥伴公布有效 Provider 資格與對應額度再查。Fireworks／成大 AFS 沿用前輪的具名帳務與收件入口。
+
+**口徑與驗證入口：**R=4 均為局部核實且實質變更。全筆核實、僅維護日期、新增、刪除、整筆追查失敗均 0；R／A／attempted 不重疊、U=N−R，若有整筆失敗屬 U；按 ID 去重。歷史增 1 不等於新增政策卡。三個 omp `task` scout 均已結束（`litellm/deepseek-flash-gmi:medium`）；主模型 `openai-codex/gpt-6.2-sol`。Scout 無 shell 時間戳，主編以本地時計及重開來源核定。驗證入口：逐 ID 對帳、評分、`make check`、`make check-ui`、Playwright 代表卡片、GitHub Actions 同 SHA 及公開內容核對。未登入服務、送件或付款。
