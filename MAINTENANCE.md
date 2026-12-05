@@ -10890,3 +10890,26 @@ R=4 為成功局部複核且皆有實質內容；整筆核實、僅日期、整�
 4. `apple-iphone-live-captions-taiwan-mandarin`／Windows 字幕觀察：一般按月。Apple 只在有版本化語言表或裝置更新公告時重判最低版次；Windows 從 [支援文件](https://support.microsoft.com/zh-tw/accessibility/windows/use-live-captions-to-better-understand-audio)分開核繁中轉錄與 Copilot+ 翻譯輸出，再找台灣裝置規格。均不收敏感音訊或帳戶內容。
 
 R=4 皆為有實質欄位變更的局部複核，A=1 機會；全筆、僅日期、整筆失敗皆 0。R／A／attempted 互斥，U=N−R，來源嘗試不另算，未刪 ID。研究用三個 omp `task` 唯讀 scout；三者均已完成並確認使用 `litellm/deepseek-flash-gmi:medium`；主模型 `openai-codex/gpt-6.2-sol`。主編重開決定性來源；工具 `read`／`web_search`、curl／pdftotext、Python／Playwright、Git／GitHub CLI，未登入福利平台、送件、購買或新增排程。發布以逐 ID 對帳、`make check`、`make check-ui`、實際卡片／篩選與公開內容為閘門。
+
+## 2026-12-05 11:07–11:14 Asia/Taipei｜N=1,324 · R=3 · A=1 · U=1,321 · attempted=0
+
+**主問題：**沒有付費預算的台灣開發者要不要趁 Fireworks 12/7 促銷啟動 Muse Glimmer 新工作？起判沿用舊卡「定價及模型目錄仍寫 11/30」，推測 12/7 只改行銷頁；另一解是文件與實際入口按方法分批同步。區分兩者需要對讀模型目錄、現行定價、LoRA SFT starter 的啟動條件，以及評估計費警告，不能只看公告。
+
+**基準及選案：**11:07:47 `main`、`origin/main`、遠端同為 `dda155315c8769e928b67ccca890751880c31966`；origin `RichardHan/ai-access-intelligence`，無 AGENTS.md、開放 PR、主線保護或套用規則，保留未追蹤 `omp-maintenance-prompt.md`。11:09:44 用同一 shell 取得鎖，四檔雜湊未變。Pages 從 main 根目錄發布，基準公開 offers JSON 與 HEAD 內容一致；起始 Frontend QA 47467063345、Pages 47467062448 成功。1,103 機會、50 政策、171 觀察；歷史 3,394 事件／1,240 ID。佇列非歷史 1,154、已到複核點 174、七日內截止 25、待重試 0；全庫 81 筆有已過機器可讀截止點。高風險聯集 529、與已到複核點交集 97：七日期限 25、暫不限量 2、衝突／未核／受限狀態 107、REGION-LOCKED 37、費用及資格文案命中自動扣款／加值／超額等中英文關鍵字 426（含否定句）。首來源集中於國科會 22、AWS 17、Kaggle 16；677 筆非歷史機會台灣資格 Unknown。選 3 筆已到複核點案例，涵蓋 API 帳務、即時場次、教育繳費；不重查上一輪數產署、DevFest Taipei、淡江、iPhone 或近期 SerpKite／EXAONE／Pixel 的已查範圍。
+
+**裁決（局部）：**
+
+- `fireworks-glimmer-sft`：[定價](https://fireworks.ai/pricing) 現寫「Muse Glimmer 30B SFT is free through December 7th.」「In the UI and the Serverless Training API. No credit card required.」，[模型目錄](https://docs.fireworks.ai/fine-tuning/models.md) 同列 12/7。[starter 指南](https://docs.fireworks.ai/fine-tuning/training-api/cookbook/muse-glimmer.md) 的 `started before 2026-12-08T00:00:00-08:00` 與 [主分支原碼](https://raw.githubusercontent.com/fw-ai-external/cookbook/main/training/examples/sft/muse_glimmer_starter.py) 相符，台北 12/8 16:00，不含邊界。舊版為台北 12/1 16:00。確認文件與本機啟動閘門同步；歷史記首次觀察，未判伺服器折抵的生效日。促銷只核到指定 LoRA SFT 訓練；指南明寫「In-session evaluation sampling is priced separately … the default run samples 80 answers」。不把 [10/20 公告](https://fireworks.ai/blog/train-muse-glimmer-for-free)的 DPO／RL 宣傳當成這支 starter 的免費權益，也不由此判定所有其他入口必然收費。[遷移指南](https://docs.fireworks.ai/fine-tuning/migrate-from-managed-training.md) 仍說舊 Managed SFT／DPO 不收新工作；公開 HTTP 200 對台灣帳戶或折抵無證明。不接受 worker 的整筆零費用或按樣本數估帳單；零預算勿跑預設流程。
+- `moe-ilink-aiea-winter-2026-teacher-workshops`：[官網](https://www.ilink-hss.org/AIEA) 12/5 09:00 場到時點仍「報名中」；[表單](https://forms.gle/ViG5qCeBpJ3NL1K3A)「上限40名」「iLink計畫團隊優先」，不能證實下午席次。改條件式，不宣布額滿或舉辦已確認。不把同頁 12/8 線上研習併入：已有 `ntut-ai-teaching-modules-workshop-2026`，另有 12/7 11:00 期限。逢甲時點、表單狀態不是政策事件。
+- `ntpu-generative-ai-intro-cohort-2-2027`：[主頁 HTML](https://dce.ntpu.edu.tw/list.php?p=3263)「報名結束日期：2026-12-31」，閱讀器取到的是 [同班簡章](https://dce.ntpu.edu.tw/lyadmin/pages/uploads/file/cus2_r9aofl07kp.pdf)，內文「115.12.30 (三) 截止，額滿提前截止」。改直取 HTML 辨明兩份文件都還在、保留較早日期。兩份仍列 12/20 前 NT$5,300、原價 NT$5,600；[第一步](https://cof.ntpu.edu.tw/pls/cini/third_stud_register.step1?dpno=1543)仍需十位身分證字號，補校方洽詢與先等專屬匯款通知。非新政策；實際停收與替代證件仍未核。
+
+**新機會與去重：**`microsoft-windows-live-captions-taiwan-traditional-chinese` 補桌機／筆電無障礙缺口。[支援文件](https://support.microsoft.com/zh-tw/accessibility/windows/use-live-captions-to-better-understand-audio) 逐字列「中文 (繁體，台灣)」和「Windows 11 版本 22H2 及更新版本」；翻譯另需 Copilot+ 24H2+，[微軟台灣註 3](https://www.microsoft.com/zh-tw/windows/copilot-plus-pcs)明列英文／簡中兩種輸出。下載後離線，本機處理、不儲存；[排障頁](https://support.microsoft.com/zh-tw/accessibility/windows/voice-access/troubleshooting-live-captions-or-voice-access-setup-issues) 列 x64 台灣語言套件及受管 Store 限制。對兩 JSON 依供應商、入口、裝置與機制查重：Apple 與 Pixel 是不同裝置；Azure Speech 免費 F0 是雲端計量，不重複；排除「Copilot+ 繁中翻譯」候選，不建第二卡。首次收錄，不是新上線。
+
+**下輪按決策價值：**
+
+1. `moe-ilink-aiea-winter-2026-teacher-workshops`：到 12/5 16:00 後按官網核有無延場，沒有就把逢甲本梯移出每日，不依殘存表單判定。北科大場另追自己的 Google 表單（12/7 11:00 或額滿提前），不要合併。
+2. `fireworks-glimmer-sft`：截止前每日核定價、模型目錄及 starter；最有辨識力的是 [Fireworks 官方聯絡入口](https://fireworks.ai/contact) 的書面回覆或獲授權且遮蔽識別資訊的既有帳戶帳單：台灣免卡戶在指定 LoRA SFT 促銷內能否避免評估收費，US$1 是否可抵，DPO／RL 或跨窗續跑適用何規則。收到具名答覆或時間窗結束才改未核欄位，不為研究啟動付費工作。
+3. `ntpu-generative-ai-intro-cohort-2-2027`：截止衝突未解時每日查具名公告變更，優先由 `dce@mail.ntpu.edu.tw`／(02) 8674-1111 轉 27560 同時問究竟何日何時停收、12/20 當日是否早鳥、替代證件與餘席。收到新版簡章或校方書面答覆才裁決。
+4. `microsoft-windows-live-captions-taiwan-traditional-chinese`：按月或在語言表、Windows 更新公告新增翻譯輸出／語言套件時重查；若有自願讀者，以不敏感本地音訊查受管／ARM64 裝置是否能下載及離線使用，勿把 x64 手動套件表當作 ARM64 禁用證據。
+
+R=3 均為實質局部複核，A=1 機會；全筆核實、僅日期、整筆追查失敗均 0。R／A／attempted 互斥，U=N−R；同 ID 多來源去重、未刪 ID；新增 1 筆歷史事件不等於新增政策卡。三個 omp `task` 唯讀 scout 均完成，runtime 確認 `litellm/deepseek-flash-gmi:medium`；主模型 `openai-codex/gpt-6.2-sol`。主編親讀決定性來源，使用 `read`、curl、Python／Playwright、Git／GitHub CLI；不取用 worker 推測的時鐘。未登入福利平台、送件、執行外部訓練程式、付款或建立排程。發布閘門為衍生分數及逐 ID 對帳、`make check`、`make check-ui`、四卡實際畫面及篩選、同 SHA CI／Pages 與公開內容。
