@@ -40643,5 +40643,30 @@
       "https://www.tmba.org.tw/zh-TW/news/info/2583",
       "https://docs.google.com/forms/d/e/1FAIpQLScQ0aZOQAniH1fdtaQps_yuqRWb6ZVAXJ_cZTgYKkxIhpL50g/closedform"
     ]
+  },
+  {
+    "record_id": "weaviate-cloud-free",
+    "recorded_at": "2026-12-05T15:08:46+08:00",
+    "effective_at": "2026-12-01",
+    "change_type": "cloud_graphql_disable_rollout",
+    "previous_limit": "2026-10-26 宣布棄用時既有 Cloud 庫照常運作，新庫早已預設關閉。",
+    "current_classification": "2026-12-01 關閉過去 30 天未用 GraphQL 的既有 Cloud 庫之 GraphQL；其餘在 2027-05-01 關閉。",
+    "detail": "官方只列日期，未列時區。不是資料庫閒置刪除、Free 結束或自架移除日；未驗證個別叢集實際狀態。",
+    "sources": [
+      "https://docs.weaviate.io/weaviate/api/graphql/migration",
+      "https://docs.weaviate.io/cloud/manage-clusters/default-settings"
+    ]
+  },
+  {
+    "record_id": "openrouter-free-threshold",
+    "recorded_at": "2026-12-05T15:09:04+08:00",
+    "effective_at": null,
+    "change_type": "catalog_rotation",
+    "previous_limit": "11/23 查核範圍記 11 個 :free ID，含 Ling 3.2 Flash；11/10 快照含 Flint v1.0 與 Dots3-Note Preview。",
+    "current_classification": "12/05 公開目錄列 12 個 :free ID（含 1 個別名），未列 Flint v1.0、Ling 3.2 Flash 或 Dots3-Note Preview 的 :free ID。",
+    "detail": "只記目錄差異，不推定變動時點、下架原因或個別帳戶無法呼叫；未證定價頁的 25+ 與後綴計數採同一口徑。",
+    "sources": [
+      "https://openrouter.ai/api/v1/models"
+    ]
   }
 ]

@@ -10988,3 +10988,27 @@ R=5 均有實質變更；全筆、僅維護日期、整筆追查失敗、新增�
 4. `aws-activate`：輪替時比對台灣入口與全球 Founders、Portfolio；等台灣育成夥伴公布有效 Provider 資格與對應額度再查。Fireworks／成大 AFS 沿用前輪的具名帳務與收件入口。
 
 **口徑與驗證入口：**R=4 均為局部核實且實質變更。全筆核實、僅維護日期、新增、刪除、整筆追查失敗均 0；R／A／attempted 不重疊、U=N−R，若有整筆失敗屬 U；按 ID 去重。歷史增 1 不等於新增政策卡。三個 omp `task` scout 均已結束（`litellm/deepseek-flash-gmi:medium`）；主模型 `openai-codex/gpt-6.2-sol`。Scout 無 shell 時間戳，主編以本地時計及重開來源核定。驗證入口：逐 ID 對帳、評分、`make check`、`make check-ui`、Playwright 代表卡片、GitHub Actions 同 SHA 及公開內容核對。未登入服務、送件或付款。
+
+## 2026-12-05 15:06–15:13 Asia/Taipei｜N=1,325 · R=3 · A=0 · U=1,322 · attempted=0
+
+**主問題：**台灣個人開發者能否把 Weaviate Free 當作長期無人看管的 RAG 資料庫？「10萬物件永久免費叢集」原已附 7／30 天規則，起判只適合可重建原型；反例會是 Free 明示有刪除後還原或自動喚醒保證。查到的是相反：免費的是方案，不是持久性；一般 Cloud 備份文件不能替代 Free 的保留條款。留原始資料、索引重建方式與備份；不把定期 ping 當保證。
+
+**基準與選案：**15:06:49 起始 main／origin/main／遠端同為 2345a42837f38a3e4ab8fa503b87bcb9ce6a0b9f；無開放 PR／主線規則；Pages 自 main 根目錄發布。起始 QA 47488318280、Pages 47488316477 成功，公開 offers JSON 雜湊吻合。保留未追蹤 omp-maintenance-prompt.md，15:07:44 獲回合鎖。全庫 1,104 機會／50 政策／171 線索，3,397 歷史事件；機器可讀期限已過 83 筆（含歷史）。官方 queue 基準 1,152 可行動、161 複核逾期、26 七日內到期。風險另以排除 paused 的 1,144 筆為底：159 複核逾期、590 高風險、交集 93；高風險為七日內截止、暫不限量、狀態疑義、REGION-LOCKED、扣款／綁卡／信用卡等詞的聯集（可含否定句，僅選案）。首來源集中國科會、AWS、Kaggle；677 筆該口徑下的機會台灣資格未知。挑逾期有費用、有即將到期或可追官方衝突者。略過近輪已讀 Tavily、TMBA、兩案國科會、Clean APIs；成大 AFS 與 Fireworks 留具名證據入口，不反覆刷登入牆。無新訊號的賽事留輪替。
+
+**逐 ID 裁決：**
+
+- `weaviate-cloud-free`：15:07–15:13 局部核 [定價](https://weaviate.io/pricing)「always free」「Backup retention: No」對上[生命週期](https://docs.weaviate.io/cloud/manage-clusters/create)「permanently deleted after 30 days of total inactivity」及[通用備份設定](https://docs.weaviate.io/cloud/manage-clusters/default-settings)「per the applicable backup retention period」。7 天暫停可用 Console 恢復；未證會自動喚醒。另核 [Query Agent](https://docs.weaviate.io/query-agent/reference/troubleshooting) 組織月池中 Ask 用 4、Search 用 1；[Embeddings](https://docs.weaviate.io/cloud/embeddings) 每庫每日 2,000 請求、送美國處理，不能用資料庫選區代替。原假設「永久資料」是卡片表述過度，並非 Free 改政策。另見[遷移指南](https://docs.weaviate.io/weaviate/api/graphql/migration)：12/01 對最近 30 天沒用 GraphQL 的既有 Cloud 庫關閉該 API、其餘 2027/05/01。這是官方有日期的變更，另記政策史；不是 Free 結束。未證台灣資格、Free AWS 兩區名稱或何謂活動。試過一個 /backups 路徑 404；改用官方預設設定＋定價，沒有整筆查證失敗。
+- `openrouter-free-threshold`：15:07–15:09 局部核 [Limits](https://openrouter.ai/docs/api_reference/limits) 20 RPM／50 RPD、標稱 10 累購升 1,000 RPD，細文「currently 9 credits」容差；[帳務 FAQ](https://openrouter.ai/docs/faq)「$0.80 minimum」，刷卡買 10 稅前 US$10.80（舊 US$10.55 不含最低費）、crypto US$10.50；[Free Variant](https://openrouter.ai/docs/guides/routing/model-variants/free)「a fallback to a paid model incurs charges」。[條款 §4.1](https://openrouter.ai/terms) 仍寫「requires users to purchase Credits to make API calls」，[定價](https://openrouter.ai/pricing.md)明列 Free API；未擅自裁法律優先。只用免費備援或單獨用 openrouter/free，勿啟用非必要附加用量與自動加值。官方目錄 472 個 ID 中 12 個 :free（1 別名），缺 Flint v1.0／Ling 3.2 Flash／Dots3；僅記目錄差異及首次觀察，未證實際下架日。9 容差及費用沒有可定位修改日，不另寫政策事件。
+- `thu-khvs-ai-exploration-camp-2026`：15:07–15:11 局部核 [協辦校 11/23 公告](https://www.khvs.tc.edu.tw/8906/)、[豐原國中轉知](https://fyjh.tc.edu.tw/p/406-1138-653555,r231.php)、[光德國中轉知附件](https://gdjh.tc.edu.tw/p/406-1158-654226,r70.php?Lang=zh-tw)。校本計畫 PDF §五 09:00–12:00、§八「08:10~ 08:30 報到」；不是已證行程更改。表單直接讀先回無正文，替代閱讀器及原站 HTML 均有選項及提交控件，未送件。12/10 前不確定是否含當日，拒絕填 23:59:59，建議 12/9 或更早聯絡，確認席次及到場時間。12/12 中午只指活動結束。
+- `kimi-api-free-voucher-cn-locked`：15:07 局部讀 [原券規則](https://www.kimi.com/help/kimi-api/api-free-trial)，仍是大陸門號新用戶、實名後人民幣 15 元、3 個月、K3 不適用、券先扣後走儲值，未證台灣籍持大陸門號的實名個案。國際平台非同一券；註銷仍是條款適用範圍缺口。判斷未改，僅留本交接、不刷新卡片；非整筆失敗。
+
+**探索去向：**開源維護者的託管推論／向量搜尋途徑。Cloudflare [Project Alexandria](https://www.cloudflare.com/lp/project-alexandria) 列 Workers／Pages、R2、方案與 Zero Trust，需有效付款方式且裁量核定，沒有列 Workers AI／Vectorize，不拿它當推論補助。[Community Engineers](https://www.cloudflare.com/community/) 寫 Opening soon、[公告](https://blog.cloudflare.com/community-program-refresh)明言未來開放；留交接 watchlist，基金總額不是個案，待條款說明台灣資格、給付形式和品項。Workers AI 與 Vectorize 一般免費層已有卡；GitHub Copilot 維護者 Pro 重複 github-copilot-free-teachers-maintainers 且不是 API，另查的 GitHub Models 為既有退役紀錄。Weaviate 新創折扣既有、Engram 已停新戶；無可發布新卡。
+
+**下一輪按決策價值（不建立排程）：**
+
+1. `thu-khvs-ai-exploration-camp-2026`：12/10 前每日核同表單及光華高工公告；向主辦確認 08:10 報到、名額與最後收件日。表單關閉／正式補正即改卡；活動結束後待新梯。
+2. `openrouter-free-threshold`：每日看條款、Limits、定價是否同步；以 support@openrouter.ai 書面或經同意且去識別的既有帳戶日限／結帳證據核 9 點、台灣付款及無購點條款。先找 Flint v1.0／Ling 3.2 Flash／Dots3 的具名免費端點頁，核對三張單模卡，不能只拿通用目錄的缺項宣稱服務終止。
+3. `weaviate-cloud-free`：穩定額度按月；僅當 Console 文件、定價或 support@weaviate.io 明示時，補活動判準、台灣資格、兩區和 Free 還原。舊 SDK 案例待同意的既有庫與遷移公告，5/1 再核下一批 GraphQL 停用；不以外部網路請求測別人的庫。
+4. `kimi-api-free-voucher-cn-locked`／Cloudflare Community Engineers：Kimi 等 API 平台發布 id 文件清單或 international 具名券；Cloudflare 等正式申請條件，非 Ambassadors 當期表。Tavily 扣款、Fireworks、成大 AFS 沿用前輪所列具名入口。
+
+**口徑與發布閘門：**R=3 均局部且實質；另 1 筆僅交接（不計 R）。全筆核實、僅維護日期、新增、刪除與整筆失敗均 0；R／A／attempted 互斥，U=N−R，整筆失敗若有則屬 U。歷史增 2 非新增政策卡。3 個 omp `task` 唯讀 scout 均已結束（litellm/deepseek-flash-gmi:medium），主模型 openai-codex/gpt-6.2-sol。主編以本地時計及重開決定性正文裁決；來源未登入、未送件、未付款。發布閘門：逐 ID 機器對帳、評分、make check、make check-ui、Playwright 卡片與公開 JSON、政策史核對。

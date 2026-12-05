@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-05T14:11:31+08:00",
-  "scope": "2026-12-05 14:06–2026-12-05 14:11 Asia/Taipei：局部複核 4 筆、新增 0 筆、整筆追查失敗 0 筆；其餘 1,321 筆既有紀錄未完成本輪複核。Tavily 新創額度未經書面同意不得疊加，也不豁免付款義務；TMBA 表單與兩案國科會舊徵件已停止收件。",
+  "updated_at": "2026-12-05T15:13:05+08:00",
+  "scope": "2026-12-05 15:06–2026-12-05 15:13 Asia/Taipei：局部複核 3 筆、新增 0 筆、整筆追查失敗 0 筆；其餘 1,322 筆既有紀錄未完成本輪複核。Weaviate Free 閒置會刪庫；OpenRouter 付費備援會計費；光華高工 AI 探險營報到時段有衝突。",
   "offers": [
     {
       "id": "wda-hualien-python-langchain-pretraining-167459",
@@ -29540,7 +29540,7 @@
     },
     {
       "id": "openrouter-free-threshold",
-      "title": "OpenRouter免費模型：免購點50次/日，累購US$10升1,000次/日",
+      "title": "OpenRouter 免費模型：每日 50 次，付費備援仍會計費",
       "summary": "不購 credits 的免費路徑為 20 RPM／50 RPD，日限按 UTC；累計買至少 US$10 credits 升 1,000 RPD，非必須維持餘額，Standard 另加 5.5% 購點費。免費目錄已輪替：2026-11-10 以 api/v1/models 實查僅 13 個 `:free` 端點（thinkingmachines/inkling-2-small、liquid/lfm-3 與 2.5、recursive/flint-v1.0、xingchen-agi/xing4.0、nvidia nemotron-3.5 系列 4 個、dots-studio/dots-3-note-preview、cohere/north-mini-code、google/gemma-4 2 個），先前紀錄列的 baseten/mammoth-1:free 與 baseten/elephant-1:free 已不在清單；定價頁仍寫「25+ free models」，與實查 13 個不一致。Terms §4.1 概稱 API 須購點與 Pricing 的 Free API access 明文衝突仍在。",
       "categories": [
         "FREE",
@@ -29565,19 +29565,19 @@
       "usable_benefit_usd": null,
       "benefit_cost_ratio": null,
       "savings_usd": null,
-      "valuation_scenario": "假設30天同等模型測試原需US$15且免費模型可完成，15/10.55約1.42，未計稅/時間/容量風險，非保證或已實現回報。",
+      "valuation_scenario": null,
       "cancellation": "免費路徑無付費訂閱；auto recharge為選用，可取消。",
       "usable_duration": "UTC日計數；免費模型可隨時下架，購點餘額可365天後失效。",
-      "access_risk": "資格、容量、條款與政策可能改變",
-      "verified_at": "2026-11-23T09:15:00+08:00",
+      "access_risk": "免費測試只指定 :free 變體及免費備援，或單獨使用 openrouter/free；若改跑付費備援則計費。名義門檻累購 10 credits，Limits 另載現行 9 credits 容差，應先核對帳戶日限；負餘額仍阻擋免費模型，失敗嘗試仍計日限，網搜等附加服務也要另查。",
+      "verified_at": "2026-12-05T15:09:04+08:00",
       "discovered_at": "2026-10-23T13:07:00+08:00",
       "announcement_at": null,
       "previous_limit": null,
-      "review_cadence": "monthly",
-      "next_review_at": "2026-11-30T16:06:48+08:00",
+      "review_cadence": "daily",
+      "next_review_at": "2026-12-06T15:00:00+08:00",
       "priority": "watch",
       "eligibility": {
-        "service_availability": "Free含25+免費模型、Chat及API；目前實讀目錄有recursive/flint-v1.0:free、baseten/mammoth-1:free、baseten/elephant-1:free及NVIDIA embedding/rerank免費變體；各端點支援不一。",
+        "service_availability": "Free 定價明列 Chat 與 API、25+ free models；2026-12-05 公開 API 找到 12 個 :free ID（含 1 個別名），不等於所有零價品項或個別帳戶可用清單。",
         "account_eligibility": "18+，個人與組織帳戶；提供真實資訊、不得多帳戶繞額。",
         "billing_country": "Free定價Payment options列No且無購點需要；提升日限才購點，Standard接受卡/AliPay/USDC，台灣實際付款接受未核。",
         "identity_residency": "逐模型/供應商可有國別或組織限制；台灣每一免費模型資格未核。",
@@ -29587,16 +29587,17 @@
       "unknowns": [
         "台灣帳戶與逐模型提供者資格",
         "Pricing 免費 API 與 Terms 需購點之矛盾",
-        "「25+ free models」與實查 13 個 :free 端點的落差定義",
+        "25+ free models 與目錄 :free ID 的計數口徑",
+        "9 credits 容差的適用帳戶、持續時間及台灣實際結帳",
         "免費目錄輪替速度與供應容量"
       ],
-      "verification_scope": "2026-11-23 09:12 實讀 OpenRouter limits 文件與模型 API：未購點 50 RPD / 滿 $10 升 1,000 RPD 規則維持，當前 :free 模型清單為 11 款（含 ling-3.2-flash、ernie-5.5-flash、nemotron 系列等）。",
+      "verification_scope": "2026-12-05 局部複核：免費變體日限與容差、購點費、備援與條款、公開目錄快照。未登入確認台灣付款、實際日限或逐模型資格。",
       "sources": [
         {
           "url": "https://openrouter.ai/docs/api_reference/limits",
-          "scope": "僅核免費模型速率與日限；台灣、模型目錄、實際請求及法律未核。",
-          "evidence": "免費模型20 RPM、50 RPD；累積購點至少US$10後升至1,000 RPD，日限按UTC；失敗嘗試亦計入，負餘額阻擋免費模型。",
-          "accessed_at": "2026-11-23T09:15:00+08:00"
+          "scope": "免費變體速率、累購門檻與容差；不證個別帳戶",
+          "evidence": "表列低於 10 credits 為 20 RPM／50 RPD、滿 10 為 20 RPM／1,000 RPD。正文「the higher daily ceiling is granted starting one credit below the table's threshold (currently 9 credits)」。日限讀 free_model_daily_requests.limit，不以 is_free_tier 判斷；歷史查核另記失敗計入、負餘額阻擋。",
+          "accessed_at": "2026-12-05T15:08:20+08:00"
         },
         {
           "url": "https://openrouter.ai/pricing",
@@ -29610,7 +29611,7 @@
           "url": "https://openrouter.ai/models?max_price=0",
           "label": "OpenRouter官方模型目錄",
           "scope": "實際免費模型範例",
-          "evidence": "實讀列recursive/flint-v1.0:free、baseten/mammoth-1:free、baseten/elephant-1:free、nvidia/nemotron-3.5-embed-1b:free等0/M input與output。頁面仍混列付費模型，不將query參數視為已完整過濾名單。",
+          "evidence": "較早快照（非當前目錄）：曾列 recursive/flint-v1.0:free、baseten/mammoth-1:free、baseten/elephant-1:free、nvidia/nemotron-3.5-embed-1b:free 等零價項；頁面同時混列付費模型。",
           "accessed_time_range": "2026-10-25T20:15:28+08:00/2026-10-25T20:21:58+08:00",
           "accessed_at": "2026-11-23T09:15:00+08:00"
         },
@@ -29637,10 +29638,28 @@
           "accessed_at": "2026-11-23T09:15:00+08:00"
         },
         {
+          "url": "https://openrouter.ai/api/v1/models",
+          "scope": "公開目錄：只數 :free 後綴，不等同個人可用",
+          "evidence": "2026-12-05 15:09：472 個 ID 中 12 個 :free（含 Flint 別名）；未列 Flint v1.0、Ling 3.2 Flash、Dots3-Note Preview 的 :free ID。較早 2026-11-10 有 464 個 ID、13 個 :free，明細見政策史；11/23 查核範圍記 11 個。",
+          "accessed_at": "2026-12-05T15:09:04+08:00"
+        },
+        {
           "url": "https://openrouter.ai/pricing.md",
           "scope": "免費層速率、購點門檻與免費模型數敘述（2026-11-10 重讀）",
           "evidence": "2026-11-10 07:18 實讀：「Free models are capped at 20 requests per minute and 50 per day, rising to 1,000 per day once your account has bought at least $10 of credits. Failed attempts count toward that daily cap」；方案表仍列「25+ free models」與「Payment options No」。",
           "accessed_at": "2026-11-23T09:15:00+08:00"
+        },
+        {
+          "url": "https://openrouter.ai/docs/faq",
+          "scope": "Standard 購點及自動加值",
+          "evidence": "「5.5% ($0.80 minimum) fee on card credit purchases」「5% fee on crypto credit purchases (no minimum fee on crypto)」。購 10 credits 例：卡付 US$10.80／crypto US$10.50，未含稅；自動加值由用戶選用。",
+          "accessed_at": "2026-12-05T15:08:20+08:00"
+        },
+        {
+          "url": "https://openrouter.ai/docs/guides/routing/model-variants/free",
+          "scope": "免費變體與付費備援",
+          "evidence": "「a fallback to a paid model incurs charges even though the first model was :free」。只列 :free 備援，或單獨使用 openrouter/free。",
+          "accessed_at": "2026-12-05T15:08:55+08:00"
         }
       ],
       "record_type": "opportunity",
@@ -29650,7 +29669,7 @@
         "eligibility_note": "VPN僅是網路情境；不授予身分、居住、門號或帳單資格。未推薦或操作跨區繞限制。"
       },
       "status": "conditional",
-      "setup_cost_basis": "提高日限路徑：US$10 credits+5.5%平台費，稅另計；未結帳",
+      "setup_cost_basis": "免費入口 US$0；Standard 購點可選。卡費 5.5%、最低 US$0.80；加密貨幣 5%、無最低手續費。台灣實收依結帳。",
       "plan_variants": [
         {
           "plan": "不購點免費路徑",
@@ -29659,10 +29678,16 @@
           "usage": "50/day，20/min"
         },
         {
-          "plan": "累計購點門檻",
-          "setup_usd": 10.55,
+          "plan": "Standard 購 10 credits（卡付例）",
+          "setup_usd": 10.8,
           "monthly_usd": 0,
-          "usage": "1000/day，20/min；另稅"
+          "usage": "免費變體每日 1,000 次，每分鐘 20 次；未含稅"
+        },
+        {
+          "plan": "Standard 購 10 credits（加密貨幣例）",
+          "setup_usd": 10.5,
+          "monthly_usd": 0,
+          "usage": "免費變體每日 1,000 次，每分鐘 20 次；未含稅"
         }
       ],
       "value_deal_basis": "少量購點提高免費模型日限；效益取決於模型與容量，不能視為現金折扣。",
@@ -53720,8 +53745,8 @@
     },
     {
       "id": "weaviate-cloud-free",
-      "title": "Weaviate Cloud Free：10萬物件永久免費叢集",
-      "summary": "官方免費方案$0/月、免信用卡：每位使用者1個免費叢集、100,000物件、1個collection、最多3 tenants、1GB記憶體及10GB磁碟；Embeddings 2,000次/日、Query Agent 1,000次/月。免費叢集使用有限AWS區域；閒置7天暫停、總閒置30天刪除。台灣帳戶資格未核，不能由免卡推定可註冊。",
+      "title": "Weaviate Cloud Free：10 萬物件，閒置 30 天刪除",
+      "summary": "US$0／月、免卡，不等於資料永久留存。閒置 7 天暫停但保留資料，可在控制台重新啟用；總閒置滿 30 天永久刪除，刪除前 1 天寄信。Free 不含備份保留，不要存唯一副本。每人 1 庫、10 萬物件、1 個 collection、最多 3 tenants、1 GB 記憶體與 10 GB 磁碟。Embeddings 每庫每日 2,000 請求；Query Agent 每組織每月 1,000 請求（Ask 用 4、Search 用 1），不是通用生成 API 額度。內建 Embeddings 在美國處理資料，與資料庫所選區域是兩回事；台灣開戶與可選 AWS 區域待核。",
       "categories": [
         "FREE",
         "EASY-EFFORT"
@@ -53744,46 +53769,77 @@
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
-      "cancellation": "免綁卡、無扣款風險；升級 Flex 或 Shared Cloud 才需帳單資訊；免費叢集任一方可隨時停用",
-      "usable_duration": "永久免費層；閒置 7 天暫停、30 天刪除（刪除前 1 天警告）",
-      "access_risk": "免費叢集限 AWS 少數區域、無 SLA（best effort）、成本最佳化(HFresh)索引強制、閒置暫停刪除；政策可能改變",
-      "verified_at": "2026-11-23T09:15:00+08:00",
+      "cancellation": "Free 不需信用卡；付費 Shared Cloud 需帳單資料。別把免卡推及升級或外接生成模型。",
+      "usable_duration": "無固定試用到期日。閒置 7 天暫停，總閒置滿 30 天永久刪除，刪除前 1 天寄信。",
+      "access_risk": "Free 無備份保留、可用性為 best effort，強制 HFresh。新 Cloud 庫預設關閉 GraphQL；官方自 2026-12-01 對過去 30 天未用 GraphQL 的既有資料庫關閉該 API，其餘在 2027-05-01 關閉。舊 RAG 專案先核客戶端並遷移至支援的 SDK；升級不豁免 Cloud 政策。",
+      "verified_at": "2026-12-05T15:13:05+08:00",
       "discovered_at": "2026-10-24T23:00:00+08:00",
       "announcement_at": null,
       "previous_limit": null,
       "review_cadence": "monthly",
-      "next_review_at": "2026-11-30T14:08:00+08:00",
+      "next_review_at": "2027-01-04T15:00:00+08:00",
       "priority": "watch",
       "eligibility": {
-        "service_availability": "公開永久Free，AWS可選區域但僅2區；不保證亞太可選",
+        "service_availability": "Free 無固定月費，不保證持續在線；AWS 僅兩區，未證可選亞太。",
         "account_eligibility": "每人1免費叢集，不需信用卡",
         "billing_country": "免卡；台灣國別與電話條件未核",
         "identity_residency": "未直接核得台灣適用條款或地區清單",
-        "terms_restrictions": "強制HFresh；best-effort availability；無備份保留；閒置可刪除",
+        "terms_restrictions": "強制 HFresh；best effort；Free 定價的 Backup retention 為 No，不能用 Cloud 通用備份文件推定免費庫可還原。",
         "taiwan_note": "免卡和AWS部署不等於台灣個人資格已確認；維持Unknown，不主張免費可選亞太區。"
       },
       "unknowns": [
         "台灣帳戶、居住及電話資格",
-        "免費2個AWS區域名稱",
+        "免費 2 個 AWS 區域名稱、實際資料落地條件",
+        "何種操作會重置資料庫閒置計時、刪除後有無例外救援",
         "每日／月度精確重置時區"
       ],
-      "verification_scope": "2026-11-23 09:10 實讀 Weaviate Cloud 定價頁與叢集指南：100,000 objects 永久免費沙盒叢集（1GB RAM/10GB 磁碟、Embeddings 2,000 次/日、Query Agent 1,000 次/月），閒置 7 天暫停、30 天刪除。",
+      "verification_scope": "2026-12-05 局部複核：Free 定價、生命週期、備份保留、內建額度與 Cloud GraphQL 汰換；未登入驗證台灣資格、區域、個別資料庫或實際限額。",
       "sources": [
         {
           "url": "https://weaviate.io/pricing",
           "label": "Weaviate官方定價",
-          "scope": "Free額度、免卡及區域數",
-          "evidence": "$0 / month, always free. No credit card required.; 1 cluster per user; 100,000 objects, 1 GB memory, 10 GB disk.; 1 collection, up to 3 tenants.; Weaviate Embeddings: 2,000 requests / day. Query Agent: 1,000 requests / month.; Free regions: Limited (2).｜本輪：重讀仍為 $0／月、「No credit card required」、100,000 objects、1 collection／3 tenants、Embeddings 2,000 次／日、Query Agent 1,000 次／月。",
+          "scope": "Free 定價、額度、備份、可用性；定價頁標最後更新 2026-11-30，非生效日",
+          "evidence": "「$0 / month, always free. No credit card required.」每人 1 庫、100,000 objects、1 GB memory、10 GB disk、1 collection／3 tenants；Embeddings 2,000 requests/day、Query Agent 1,000 requests/month。Free 的 Backup retention「No」、Availability「Best effort」、AWS Regions「Limited (2)」；Flex 保留 7 天。",
           "accessed_time_range": "2026-10-31T14:05:54+08:00/2026-10-31T14:08:00+08:00",
-          "accessed_at": "2026-11-23T09:15:00+08:00"
+          "accessed_at": "2026-12-05T15:07:55+08:00"
         },
         {
           "url": "https://docs.weaviate.io/cloud/manage-clusters/create",
           "label": "Weaviate官方叢集文件",
-          "scope": "閒置及索引限制",
-          "evidence": "After 7 days of inactivity, the cluster is suspended and your data is preserved.; permanently deleted after 30 days of total inactivity; warning email 1 day before; free clusters use the Cost Optimized (HFresh) profile.",
+          "scope": "Free 生命週期、索引及付費資料庫要求",
+          "evidence": "「After 7 days of inactivity, the database is suspended and your data is preserved」；可在控制台啟用；「permanently deleted after 30 days of total inactivity」；刪除前 1 天寄信。Free 用 Cost Optimized (HFresh)；付費 Shared Cloud 要帳單資料。",
           "accessed_time_range": "2026-10-31T14:05:54+08:00/2026-10-31T14:08:00+08:00",
-          "accessed_at": "2026-11-23T09:15:00+08:00"
+          "accessed_at": "2026-12-05T15:07:55+08:00"
+        },
+        {
+          "url": "https://docs.weaviate.io/cloud/manage-clusters/default-settings",
+          "scope": "一般備份依方案保留，及新 Cloud 庫 GraphQL 預設",
+          "evidence": "每日自動備份，但「Backups are retained per the applicable backup retention period of that database」，例為 Flex 7 天。新資料庫 DISABLE_GRAPHQL 預設 true。",
+          "accessed_at": "2026-12-05T15:08:46+08:00"
+        },
+        {
+          "url": "https://docs.weaviate.io/weaviate/api/graphql/migration",
+          "scope": "GraphQL 變更日期與適用庫；不是 Free 方案截止",
+          "evidence": "「on December 1, 2026 for clusters that have not used it in the last 30 days, and on May 1, 2027 for all remaining clusters」。新 Cloud 庫預設已關，自架時程不同。REST Search 仍為 Preview。",
+          "accessed_at": "2026-12-05T15:08:46+08:00"
+        },
+        {
+          "url": "https://docs.weaviate.io/query-agent/reference/troubleshooting",
+          "scope": "Query Agent 組織共用額度與各操作計量",
+          "evidence": "「1,000 Query Agent requests per organization per month」；「an Ask query consumes 4 requests, while Search and Suggest Queries consume 1 each」。獨立生成模型設定不適用這個額度。",
+          "accessed_at": "2026-12-05T15:13:05+08:00"
+        },
+        {
+          "url": "https://docs.weaviate.io/cloud/embeddings",
+          "scope": "免費庫的 Embeddings 用量計量與服務資料落地",
+          "evidence": "「2000 requests per database per day」；「you are agreeing to have your data transferred to the United States for processing」。不能用資料庫選區推定向量推論區域。",
+          "accessed_at": "2026-12-05T15:13:05+08:00"
+        },
+        {
+          "url": "https://docs.weaviate.io/weaviate/search/generative",
+          "scope": "生成模型整合不同於 Query Agent 用量",
+          "evidence": "「Weaviate first performs the search, then passes both the search results and your prompt to a generative AI model」；另列 generative model provider 設定。",
+          "accessed_at": "2026-12-05T15:08:55+08:00"
         }
       ],
       "record_type": "opportunity",
@@ -112130,7 +112186,7 @@
     {
       "id": "thu-khvs-ai-exploration-camp-2026",
       "title": "東海大學 × 光華高工免費 AI 探險營：國中生與親子師生共學",
-      "summary": "東海大學主辦，12/12 09:00–12:00 於臺中光華高工免費舉行。國中 7–9 年級學生可報名，公開表單設個人及共學選項。完成活動可獲中華民國物理教育學會核發的 3 小時研習時數。校方轉知請於 12/10 前報名，是否包含當日及截止時刻待核。",
+      "summary": "國中 7–9 年級可報名東海大學主辦的 12/12 臺中光華高工免費探險營，學生完成可獲 3 小時研習時數。簡章日期欄及校方轉知寫 09:00–12:00，但同一簡章議程寫 08:10–08:30 報到；先確認到場時間，別按 09:00 才到。轉知寫 12/10 前報名，不保證包含當日；公開表單可見，但席次與實際收件未核。",
       "record_type": "opportunity",
       "status": "application_based",
       "verification": "Official",
@@ -112156,13 +112212,13 @@
       "priority_tier": "S",
       "priority_score": 19.6,
       "usage_type": "國中生免費實體 AI 創意實作與共學",
-      "usable_duration": "2026/12/12 09:00–12:00（台北），臺中市太平區光華高工，活動共 3 小時。",
+      "usable_duration": "2026/12/12；日期欄 09:00–12:00（台北），議程 08:10–08:30 報到。先向協辦校確認到場時間。",
       "deadline_at": null,
       "expires_at": "2026-12-12T12:00:00+08:00",
-      "announcement_at": null,
+      "announcement_at": "2026-11-23",
       "discovered_at": "2026-11-29T13:07:25+08:00",
       "cost_note": "校方轉知全程免費。",
-      "access_risk": "公告用語為 12/10 前，未標是否包含 12/10 或當日停收時刻。適合在此前完成報名。",
+      "access_risk": "不要把 09:00 當成報到時間；12/10 前是否含當日、停收鐘點亦未核。",
       "eligibility": {
         "service_availability": "臺中市太平區光華高工實體活動。",
         "account_eligibility": "國中 7–9 年級，可用指定表單填寫個人或共學選項。",
@@ -112174,7 +112230,7 @@
       "unknowns": [
         "公告 12/10 前是否含當日，以及精確停收時間",
         "總名額、剩餘席次與實際受理",
-        "主辦原始公告日期"
+        "協辦校確認的報到時間；附件日期欄列 09:00–12:00，議程列 08:10–08:30 報到"
       ],
       "sources": [
         {
@@ -112188,15 +112244,28 @@
         {
           "url": "https://forms.gle/kSkYo4XJ7KVqdA6F6",
           "scope": "主辦指定表單與公開選項",
-          "evidence": "匿名開啟可見臺中光華高工 AI 探險營報名欄位、個人及共學選項與提交控制項。未確認後端收件。",
-          "accessed_at": "2026-11-29T13:07:44+08:00",
+          "evidence": "仍可見親子組、師生組、個人報名與提交控制項。未送出，未確認後端收件及席次。",
+          "accessed_at": "2026-12-05T15:08:29+08:00",
           "label": "光華高工 AI 探險營報名表"
+        },
+        {
+          "url": "https://gdjh.tc.edu.tw/p/406-1158-654226,r70.php?Lang=zh-tw",
+          "scope": "光德國中 11/30 轉知與附件光華高工實施計畫",
+          "evidence": "PDF §五列「09：00~12：00」；§八列「08:10~ 08:30 報到、簽到與開場致詞」且標「總計 4 小時」；§十仍是學生完成核發研習時數證書 3 小時。附件未列報名截止鐘點。",
+          "accessed_at": "2026-12-05T15:09:19+08:00"
+        },
+        {
+          "url": "https://www.khvs.tc.edu.tw/8906/",
+          "scope": "協辦及表單所屬學校 11/23 公告，未列日期、費用或截止",
+          "evidence": "「歡迎各國中生報名參加AI 探險營/解密人工智慧與創意實作」；指向同一 Google 表單。",
+          "accessed_at": "2026-12-05T15:11:08+08:00",
+          "announcement_at": "2026-11-23T10:08:53+08:00"
         }
       ],
-      "verified_at": "2026-11-29T13:07:44+08:00",
+      "verified_at": "2026-12-05T15:11:08+08:00",
       "review_cadence": "daily",
-      "next_review_at": "2026-11-30T13:00:00+08:00",
-      "verification_scope": "2026-11-29 台北時間局部複核。核對學校轉知與主辦指定表單的免費、年級、共學、活動時段及報名資訊。停收時刻與席次待核。",
+      "next_review_at": "2026-12-06T15:00:00+08:00",
+      "verification_scope": "2026-12-05 局部複核：協辦公告、附件、校方轉知與公開表單。核對年級、費用、活動日期及報到時間衝突；不證截止鐘點、座位或後端收件。",
       "priority_note": "官方來源·申請審核制·免費·台灣Yes·時間未知·有資格門檻"
     },
     {
@@ -113471,26 +113540,24 @@
       "priority_note": "非機會紀錄（政策/待覆核），未評級"
     }
   ],
-  "latest_research_at": "2026-12-05T14:11:31+08:00",
+  "latest_research_at": "2026-12-05T15:13:05+08:00",
   "last_research_run": {
-    "started_at": "2026-12-05T14:06:48+08:00",
-    "completed_at": "2026-12-05T14:11:31+08:00",
+    "started_at": "2026-12-05T15:06:49+08:00",
+    "completed_at": "2026-12-05T15:13:05+08:00",
     "reviewed_ids": [
-      "tavily-startups",
-      "tmba-ipas-ai-planner-member-training-2026",
-      "nstc-next-gen-ai-research-program",
-      "nstc-115-ai-drug-discovery-acceleration-grant"
+      "weaviate-cloud-free",
+      "openrouter-free-threshold",
+      "thu-khvs-ai-exploration-camp-2026"
     ],
     "new_ids": [],
     "attempted_failed_ids": [],
-    "unreviewed_existing_count": 1321
+    "unreviewed_existing_count": 1322
   },
-  "generated_at": "2026-12-05T14:11:31+08:00",
+  "generated_at": "2026-12-05T15:13:05+08:00",
   "reviewed_ids": [
-    "tavily-startups",
-    "tmba-ipas-ai-planner-member-training-2026",
-    "nstc-next-gen-ai-research-program",
-    "nstc-115-ai-drug-discovery-acceleration-grant"
+    "weaviate-cloud-free",
+    "openrouter-free-threshold",
+    "thu-khvs-ai-exploration-camp-2026"
   ],
   "attempted_failed_ids": [],
   "new_ids": []
