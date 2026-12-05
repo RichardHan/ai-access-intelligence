@@ -11084,3 +11084,26 @@ R=5 均有實質變更；全筆、僅維護日期、整筆追查失敗、新增�
 5. 陽明交大第 07 期退保、TinyFish 在途、Kimi 跨區、Greptile 開源、Agents API 閒置費近期已核，不刷新。北科大 12/7 11:00 依前輪查具名表單及行政助理資格。
 
 **口徑與發布閘門：**四筆既有嘗試按 ID 去重；R=3 均為局部且實質，全筆 0、僅日期 0，A=0，U=N−R，attempted=1 專指整筆失敗且屬 U，與 R、A 不重疊；刪除 0、歷史事件加一筆不算新政策卡。OMP `task` 三個唯讀 scout，B、C 確認 `litellm/deepseek-flash-gmi:medium`，A 逾時取回校內公告及班頁錯誤後終止；主模型 `openai-codex/gpt-6.2-sol`。未登入研究服務、送件或付款。發布閘門為逐 ID 對帳、評分、`make check`、`make check-ui`、代表卡片、同提交 CI／Pages 及公開內容核對。
+
+## 2026-12-05 19:06–19:11 Asia/Taipei｜N=1,326 · R=3 · A=0 · U=1,323 · attempted=0
+
+**主問題：**台灣開發者能把 Reducto Standard 的 US$150 當免卡且用罄即停的試跑預算嗎？舊卡一方面稱「自助註冊即可取得起始額度；官方未要求付款方式」，另一方面稱按標準費率計費且有訂閱續約。暫判有付款方式者可能超額、另解是所有試跑預設停用直到主動切換付費。決定性證據是 Standard 條款和 Studio 帳務文件：已存付款方式者超額可收費，後付上限也不是同步硬停；沒存付款方式的結果仍未知。小量開始、先確認帳戶所列額度及付款狀態，只用有權供訓練的非敏感樣本。
+
+**基準：**19:06:51 起始 main 與遠端同為 abfc8a838e07984980cb637f9586d72f0d5934e2，無開放 PR 或主線規則；保留未追蹤 omp-maintenance-prompt.md，19:09:24 取得鎖。Pages 從 main 根目錄發布；起始 QA 47509206434／Pages 47509205569 成功，公開兩份 JSON 雜湊吻合。庫內 1,105 機會／50 政策／171 線索、3,403 歷史；84 筆有已過機讀期限。Queue 全口徑 1,152 可行動、150 複核到期、25 七日內截止（4 冷卻）；排除 paused 後 1,144 可行動、147 複核到期、634 高風險、交集 99（七日內截止、暫時不限量、狀態衝突或未明、REGION-LOCKED，以及摘要、費用、帳務、資格或取消之扣款／綁卡／續訂／超額等詞的聯集；含否定，只供排序）。首來源網域國科會 18／AWS 14／Kaggle 13；678 筆可行動機會台灣未知；優先處理有付費風險的逾期紀錄，賽事留輪替。
+
+**逐筆（主編台北時間重讀）：**
+
+- reducto-standard-initial-credit-us-only（19:08–19:11，partial）：[定價](https://reducto.ai/pricing)「After your free $150, standard rates apply」；[現行條款](https://reducto.ai/terms) §2.1「and you have a payment method on file, we may charge that usage」；[Studio 文件](https://docs.reducto.ai/studio-account#billing)「enforcement is asynchronous, so charges can slightly exceed it」。不能從 §2.1 反推無卡必停或零費用；Billing 直接讀回 401，定價 Markdown／原始 HTML／Chrome FAQ 展開未取得現行網域答案，舊說法僅保留為先前紀錄。§3.2–4.2 含免費內容／輸出可用於訓練與評估、不得上傳敏感資料；[Growth 條款](https://reducto.ai/growth-terms) §2.3、6.2、7.1 是另一方案，升級不追溯。[封存版](https://reducto.ai/legal/archive)證實 4/17 版確有「only by persons located in the United States」；11/06 版容許境外轉美處理，預付為主、舊戶可有後付；11/18 版已見全球／美國全面制裁排除及存付款方式超用可收費，11/23 版延續。記回溯政策歷史，不是本輪新生效；既有帳戶看適用版與通知。
+- cerebras-trial（19:08–19:09，partial）：[帳務](https://inference-docs.cerebras.ai/console/account-billing.md)「There is no charge for adding a payment method」「Auto-recharge is off by default」；[速率](https://inference-docs.cerebras.ai/support/rate-limits)「API and Playground access stop on the Free Trial tier until you purchase credits」。綁定是 US$5／30 天試用的前置，不等於自動買 PayGo。[Developer FAQ](https://support.cerebras.net/articles/5041581099-cerebras-self-serve-paygo-faq)的小額負餘額是付費路徑，不能外推；Qwen 750K total TPM 只是暫調，常態 450K，Developer FAQ 的 450 RPM 與速率表 300 不同。目錄現列這兩個型號，非保證永遠只有兩個；台灣付款、預授權、組織速率未驗。
+- algolia-startups（19:08–19:10，partial）：[方案 FAQ](https://www.algolia.com/industries/startups)接受符合其他條件的既有免費戶，但曾用其他 coupon 者不合格；用完「will be charged normally」。[條款](https://www.algolia.com/policies/startup-program-terms)要求法人、設立不超過七年，行銷頁和 FAQ 寫未滿七年；§1.3 審核保留裁量，§2.2 到期後續用費仍由參與者負擔。申請網址公開僅見客服入口，不證要／不用卡。現行版頁印 2025-09-07，封存標籤是 2026-09-07；不選任一作政策生效年。
+- fireflies-free-auto-join-storage-credit-conflicts（19:09，partial、只交接）：[帳務](https://guide.fireflies.ai/articles/9606045468-fireflies-billing-terms)仍列「one-time credits on sign-up」、全隊共用，純 Free「No charge occurs unless you affirmatively upgrade」；[方案指南](https://guide.fireflies.ai/articles/4027724828-learn-about-the-fireflies-free-plan)仍寫「20 AI credits per month」與每席 400 分鐘。每席額度／團隊共用的文件解釋不證實際執行上限，未消除原卡異文，不刷新。
+
+**探索（零新增）：**[成大計網中心](https://cc.ncku.edu.tw/p/412-1213-31012.php?Lang=zh-tw)明列成大教職員開案、學生可作附屬成員（最多七帳號），單 GPU 每日 NT$220–1,150，非免費；申請站 reader 與 curl 皆 HTTP 404（curl 零正文），先留交接 watchlist，不能證現行校內收件或把 404 當停辦。等計網中心 06-2757575#61029／61024 或公開入口確認收件、最低租期與卡別存量。[清大 × NVIDIA 2026](https://eng-en.site.nthu.edu.tw/var/file/608/1608/img/5737/NVAITC_2026_CFP_Standalone_EN.html)限清大助理教授以上任主持；最多一個月算力，2026/8/31 11:59 PM（原頁未列時區）截止且已[公告結果](https://nvidia.site.nthu.edu.tw/p/406-1608-315024,r11.php?Lang=zh-tw)，等聯合中心下一梯，低頻，不建卡。元智 H200 與 iService 研究路徑已有 yzu-ai-center-h200-hpc-trial-watch、nchc-iservice-academic-individual-compute；後者須購額，不混成 nchc-teaching-free-compute 的教學用途；AI RAP 與校級折扣亦已收錄。[Reducto Startup](https://reducto.ai/startups)另寫 US$1,500、Growth 平台費最高折 100% 及一年約；公開渲染申請區無欄位，不與 US$150 相加，留交接等同名表單、額度適用方案及台灣合約，YC 路徑另案。
+
+**下輪依決策價值（不建立排程）：**
+
+1. reducto-standard-initial-credit-us-only：日查到具名條款或官方答覆。由 support@reducto.ai 或已獲授權的既有帳戶只讀 Studio Billing／Usage，確認無卡啟用、未存付款方式時超額第一筆及在途工作、可用網域與月上限；不為驗證觸發扣款。書面確認後回月輪替。
+2. fireflies-free-auto-join-storage-credit-conflicts：重大衝突日查；用具名客服答覆或經同意的既有工作區 Billing 核入帳週期及多席上限；不要用多人會議或升級觸發驗證。tcfst-ai-agent-finance-workflow-15w350-2026 等班頁 DNS 或補招恢復；潘文淵、中興校內日期與 Zoom 台灣入口沿用上輪，不重刷。
+3. algolia-startups：月輪替或待具名申請表復現／條款版本修正；由 startups@algolia.com 問滿七年、優惠碼、續用前是否要求付款方式與台灣帳單。cerebras-trial 等 Console Limits 公告、Qwen 暫調到期或 inference-billing@cerebras.net 公開付款說明；不為驗證加卡。
+
+**口徑／發布閘門：**四個既有到期 ID 做有範圍的研究，三筆有實質資料修訂並列 R，另 Fireflies 只交接且屬 U。全筆、僅日期、整筆失敗、刪除及新增均 0；U=N−R，attempted 專指整筆失敗（屬 U，與 R/A 不重疊），不等同已查既有 ID。歷史 +1 不是政策卡。OMP task 三個唯讀 scout（litellm/deepseek-flash-gmi:medium），主模型 openai-codex/gpt-6.2-sol；三分支已結束，未採無卡必停或成大仍接件的推論。未登入研究服務、送件或付款。發布前跑逐 ID 對帳、評分、make check、make check-ui、代表卡片；發布後核對同提交 CI／Pages 及公開資料內容。

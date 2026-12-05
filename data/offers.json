@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-05T18:12:32+08:00",
-  "scope": "2026-12-05 18:06–2026-12-05 18:12 Asia/Taipei：局部複核 3 筆、新增 0 筆、整筆追查失敗 1 筆；其餘 1,323 筆既有紀錄未完成本輪複核。潘文淵邊緣 AI 獎的校內推薦早於基金會截止；ZoomMate Basic 不等於美國限定試用；Codex Business 受贈重置與付費重置不同。",
+  "updated_at": "2026-12-05T19:11:49+08:00",
+  "scope": "2026-12-05 19:06–2026-12-05 19:11 Asia/Taipei：局部複核 3 筆、新增 0 筆、整筆追查失敗 0 筆；其餘 1,323 筆既有紀錄未完成本輪複核。Reducto Standard 的 US$150 不是硬性支出上限；Cerebras 純試用用罄即停；Algolia 新創額度用罄後續用按價計費。",
   "offers": [
     {
       "id": "wda-hualien-python-langchain-pretraining-167459",
@@ -30445,8 +30445,8 @@
     },
     {
       "id": "cerebras-trial",
-      "title": "Cerebras API：綁付款方式領US$5／30天，無永久免費Llama層",
-      "summary": "官方 FAQ 明確否認永久免費層存在（「Is there a permanently free tier? No.」）。新用戶加入有效付款方式後可獲一次性 US$5 促銷額度，30 天到期；未綁卡則 API 與 Playground 維持 inactive，到期或額度用盡會暫停服務且不自動扣款、不自動轉付費，須另購 PayGo。官方 Free Trial 速率表列 gpt-oss-120b（5 RPM、30K uncached TPM、90K total TPM、1M TPH／TPD）與 qwen-3.8-27b（300 RPM、150K uncached TPM、750K total TPM、無 TPH／TPD 上限）；額度以 US$5 credit 計，官方未給固定 token 總數，其餘模型的試用速率未公布。台灣付款驗證未核。",
+      "title": "Cerebras API：先驗證付款方式領 US$5／30 天，純試用用罄即停",
+      "summary": "新戶須先加驗證過的付款方式，才能啟用 API／Playground 並領一次性 US$5、30 天。加付款方式本身不收費；純試用用罄或到期即停，須主動另購才轉 PayGo，沒有永久免費層。Free Trial 速率：gpt-oss-120b 5 RPM／30K uncached TPM／90K total TPM／1M TPH 與 TPD；Qwen 3.8 27B 300 RPM／150K uncached TPM，total TPM 暫調至 750K（常態 450K），無每小時／日 token 上限。這不是無限免費額度；台灣付款驗證未核。",
       "categories": [
         "FREE",
         "EASY-EFFORT"
@@ -30469,15 +30469,15 @@
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
-      "cancellation": "試用不自動轉付費，到期或用罄暫停；另購PayGo才啟用Developer。PayGo可設定自動儲值，官方FAQ稱突發用量可能產生小額負餘額並於帳期末扣款；是否適用純試用未核。",
+      "cancellation": "純試用用罄或到期即停 API／Playground，須主動購買額度才轉 Developer。PayGo 自動加值預設關閉，可另開；PayGo FAQ 的突發負餘額與期末扣款不是純試用條款。",
       "usable_duration": "贈額發放起30天或US$5消耗完，以先到者為準。",
-      "access_risk": "本輪僅重核官方速率及試用FAQ；價格腳注、模型目錄、PayGo、台灣資格、完整條款及法律未重核。資格、容量與政策可能改變。",
-      "verified_at": "2026-11-23T10:15:00+08:00",
+      "access_risk": "帳務文件明列新增付款方式本身不收費，但未確認台灣發卡及驗證預授權；不要將另購 PayGo 後的扣款機制套到純試用。",
+      "verified_at": "2026-12-05T19:09:02+08:00",
       "discovered_at": "2026-10-23T14:02:00+08:00",
       "announcement_at": null,
       "previous_limit": null,
       "review_cadence": "monthly",
-      "next_review_at": "2026-12-01T03:06:32+08:00",
+      "next_review_at": "2027-01-05",
       "priority": "watch",
       "eligibility": {
         "service_availability": "Shared Inference模型目錄現只列gpt-oss-120b與qwen-3.8-27b；Free context各65K/64K，付費131K/128K。其他模型可能只供Dedicated。",
@@ -30489,8 +30489,8 @@
       },
       "unknowns": [
         "台灣帳戶與信用卡驗證接受度及預授權扣款處理",
-        "完整推論服務條款、資料留存與地區限制；PayGo突發負餘額說明是否適用純試用",
-        "FAQ 稱 Shared Inference 目錄內每個模型都可用試用額度，但官方速率表只列 gpt-oss-120b 與 qwen-3.8-27b；其餘模型的試用速率與可否使用未公布"
+        "台灣帳戶適用的完整條款、地區限制與資料留存",
+        "Qwen 3.8 27B 暫時調高至 750K total TPM 的結束日未公布；Developer FAQ 另列 450 RPM，組織實際速率以 Console Limits 為準"
       ],
       "sources": [
         {
@@ -30504,9 +30504,9 @@
         {
           "url": "https://inference-docs.cerebras.ai/support/rate-limits",
           "label": "Cerebras官方Rate Limits及FAQ",
-          "scope": "試用限額、持續補充、無常態免費",
-          "evidence": "Free Trial兩模型各5 RPM/30K uncached TPM/90K total TPM/1M TPH/1M TPD；'capacity replenishes continuously rather than resetting at fixed intervals'; 'If you skip adding a payment method ... Playground and API access remain inactive'; 'Is there a permanently free tier? No.'",
-          "accessed_at": "2026-11-23T10:15:00+08:00",
+          "scope": "純試用停用、現行速率及 Qwen 暫時加量",
+          "evidence": "「API and Playground access stop on the Free Trial tier until you purchase credits.」本次 Free Trial 表：gpt-oss-120b 5 RPM／30K uncached TPM／90K total TPM／1M TPH 與 TPD；Qwen 3.8 27B 300 RPM／150K uncached TPM，total TPM「temporarily increased from the standard 450K … to 750K」，無小時或每日 token cap。較早的本欄把兩模型都寫成 5 RPM 等同一組數值。",
+          "accessed_at": "2026-12-05T19:08:32+08:00",
           "accessed_time_range": "2026-10-25T20:15:28+08:00/2026-10-25T20:21:58+08:00"
         },
         {
@@ -30521,8 +30521,15 @@
           "url": "https://support.cerebras.net/articles/5041581099-cerebras-self-serve-paygo-faq",
           "label": "Cerebras官方PayGo FAQ",
           "scope": "另購PayGo的自動儲值與負餘額；不是純試用扣款證據",
-          "evidence": "PayGo可設定自動儲值；FAQ稱突發用量可能在限流前產生小額負餘額，並於帳期末扣款。付費額度購買一年後到期，購買均為最終交易。是否適用純試用未核。",
-          "accessed_at": "2026-11-23T10:15:00+08:00"
+          "evidence": "Developer PayGo 可設定自動儲值；其 FAQ 稱突發用量可能在限流前產生小額負餘額並於帳期末扣款，付費額度一年後到期、購買均為最終交易。此處不是純試用規則；Qwen 的 450 RPM 與 Rate Limits 表的 300 RPM 不同。",
+          "accessed_at": "2026-12-05T19:08:52+08:00"
+        },
+        {
+          "url": "https://inference-docs.cerebras.ai/console/account-billing.md",
+          "label": "Cerebras Account & Billing",
+          "scope": "試用加卡與 PayGo 自動儲值分流",
+          "evidence": "「There is no charge for adding a payment method — you only pay if you choose to purchase additional credits.」「Auto-recharge is off by default.」自動儲值在 Pay as you go 頁啟用；另見 Developer FAQ 的負餘額例外。",
+          "accessed_at": "2026-12-05T19:08:43+08:00"
         }
       ],
       "record_type": "opportunity",
@@ -30536,7 +30543,7 @@
       "priority_tier": "A",
       "priority_note": "官方來源·需符合條件·免費·台灣未標記·≤15分鐘",
       "legal_status": "not_verified",
-      "verification_scope": "2026-11-23 10:14 實讀 Cerebras 官方定價頁與文檔 Rate Limits 頁：新帳號需綁定有效付款方式領取一次性 US$5 額度（30 天到期、不自動扣款），官方明確否認存在永久免費層。"
+      "verification_scope": "2026-12-05 局部複核：帳務指南、速率表、Shared Inference 目錄及 Developer FAQ 的試用綁付款、用罄停用、PayGo 自動加值及 Qwen 暫時速率。未驗台灣付款、個別組織限額或法律。"
     },
     {
       "id": "mistral-free-api-policy",
@@ -35993,7 +36000,7 @@
     {
       "id": "algolia-startups",
       "title": "Algolia新創：最高US$10K Grow/Grow Plus額度、12月",
-      "summary": "Algolia新創計畫核准後最高US$10,000額度、12個月，適用Grow或Grow Plus。行銷頁要求成立少於7年及新客戶；條款為成立不超過7年、股權融資低於US$15M且非現有或過去付費客戶。額度用盡或到期後續用需付費；台灣公司及付款資格未核。 2026-11-16 重讀：方案頁與條款（生效日仍 September 7, 2025）的 US$10,000、12 個月、成立未滿 7 年、股權融資低於 US$15M、非現有或過去付費客戶皆未變。",
+      "summary": "核准後最高 US$10,000、12 個月，限 Grow／Grow Plus。既有免費戶不必重開帳號：FAQ 說可申請，但正式條款保留審核裁量；現任或曾付費者不符，曾用其他優惠碼者 FAQ 也列不合格。條款要求法人且設立不超過 7 年，行銷與 FAQ 則寫未滿 7 年。額度用罄或到期仍繼續使用會按價收費；台灣公司及付款未核。",
       "categories": [
         "FREE",
         "QUALIFICATION",
@@ -36018,19 +36025,19 @@
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
-      "cancellation": "用盡/期滿繼續服務需付費，FAQ稱轉PAYGO；取消未核",
+      "cancellation": "用罄或到期後，續用由帳戶所有者依定價負擔。先看 Dashboard 的 Monitoring 並安排停用；公開文件未保證硬停，亦未確認如何取消或防超額。",
       "usable_duration": "核准後12個月",
       "access_risk": "資格、容量及政策可能改變",
-      "verified_at": "2026-11-23T10:15:00+08:00",
+      "verified_at": "2026-12-05T19:10:27+08:00",
       "discovered_at": "2026-10-23T21:05:05+08:00",
       "announcement_at": null,
       "previous_limit": null,
       "review_cadence": "monthly",
-      "next_review_at": "2026-12-01T01:07:58+08:00",
+      "next_review_at": "2027-01-05",
       "priority": "watch",
       "eligibility": {
         "service_availability": "公開方案，具體地區條件未完整核實",
-        "account_eligibility": "需符合方案條件，個人未核",
+        "account_eligibility": "須已設立法人且股權募資低於 US$15M；未設法人個人不符一般條款。條款寫設立不超過 7 年，方案頁寫未滿 7 年；剛滿者先向計畫方確認。FAQ 接受符合其他條件的既有免費戶，曾使用其他優惠碼者列不合格；條款保留個案例外及准駁。",
         "billing_country": "未知",
         "identity_residency": "未知",
         "terms_restrictions": "不得受不合資格實體或Algolia競爭者直接控制；Algolia可裁量停止選拔及核准；credits不可轉讓，限Grow/Grow Plus且不可抵既有付費承諾合約。",
@@ -36046,14 +36053,14 @@
         {
           "url": "https://www.algolia.com/industries/startups",
           "scope": "本次複核計畫額度、期限及行銷頁資格",
-          "evidence": "列US$10,000、12個月、成立少於7年、融資少於US$15M及新客戶；申請需審核。",
-          "accessed_at": "2026-11-23T10:15:00+08:00"
+          "evidence": "行銷列「Less than 7 years old」與「For new Algolia customers only」；FAQ 卻接受既有免費用戶，另寫「if you have used any other coupon code in the past, you will not be eligible」。提早用罄「will be charged normally」且所有者負擔費用，並非承諾硬停。",
+          "accessed_at": "2026-12-05T19:09:57+08:00"
         },
         {
           "url": "https://www.algolia.com/policies/startup-program-terms",
           "scope": "本次複核條款資格、額度及限制",
-          "evidence": "條款為成立不超過7年、股權融資少於US$15M、非現有或過去付費客戶；控制權及Grow方案限制，額度用盡或到期續用需付費。現行頁生效日與封存連結年份有矛盾。",
-          "accessed_at": "2026-11-23T10:15:00+08:00"
+          "evidence": "§1.1「incorporated as a legal entity no more than seven (7) years prior to their application」，股權募資低於 US$15M、非現有或過去付費戶；§1.3 保留准駁。§2.2 用罄或到期後續用所生費用由參與者負擔。現行頁印生效 2025-09-07，封存連結標 2026-09-07，未裁定哪一年正確。",
+          "accessed_at": "2026-12-05T19:08:32+08:00"
         },
         {
           "url": "https://www.algolia.com/fr/industries/startups",
@@ -36066,8 +36073,8 @@
           "url": "https://www.algolia.com/policies/old/startup-program-terms-and-conditions-before-2026-09-07",
           "label": "Algolia官方封存條款",
           "scope": "辨識舊版3年/US$5M條件仍存於封存文件，不當成現行條件",
-          "evidence": "2026-10-24 23:42–23:50 Asia/Taipei直接查閱標示2025-05-27的封存版；其3年/US$5M條款為歷史版本。",
-          "accessed_at": "2026-11-23T10:15:00+08:00"
+          "evidence": "2026-10-24 已記為歷史版；本輪重讀仍印生效 2025-05-27、封存標籤 Before September 7, 2026，列最多 3 年、股權募資低於 US$5M、只限 Grow；不當成現行入選門檻。",
+          "accessed_at": "2026-12-05T19:10:27+08:00"
         }
       ],
       "record_type": "opportunity",
@@ -36081,7 +36088,7 @@
       "priority_tier": "B",
       "priority_note": "官方來源·需符合條件·零設定費·台灣未標記·≤40分鐘·有資格門檻",
       "legal_status": "not_verified",
-      "verification_scope": "2026-11-23 10:11 實讀 Algolia 官方 Startup 頁與條款頁：Grow/Grow Plus 方案最高 US$10,000 額度、12 個月效期、募資小於 $15M、成立未滿 7 年、先前不得為付費客戶。"
+      "verification_scope": "2026-12-05 局部複核：方案及 FAQ、當期與封存條款的法人、成立年齡、既有免費戶及優惠碼、用罄／到期後續用費。表單公開文字只見客服入口，未驗帳單、台灣公司或核准結果。"
     },
     {
       "id": "aicu-kumamoto-support",
@@ -66911,10 +66918,10 @@
     },
     {
       "id": "reducto-standard-initial-credit-us-only",
-      "title": "Reducto Standard：新戶 15,000 credits（US$150），2026-11-06 版條款已無美國限定",
-      "summary": "Reducto 定價頁列 Standard「Free $150 in free usage … After your free $150, standard rates apply」，遷移文件另寫「New customers will still have 15,000 credits to use」，兩者指同一筆起始額度。免費額度限「first time users who come from a unique domain that hasn't already used the free credits」，即以網域為單位、一個網域只能領一次。舊紀錄引用的「僅供位於美國者使用」條款在 2026-11-06 版服務條款已不存在：§1.2 Location 只寫「We operate the Services from the United States. If you use the Services from outside the United States, you direct us to transfer your Content to the United States」，全文沒有 Geographic Restrictions 或 residents 之類的居住地限制。因此台灣讀者不再需要跳過此筆；本輪未取得舊版全文，無法確認當時條文的實際範圍。",
+      "title": "Reducto Standard：US$150 新戶額度不是支出上限",
+      "summary": "定價列 15,000 credits（US$150 免費用量），不是免卡或用罄即停的承諾。11/23 版條款 §2.1：超過贈額或免費上限且帳戶已存付款方式，Reducto 可按價收費；Studio 後付上限採非同步限制，可能略超。條款允許台灣地區使用，但先確認帳戶實際贈額、付款設定；Standard 免費使用也可能將內容與輸出用於模型訓練和評估。",
       "record_type": "opportunity",
-      "status": "active",
+      "status": "conditional",
       "verification": "Official",
       "legal_status": "not_verified",
       "categories": [
@@ -66927,71 +66934,84 @@
       "setup_cost_usd": 0,
       "recurring_cost_usd": 0,
       "effort_minutes_max": 15,
-      "effort_basis": "分析者估計：自助註冊即可取得起始額度；官方未要求付款方式",
+      "effort_basis": "分析者估計：公開 Quickstart 有自助註冊入口；未驗實際贈額或是否須綁付款。",
       "taiwan": "Yes",
       "regions": [],
-      "usage_type": "一次性 15,000 credits 起始額度（US$150 免費用量、以網域為單位）",
+      "usage_type": "新戶起始額度：15,000 credits（定價另表述為 US$150 免費用量）",
       "quota_classification": "HIGH BUT LIMITED",
       "limited_confirmed": true,
-      "quota_details": "Standard 新帳戶 15,000 credits（定價頁表述為 US$150 免費用量），用完後按標準費率計價；免費額度以網域為單位，未曾用過免費額度的新網域才能領。",
+      "quota_details": "定價與遷移 FAQ 仍列新戶 15,000 credits；現行條款用 may receive。舊定價記有首次使用且網域未用過贈額的條件，本次公開 FAQ 未能取出答案，不能保證任一新戶領到。按產品計價的 API 回覆需看 usage_breakdown，不以 usage.credits 為餘額。",
       "usable_benefit_usd": null,
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
-      "cancellation": "一般條款將Standard納入Subscription Services，訂閱期間自動續約，除非一方在期滿前30天通知不續約；個別帳戶條件及免費額度用盡後計費未核。",
-      "cost_note": "15,000 credits 是一次性起始額度，用完後按標準費率（例如 Parse US$1／1,000 頁起）計費，不是每月補回的免費額度。",
-      "usable_duration": "一次性起始額度，用完為止；官方未公布到期日。",
-      "access_risk": "免費額度以網域為單位、一個網域僅一次，不需美國地址；EU／AU 資料落地端點只在 Growth 以上提供；額度換算與各操作扣點未釐清。",
-      "verified_at": "2026-11-23T10:15:00+08:00",
+      "cancellation": "現行 §11.1 可停止使用或以電郵關戶，並非舊版一般訂閱的 30 天不續約條文。已存付款方式者超過贈額或免費上限可收費；Studio 文件稱後付月消費上限非同步執行、可能略超，不是零風險硬停。",
+      "cost_note": "Standard 按產品用量計費，例 r-1 mini Parse US$1／1,000 頁；US$150 是標示贈額，不是月月補回的福利，也不是帳單上限。Growth 與新創合約另計。",
+      "usable_duration": "新戶起始額度；本次未查到個別帳戶的贈額效期。",
+      "access_risk": "只用有權提供作訓練與評估的非敏感測試檔。台灣團隊批次測試前先確認 Studio 帳單狀態、自設更低停跑門檻；費用提醒不會阻斷用量。",
+      "verified_at": "2026-12-05T19:11:49+08:00",
       "discovered_at": "2026-10-25T21:45:00+08:00",
       "announcement_at": null,
       "previous_limit": null,
-      "review_cadence": "monthly",
-      "next_review_at": "2026-12-01T02:07:55+08:00",
+      "review_cadence": "daily",
+      "next_review_at": "2026-12-06T19:00:00+08:00",
       "eligibility": {
-        "service_availability": "reducto.ai/pricing 與 docs 皆列 Standard 起始 15,000 credits（US$150 免費用量），服務條款無地區排除。",
-        "account_eligibility": "自助註冊 Standard 帳戶即可取得起始額度；免費額度限「首次使用、且網域未曾用過免費額度」者。",
-        "billing_country": "無地區付款限制條文；免費額度用完後按標準費率計價（Parse US$1／1,000 頁起），實際稅費與付款卡別未核。",
-        "identity_residency": "現行條款（2026-11-06）無居住地限制；境外使用者同意資料傳輸至美國並自行遵守當地法律。",
-        "terms_restrictions": "禁止敏感個資及假身分；帳戶不可轉讓，非機密上傳內容有廣泛服務改善授權。",
-        "taiwan_note": "無美國限定條文，台灣讀者可依官方規則註冊領取；免費額度以「未曾用過免費額度的新網域」為條件，個案仍需自備可驗證的網域。"
+        "service_availability": "現行條款 §1.2 允許全球使用，排除受美國全面制裁司法管轄區；功能或服務等級可因區域而異。Standard 定價仍列新戶 15,000 credits。",
+        "account_eligibility": "年滿 18 歲，代表組織須有權同意條款；新戶可自助註冊但條款只稱可能獲贈額，舊 FAQ 的網域適用與入帳待確認。",
+        "billing_country": "條款明列已存付款方式時可收超額費，未公布台灣卡別、免卡啟用或無卡用罄後的處理。",
+        "identity_residency": "11/23 版 §1.2 不限位於美國者；台灣使用時依條款同意把內容傳至美國處理。",
+        "terms_restrictions": "§3.2–4.2：Standard（含免費）內容與輸出可用來訓練、評估，無契約保密承諾；不可上傳敏感資料或無權供訓練的內容。Growth 或簽約適用各自條款，升級不追溯。",
+        "taiwan_note": "Yes 指服務地區不排除台灣；不代表每個台灣帳戶可領贈額、有免卡流程或接受付款。"
       },
       "unknowns": [
-        "15,000 credits 與 US$150 的換算及各操作扣點方式",
-        "是否需要商業網域（FAQ 只說 unique domain）",
-        "額度有效期、綁卡與自動續費細節",
-        "免費額度的商用授權範圍"
+        "有／無付款方式的新戶實際入帳、效期、可用網域及台灣發卡接受度",
+        "未存付款方式時，超過免費額度的第一筆與在途請求會被拒絕、停用或如何結算",
+        "新 Standard 帳戶是否能設月消費上限、最低值與執行延遲",
+        "US$150 與舊 credits 計量在個別帳戶的換算及適用產品"
       ],
-      "verification_scope": "2026-11-23 10:12 實讀 Reducto 最新服務條款（2026-11-18 版）與定價頁：新戶 Standard 贈 $150（15,000 credits），條款 §1.2 載明服務全球可用（僅排除受美全面制裁管轄區），確認無美國限定條款。",
+      "verification_scope": "2026-12-05 局部複核：Reducto 現行及封存條款、Standard 定價、遷移及 Studio 帳務，確認台灣服務範圍、贈額列示、已存付款方式之超額條款、支出上限及資料使用。未登入、未測入帳、無卡停用或個別費用。",
       "sources": [
         {
           "url": "https://reducto.ai/terms",
-          "scope": "現行條款的地區與資料傳輸條文",
-          "evidence": "2026-11-09 重讀（Last updated: November 6, 2026）：§1.2「We operate the Services from the United States. If you use the Services from outside the United States, you direct us to transfer your Content to the United States and process it there」；全文「Geographic」0 次、「territor」0 次、「residents」0 次。",
-          "accessed_at": "2026-11-23T10:15:00+08:00"
+          "scope": "11/23 版的服務地區、超額、資料範圍及既有帳戶生效",
+          "evidence": "§1.2「available globally, except in jurisdictions subject to comprehensive U.S. sanctions」；§2.1「if … you have a payment method on file, we may charge that usage」；§3.2 Standard 含免費用量的內容與輸出可用於訓練和評估；§11.1 可電郵關戶；§16 既有帳戶於通知後開始的下一帳期生效。較早讀值：11/06 版的 §1.2 已寫境外使用者的內容轉美國處理。",
+          "accessed_at": "2026-12-05T19:08:22+08:00",
+          "updated_date": "2026-11-23"
         },
         {
           "url": "https://reducto.ai/pricing",
-          "scope": "Standard 免費額度",
-          "evidence": "2026-11-09 重讀：「Standard … Free $150 in free usage … After your free $150, standard rates apply.」",
-          "accessed_at": "2026-11-23T10:15:00+08:00"
+          "scope": "Standard 起始額度與按量費率",
+          "evidence": "官方文字版「Includes 15,000 free credits」及「Standard includes $150 in free credits」；現行 HTML「After your free $150, standard rates apply.」。首用且網域未用過贈額是舊紀錄引文；本次文字版、HTML 及未登入 Chrome 只取到資格 FAQ 標題或定價，未重現該答案。",
+          "accessed_at": "2026-12-05T19:11:49+08:00"
         },
         {
           "url": "https://docs.reducto.ai/reference/pricing-migration",
           "label": "官方遷移說明",
-          "scope": "15,000 credits 仍適用",
-          "evidence": "2026-11-09 重讀：「Do I still get 15,000 free credits on the Standard pay-as-you-go plan? Yes. New customers will still have 15,000 credits to use.」",
-          "accessed_at": "2026-11-23T10:15:00+08:00"
+          "scope": "新戶贈額及新版用量回覆",
+          "evidence": "「New customers will still have 15,000 credits to use.」新版帳戶回 `usage_breakdown`，credit 欄位為 null；較早既有 PAYG 遷移敘述同頁出現 9/1 與 10/1，不用以推斷個別帳戶切換日。",
+          "accessed_at": "2026-12-05T19:08:22+08:00"
+        },
+        {
+          "url": "https://docs.reducto.ai/studio-account",
+          "scope": "Studio 帳務、提醒與支出上限的執行",
+          "evidence": "「On postpaid plans, API access pauses once spend reaches the limit; enforcement is asynchronous, so charges can slightly exceed it.」提醒只寄信；非各方案皆有上限，公開 Billing URL 回 HTTP 401，未確認個人帳戶可用狀態。",
+          "accessed_at": "2026-12-05T19:09:37+08:00"
+        },
+        {
+          "url": "https://reducto.ai/legal/archive",
+          "scope": "官方條款版次與舊預付／現 PAYG 分界",
+          "evidence": "封存鏈列 4/17 版上架至 11/06、11/06 版上架至 11/18、11/18 版上架至 11/23。4/17 版明列只供位於美國者；11/06 版 Standard「You buy usage credits in advance」且 §6.2 非固定期自動續約，另有部分舊戶後付例外；11/18 版 §2.1 已列已存付款方式時的超額計費，並明列全球可用及制裁排除。",
+          "accessed_at": "2026-12-05T19:09:02+08:00"
         }
       ],
-      "priority_score": 25.1,
+      "priority_score": 22.4,
       "priority_tier": "S",
-      "priority_note": "官方來源·方案仍列示·免費·台灣Yes·≤15分鐘",
+      "priority_note": "官方來源·需符合條件·免費·台灣Yes·≤15分鐘",
       "priority": "watch",
       "vpn_research": {
         "status": "not_applicable",
         "additional_cost_usd": null,
-        "eligibility_note": "不得以VPN或虛假地址繞過US-only條款。"
+        "eligibility_note": "現行服務條款無美國居住門檻；不要以虛假地址申領或推定付款資格。"
       }
     },
     {
@@ -113715,29 +113735,25 @@
       "priority_note": "官方來源·申請審核制·費用未知·台灣未標記·時間未知·有資格門檻"
     }
   ],
-  "latest_research_at": "2026-12-05T18:12:32+08:00",
+  "latest_research_at": "2026-12-05T19:11:49+08:00",
   "last_research_run": {
-    "started_at": "2026-12-05T18:06:52+08:00",
-    "completed_at": "2026-12-05T18:12:32+08:00",
+    "started_at": "2026-12-05T19:06:51+08:00",
+    "completed_at": "2026-12-05T19:11:49+08:00",
     "reviewed_ids": [
-      "pan-edge-ai-innovation-award-2027",
-      "zoommate-basic-free-workplace-tier",
-      "codex-banked-reset-policy"
+      "reducto-standard-initial-credit-us-only",
+      "cerebras-trial",
+      "algolia-startups"
     ],
     "new_ids": [],
-    "attempted_failed_ids": [
-      "tcfst-ai-agent-finance-workflow-15w350-2026"
-    ],
+    "attempted_failed_ids": [],
     "unreviewed_existing_count": 1323
   },
-  "generated_at": "2026-12-05T18:12:32+08:00",
+  "generated_at": "2026-12-05T19:11:49+08:00",
   "reviewed_ids": [
-    "pan-edge-ai-innovation-award-2027",
-    "zoommate-basic-free-workplace-tier",
-    "codex-banked-reset-policy"
+    "reducto-standard-initial-credit-us-only",
+    "cerebras-trial",
+    "algolia-startups"
   ],
-  "attempted_failed_ids": [
-    "tcfst-ai-agent-finance-workflow-15w350-2026"
-  ],
+  "attempted_failed_ids": [],
   "new_ids": []
 }
