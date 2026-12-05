@@ -10865,3 +10865,28 @@ R=4 為成功局部複核且皆有實質內容；整筆核實、僅日期、整�
 程式化統計口徑：R=3 均為實質局部；整筆核實、僅日期、整筆追查失敗皆 0。A=1 機會，R／A／attempted 互斥，U=N−R，同 ID 多來源不重算，無移除。SerpKite 日限額差異未定位取消時間，三重是公開流程快照，LG 為既有條款補讀，Pixel 為首次收錄非新上線，故政策歷史不增不改。
 
 主模型 `openai-codex/gpt-6.2-sol`；三位 omp `task` 唯讀 scout 超時後回收研究軌跡並全部停止，未取得可確認的最終模型回條。主編親讀決定性來源；工具為 `read`、`web_search`、curl、Python／Playwright、Git／GitHub CLI。未登入福利、建立帳戶、提交、付款或排程。發布閘門：優先度重算、逐 ID 對帳、`make check`、`make check-ui`、實際新舊四卡與篩選、同 SHA CI／Pages 及公開 JSON 核對。
+
+## 2026-12-05 10:07–10:14 Asia/Taipei｜N=1,323 · R=4 · A=1 · U=1,319 · attempted=0
+
+**主問題：**台灣軟體／資服業者現在能把數產署 AI Agent 整合補助列為全額研發經費並送件嗎？舊卡的「政府全額補貼經費」與同卡的「自籌款需達 50% 以上」不能同時成立。初判不可按全額編列；另解是兩類或不同年度的規則，或執行期展延兼含重新收件。足以裁決的證據是同一梯的原公告、修正公文及修訂須知，不是首頁仍可開啟。
+
+**基準：**10:07:48 `main`、`origin/main`、遠端均為 `0331b435b73139d891bb255d618691ce82264402`；origin `RichardHan/ai-access-intelligence`。無 AGENTS.md、開放 PR、主線保護／套用規則或原有鎖；保留未追蹤 `omp-maintenance-prompt.md`。10:10:46 同殼取鎖，四檔與起始雜湊一致。Pages 由 main 根目錄發布，起始公開 offers JSON 雜湊等於 HEAD；起始 Frontend QA 47460558165、Pages 47460557322 均成功。
+
+**佇列：**1,102 機會、50 政策、171 觀察；歷史 3,393 事件／1,240 ID。非歷史 1,154 筆，已到複核點 177、七日內期限 25、已過機器可讀截止點全庫 79、待重試 0。高風險共 536 筆、與已到複核點交集 98：七日期限 25、暫不限量 2、狀態含 conflict／unverified／restrict 107、REGION-LOCKED 37、自動續扣／轉付費／加值或超額計費等中英文關鍵字 435（掃摘要、資格、風險、費用、取消、設定費依據與額度說明；含否定句，僅供選案）。首來源較多為國科會 22、AWS 17、Kaggle 16；677 筆非歷史機會台灣資格 Unknown。優先追資金錯誤、校園／社群期限與相對稀薄的裝置無障礙入口。剛核的 SerpKite、EXAONE、三重、Pixel、Google 課證換碼未重讀；原結束的國科會 E9881 不排。
+
+**裁決及逐 ID 範圍：**
+
+- `moda-ai-innovation-service-rd-2026`、`moda-adi-ai-innovation-agent-service-grant`（局部、重複）：[具名申請頁](https://digiplus.adi.gov.tw/plan_detail.html?id=1007FEBF-18BB-44E0-A142-38724C2CF75D)的 115 年度、兩類、上限、承辦及申請入口相同；較早 ID 已記截止，後一 ID 誤列可申請及全額。原公告和 9 月修訂須知均「不得超過申請補助計畫全案總經費之50％，其餘經費由申請企業自籌」；500 萬／2,000 萬是上限。7/24 16:59:59 為最後送件說明，17:00 是系統關門。[修正公告](https://digiplus.adi.gov.tw/news_listinner.html?id=A40E3B73-8CCC-4AF3-9A23-C991AC3B77ED)只把應用類執行期由 2026/11/16 延至 2027/3/31；Agent 類仍至 2027/11/16，[核定名單索引](https://digiplus.adi.gov.tw/news_list.html?classfy=2)已有 11/3 項目。9/14 公文與 10/1 網頁是不同日期；生效日不硬填。保留較早 ID 作主紀錄，後一 ID 標重複；去掉全額和折美元估值。歷史只追加可對照原新公文的執行期修正，50% 不是本輪政策變更。另案「AI 領航智慧服務代理人」具名頁、期限不同，不合併。
+- `gdg-devfest-taipei-2026`（局部）：[公開 RSVP](https://gdg.community.dev/events/details/google-gdg-taipei-presents-devfest-taipei-2026/cohost-gdg-taipei/)網址的直接 `#/purchase` 未定位一般票（等待逾時）；從正頁按公開 RSVP 成功得到「一般票」「Few RSVPs remaining」。原始票種 `available=1, total_count=1500, used=1092` 與公開人數口徑不同，不推 1 或 408 張；未見獨立工作坊連結不等於保證可入。所連平台與主辦時間現均 08:30–17:30，[議程](https://devfest-taipei.gdg.tw/2026/data/agenda.json?v=20261124-v3)的 Antigravity 13:40–15:10 改列博雅 311＋312，首次觀察時間記在來源，未定位更改時刻。
+- `tku-google-cloud-personalized-ai-agent-workshop-2026`（局部）：[校頁](https://enroll.tku.edu.tw/course.aspx?cid=tk11501aiws18)仍「活動對象：學生」，與內文「同學與教職員報名」有落差；4/20 是報名人次，不是錄取。瀏覽器同校 SSO 顯示帳密提示，無法判斷登入後受理及費用；已加入主辦分機而未推定新政策。
+
+**探索去向：**新增 `apple-iphone-live-captions-taiwan-mandarin`。[Apple 台灣功能表](https://www.apple.com/tw/ios/feature-availability/) iOS 27 的即時字幕清單明列「國語 (台灣)」；[手冊](https://support.apple.com/zh-tw/guide/iphone/iphe0990f7bb/ios)列 iPhone 11 或後續與「保留通話字幕」1 分鐘／1 小時，後者會提示所有參與者。iOS 26 版本化手冊初次 curl 429，閱讀器替代成功找到功能和保留選項，沒有語言清單；Apple 兩個功能表入口現均回 27，搜尋舊摘要不能證明 26 的國語支援。按機型、機制、別名與入口對兩份 JSON 去重；Pixel 是另一條裝置路徑，不重刊。Windows 保留前輪手冊線索作觀察，不把繁中辨識誤記為繁中翻譯。Apple 本輪首次收錄不等於新上線。
+
+**下輪按決策價值：**
+
+1. `gdg-devfest-taipei-2026`：12/13 00:00 前每天以公開 RSVP 對話框查滿額／候補或展延；向 `taipei@gdg.tw` 查工作坊是否獨立登記、先到先入與教室容量。售期結束後退出每日；異動優先看具名議程。
+2. `tku-google-cloud-personalized-ai-agent-workshop-2026`：12/15 17:00 前追具名校頁或詢問 `142734@o365.tku.edu.tw`／分機 3656，釐清教職員與校外資格、費用、錄取及徽章帳號；原梯結束後只追新訊號。
+3. `moda-ai-innovation-service-rd-2026`：原梯停止每日，只在 [DIGITAL+ 主題型清單](https://digiplus.adi.gov.tw/plan_table_new.html)出現 116 年度同名新梯時再核是否保留 Agent 類、配合款與可核銷雲端／資安支出；先看具名新須知，不沿用 115 年的核定名單與期程。
+4. `apple-iphone-live-captions-taiwan-mandarin`／Windows 字幕觀察：一般按月。Apple 只在有版本化語言表或裝置更新公告時重判最低版次；Windows 從 [支援文件](https://support.microsoft.com/zh-tw/accessibility/windows/use-live-captions-to-better-understand-audio)分開核繁中轉錄與 Copilot+ 翻譯輸出，再找台灣裝置規格。均不收敏感音訊或帳戶內容。
+
+R=4 皆為有實質欄位變更的局部複核，A=1 機會；全筆、僅日期、整筆失敗皆 0。R／A／attempted 互斥，U=N−R，來源嘗試不另算，未刪 ID。研究用三個 omp `task` 唯讀 scout；三者均已完成並確認使用 `litellm/deepseek-flash-gmi:medium`；主模型 `openai-codex/gpt-6.2-sol`。主編重開決定性來源；工具 `read`／`web_search`、curl／pdftotext、Python／Playwright、Git／GitHub CLI，未登入福利平台、送件、購買或新增排程。發布以逐 ID 對帳、`make check`、`make check-ui`、實際卡片／篩選與公開內容為閘門。
