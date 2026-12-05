@@ -11059,3 +11059,28 @@ R=5 均有實質變更；全筆、僅維護日期、整筆追查失敗、新增�
 4. `greptile-open-source-repository-review`：月輪替核申請規則與 [聯絡入口](https://www.greptile.com/contact)，等待未滿 50 星處理方式、台灣帳務和審查上限；非 OSS repo 不套用開源承諾。
 
 **口徑與發布閘門：**R=3 都是局部且實質；另 1 筆只交接。A=1 機會；全筆、僅日期、刪除、整筆失敗、政策卡與觀察線索新增均 0。U=N−R；attempted 專指整筆失敗、屬 U，與 R、A 不重疊；按 ID 去重。政策歷史多 1 筆入口觀察，不是新增政策卡。omp `task` 唯讀 scout A／B 完成（`litellm/deepseek-flash-gmi:medium`），C 超時停止，取回去重及 Graphite 路徑，未採未交件判斷；主模型 `openai-codex/gpt-6.2-sol`。主編以重讀及本地台北時計裁決，未登入研究服務、送件或付款。驗證入口：逐 ID 對帳、評分、`make check`、`make check-ui`、代表卡片、CI／Pages 同提交及公開 JSON 核對。
+
+## 2026-12-05 18:06–18:12 Asia/Taipei｜N=1,326 · R=3 · A=0 · U=1,323 · attempted=1
+
+**主問題：**台灣邊緣 AI 新創或學研團隊能否自行等到基金會 1/10 才寄，還是須先完成機構推薦？舊摘要「依組別可推薦個人或小型團隊」未指出由誰、何時推薦。暫判兩組均須推薦並寄紙本及電子檔；另一解釋是提前日期只管個別校內路徑。辦法、推薦書、原函及三校校內公告區分兩層。先找機構確認內部期限；基金會未明示以郵戳或到件認定，勿押最後一天。
+
+**基準與佇列：**18:06:52 `main`、`origin/main`、遠端同為 `d43d8aa6fb793969851ef1ee18c6a0cd6c674d5e`，無開放 PR 或主線規則；未追蹤 `omp-maintenance-prompt.md` 保留。18:08:29 取得鎖。Pages 從 `main` 根目錄發布；起始 QA 47504033859、Pages 47504032840 成功，公開兩份 JSON 雜湊吻合。1,105 機會／50 政策／171 線索、3,402 歷史事件、84 筆已過機讀期限。Queue 1,152 可行動、154 複核到期、25 七日內截止（4 冷卻）、待重試 0；排除 paused 後 1,144 可行動、151 複核到期、620 高風險，交集 99。風險為七日內截止、暫不限量、衝突／未核、REGION-LOCKED、費用／資格／摘要／取消內扣款綁卡續訂超額的聯集（含否定，只供排序）。首來源網域國科會 18／AWS 14／Kaggle 13；FREE 855 對 VALUE-DEAL 142，678 筆可行動機會台灣未知。先排有送件、付費或地區風險的逾期案例，沒有新訊號的比賽留輪替。
+
+**逐筆裁決（台北時間，主編重讀）：**
+
+- `pan-edge-ai-innovation-award-2027`（18:08–18:12，partial）：[主辦及附件](https://pan.itri.org.tw/dataDetail?MGID=1345442707755644020&Mmmid=1310651426072512600&SiteID=1)「至2027年1月10日(星期日)截止受理」且要紙本及電子檔。辦法「國內大學、學術、研究或非營利機構等推薦」、推薦人在期限內「寄/傳達本會」。企業組有資格不等於雇主可單獨推薦；推薦書「以一至三人為原則」，非硬上限，推薦信是加分。[臺大](https://ord.ntu.edu.tw/w/ordntuEN/news_gw_26092208524516934)經學院 2026/12/31 送研發處；[中正](https://deptfin.ccu.edu.tw/p/406-1118-95737,r311.php?Lang=zh-tw)「116年1月4日前」；[中興](https://www2.nchu.edu.tw/news-detail/id/62681)「2027年1月3日(一)下午5時前」，日曆為週日，不自行順延。臺大所附 9/15 基金會原函無可用文字層，轉圖及 Vision 讀完兩頁：只列 1/10，無郵戳說明；原名「物聯網創新應用獎」，不重收。補齊既有條件，不改機讀期限或記新政策。
+- `zoommate-basic-free-workplace-tier`（18:08–18:11，partial）：[定價](https://zoom.us/pricing/aic)「Limited ZoomMate features included with Workplace Basic」「Free」；3 場摘要與 20 次查詢維持，搜尋寫 total，未假定月重置。[試用 KB](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0085949)「online users in the US only」「up to 500 free trial AI credits」「Trial credits do not reset monthly」，按 6/1 基準限付費 Pro／Business 持授權用戶或付費 My Notes 獨立授權。[上市稿](https://news.zoom.com/zoom-launches-zoommate/)只證北美付費上市、預期亞太推出；[指南](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0083738)「Some features」列付費 Workplace，進階計量須授權且有區域排除。美國試用不判定 Basic 台灣 Yes 或 No；未見台灣金額。12/7 15:59 GMT+8 附註是付費訂閱折扣，不是 Basic 截止。
+- `codex-banked-reset-policy`（18:09–18:10，partial）：[重置 KB](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex)仍為手動 `<80%`、助手 `≤10%`；「If you received the November 24, 2026, ChatGPT Business banked reset, you have seven days from when it was added to your account to use it.」活動日期不是統一到帳或到期。[付費 KB](https://help.openai.com/en/articles/20001507-paid-weekly-work-and-codex-rate-limit-resets)「It is not available on Free, Go, Business, Enterprise, or Edu plans」；限符合資格的 Plus／Pro 個人，依帳單國家，付款即用且通常不退。服務清單含 Taiwan，不證重置資格。記具名活動歷史，不把發現日當生效。
+- `tcfst-ai-agent-finance-workflow-15w350-2026`（18:08–18:12，failed）：[班頁](https://edu.tcfst.org.tw/web/tw/class/show.asp?courseidori=15W350)及 AI 分類 `ENOTFOUND`／`ERR_NAME_NOT_RESOLVED`；curl 直取班頁及[非會員表單](https://edu.tcfst.org.tw/online_register3.asp?cost=15000&courseidfi=15W350&farfrom=&plancode=115TJ17F1)仍 `Could not resolve host`，DNS 逾時。原定 12/5 16:30 首堂時點已過，不證開課、停收或能補課。保留核實時間與狀態，記失敗較早重試，不以搜尋摘要補文。
+
+**探索（零新增）：**台灣新創／學研實體原型資源。[南港 IC 育成](https://www.nspark.org.tw/regulations)有隨到隨審及預備會員；[服務](https://www.nspark.org.tw/technical_supports)列 EDA、FPGA、測試及部署，未列借用、附贈、費用或配額，最接近但只列交接。[AAMA／研華／中華電信](https://sites.google.com/tccfe.org.tw/aamaaiot)只證雲端資源、技術、媒合及行銷，時程替代入口 404。[QITC](https://www.qualcomm.com/innovate-in-taiwan-challenge/application-selection)仍寫 open 卻明列 2026/3/31 23:59 台灣時間；規則 §17(c)僅 may 提供，另簽授權、限參賽提案，排除作現行借用。MediaTek Genio EVK 為購買線索、工研院 ARIDC 未有公開受理證據。去重 `ideas-hatch-domestic-ic-board-free-trial`、`qualcomm-ai-hub-workbench-free`、`nvidia-inception-startup-credits`、`amd-itri-mi300x-open-compute-2026-watch`。
+
+**按價值交接（不建排程）：**
+
+1. `pan-edge-ai-innovation-award-2027`：日查主辦修訂；以 `JennaChen@itri.org.tw`／03-5913346 確認 1/10 週日收件鐘點、郵戳或到件及企業組推薦機構，問中興 `vmlab@nchu.edu.tw`／04-22840550#302 日期與星期何者正確。具名書面或臨近校內期觸發。
+2. `tcfst-ai-agent-finance-workflow-15w350-2026`：主辦班頁或同碼非會員表單恢復、見正式補招／改期時，查是否收件、能否補首堂、實付及雲端費。證實結束即移出每日；不因尚有第二堂而付款。
+3. `zoommate-basic-free-workplace-tier`：日查 [版本說明](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0083515) 或台灣 Basic 具名權益，或經同意的既有去識別帳戶入口。確認後回月輪替；美國試用不作台灣反證。
+4. `codex-banked-reset-policy`：按月或新梯書面規則才查地域與帳單國家；不日查舊梯。南港等待進駐費及權益表，AAMA 等當屆申請及資源規則，QITC 等 2027 新梯。
+5. 陽明交大第 07 期退保、TinyFish 在途、Kimi 跨區、Greptile 開源、Agents API 閒置費近期已核，不刷新。北科大 12/7 11:00 依前輪查具名表單及行政助理資格。
+
+**口徑與發布閘門：**四筆既有嘗試按 ID 去重；R=3 均為局部且實質，全筆 0、僅日期 0，A=0，U=N−R，attempted=1 專指整筆失敗且屬 U，與 R、A 不重疊；刪除 0、歷史事件加一筆不算新政策卡。OMP `task` 三個唯讀 scout，B、C 確認 `litellm/deepseek-flash-gmi:medium`，A 逾時取回校內公告及班頁錯誤後終止；主模型 `openai-codex/gpt-6.2-sol`。未登入研究服務、送件或付款。發布閘門為逐 ID 對帳、評分、`make check`、`make check-ui`、代表卡片、同提交 CI／Pages 及公開內容核對。
