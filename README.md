@@ -8,6 +8,11 @@
 
 **資料更正提醒（2026-12-07）：**青年 AI 實戰養成班、高科 iAI 與兩場 Kaggle 競賽的卡片仍有已知錯誤，請先看[本輪維護紀錄](MAINTENANCE.md#2026-12-07-01070112-asiataipei研究交接資料卡修復受阻)及官方來源，勿依舊卡判斷班期、個人額度或競賽獎金。
 
+**查核更正（2026-12-07，資料卡尚未修復）：**
+
+- Kaggle [Santa](https://www.kaggle.com/api/v1/competitions/santa-2026/pages?page_name=rules) 與 [Squares](https://www.kaggle.com/api/v1/competitions/squares-in-squares/pages?page_name=rules) 各列 US$50,000 **總獎金池**，不是每人保證利益。入賽截止分別為 2027-01-21、07-11 23:59 UTC，早於最終交件；Squares 入賽日期取自[官方 API](https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionName=squares-in-squares)。台灣未列排除地區，但個人資格及領獎須確認；[平台 GPU 額度](https://www.kaggle.com/docs/efficient-gpu-usage.md)依需求與資源而定，不是競賽保證算力。
+- [高科 iAI 公告](https://cc.nkust.edu.tw/p/406-1025-107458,r11.php?Lang=zh-tw)列學生 12 點／日、研究生 400 點／30 日、老師／職員 6,000 點／年，最多 20 組 API key 共用固定額度；模型扣點須登入查詢。[FAQ](https://www.iai.nkust.edu.tw/FAQ)另列課堂額度與 Azure 託管模型，兩池關係及各模型資料所在地未確認。
+
 ## 使用方式
 
 - 想從台灣申請，可從「台灣條件適用」開始，再依資格、設定時間或證據等級縮小範圍。一般「台灣資格」篩選也能查到歷史紀錄。
