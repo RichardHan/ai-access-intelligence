@@ -10958,12 +10958,12 @@
       "announcement_at": null,
       "review_cadence": "monthly",
       "next_review_at": "2026-12-01T08:09:36+08:00",
-      "verification_scope": "2026-11-23 10:09 實讀 Assistant Cloud 定價與 limits 文檔：Free 方案硬性限制為每月 200 MAU 及 500 個雲端生成標題，超額時新使用者首則訊息回傳 HTTP 402 硬停拒絕。",
+      "verification_scope": "2026-12-06 局部重讀產品頁、方案定價與標題文件：Free 面向既有 assistant-ui 應用、200 MAU 的硬停、500 個雲端標題及自備模型金鑰費用；未登入核台灣帳戶、免卡或其他欄位，整筆核實時間保留原值。",
       "usable_duration": "UTC曆月重置，未列活動截止",
       "cancellation": "超額新使用者首則訊息回402，當月既有活躍使用者可繼續；付費升級另計。",
-      "access_risk": "不含通用模型推論贈額，自有應用及外部模型可能收費；B2C用途須聯絡官方。",
+      "access_risk": "不含通用模型推論贈額，須先有 assistant-ui 應用及 Cloud 專案；自有應用及外部模型可能收費。自備供應商金鑰產生標題不受方案標題上限限制，但使用自己金鑰計價；B2C用途須聯絡官方。",
       "eligibility": {
-        "service_availability": "公開Free方案，實際註冊未操作。",
+        "service_availability": "產品頁列 Free 適用既有 assistant-ui 應用，須有應用與 Cloud 專案；實際註冊未操作。",
         "account_eligibility": "活躍使用者為UTC曆月內至少送一則訊息者，匿名者也計入；同人當月只計一次。",
         "billing_country": "台灣付款與免卡未核。",
         "identity_residency": "台灣帳戶資格未公布。",
@@ -10999,6 +10999,18 @@
           "scope": "200 MAU 為硬停、超額回 402 的行為、UTC 曆月計量（2026-11-11 重讀）",
           "evidence": "「| Free | $0 | 200 | Hard stop |」「When a new user would exceed the plan's cap, their first message is refused with `402` … Users who were already active this month keep working, and nothing else is refused.」「A user becomes active on their first user message of a UTC calendar month and is counted once, however many threads and messages follow. Anonymous visitors count like signed in users.」",
           "accessed_at": "2026-11-23T10:15:00+08:00"
+        },
+        {
+          "url": "https://www.assistant-ui.com/components/cloud",
+          "scope": "適用產品與使用前提",
+          "evidence": "「Free tier · For existing assistant-ui apps」；Requires an assistant-ui app and a project at cloud.assistant-ui.com。模型與對話路由仍由使用者維持。",
+          "accessed_at": "2026-12-06T15:11:24+08:00"
+        },
+        {
+          "url": "https://www.assistant-ui.com/docs/cloud/thread-titles.md",
+          "scope": "免費雲端標題上限與自備金鑰計費",
+          "evidence": "「Free includes 500 titles a month and stops there」；「Titles on your own key are counted and never limited」，但依自有模型價格列帳；不等於通用模型免費。",
+          "accessed_at": "2026-12-06T15:11:24+08:00"
         }
       ],
       "priority_score": 15.8,
