@@ -1723,6 +1723,7 @@
       "summary": "經核准的跨校使用者可申請中正大學 GPU 容器，專用一張 H200（140 GB）每小時 NT$48，共用 4／8／16 GB 分別每小時 NT$2／3／6。學生不能掛名申請，須由指導教授或計畫主持人送件並列學生為專案成員。不是免費算力；按容器使用時間計費，按月彙整。",
       "record_type": "opportunity",
       "status": "application_based",
+      "offer_validity": "校方公告自2026-12-01起正式計費，既有使用者若要繼續使用也須重新申請並經審核；此公告適用對象含校內及經核准使用者。",
       "verification": "Official",
       "legal_status": "not_verified",
       "categories": [
@@ -1756,7 +1757,7 @@
       "cost_note": "跨校按定價四折、四捨五入到整元；專用一張／兩張 H200 分別 NT$48／96 每小時。二折為校內第一款身分，不可套給跨校使用者；特殊規格另議。",
       "usable_duration": "專案最長 180 日；單容器共用 72 小時、專用 336 小時。",
       "cancellation": "申請表有終止申請類型。專案結束前須自行移出或備份資料；未支付的既有費用不因終止而免除。",
-      "access_risk": "專用 GPU 使用率連續三小時為零，系統可回收容器；請預先確認資源和結算。申請表要求原經費來源無法支付時由申請人負清償責任。",
+      "access_risk": "2026-12-01 起既有用戶續用亦須重新申請；專用 GPU 使用率連續三小時為零，系統可回收容器。申請表要求原經費來源無法支付時由申請人負清償責任。",
       "eligibility": {
         "service_availability": "下載專案申請表，附計畫書或使用說明、帳號權限與保密文件送資訊處。核准後才可建容器。",
         "account_eligibility": "本案重點為經核准之產學合作或跨校使用者，表單要求附證明。學生只能列專案成員，由指導教授或主持人提出申請。",
@@ -1768,8 +1769,16 @@
       "unknowns": [
         "跨校證明的具體格式、實際資源與排隊時間、特殊案報價未核。"
       ],
-      "verification_scope": "2026-11-30 首次局部核實。核對跨校資格、學生不得掛名、表單、四折、按月出帳及使用期限；未送件，帳戶與容量未實測。",
+      "verification_scope": "2026-12-06 局部查校方11/20公告：12/1起正式收費、既有用戶續用須重新申請及學生須由教授或主持人申請；其他收費和資格沿用11/30核實，未送件。",
       "sources": [
+        {
+          "url": "https://it.ccu.edu.tw/p/404-1009-97940.php?Lang=zh-tw",
+          "scope": "正式收費生效日、既有用戶重新申請及學生限制",
+          "evidence": "2026-11-20 公告：「115 年 12 月 1 日起正式實施收費」；「既有使用者如需繼續使用 AI 伺服器運算資源，亦須重新提出申請。」學生不得單獨作申請人。",
+          "accessed_at": "2026-12-06T14:16:45+08:00",
+          "announcement_at": "2026-11-20",
+          "effective_at": "2026-12-01"
+        },
         {
           "url": "https://it.ccu.edu.tw/p/426-1009-71.php?Lang=zh-tw",
           "scope": "公開申請入口、跨校資格與收費表",
@@ -11616,11 +11625,12 @@
       "announcement_at": null,
       "review_cadence": "monthly",
       "next_review_at": "2026-12-01T05:08:18+08:00",
-      "verification_scope": "2026-11-23 10:16 實讀 Read AI 官方 Plans & Pricing 與服務條款：Free 方案每月 5 份會議逐字稿及報告、單場上限 1 小時、免信用卡，條款 §4(b) 明訂用戶內容授權用於 AI/ML 模型訓練。",
+      "verification_scope": "2026-12-06 14:08 局部重讀條款、隱私政策、資料使用及額度說明：會議內容模型訓練的 opt-in、個人化、保留期與共享報告額度；未登入核台灣帳戶、實際設定或全部方案欄位，整筆核實時間保留舊值。",
       "id": "read-ai-free-monthly-five-shared-meeting-reports",
       "title": "Read AI Free：每月5份共用會議報告、每場1小時",
-      "summary": "Free每月5份會議逐字稿及報告，單場最多1小時；自己擁有及他人分享的報告共扣同一額度。免卡；免費版不含錄音錄影播放。",
+      "summary": "Free每月5份會議報告，自己擁有及他人分享的報告共扣額度；單場最多1小時、免卡，免費版不含錄音錄影播放。官方稱未主動 opt-in 時會議內容不訓練 Read AI 模型，但仍用於帳戶個人化；敏感會議先確認參與者同意、分享與保留設定。",
       "usage_type": "會議逐字稿及AI摘要",
+      "access_risk": "一般條款 §5(b) 僅允許分享非機密且有權揭露的內容；機密會議勿僅因未參加模型訓練就輸入。使用前核對參與者同意、工作區及分享設定，企業補充條款可能不同。",
       "eligibility": {
         "service_availability": "免費每月5份，超額報告顯示out of quota；重置日依帳戶。",
         "account_eligibility": "一般條款要求至少18歲；台灣帳戶未核。",
@@ -11630,8 +11640,8 @@
         "taiwan_note": "支援會議平台不代表台灣帳戶合格。"
       },
       "unknowns": [
-        "台灣帳戶資格、免費報告保留期及中文品質",
-        "實際自動入會和分享預設",
+        "台灣帳戶資格、中文品質及實際個人／工作區設定未核",
+        "自動入會與報告分享的實際預設、退出後既有資料處理未核",
         "適用法律與監管"
       ],
       "sources": [
@@ -11646,6 +11656,26 @@
           "scope": "共享報告計入額度",
           "evidence": "擁有及別人分享給你的報告均計入同一額度；重置日見帳戶。",
           "accessed_at": "2026-11-23T10:15:00+08:00"
+        },
+        {
+          "url": "https://support.read.ai/hc/en-us/articles/52055801266579-What-does-Read-AI-do-with-my-data",
+          "label": "Read AI 資料使用指南（2026-11-05 更新）",
+          "scope": "會議內容訓練選擇、個人化、儲存與保留",
+          "evidence": "「If you have not opted in, your meeting content is not used to train Read AI's models.」指南另稱會議用於帳戶內個人化，資料存於美國 AWS us-east-1；Free 報告文字最長兩年、錄影會後 180 天刪除。設定位置 Account Settings > Advanced；實際帳戶未核。",
+          "accessed_at": "2026-12-06T14:08:16+08:00"
+        },
+        {
+          "url": "https://www.read.ai/privacy-policy",
+          "label": "Read AI Privacy Policy（Last Updated: June 29, 2026）",
+          "scope": "模型使用、選擇及 Google Workspace 資料限制",
+          "evidence": "政策稱依帳號設定改善服務及模型；Customer Experience Program 可 opt in／out，會議與連結資料可能用於改善功能。Google Workspace API 資料可用於個人化模型，但不得用於訓練一般化、非個人化模型；不同資料類型不可混同。",
+          "accessed_at": "2026-12-06T14:08:16+08:00"
+        },
+        {
+          "url": "https://www.read.ai/termsofservice",
+          "scope": "模型訓練授權的限制及非機密內容",
+          "evidence": "§4(b) 的訓練授權受「terms and limitations described in our Privacy Policy and any applicable opt-in or opt-out mechanisms」約束，衝突時隱私政策優先；§5(b) 稱只能分享「nonconfidential」內容。",
+          "accessed_at": "2026-12-06T14:08:16+08:00"
         },
         {
           "url": "https://www.read.ai/termsofservice",
@@ -17129,7 +17159,7 @@
     {
       "id": "traversaal-olive-startup-twelve-months",
       "title": "Traversaal Olive新創：審核制一年免費，每月100次API",
-      "summary": "早期新創申請Olive，核准後12個月免費、每月100次API，免卡；特定加速器團隊優先審查，非保證獲准。",
+      "summary": "早期新創申請Olive，核准後12個月免費、每月100次API，免卡；特定加速器團隊優先審查，非保證獲准。免卡不代表第三方零成本：條款稱自動連接外部服務可能產生由使用者負擔的費用。",
       "record_type": "opportunity",
       "status": "application_based",
       "verification": "Official",
@@ -17164,7 +17194,7 @@
         "account_eligibility": "依摘要與官方來源所列資格；個案審核未操作。",
         "billing_country": "未核實",
         "identity_residency": "未核實",
-        "terms_restrictions": "須遵守官方條款；未操作申請、付款或規避限制。",
+        "terms_restrictions": "條款 §3.5 稱服務可能自動連接第三方服務、API 或資料來源並產生外部帳戶費用，由使用者負責；申請前確認哪些連接會收費。不得以多帳號繞過額度。未操作申請、付款或規避限制。",
         "taiwan_note": "台灣個案資格未核實。"
       },
       "unknowns": [
@@ -17174,13 +17204,19 @@
         "ToS「以付費為前提」與免費方案如何併用",
         "超額 API 的處理方式"
       ],
-      "verification_scope": "2026-11-23 10:08 實讀 Traversaal 官方 Startup Program 頁與條款：12 個月免費、每月 100 次 API、完整平台存取、免信用卡、加速器優先，條款授權以付費為前提之衝突持續。",
+      "verification_scope": "2026-12-06 14:08 局部重讀新創頁與條款，確認每月100次API、12個月免費、免卡及自動連接第三方可能產生外部費用；台灣資格、個案帳務與其他欄位未核，整筆核實時間保留舊值。",
       "sources": [
         {
           "url": "https://traversaal.ai/startup",
           "scope": "方案內容、額度、免卡與審核時間",
           "evidence": "2026-11-09 重讀：「12 months of Olive. Free.」「100 API calls per month. Full platform access. No credit card.」「Priority for YC, Techstars, Antler, and 500 Global.」「We review every submission and activate your account within 1–2 business days.」",
           "accessed_at": "2026-11-23T10:15:00+08:00"
+        },
+        {
+          "url": "https://traversaal.ai/terms",
+          "scope": "自動連接第三方的費用責任",
+          "evidence": "Last updated: April 7, 2026。§3.5 稱服務可自動連接第三方且「you are exclusively responsible for all such third-party fees」。免卡不代表外部費用為零。",
+          "accessed_at": "2026-12-06T14:08:16+08:00"
         },
         {
           "url": "https://traversaal.ai/terms",
@@ -104037,7 +104073,8 @@
       "title": "數產署「AI人才與偏鄉數位提升共育計畫」：12週免費實務培育與指定國際證照最高NT$4,000補貼",
       "summary": "數位發展部數位產業署主辦、數位青年T大使專案推動之「AI人才與偏鄉數位提升共育計畫」。針對民國112–115年大專院校以上畢業未就業青年（含碩博士、僑外生，不限科系，排除陸港澳籍人士），提供12週密集實務培訓，涵蓋15小時線上基礎課程、至少30小時AI Studio企業實作、企業參訪與品牌案例專案。全程0學費、免繳報名費，由執行單位投保公共意外與旅平險；培訓期間考取AWS/Microsoft等指定國際AI與雲端證照，最高可申請新臺幣4,000元考照費用補貼，並提供結訓成果發表與就業媒合。",
       "record_type": "opportunity",
-      "status": "application_based",
+      "status": "campaign_current_availability_unverified",
+      "offer_validity": "官網所列第二屆培訓為2026年7月13日至10月2日，已過；最新消息列10月13日成果發表。本輪未找到新梯次公告，註冊入口仍在不代表有名額或開放收件；先詢問主辦。",
       "verification": "Official",
       "legal_status": "not_verified",
       "categories": [
@@ -104074,7 +104111,7 @@
       "next_review_at": "2026-11-30T09:00:00+08:00",
       "deadline_at": null,
       "eligibility": {
-        "service_availability": "數位發展部數位產業署計畫專屬平台線上報名申請。",
+        "service_availability": "官網仍有註冊入口，但所列第二屆培訓已結束；新梯次及實際收件未核，請先問主辦。",
         "account_eligibility": "民國112至115年於公私立大專院校以上學歷畢業之未就業青年（含碩博士、僑外生，排除陸港澳籍人士）；報到時須為無正職工作身分。",
         "billing_country": "台灣（新臺幣全額公費培訓補助）。",
         "identity_residency": "中華民國合法居留與大專院校畢業學歷（Taiwan: Yes）。",
@@ -104082,11 +104119,23 @@
         "taiwan_note": "數位發展部數產署公費AI實務培訓與證照補貼計畫，專屬台灣大專院校畢業未就業青年申請。"
       },
       "unknowns": [
-        "後續梯次確切起訖日期需依官網最新公告課表為準",
+        "下一梯次是否開辦、申請期及實際收件狀態未公告；向主辦確認",
         "各合作企業釋出之實作名額總數依當期核定名單變動"
       ],
-      "verification_scope": "2026-11-23 16:28 實讀數位發展部數位產業署 AI 人才與偏鄉數位提升共育計畫官網，確認 12 週實務培訓全程 0 費用、指定國際證照最高補貼新臺幣 4,000 元方案。",
+      "verification_scope": "2026-12-06 14:12 局部查首頁 FAQ 與最新消息：第二屆培訓日期已過，未找到新梯次公告；未註冊或核實實際收件、名額及其他福利，保留原整筆核實時間。",
       "sources": [
+        {
+          "url": "https://imo.3t.org.tw/ai-talent/News2.aspx?n=637&sms=47956",
+          "scope": "最新消息與已公告第二屆成果發表",
+          "evidence": "最新消息列「【第二屆】AI 人才與偏鄉數位提升共育成果發表」，上版115/10/11，活動10/13；本次未見新梯次公告，不等於證實計畫永久結束。",
+          "accessed_at": "2026-12-06T14:12:00+08:00"
+        },
+        {
+          "url": "https://imo.3t.org.tw/ai-talent/",
+          "scope": "第二屆培育時間及申請程序",
+          "evidence": "FAQ：「培訓時間為115年7月13日 - 115年10月02日」；先註冊並完成資格審核，再依公告企業名額報名。註冊頁可開不證明現有梯次收件。",
+          "accessed_at": "2026-12-06T14:12:00+08:00"
+        },
         {
           "url": "https://imo.3t.org.tw/ai-talent/",
           "scope": "數產署 AI 人才與偏鄉共育計畫官網架構與培訓內容",
@@ -104096,7 +104145,7 @@
       ],
       "priority_score": 20.8,
       "priority_tier": "S",
-      "priority_note": "官方來源·申請審核制·免費·台灣Yes·較費工/未知·有資格門檻"
+      "priority_note": "官方來源·活動現況待核·免費·台灣Yes·較費工/未知·有資格門檻"
     },
     {
       "id": "anthropic-claude-corps-fellowship-and-nonprofit-credits",
