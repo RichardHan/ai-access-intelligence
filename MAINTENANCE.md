@@ -11551,3 +11551,19 @@ R=5 均有實質變更；全筆、僅維護日期、整筆追查失敗、新增�
 **基準與口徑：**起始 `main`／HEAD／遠端 `b476e5b041915f4f303e8acceed8ef241f7985ab`，無開放 PR；保留未追蹤 `omp-maintenance-prompt.md`，持回合鎖。腳本索引 N=1,327（機會 1,106、政策 50、觀察 171），歷史 3,405；全庫複核日已到 242、高風險 171、交集 154（daily、官方或暫時不限量、兩種官方衝突狀態聯集，含歷史）；queue 可行動 1,148、逾期 186、七日截止視窗 22。既有四 ID 局部核對，實質改卡 1；整筆複核 R=0、新增 A=0、U=N−R=1,327、整筆失敗 attempted=0；僅日期更新及歷史新增均 0。多來源按 ID 去重，局部核實不算 R；attempted 若有屬 U。README 與 last_research_run 保留上一資料批次。三名 omp scout 唯讀完成，模型 `litellm/deepseek-flash-gmi:medium`；主模型 `openai-codex/gpt-6.1-terra`。未登入、申請、付款、建立排程或留下背景 worker。
 
 **下輪依決策價值：**①`kaggle-neurips-2026-smart-buildings-competition` 向主辦確認入賽與最終交件兩組衝突時間；已試 API、規則 Timeline 與討論外殼，入口 https://www.kaggle.com/competitions/neurips-2026-smart-buildings/discussion/761628 ，有主辦更新即查。②`fireflies-free-auto-join-storage-credit-conflicts` 向 https://guide.fireflies.ai/ 支援詢 20 點週期、團隊池、一般摘要扣點及純 Free 付費邊界；官方答覆或異動時追，重大衝突每日追。③修 Santa／Squares 獎池、期限、資格與算力；Rudolph 起算和台灣領獎向主辦確認。④修青年班舊班期，向成大 06-236-0524#206、中華科大 02-2782-1862#202／155 核收件、名額及 240／264 小時。⑤修高科個人額度與資料位置，向 07-6011000#13143 核個人／課堂池、模型扣點及超額。一般穩定案月輪替；明確結束案待新訊號。
+
+## 2026-12-07 07:07–07:16 Asia/Taipei｜高科個人額度與資料位置
+
+**主問題：**高科師生決定以 iAI API 處理研究資料時，個人有多少額度、所有模型和資料是否均在校內？舊卡稱「校方未公布全校每人固定額度」及「模型與資料在校內運行」。研究前暫判已有個人配額且至少部分模型由雲端託管；另一解釋是只有教師分配的課堂池、全部模型地端。區分證據是電算中心公告及 iAI FAQ。
+
+**裁決：**[電算中心 2026-09-07 公告](https://cc.nkust.edu.tw/p/406-1025-107458,r11.php?Lang=zh-tw)寫「API 額度為固定額度並由各組 API Key 共享」：學生 12 點／1 天、研究生 400 點／30 天、老師／職員 6,000 點／1 年，最多 20 組 key。各模型扣點須登入個人使用量查詢。[FAQ](https://www.iai.nkust.edu.tw/FAQ)另列教師分配課堂額度，並提及「微軟 Azure 託管的 azure_gpt4o」；不能假定所有模型及資料處理均在校內，也不能只據此斷言特定資料已出境。兩池是否相加及個別模型資料地點未核。[條款](https://www.iai.nkust.edu.tw/terms)禁止輸入他人隱私與未公開機密，並限制商業用途。這是更正舊卡，非新定位的政策變動；未登入、申請、呼叫 API 或付款。
+
+**整卡修復受阻：**持鎖完整讀取 `nkust-iai-campus-h200-shared-api` 與原始長行後，`edit` 仍認定 93681、93717 行未完整讀取而拒絕同一筆原子修改，已 `report_issue`。沒有用腳本繞過內容定址，也沒有留下半套互相矛盾的卡片；`verified_at` 未刷新。摘要、用量、點數、估值、資料位置、範圍及來源仍須同步修正；網站及 README 原有更正警示保留，不代表卡片已修好。
+
+**其他局部研究：**`aocai-youth-ai-training-2026`：[商發署公告](https://serv.gcis.nat.gov.tw/AOCAI/news/service-ai-upgrade-youth-1151118)停止的是培訓單位提案，不能推論所有學員停招。[中華科大班頁](https://netideatw.github.io/cust-ai-marketing/)列第一梯 12/06 17:00 截止、12/07 開訓；第二梯 2027/02/22 17:00 截止且可額滿提前，03/02 開訓，校頁 264 小時；主管機關先前列 240 小時，實際核定時數待問。成大班頁列 12/21 開訓；實際收件與名額未核。此卡舊班期仍錯，未改。
+
+**探索、去重及排除：**針對台灣學術研究算力，[Oracle Starter 表單](https://go.oracle.com/LP=134940)列申請 US$1,000 OCI credits；[研究申請範例](https://www.oracle.com/a/ocom/docs/industries/higher-education/ofr-example-application.pdf)明稱「program availability is subject to regional restrictions」，文件含 2021 範例，不能證明 2026 現行受理或台灣符合。維持交接 watchlist，缺台灣、效期、GPU SKU、超額及受理狀態；下一入口 OracleForResearch_ww@oracle.com，具名答覆或新條款再查。[NVIDIA 學術補助](https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/)明稱目前不收新件，雖有 Apply 按鈕及 worldwide 資格，排除為當前機會，重開訊號再查。東海 LLM API 對應既有 `thu-llm-platform-campus-api`，不新增；[Coding Plan 公告](https://llmapi.service.thu.edu.tw/news/63)為 2026-06-25 的暑期 60 日方案，不能把舊促銷視為現行權益，免費及總額仍待核。零新增。
+
+**基準與口徑：**起始 main、HEAD 與遠端 main `0d0b8e0ec95c70f6f58bf012d4ba87e187ff4c5b`，無開放 PR；保留未追蹤 `omp-maintenance-prompt.md`，持回合鎖。腳本索引 N=1,327（機會 1,106、政策 50、觀察 171）、歷史 3,405；07:15 全庫複核日已到 243、高風險 171、交集 155：高風險為 daily、官方或暫時不限量、`terms_conflict` 或 `conflicting_official_usage_claims` 的聯集，含歷史。07:07 queue 可行動 1,148、逾期 186、七日截止視窗 22，與全庫口徑不同。既有兩 ID 局部核對；R=0、A=0、U=N−R=1,327、整筆失敗 attempted=0；實質改卡、僅日期更新及新增歷史均 0。局部核實不算整筆 R，attempted 若有屬 U；多來源按 ID 去重。README 與 last_research_run 保留上次資料發布批次。
+
+**下輪依決策價值：**①修復長行編輯障礙後整卡修高科；已試公告、FAQ 與條款，向 07-6011000#13143 核兩池、扣點、超額及個別模型資料地點，取得答覆再更新。②修 Santa／Squares 總獎池、入賽期限、年齡及非保證算力；向主辦核 Rudolph 起算與台灣領獎，近截止每日查。③修青年班舊班期，問成大 06-236-0524#206、中華科大 02-2782-1862#202／155 收件、名額及 240／264 小時，限時每日查。④`fireflies-free-auto-join-storage-credit-conflicts` 已查 Free 指南與帳務條款，向 https://guide.fireflies.ai/ 核 20 點週期、團隊池及扣費，重大衝突每日追。⑤Oracle 等具名答覆或新公告；一般穩定案例按月、明確結束案例待新訊號。
