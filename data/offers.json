@@ -95803,8 +95803,8 @@
       "announcement_at": "2026-10-21",
       "review_cadence": "weekly",
       "next_review_at": "2026-11-30T09:00:00+08:00",
-      "verification_scope": "2026-11-23 02:16 實讀 Kaggle 獎項頁面與 Google 開源公告，確認量子電路編譯競賽總獎金 US$150,000、主榜首獎 $50,000，組隊截止 2027-01-14、交件截止 2027-01-21。",
-      "usable_duration": "10/22開賽；11/20里程碑獎、2027/1/4最長領先獎計算截止，1/13入賽/組隊、1/20最終交件，均23:59 UTC。前兩者為子獎項期限，不是整場截止；主辦可更新日程。",
+      "verification_scope": "2026-12-07 局部核對 Kaggle 規則、Timeline、獎項及平台 API：入賽、獎池、身分驗證與最長領先獎期限；未核台灣個別帳戶或全部欄位，整筆核實時間保留舊值。",
+      "usable_duration": "10/22 開賽；11/20 里程碑獎；2027/1/13 入賽及組隊截止，1/20 最終交件及最長領先獎截止，均 23:59 UTC。主辦可更新日程；公開 notebook 及其資料另須依獎項規定保留。",
       "cancellation": "規則NO PURCHASE REQUIRED TO ENTER OR WIN；不屬訂閱續費。主辦可依規則取消、終止、修改或暫停賽事。",
       "cost_note": "0元僅指入賽，規則不要求購買；額外LLM、運算、資料或工具可能有成本。未核個人Kaggle GPU配額，不保證每週免費算力或整個開發過程零成本。獎金稅費由得獎者負擔。",
       "access_risk": "每人單一帳號/單隊、最多5人；每日最多5次提交、最終選2份。禁止隊外私下分享程式碼/資料；得獎須交可重現程式及文件、適用Apache 2.0，獎金不可轉讓。收到獲獎通知須1週內回覆、所需文件通知後2週內交回。",
@@ -95812,7 +95812,7 @@
       "expires_at": "2027-01-21T07:59:00+08:00",
       "eligibility": {
         "service_availability": "正式規則向美國及全球居民開放，但排除列明地區及受美國出口管制/制裁的人或實體；不保證任何個人帳號通過。",
-        "account_eligibility": "須Kaggle帳號並在入賽截止前接受規則；原則為18歲或居住地成年年齡孰高（主辦同意及監護人同意例外）。代表機構須獲授權，主辦及關係企業人員可參賽但不得獲獎。",
+        "account_eligibility": "須 Kaggle 帳號並在入賽截止前接受規則；平台 API 列須身分驗證，台灣個別帳戶流程未核。原則為 18 歲或居住地成年年齡孰高（主辦同意及監護人同意例外）。代表機構須獲授權，主辦及關係企業人員可參賽但不得獲獎。",
         "billing_country": "規則只證明入賽或獲獎不要求購買，不推導免信用卡/台灣付款保證。獎金須資格及稅務文件，外國居民可能需W-8BEN，稅費自負。",
         "identity_residency": "排除Crimea、DNR、LNR、古巴、伊朗、北韓及受美國出口管制/制裁者；台灣未列地區排除。虛假身分/居住資訊可取消資格。",
         "terms_restrictions": "每人單一帳號/單隊，最多5人；禁隊外私下共享、偽造代理帳號及轉讓獎金。資料與得獎方案列Apache 2.0，外部資料/LLM/工具須符合可取得性與合理成本規則，得獎須提交可重現文件。",
@@ -95824,6 +95824,18 @@
         "個人GPU及外部AI工具的實際可用量/費用未核；獎金池不是使用額度"
       ],
       "sources": [
+        {
+          "url": "https://www.kaggle.com/api/v1/competitions/google-verifiable-quantum-circuit-compilation/pages?page_name=rules",
+          "scope": "正式規則、Timeline 與最長領先獎",
+          "evidence": "Timeline 寫「January 20, 2027 - Final Submission Deadline and Longest Leader Prize Deadline」及期限均 11:59 PM UTC；Prizes 要求 notebook 與所用資料至遲該時公開，並在競賽截止後至少公開兩週。較早來源紀錄的 1/4 不再見於本次 Timeline；修訂時間未知。",
+          "accessed_at": "2026-12-07T09:10:54+08:00"
+        },
+        {
+          "url": "https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionId=161954",
+          "scope": "平台入賽、組隊、交件及身分驗證",
+          "evidence": "API 的新入賽與組隊欄為 2027-01-13T23:59:00Z，交件為 2027-01-20T23:59:00Z，requiresIdentityVerification 為 true；teamFileDeadline 為 2026-12-29T00:00:00Z，該欄意義未核。",
+          "accessed_at": "2026-12-07T09:10:54+08:00"
+        },
         {
           "url": "https://www.kaggle.com/competitions",
           "label": "Kaggle Competitions Official Directory",
