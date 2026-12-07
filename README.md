@@ -8,6 +8,8 @@
 
 **資料更正提醒（2026-12-07）：**青年 AI 實戰養成班的卡片仍有已知錯誤，請先看[維護紀錄](MAINTENANCE.md#2026-12-07-01070112-asiataipei研究交接資料卡修復受阻)及官方來源，勿依舊卡判斷班期。
 
+**研究線索（2026-12-07）：**[Kimi for Science](https://www.kimi.ai/news/kimi-for-science-program) 首梯列 12 月 8 日截止，合格研究者可申請最高 US$20,000 API 額度，非保證或現金；截止時區、台灣資格和額度效期未明。[API 平台](https://platform.kimi.ai/docs/pricing/limits.md)另列最低 US$1 儲值，研究額度是否豁免須先向官方確認。
+
 **查核更正（2026-12-07，相關資料卡已局部修正）：**
 
 - Kaggle [Santa](https://www.kaggle.com/api/v1/competitions/santa-2026/pages?page_name=rules) 與 [Squares](https://www.kaggle.com/api/v1/competitions/squares-in-squares/pages?page_name=rules) 各列 US$50,000 **總獎金池**，不是每人保證利益。入賽截止分別為 2027-01-21、07-11 23:59 UTC，早於最終交件；Squares 入賽日期取自[官方 API](https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionName=squares-in-squares)。台灣未列排除地區，但個人資格及領獎須確認；[平台 GPU 額度](https://www.kaggle.com/docs/efficient-gpu-usage.md)依需求與資源而定，不是競賽保證算力。
