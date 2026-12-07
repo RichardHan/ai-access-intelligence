@@ -14,6 +14,8 @@
 
 **研習提醒（2026-12-07）：**北科大 12 月 8 日 AI 教學模組場次已截止，報名表顯示額滿；已報名但未收到連結者請洽主辦。另有不同主題的 [12 月 15 日 AI 教材共創工作坊](https://forms.gle/U5kQpXpcDFH8o62YA)，表單列 12 月 14 日 11:00 截止；實際資格、名額與費用請先確認。
 
+**Deepgram 資料更正（2026-12-07，資料卡尚待修正）：**[Flux TTS](https://deepgram.com/pricing) 每千輸入字元 PAYG US$0.045、Growth US$0.0405；舊卡未區分。[回饋條款](https://deepgram.com/promotions/2026-09/flux-tts-promo-terms-and-conditions)排除以 US$200 註冊贈額支付的用量。新創卡稱該額度無到期日，但[專案文件](https://developers.deepgram.com/guides/deep-dives/managing-projects)稱免費促銷額度自註冊一年到期，與定價 FAQ 衝突；確認個案效期後再做預算。
+
 **查核更正（2026-12-07，相關資料卡已局部修正）：**
 
 - Kaggle [Santa](https://www.kaggle.com/api/v1/competitions/santa-2026/pages?page_name=rules) 與 [Squares](https://www.kaggle.com/api/v1/competitions/squares-in-squares/pages?page_name=rules) 各列 US$50,000 **總獎金池**，不是每人保證利益。入賽截止分別為 2027-01-21、07-11 23:59 UTC，早於最終交件；Squares 入賽日期取自[官方 API](https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionName=squares-in-squares)。台灣未列排除地區，但個人資格及領獎須確認；[平台 GPU 額度](https://www.kaggle.com/docs/efficient-gpu-usage.md)依需求與資源而定，不是競賽保證算力。
