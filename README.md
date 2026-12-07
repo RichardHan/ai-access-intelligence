@@ -16,6 +16,10 @@
 
 **Deepgram 資料更正（2026-12-07，兩張資料卡尚待修正）：**[Flux TTS](https://deepgram.com/pricing) 每千輸入字元 PAYG US$0.045、Growth US$0.0405；Growth 每年預付 US$4,000 起。[回饋條款](https://deepgram.com/promotions/2026-09/flux-tts-promo-terms-and-conditions)排除以 US$200 註冊贈額支付的用量，合格付費消耗至 12/31 23:59 Pacific、每專案最多回饋 US$500。新創卡稱註冊贈額無到期日，促銷條款稱 bonus 不過期，但[專案文件](https://developers.deepgram.com/guides/deep-dives/managing-projects)稱免費促銷額度自註冊一年到期；與定價 FAQ 及促銷條款衝突。確認個案效期、台灣付款及自動加值設定後再做預算。
 
+**Supermemory 申請提醒（2026-12-07，資料卡待修）：**[定價頁](https://supermemory.ai/pricing/)列合格早期新創與學術研究團隊可申請 Scale 免費三個月，含每月 US$600 用量；其[申請表](https://binary.so/eQvzzEk)實際要求公司、募資及營收等資料，未見學術團隊專用欄位。舊卡的 email 申請流程及「無獨立申請頁」不再適合當作現況。[官方文章](https://supermemory.ai/blog/empowering-the-next-generation-of-founders-supermemory-startup-program/)正文列三個月，FAQ 卻列六個月、US$1,000；申請前請向官方確認適用版本、學術路徑、台灣資格及期滿收費。
+
+**Deepgram 額度區分：**[新創條款](https://deepgram.com/startup-program/terms-of-service)限 PAYG，須先用完普通註冊額度，grant 原則自發放起 12 個月；新創促銷額度支付的 Flux TTS 用量也不產生回饋。[一般條款](https://deepgram.com/terms)另稱部分點數可能隨 Growth 等定期方案提早到期；不可把 bonus 條款的「不過期」套用所有點數。
+
 **Warp 與競賽更正（2026-12-07）：**[Warp Factories](https://www.warp.dev/pricing) 的 Start 最多 10 席且不含免費用量，舊稱 10 人以上試點與 US$10,000 是否續發未核；[自動儲值](https://docs.warp.dev/support-and-community/plans-and-billing/add-on-credits/)預設關閉，啟用可能反覆扣款。[Stanford RNA 3D Folding 原賽](https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionName=stanford-rna-3d-folding)已截止，非目前可報名機會。
 
 **查核更正（2026-12-07，相關資料卡已局部修正）：**
