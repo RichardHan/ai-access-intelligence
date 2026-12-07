@@ -11705,12 +11705,12 @@
       "announcement_at": null,
       "review_cadence": "monthly",
       "next_review_at": "2026-12-01T05:08:18+08:00",
-      "verification_scope": "2026-12-06 14:08 局部重讀條款、隱私政策、資料使用及額度說明：會議內容模型訓練的 opt-in、個人化、保留期與共享報告額度；未登入核台灣帳戶、實際設定或全部方案欄位，整筆核實時間保留舊值。",
+      "verification_scope": "2026-12-07 局部重讀一般條款 §5、§7(b)：非機密內容及個人非商用／企業使用者內部商業用途的授權；未核企業使用者定義、補充條款或全部方案欄位，整筆核實時間保留舊值。2026-12-06 另核模型訓練說明與共享額度。",
       "id": "read-ai-free-monthly-five-shared-meeting-reports",
       "title": "Read AI Free：每月5份共用會議報告、每場1小時",
       "summary": "Free每月5份會議報告，自己擁有及他人分享的報告共扣額度；單場最多1小時、免卡，免費版不含錄音錄影播放。官方稱未主動 opt-in 時會議內容不訓練 Read AI 模型，但仍用於帳戶個人化；敏感會議先確認參與者同意、分享與保留設定。",
       "usage_type": "會議逐字稿及AI摘要",
-      "access_risk": "一般條款 §5(b) 僅允許分享非機密且有權揭露的內容；機密會議勿僅因未參加模型訓練就輸入。使用前核對參與者同意、工作區及分享設定，企業補充條款可能不同。",
+      "access_risk": "一般條款 §5(b) 僅允許分享非機密且有權揭露的內容；§7(b) 授權個人非商用，或企業使用者內部商業用途。Free 工作會議是否適用企業使用者或補充條款未核，使用前向官方確認，並核對參與者同意及分享設定。",
       "eligibility": {
         "service_availability": "免費每月5份，超額報告顯示out of quota；重置日依帳戶。",
         "account_eligibility": "一般條款要求至少18歲；台灣帳戶未核。",
@@ -11721,7 +11721,7 @@
       },
       "unknowns": [
         "台灣帳戶資格、中文品質及實際個人／工作區設定未核",
-        "自動入會與報告分享的實際預設、退出後既有資料處理未核",
+        "Free 工作帳戶是否屬條款所稱企業使用者及有無適用補充條款；自動入會與報告分享預設、退出後資料處理未核",
         "適用法律與監管"
       ],
       "sources": [
@@ -11753,9 +11753,9 @@
         },
         {
           "url": "https://www.read.ai/termsofservice",
-          "scope": "模型訓練授權的限制及非機密內容",
-          "evidence": "§4(b) 的訓練授權受「terms and limitations described in our Privacy Policy and any applicable opt-in or opt-out mechanisms」約束，衝突時隱私政策優先；§5(b) 稱只能分享「nonconfidential」內容。",
-          "accessed_at": "2026-12-06T14:08:16+08:00"
+          "scope": "模型訓練授權、非機密內容與使用授權",
+          "evidence": "§4(b) 訓練授權受隱私政策及適用 opt-in／opt-out 約束；§5(b) 僅允許分享非機密內容；§7(b) 授權「personal, noncommercial use, or, if you are an enterprise user, for internal business use」。未核企業使用者定義及個案補充條款。",
+          "accessed_at": "2026-12-07T08:11:47+08:00"
         },
         {
           "url": "https://www.read.ai/termsofservice",
@@ -93678,7 +93678,7 @@
     {
       "id": "nkust-iai-campus-h200-shared-api",
       "title": "高科 iAI：16 張 H200 轉為全校共享 API，師生免費申請金鑰、限校內非商業使用",
-      "summary": "國立高雄科技大學 2026-05-26 於官網公告啟動「高科 iAI」，把燕巢校區機房的 16 張 NVIDIA H200 GPU 從特定研究用途轉為全校師生共享的 AI API 服務，並自 115 學年度第 1 學期起提供。校方已建置 iAI 入口網站、API Key 申請系統、課程 API 額度管理平台與 API 應用範例教學；平台採地端自主架構，宣稱可降低資料外流與長期授權成本。規畫中的模型涵蓋大型語言模型、文本特徵嵌入、多模態、語音辨識、文字轉語音與文字生成影像，並以 OpenAI 相容端點提供（Base URL 為 https://www.iai.nkust.edu.tw/aihub/v1）。額度不是全校統一數字：入口網站的課程額度管理介面顯示，上傳學生名單自動建立金鑰時「初始額度預設為 0 USD」，再由課程管理者分配課程總額度與每人額度。使用條款限制校內教學與研究，未經書面核准不得用於商業產品、接案或外部產學商務專案，違規可被永久終止金鑰並追繳等值算力費用。",
+      "summary": "高科 iAI 提供校內師生共享 API。電算中心公告列學生 12 點／日、研究生 400 點／30 日、老師及職員 6,000 點／年，最多 20 組 API Key 共用固定額度；課堂額度另由教師分配，兩池關係尚未確認。平台部分模型使用校內 GPU，FAQ 亦列 Azure 託管模型，不能假定所有資料均在校內處理。限校內非商業用途，禁止輸入他人隱私或未公開機密；使用前確認各模型資料所在地及扣點。",
       "record_type": "opportunity",
       "status": "conditional",
       "verification": "Official",
@@ -93700,35 +93700,35 @@
       "effort_minutes_max": 45,
       "effort_basis": "分析者估計：以校內帳號登入 iAI 入口、申請 API Key、閱讀 API 教學並跑通第一個 curl 範例；不含課程專題實作與教師端課程額度設定。",
       "taiwan": "Yes",
-      "usage_type": "校內共享 API（額度由課程分配）",
-      "quota_classification": "UNKNOWN",
-      "quota_details": "校方未公布全校每人固定額度或計價基準。入口網站的課程額度管理介面用語：上傳學生名單後系統自動建立 API Key 並「初始額度預設為 0 USD」，教師再以課程總額度／每人額度分配；另有批次派發金鑰與額度調整紀錄。",
+      "usage_type": "校園 API 個人固定額度；課堂額度另由教師分配",
+      "quota_classification": "HIGH BUT LIMITED",
+      "quota_details": "電算中心公告：學生 12 點／1 天、研究生 400 點／30 天、老師／職員 6,000 點／1 年；最多 20 組 API Key 共用固定額度。各模型扣點須登入個人使用量查詢。FAQ 另有教師派發課堂額度，兩池是否相加未核。",
       "limited_confirmed": true,
       "usable_benefit_usd": null,
       "benefit_cost_ratio": null,
       "savings_usd": null,
-      "valuation_scenario": "以 16 張 H200 的等效租用成本衡量替代價值可觀，但校方未公布每人可用額度、計價單位與可用時段，無法換算為可信的美元金額，故留空。",
+      "valuation_scenario": "點數與個別模型扣點無公開美元換算；16 張 H200 為全校共享資源，無法估算個人美元利益。",
       "verified_at": "2026-11-14T12:09:00+08:00",
       "discovered_at": "2026-11-14T11:42:00+08:00",
       "announcement_at": "2026-05-26",
       "previous_limit": null,
       "review_cadence": "monthly",
       "next_review_at": "2026-12-10T09:00:00+08:00",
-      "verification_scope": "2026-11-14 12:00–12:09（台北）實際開啟三個官方頁面：高科大官網新聞頁（發布日期 2026-05-26）確認 16 張 H200、全校師生共享 API 模式、已建置入口／金鑰申請／課程額度管理／範例教學，以及模型類別；iai.nkust.edu.tw 的 API 使用教學頁確認申請 API Key、查詢模型清單與 LLM／ASR／TTS／Embedding／圖像生成的 curl 範例與 Base URL；iAI 入口網站（前端應用程式文字）確認非商業使用條款與課程額度派發用語。未登入、未實際申請金鑰、未呼叫 API。未核每人固定額度、模型清單版本、速率上限、SLA 與服務終止時間。",
+      "verification_scope": "2026-12-07 局部重讀電算中心公告、iAI FAQ、使用條款及校方新聞：個人額度與重置週期、課堂額度、Azure 託管模型及非商業與敏感資料限制。未登入核扣點、兩池關係、模型所在地、超額或全部方案欄位；整筆核實時間保留原值。",
       "usable_duration": "自 115 學年度第 1 學期起提供；校方公告未載結束日期，亦未載 API Key 效期與年度續用規則。",
       "cancellation": "入口網站條款載明：未經學校書面核准，私自將本服務算力用於商業收費產品、產學商務專案或商業外包接案者，中心可不經事先通知永久終止帳號權限與 API Key，並追繳不當使用所消耗算力之等值費用。",
       "cost_note": "校內免費，無設定費與月費；算力來自校友捐贈的 16 張 H200 GPU 與校方經費。",
-      "access_risk": "限高科大在校師生以校內帳號登入；金鑰需申請，課程使用須由教師建立課程額度；商業使用會導致金鑰被終止並追繳費用。",
+      "access_risk": "須用高科校園帳號申請金鑰；教師另分配課堂額度。FAQ 列 Azure 託管模型，使用前確認各模型資料處理地點；條款禁止輸入他人隱私及未公開機密，商用違規可終止權限並追繳費用。",
       "eligibility": {
-        "service_availability": "台灣校內服務，入口為 https://www.iai.nkust.edu.tw/ ，API Base URL 為 https://www.iai.nkust.edu.tw/aihub/v1 ；校方說明採地端自主架構、模型與資料在校內運行。",
-        "account_eligibility": "高科大在校師生：以校內帳號登入 iAI 入口並申請 API Key；課程使用情境由教師建立課程並以課程總額度／每人額度派發金鑰。",
+        "service_availability": "入口為 https://www.iai.nkust.edu.tw/ ，API Base URL 為 https://www.iai.nkust.edu.tw/aihub/v1；校方新聞描述地端架構，FAQ 亦列 Azure 託管的 azure_gpt4o，不代表所有模型或資料處理均在校內。",
+        "account_eligibility": "高科教職員工生以校園帳號登入並申請 API Key；公告按學生、研究生、老師／職員列不同個人額度，課堂使用另由教師分配。",
         "billing_country": "不適用：校內免費服務，無付款流程或信用卡要求。",
         "identity_residency": "須具國立高雄科技大學師生身分（校內帳號）；校方頁面未載明校友、校外實習生、跨校選課學生或合作機構人員是否適用。",
-        "terms_restrictions": "限校內教學與研究使用；未經學校書面核准不得用於商業收費產品、服務、產學商務專案或外包接案，違規將終止帳號與金鑰並追繳算力等值費用；另載明生成內容不代表校方立場。",
-        "taiwan_note": "是：台灣高雄的國立科技大學校內平台，須具該校師生身分方能使用。"
+        "terms_restrictions": "限校內非商業教學、作業、研究及校務開發測試；未經核准不得用於商業產品、接案或外部商務專案。禁止輸入他人隱私、未公開機密等資料；違規可終止權限並追繳費用。",
+        "taiwan_note": "是：台灣高雄的國立科技大學校內平台，須具該校教職員工生及校園帳號資格。"
       },
       "unknowns": [
-        "全校每人固定額度、計價單位與超額處理方式（入口僅見課程分配機制與初始 0 USD）",
+        "個人額度與教師課堂額度是否相加、各模型扣點、資料處理所在地及超額處理方式",
         "支援模型清單、版本與上下文長度",
         "API Key 效期、每日與每分鐘速率上限",
         "服務 SLA、可用性承諾與是否長期維運",
@@ -93753,9 +93753,27 @@
           "scope": "非商業使用條款與課程額度管理／金鑰派發介面用語（入口網站前端應用程式文字）",
           "evidence": "條款：「若經本中心偵測或遭人檢舉有商業使用之實，本中心有權在不經事先通知的情況下，永久終止該使用者之帳號權限及 API Key，並追繳其因不當使用所消耗之算力等值費用」；課程金鑰派發說明：「上傳 XML 學生名單（可選），系統將自動為尚未擁有金鑰的學生建立 API Key，初始額度預設為 0 USD」；介面另有「課程總額度」「每人預設額度」「修改學生額度」等欄位",
           "accessed_at": "2026-11-14T12:09:00+08:00"
+        },
+        {
+          "url": "https://cc.nkust.edu.tw/p/406-1025-107458,r11.php?Lang=zh-tw",
+          "scope": "2026-09-07 電算中心公告的個人額度、重置與金鑰",
+          "evidence": "「API 額度為固定額度並由各組 API Key 共享」；學生 12 點／1 天、研究生 400 點／30 天、老師／職員 6,000 點／1 年，最多 20 組；各模型計費標準須登入查詢。",
+          "accessed_at": "2026-12-07T08:08:27+08:00"
+        },
+        {
+          "url": "https://www.iai.nkust.edu.tw/FAQ",
+          "scope": "課堂額度分配與模型託管",
+          "evidence": "FAQ 列教師「平均分配課堂額度」，並稱「微軟 Azure 託管的 azure_gpt4o」；未明示兩池關係或模型資料所在地。",
+          "accessed_at": "2026-12-07T08:08:27+08:00"
+        },
+        {
+          "url": "https://www.iai.nkust.edu.tw/terms",
+          "scope": "非商業與敏感資料限制",
+          "evidence": "條款限教學、研究及校務等非商業用途；禁止輸入他人個人隱私及未公開機密。",
+          "accessed_at": "2026-12-07T08:08:27+08:00"
         }
       ],
-      "priority_score": 21.9,
+      "priority_score": 23.1,
       "priority_tier": "S",
       "priority_note": "官方來源·需符合條件·免費·台灣Yes·≤45分鐘·有資格門檻"
     },
@@ -96126,8 +96144,8 @@
       "announcement_at": null,
       "review_cadence": "weekly",
       "next_review_at": "2026-11-30T09:00:00+08:00",
-      "verification_scope": "2026-12-06 局部重讀 Kaggle 平台 API：入賽及組隊欄位為 2026-12-03T23:59:59Z，最終提交欄位為 2027-01-15T17:59:59Z；與舊紀錄的 Overview 書面時程不同。未登入核實入賽，規則及 Overview 正文未由主編重核；保留原整筆核實時間。原 11/23 紀錄的 12/10 最終期限與每週免費 GPU 主張本輪未獲支持。",
-      "usable_duration": "首輪論文 2026-11-13 已截止。既有書面紀錄列入賽及組隊 2027-01-03 23:59 UTC，但平台 API 欄位為 2026-12-03 23:59:59 UTC，是否仍可加入待問主辦。最終提交書面紀錄列 2027-01-15 23:59 UTC，API 為 17:59:59 UTC；已入賽者宜按較早時刻準備。",
+      "verification_scope": "2026-12-07 局部重讀 Kaggle 平台 API、規則及 Timeline：入賽／組隊與最終提交時間仍相互衝突；核對資格、總獎池與 Notebook 條件。未登入核實入賽、未核全部欄位；保留原整筆核實時間。",
+      "usable_duration": "首輪論文 2026-11-13 已截止。書面 Timeline 列入賽及組隊 2027-01-03 23:59 UTC，但平台 API 欄位為 2026-12-03 23:59:59 UTC，是否仍可加入待問主辦。最終提交書面 Timeline 列 2027-01-15 23:59 UTC，API 為 17:59:59 UTC；已入賽者宜按較早時刻準備。",
       "cancellation": "未列參賽訂閱或自動續費；外部工具與算力費用不屬競賽免費承諾。",
       "cost_note": "0元只指規則明列無須購買即可入賽或獲獎；自行訓練、外部工具或算力可能有費用。Notebook每次CPU/GPU運行上限9小時，不等於每週免費GPU贈額。獎金稅費由得獎者負擔。",
       "access_risk": "入賽與組隊的 API 期限已過，書面期限不同；未實測加入，先向主辦確認。每人單一帳號、只加入一隊；最多5人、每日5次提交、最多選2次最終提交。Notebook須關閉網路且CPU/GPU每次最多9小時。資料限非商業，得獎方案另須CC-BY 4.0授權及可重現程式。",
@@ -96171,7 +96189,13 @@
           "url": "https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionId=157303",
           "scope": "平台 API 的入賽、組隊與最終提交欄位",
           "evidence": "competition ID 157303：prohibitNewEntrantsExplicitDeadline、teamMergerExplicitDeadline 均為 2026-12-03T23:59:59Z，deadline 為 2027-01-15T17:59:59Z；僅證明平台欄位值，未實測加入。",
-          "accessed_at": "2026-12-06T13:09:00+08:00"
+          "accessed_at": "2026-12-07T08:08:27+08:00"
+        },
+        {
+          "url": "https://www.kaggle.com/api/v1/competitions/neurips-2026-smart-buildings/pages?page_name=rules",
+          "scope": "正式規則、書面 Timeline 與 Notebook 限制",
+          "evidence": "Timeline 寫「January 3, 2027 - Entry Deadline」及 Team Merger Deadline，最終提交 January 15，均 11:59 PM UTC；規則稱 Timeline 可更新。總獎池 US$40,000；Notebook CPU/GPU 單次各不超過 9 小時、須關閉網路。",
+          "accessed_at": "2026-12-07T08:08:27+08:00"
         }
       ],
       "priority_score": 21.1,
@@ -103205,8 +103229,8 @@
     },
     {
       "id": "kaggle-santa-2026-elf-calculator-competition",
-      "title": "Kaggle Santa 2026 - The Elf Calculator 最佳化運算競賽：總獎金 US$50,000，啟發式搜索與代碼生成挑戰（2027/01/28 截止）",
-      "summary": "Kaggle 官方於 2026-11-18 正式開賽的年度假日演算法與啟發式最佳化競賽「Santa 2026 - The Elf Calculator」，總獎金池達 50,000 美元（約合新臺幣 1,600,000 元）。參賽者須編寫最少步驟的算術指令程序（限制 48 個暫存器，單一程序最多 4,096 步），由微小種子數字生成數百兆級別的巨大目標數。賽事免費開放全球包括台灣開發者、學生與研究人員報名參加，提供每週 30 小時免費 GPU 及 20 小時 TPU 雲端算力，報名與組隊截止於 2027-01-21 23:59 UTC，最終程式提交截止於 2027-01-28 23:59 UTC。",
+      "title": "Kaggle Santa 2026 - The Elf Calculator：US$50,000 總獎池，2027/01/21 入賽截止",
+      "summary": "演算法競賽總獎池 US$50,000，須得獎及通過資格審核，並非個人保證收益。入賽及組隊至 2027-01-21 23:59 UTC，最終交件至 01-28 23:59 UTC。台灣未列地域排除，但帳戶、年齡、身分驗證及領獎條件須另核；平台 GPU 額度視需求與資源，不是競賽保證的每人算力。",
       "record_type": "opportunity",
       "status": "active",
       "verification": "Official",
@@ -103227,42 +103251,43 @@
         "GLOBAL",
         "TW"
       ],
-      "usage_type": null,
-      "quota_classification": "HIGH BUT LIMITED",
-      "limited_confirmed": true,
-      "usable_benefit_usd": 50000,
+      "usage_type": "競賽獎金池，非個人保證額度",
+      "quota_classification": "UNKNOWN",
+      "limited_confirmed": null,
+      "usable_benefit_usd": null,
       "benefit_cost_ratio": null,
       "savings_usd": null,
-      "valuation_scenario": "總獎金池 US$50,000（首獎 US$12,000，特獎 US$10,000），參賽期間每位帳戶每週享 30 小時免費 GPU 及 20 小時 TPU v3-8 雲端運算配額。",
+      "valuation_scenario": "US$50,000 為總獎池，首獎 US$12,000；不估為個人確定利益。",
       "cancellation": "自由參賽與隨時退出，遵守 Kaggle 社群與競賽規則條款。",
-      "cost_note": "參賽完全免費（$0 USD），免費提供每週 30 小時 GPU 與 20 小時 TPU 算力環境。",
-      "usable_duration": "2026-11-18 開賽；組隊截止 2027-01-21 23:59 UTC；最終提交截止 2027-01-28 23:59 UTC。",
-      "access_risk": "每隊最多 5 人；嚴禁跨隊私下分享代碼；獲獎隊伍須開源程式碼與重現說明；每人限單一 Kaggle 帳戶。",
+      "cost_note": "規則寫無須購買即可入賽或獲獎；外部工具及算力可能收費，未核個人免費 GPU／TPU 額度。",
+      "usable_duration": "2026-11-18 開賽；入賽及組隊截止 2027-01-21 23:59 UTC；最終提交截止 2027-01-28 23:59 UTC。",
+      "access_risk": "每隊最多 5 人；禁止跨隊私下分享程式碼；獲獎須符合資格、提交程式與文件。Rudolph 獎起算日規則寫 11/17、獎項頁寫 11/18，須向主辦確認。",
       "verified_at": "2026-11-23T09:15:00+08:00",
       "discovered_at": "2026-11-23T09:15:00+08:00",
       "announcement_at": "2026-11-18",
       "previous_limit": null,
       "review_cadence": "weekly",
       "next_review_at": "2026-11-30T09:00:00+08:00",
-      "deadline_at": "2027-01-28T23:59:00Z",
+      "deadline_at": "2027-01-21T23:59:00Z",
+      "expires_at": "2027-01-28T23:59:00Z",
       "eligibility": {
-        "service_availability": "全球開放，線上參賽與提交，Kaggle 系統線上自動驗證與計分。",
-        "account_eligibility": "全球合法註冊之 Kaggle 使用者（年滿 18 歲，或 13–17 歲取得監護人同意）。",
-        "billing_country": "免信用卡、免綁卡、參賽完全免費（$0 USD）。",
-        "identity_residency": "全球開放（符合標準進出口法規），台灣開發者、學生與工程師皆可合法報名參賽（Taiwan: Yes）。",
-        "terms_restrictions": "每隊至多 5 人；嚴禁私下分享代碼；每人限 1 帳戶；限制 48 暫存器與 4,096 步長限制；獲獎需開源完整解法。",
-        "taiwan_note": "全球開放之 Kaggle 年度競賽，台灣開發者與研究者可直接參賽爭取獎金與雲端算力。"
+        "service_availability": "規則對全球居民開放，但排除所列地區及受制裁者；不保證個人可參賽或獲獎。",
+        "account_eligibility": "須有 Kaggle 帳戶；原則須滿 18 歲或居住地成年年齡孰高，例外須主辦同意並取得適當監護人同意。",
+        "billing_country": "入賽及獲獎無須購買；未核實帳戶是否要求付款方式，外部工具可能收費。",
+        "identity_residency": "台灣未列排除地區；仍須符合帳戶、身分、制裁、個人資格與領獎審查。",
+        "terms_restrictions": "每隊至多 5 人、每人限一個帳戶；禁止跨隊私下分享程式碼；得獎者須提供程式、文件及適用授權。",
+        "taiwan_note": "Yes 僅指規則未將台灣列為排除地區，不保證個人資格、身分驗證、台灣領獎或稅務結果。"
       },
       "unknowns": [
-        "參賽隊伍總數與最終基準分數在競賽期間持續動態更新",
-        "非美國境內獲獎者之跨境獎金電匯手續費依獲獎者所屬銀行規定辦理"
+        "台灣帳戶身分驗證、領獎文件、付款與稅務未核",
+        "Rudolph 獎起算日規則與獎項頁相差一日；個人 GPU／TPU 額度未核"
       ],
-      "verification_scope": "2026-11-23 09:15 實讀 Kaggle 官方競賽頁面 Overview、Timeline 與 Rules，確認競賽於 2026-11-18 開賽，報名組隊截止於 2027-01-21 23:59 UTC，最終提交截止於 2027-01-28 23:59 UTC，總獎金池 US$50,000。",
+      "verification_scope": "2026-12-07 局部重讀官方規則、Timeline、獎項及平台 GPU 文件，核對總池、入賽與交件期限、年齡及算力界線；未登入或核台灣個案，整筆核實時間保留原值。",
       "sources": [
         {
           "url": "https://www.kaggle.com/competitions/santa-2026",
           "scope": "競賽主頁、賽題背景、獎項分配與參賽入口",
-          "evidence": "2026-11-23 09:15 實讀確認：Santa 2026 - The Elf Calculator 開賽中，總獎金池 5 萬美元，免費提供 GPU/TPU 算力。",
+          "evidence": "2026-11-23 舊紀錄稱提供 GPU／TPU 算力；2026-12-07 未找到競賽保證個人固定算力的支持，請以平台及個人帳戶為準。",
           "accessed_at": "2026-11-23T09:15:00+08:00"
         },
         {
@@ -103270,16 +103295,28 @@
           "scope": "競賽官方規則、時程表、暫存器限制與獎項說明",
           "evidence": "2026-11-23 09:15 實讀確認：Entry 截止 2027-01-21 23:59 UTC，Final 截止 2027-01-28 23:59 UTC，限制 48 個暫存器與 4,096 步。",
           "accessed_at": "2026-11-23T09:15:00+08:00"
+        },
+        {
+          "url": "https://www.kaggle.com/api/v1/competitions/santa-2026/pages?page_name=rules",
+          "scope": "規則、期限、資格與獎項衝突",
+          "evidence": "「TOTAL PRIZES AVAILABLE: $50,000」；Timeline 入賽及組隊 2027-01-21、最終提交 01-28，均 23:59 UTC。Rudolph 規則起算 11/17，Prizes 寫 11/18。",
+          "accessed_at": "2026-12-07T08:09:43+08:00"
+        },
+        {
+          "url": "https://www.kaggle.com/docs/efficient-gpu-usage.md",
+          "scope": "平台一般 GPU 配額，非競賽保證",
+          "evidence": "每週額度為 30 小時或更高，依需求與資源而定；不證明競賽保證個人算力。",
+          "accessed_at": "2026-12-07T08:09:43+08:00"
         }
       ],
-      "priority_score": 28.0,
+      "priority_score": 23.8,
       "priority_tier": "S",
       "priority_note": "官方來源·方案仍列示·免費·台灣Yes·較費工/未知"
     },
     {
       "id": "kaggle-squares-in-squares-optimization-challenge",
-      "title": "Kaggle Squares in Squares 幾何排列最佳化挑戰賽：總獎金 US$50,000，1,000組單位正方形最小容器排列挑戰（2027/07/18 截止）",
-      "summary": "Kaggle 官方於 2026-10-21 正式發布的組合幾何與最佳化運算挑戰賽「Squares in Squares」，競賽總獎金池達 50,000 美元（約合新臺幣 1,600,000 元）。參賽者須設計啟發式演算法、機器學習或數值最佳化模型，為 1,000 個獨立難題（n = 1 至 1,000）計算並提交無重疊之單位正方形在最小軸對齊正方形容器內的二維連續座標與旋轉角度。賽事免費開放全球（含台灣）開發者與研究者參加，參賽期間提供每週 30 小時免費 GPU 與 20 小時 TPU v3-8 雲端算力。組隊截止於 2027-07-11 23:59 UTC，最終提交截止於 2027-07-18 23:59 UTC。",
+      "title": "Kaggle Squares in Squares：US$50,000 總獎池，2027/07/11 入賽截止",
+      "summary": "幾何排列競賽總獎池 US$50,000，須得獎及通過資格審核，並非個人保證收益。官方 API 列入賽及組隊至 2027-07-11 23:59 UTC，最終交件至 07-18 23:59 UTC；書面 Timeline 的入賽欄為未展開變數。台灣未列地域排除，但帳戶、年齡、身分驗證及領獎條件須另核；不保證每人固定算力。",
       "record_type": "opportunity",
       "status": "active",
       "verification": "Official",
@@ -103300,42 +103337,43 @@
         "GLOBAL",
         "TW"
       ],
-      "usage_type": null,
-      "quota_classification": "HIGH BUT LIMITED",
-      "limited_confirmed": true,
-      "usable_benefit_usd": 50000,
+      "usage_type": "競賽獎金池，非個人保證額度",
+      "quota_classification": "UNKNOWN",
+      "limited_confirmed": null,
+      "usable_benefit_usd": null,
       "benefit_cost_ratio": null,
       "savings_usd": null,
-      "valuation_scenario": "總獎金池 US$50,000（第1名 $12,000、第2名 $10,000、第3名 $8,000、第4名 $5,000、第5名 $5,000；階段里程碑獎金 $10,000）。參賽期間免費提供 Kaggle 雲端運算配額（每週 30 小時 GPU 與 20 小時 TPU）。",
+      "valuation_scenario": "US$50,000 為總獎池，首獎 US$12,000；不估為個人確定利益。",
       "cancellation": "自由參賽與隨時退出，遵守 Kaggle 社群與競賽規則條款。",
-      "cost_note": "參賽完全免費（$0 USD），免費提供每週 30 小時 GPU 與 20 小時 TPU 算力環境。",
-      "usable_duration": "2026-10-21 開賽；組隊截止 2027-07-11 23:59 UTC；最終提交截止 2027-07-18 23:59 UTC。",
-      "access_risk": "每隊最多 5 人；嚴禁跨隊私下分享代碼；獲獎隊伍須開源程式碼與重現說明；每人限單一 Kaggle 帳戶。",
+      "cost_note": "規則寫無須購買即可入賽或獲獎；外部工具及算力可能收費，未核個人免費 GPU／TPU 額度。",
+      "usable_duration": "2026-10-21 開賽；API 列入賽及組隊截止 2027-07-11 23:59 UTC；最終提交截止 2027-07-18 23:59 UTC。",
+      "access_risk": "每隊最多 5 人；禁止跨隊私下分享程式碼；獲獎須符合資格、提交程式與文件。API 列須身分驗證，台灣證件及領獎未核。",
       "verified_at": "2026-11-23T10:15:00+08:00",
       "discovered_at": "2026-11-23T10:15:00+08:00",
       "announcement_at": "2026-10-21",
       "previous_limit": null,
       "review_cadence": "weekly",
       "next_review_at": "2026-11-30T09:00:00+08:00",
-      "deadline_at": "2027-07-18T23:59:00Z",
+      "deadline_at": "2027-07-11T23:59:00Z",
+      "expires_at": "2027-07-18T23:59:00Z",
       "eligibility": {
-        "service_availability": "全球開放，線上參賽與提交，Kaggle 系統線上自動驗證與計分。",
-        "account_eligibility": "全球合法註冊之 Kaggle 使用者（年滿 18 歲，或 13–17 歲取得監護人同意）。",
-        "billing_country": "免信用卡、免綁卡、參賽完全免費（$0 USD）。",
-        "identity_residency": "全球開放（符合標準進出口法規），台灣開發者、學生與工程師皆可合法報名參賽（Taiwan: Yes）。",
-        "terms_restrictions": "每隊至多 5 人；嚴禁私下分享代碼；每人限 1 帳戶；嚴格浮點防重疊檢查；獲獎需開源完整解法。",
-        "taiwan_note": "全球開放之 Kaggle 經典最佳化競賽，台灣開發者與研究者可直接參賽爭取獎金與雲端算力。"
+        "service_availability": "規則對全球居民開放，但排除所列地區及受制裁者；不保證個人可參賽或獲獎。",
+        "account_eligibility": "須有 Kaggle 帳戶；原則須滿 18 歲或居住地成年年齡孰高，例外須主辦同意並取得適當監護人同意。",
+        "billing_country": "入賽及獲獎無須購買；未核實帳戶是否要求付款方式，外部工具可能收費。",
+        "identity_residency": "台灣未列排除地區；仍須符合帳戶、身分、制裁、個人資格與領獎審查。",
+        "terms_restrictions": "每隊至多 5 人、每人限一個帳戶；禁止跨隊私下分享程式碼；得獎者須提供程式、文件及適用授權。",
+        "taiwan_note": "Yes 僅指規則未將台灣列為排除地區，不保證個人資格、身分驗證、台灣領獎或稅務結果。"
       },
       "unknowns": [
-        "參賽隊伍總數與最終排行榜基準分數在競賽期間持續動態更新",
-        "部分大 n 值的理論最佳下界數學上尚未被證明"
+        "台灣帳戶身分驗證、領獎文件、付款與稅務未核",
+        "個人 GPU／TPU 額度未核；Timeline 的入賽日期變數未展開，日期採平台 API"
       ],
-      "verification_scope": "2026-11-23 10:15 實讀 Kaggle 官方競賽頁面 Overview、Rules 與 Timeline，確認賽事於 2026-10-21 開賽，組隊截止於 2027-07-11 23:59 UTC，最終提交截止於 2027-07-18 23:59 UTC，總獎金池 US$50,000。",
+      "verification_scope": "2026-12-07 局部重讀官方規則、Timeline、平台 API 及 GPU 文件，核對總池、入賽與交件期限、年齡及算力界線；未登入或核台灣個案，整筆核實時間保留原值。",
       "sources": [
         {
           "url": "https://www.kaggle.com/competitions/squares-in-squares",
           "scope": "競賽主頁、賽題幾何排列背景、獎項分配與參賽入口",
-          "evidence": "2026-11-23 10:15 實讀確認：Squares in Squares 開賽中，總獎金池 5 萬美元，免費提供 GPU/TPU 算力。",
+          "evidence": "2026-11-23 舊紀錄稱提供 GPU／TPU 算力；2026-12-07 未找到競賽保證個人固定算力的支持，請以平台及個人帳戶為準。",
           "accessed_at": "2026-11-23T10:15:00+08:00"
         },
         {
@@ -103343,9 +103381,27 @@
           "scope": "競賽官方規則、時程表、浮點重疊限制與獎項說明",
           "evidence": "2026-11-23 10:15 實讀確認：組隊截止 2027-07-11 23:59 UTC，Final 截止 2027-07-18 23:59 UTC，嚴格禁止單位正方形內部重疊。",
           "accessed_at": "2026-11-23T10:15:00+08:00"
+        },
+        {
+          "url": "https://www.kaggle.com/api/v1/competitions/squares-in-squares/pages?page_name=rules",
+          "scope": "規則、總獎池與書面 Timeline",
+          "evidence": "「TOTAL PRIZES AVAILABLE: $50,000」；Timeline 入賽及組隊日期為未展開變數，最終提交 2027-07-18 23:59 UTC。",
+          "accessed_at": "2026-12-07T08:09:43+08:00"
+        },
+        {
+          "url": "https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionName=squares-in-squares",
+          "scope": "平台入賽、組隊、交件與身分驗證",
+          "evidence": "入賽及組隊欄位均 2027-07-11T23:59:00Z，deadline 為 2027-07-18T23:59:00Z，requiresIdentityVerification 為 true。",
+          "accessed_at": "2026-12-07T08:09:43+08:00"
+        },
+        {
+          "url": "https://www.kaggle.com/docs/efficient-gpu-usage.md",
+          "scope": "平台一般 GPU 配額，非競賽保證",
+          "evidence": "每週額度為 30 小時或更高，依需求與資源而定；不證明競賽保證個人算力。",
+          "accessed_at": "2026-12-07T08:09:43+08:00"
         }
       ],
-      "priority_score": 28.0,
+      "priority_score": 23.8,
       "priority_tier": "S",
       "priority_note": "官方來源·方案仍列示·免費·台灣Yes·較費工/未知"
     },
