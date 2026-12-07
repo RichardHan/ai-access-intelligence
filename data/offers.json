@@ -43034,7 +43034,7 @@
     {
       "id": "warp-factories-pricing-source-conflict",
       "title": "Warp Factories 新定價，Start 按量、Scale 月付含共用額度",
-      "summary": "Start 月租 US$0、內含額度 US$0，用量按推論 API 價、算力費及每代理小時 US$3.50 計。Scale 每隊月租 US$250，含每月 US$150 團隊共用用量，每代理小時 US$3，超額用量另計。10 人以上工程團隊可洽試點額度，金額按團隊規模及範圍而定。早期 US$10,000 發放條件先前見於封測公告，現行是否延用待核。",
+      "summary": "Start 月租 US$0、內含用量 US$0，最多 10 席，須以團隊購買用量支付推論、算力及每代理小時 US$3.50。Scale 每隊每月 US$250，最多 50 席，含每月 US$150 共用用量，代理每小時 US$3，超額另計。現行定價及產品頁未見舊稱的 10 人以上試點額度；舊封測 US$10,000 是否延續亦未核，先向官方確認，不要列入預算。個人訂閱不能支付 Factory 執行；自動儲值預設關閉，啟用後可能多次扣款。",
       "categories": [
         "BETA-ACCESS"
       ],
@@ -43055,7 +43055,7 @@
       "valuation_scenario": null,
       "cancellation": null,
       "usable_duration": null,
-      "access_risk": "定價頁 Start 有開始入口，產品頁仍提供 Early Access。實際開通、台灣地域或付款資格未確認。Start 的推論、算力和代理時數分開計費。",
+      "access_risk": "定價頁有開始入口、產品頁仍提供 Early Access；實際開通、試點與台灣付款未確認。設置及初期執行可能耗用共用餘額；啟用自動儲值可能反覆扣款，團隊購買上限不含稅、訂閱費或外部模型費。",
       "verified_at": "2026-11-24T03:09:10+08:00",
       "discovered_at": "2026-10-24T05:00:33+08:00",
       "announcement_at": null,
@@ -43065,15 +43065,15 @@
       "priority": "watch",
       "eligibility": {
         "service_availability": "定價頁列 Start、Scale、Enterprise，Start 有開始入口。產品頁仍提供 Early Access，實際開通流程待核。",
-        "account_eligibility": "產品頁列 10 人以上工程團隊可洽 Factory 試點額度，依團隊規模和試點範圍決定。",
+        "account_eligibility": "現行定價列 Start 最多 10 席、Scale 最多 50 席；舊稱 10 人以上可洽試點額度，在本輪讀取的產品及定價頁未見，是否仍受理須問官方。",
         "billing_country": "未核",
         "identity_residency": "未核；地區標籤不代表該國所有人均符合",
-        "terms_restrictions": "本輪核對公開定價和計費文件。Factory 執行由團隊或工作區的共享資金支付，Terminal 個人用量無法支應。",
+        "terms_restrictions": "Factory 執行使用團隊或工作區共用資金，不能使用個人內含用量；雲端第三方 harness 使用團隊 API 憑證，外部供應商另計費。",
         "taiwan_note": "未充分核實台灣可合法領取及使用者資格，維持Unknown"
       },
       "unknowns": [
         "Start 與 Scale 新價生效日、既有帳戶遷移時間與條件",
-        "舊封測 US$10,000 是否續發、試點實際金額與效期",
+        "舊封測 US$10,000 與 10 人以上試點是否續發、實際金額及效期",
         "台灣帳戶、付款及取消條件",
         "適用法律與監管限制未核實"
       ],
@@ -43082,17 +43082,17 @@
           "url": "https://www.warp.dev/pricing",
           "label": "官方公開頁",
           "scope": "Factories Start／Scale 計價、團隊包量與試點額度｜較早範圍：Warp Factories：舊10k贈額與共用池不可照用",
-          "evidence": "Start 每月 US$0、用量池 US$0，推論按 API 價、算力另計、代理每小時 US$3.50。Scale 每隊每月 US$250，含 US$150 月用量，每代理小時 US$3。10 人以上工程團隊試點額度取決於團隊與範圍。｜較早紀錄（2026-10-24T04:58:13+08:00–2026-10-24T04:59:08+08:00）：本輪直接讀相關正文；未申請/驗證帳戶領取。",
+          "evidence": "2026-12-07：Start「Up to 10 seats」「$0 included usage pool」；Scale「Up to 50 seats」「$150 included monthly usage per team」，每隊每月 US$250；每代理小時分別 US$3.50、US$3。現行頁未見 10 人以上試點額度；較早記錄曾列該條件及依規模決定額度，變更生效日未知。",
           "accessed_time_range": "2026-10-24T04:58:13+08:00–2026-10-24T04:59:08+08:00",
-          "accessed_at": "2026-11-24T03:09:10+08:00"
+          "accessed_at": "2026-12-07T16:09:08+08:00"
         },
         {
           "url": "https://www.warp.dev/factories",
           "label": "官方公開頁",
           "scope": "產品頁的公開入口與試點適用團隊｜較早範圍：Warp Factories：舊10k贈額與共用池不可照用",
-          "evidence": "產品頁仍有「request early access」。10 人以上工程團隊可洽免費試點額度，未標金額。｜較早紀錄（2026-10-24T04:58:13+08:00–2026-10-24T04:59:08+08:00）：本輪直接讀相關正文；未申請/驗證帳戶領取。",
+          "evidence": "2026-12-07 仍有「request early access」，未見舊稱 10 人以上免費試點額度；這不證明方案終止。較早紀錄曾列該試點，金額未公布。",
           "accessed_time_range": "2026-10-24T04:58:13+08:00–2026-10-24T04:59:08+08:00",
-          "accessed_at": "2026-11-24T03:09:10+08:00"
+          "accessed_at": "2026-12-07T16:09:08+08:00"
         },
         {
           "url": "https://www.warp.dev/pricing?product=factories",
@@ -43122,6 +43122,12 @@
           "scope": "2026-08-18 封測公告的歷史贈額",
           "evidence": "封測發表時列符合資格的組織可獲 US$10,000 Factory 用量。現行計畫未確認沿用此金額。",
           "accessed_at": "2026-11-24T03:09:10+08:00"
+        },
+        {
+          "url": "https://docs.warp.dev/support-and-community/plans-and-billing/add-on-credits/",
+          "scope": "Factory 資金、自動儲值及團隊購買上限",
+          "evidence": "「The Start plan for Warp Factories uses purchased usage without a subscription」；「Auto-reload is off by default」，重度用量可觸發多次儲值；上限不保證為總扣款上限，稅、訂閱及外部供應商費用另計。",
+          "accessed_at": "2026-12-07T16:09:08+08:00"
         }
       ],
       "record_type": "policy",
@@ -43136,8 +43142,8 @@
       "legal_status": "not_verified",
       "status": "conditional",
       "verification_scope": "2026-11-24 台北時間局部核對：Factories 新價、Start／Scale 與 Terminal 的資金分界，以及早期贈額與現有試點說法。未核實際開通、舊戶遷移或台灣付款。",
-      "cost_note": "Start 零月租但實際執行計費，Scale 為每隊每月 US$250 加超額用量。Factory 團隊池與 Terminal 個人額度分開。",
-      "quota_details": "Start 內含用量 US$0。Scale 每隊每月 US$150 共用用量，到期不結轉。企業方案按合約。10 人以上工程團隊試點額度無公布金額。"
+      "cost_note": "Start 零月租但執行計費，Scale 每隊每月 US$250 加超額用量。共用池與個人額度分開，auto-reload 啟用可能扣款。",
+      "quota_details": "Start 最多 10 席且內含用量 US$0；Scale 最多 50 席、每隊每月 US$150 共用用量，不結轉。舊試點是否續發待核。"
     },
     {
       "id": "zed-student-hard-ten-monthly",
@@ -103962,10 +103968,10 @@
     },
     {
       "id": "kaggle-stanford-rna-3d-folding-challenge",
-      "title": "Stanford RNA 3D Folding 競賽（Kaggle）：總獎金 US$75,000，大分子核糖核酸三維立體結構預測挑戰",
-      "summary": "由史丹佛大學（Stanford University）與 Kaggle 聯合主辦之生醫大分子結構預測挑戰賽「Stanford RNA 3D Folding」，總獎金池達 75,000 美元。參賽者須根據核糖核酸（RNA）一維鹼基序列，預測其精確之三維空間原子坐標立體折疊構型。賽事免費開放全球（含台灣）開發者與研究者參加，參賽期間提供每週 30 小時免費 GPU 與 20 小時 TPU 雲端運算配額。",
+      "title": "Stanford RNA 3D Folding 競賽（Kaggle）：原賽事已結束",
+      "summary": "原競賽入賽已於 2025-05-22 23:59 UTC 截止，最終交件為 2025-05-29 23:59 UTC，平台顯示最終排行榜已驗證；不可再報名原賽。US$75,000 是總獎金池，不是個人保證獎金或算力額度。台灣不在規則所列排除地區，但領獎與個別資格須依當時規則及審查；不得把平台一般 GPU 用量當本賽保證。",
       "record_type": "opportunity",
-      "status": "active",
+      "status": "closed",
       "verification": "Official",
       "legal_status": "not_verified",
       "categories": [
@@ -103979,7 +103985,7 @@
       "recurring_cost_usd": 0,
       "effort_minutes_max": 60,
       "effort_basis": "分析者估計：Kaggle 帳號登入、競賽規則接受同意、Notebook 建立與基準 RNA 3D 預測代碼提交",
-      "taiwan": "Yes",
+      "taiwan": "Unknown",
       "regions": [
         "GLOBAL",
         "TW"
@@ -103987,45 +103993,57 @@
       "usage_type": null,
       "quota_classification": "HIGH BUT LIMITED",
       "limited_confirmed": true,
-      "usable_benefit_usd": 75000,
+      "usable_benefit_usd": null,
       "benefit_cost_ratio": null,
       "savings_usd": null,
-      "valuation_scenario": "總獎金池 US$75,000（第1名 $45,000、第2名 $15,000、第3名 $10,000 等）。參賽期間免費提供 Kaggle 雲端運算配額（每週 30 小時 GPU 與 20 小時 TPU）。",
-      "cancellation": "自由參賽與隨時退出，遵守 Kaggle 社群與競賽規則條款。",
-      "cost_note": "參賽完全免費（$0 USD），免費提供每週 30 小時 GPU 與 20 小時 TPU 算力環境。",
-      "usable_duration": "Kaggle 線上競賽進行中，免費開放全球開發者參賽。",
+      "valuation_scenario": "歷史總獎金池 US$75,000，包括第一名 US$45,000、第二名 US$15,000、第三名 US$10,000 與兩項早期分享獎各 US$2,500；不是個人保證利益。",
+      "cancellation": "原賽已結束；保留競賽規則供歷史查考。",
+      "cost_note": "規則列參賽及獲獎不須購買；每週固定 GPU／TPU 額度並非本輪官方競賽證據。",
+      "usable_duration": "原賽入賽 2025-05-22 截止，最終交件 2025-05-29；後續資料評估至 2025-09-24。",
       "access_risk": "每隊有人數上限；嚴禁跨隊私下分享代碼；獲獎隊伍須開源程式碼與重現說明；每人限單一 Kaggle 帳戶。",
       "verified_at": "2026-11-23T13:08:00+08:00",
       "discovered_at": "2026-11-23T13:08:00+08:00",
       "announcement_at": null,
       "previous_limit": null,
-      "review_cadence": "weekly",
-      "next_review_at": "2026-11-30T09:00:00+08:00",
-      "deadline_at": null,
+      "review_cadence": "on_new_signal",
+      "next_review_at": null,
+      "deadline_at": "2025-05-22T23:59:00Z",
       "eligibility": {
-        "service_availability": "全球開放，線上參賽與提交，Kaggle 系統線上自動驗證與計分。",
-        "account_eligibility": "全球合法註冊之 Kaggle 使用者（年滿 18 歲，或 13–17 歲取得監護人同意）。",
-        "billing_country": "免信用卡、免綁卡、參賽完全免費（$0 USD）。",
-        "identity_residency": "全球開放（符合標準進出口法規），台灣開發者、學生與工程師皆可合法報名參賽（Taiwan: Yes）。",
-        "terms_restrictions": "每隊人數限制；嚴禁私下分享代碼；每人限 1 帳戶；獲獎需開源完整解法。",
-        "taiwan_note": "全球開放之 Kaggle 生醫大分子立體預測挑戰賽，台灣開發者與研究者可直接參賽爭取獎金與雲端算力。"
+        "service_availability": "原賽入賽與交件均已截止，最終排行榜已驗證。",
+        "account_eligibility": "原規則要求 Kaggle 帳戶及成年或經主辦同意並取得監護人同意；不得以多個帳號參賽。",
+        "billing_country": "原規則列參賽及獲獎不須購買；付款資格未核。",
+        "identity_residency": "台灣未列在原規則排除地區；仍須符合個人、制裁與領獎條件。",
+        "terms_restrictions": "每隊最多五人；禁止跨隊私下分享代碼；獲獎須依規則開源、提供重現資料及稅務文件。",
+        "taiwan_note": "Unknown：原規則未排除台灣不代表每位讀者符合領獎資格；原賽已截止。"
       },
       "unknowns": [
-        "私有排行榜評分依競賽最終階段真實分子結構實驗數據計算",
-        "最終各名次詳細獎金分配以官方 Rules 頁公布為準"
+        "原賽獎項的實際發放與各個案資格未核。",
+        "同系列後續賽事是否開放應分別核實，不能沿用本賽截止與福利。"
       ],
-      "verification_scope": "2026-11-23 13:08 實讀 Kaggle 官方競賽頁面，確認 Stanford RNA 3D Folding 競賽，總獎金池 US$75,000，提供生醫 RNA 序列預測基準與免費算力。",
+      "verification_scope": "2026-11-23 原紀錄宣稱比賽進行中及固定算力；2026-12-07 局部核對官方規則、時間線與平台 API，原賽已截止，未核個人領獎或其他系列賽。",
       "sources": [
         {
           "url": "https://www.kaggle.com/competitions/stanford-rna-3d-folding",
           "scope": "競賽主頁、賽題背景、獎項分配與參賽入口",
           "evidence": "2026-11-23 13:08 實讀確認：Stanford RNA 3D Folding 賽事進行中，總獎金池 75,000 美元，免費提供 GPU/TPU 算力。",
           "accessed_at": "2026-11-23T13:08:00+08:00"
+        },
+        {
+          "url": "https://www.kaggle.com/api/v1/competitions/stanford-rna-3d-folding/pages?page_name=rules",
+          "scope": "原賽規則、獎金池與最終交件時間",
+          "evidence": "Timeline 列「May 29, 2025 - Final submissions deadline」，所有日期 11:59 PM UTC；規則列總獎池 US$75,000，獲獎須核資格。",
+          "accessed_at": "2026-12-07T16:09:08+08:00"
+        },
+        {
+          "url": "https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionName=stanford-rna-3d-folding",
+          "scope": "原賽入賽截止與最終排行榜",
+          "evidence": "prohibitNewEntrantsExplicitDeadline=2025-05-22T23:59:00Z；deadline=2025-09-24T23:59:00Z；finalLeaderboardHasBeenVerified=true。後者為評估結束，不是最終交件。",
+          "accessed_at": "2026-12-07T16:09:08+08:00"
         }
       ],
-      "priority_score": 28.0,
-      "priority_tier": "S",
-      "priority_note": "官方來源·方案仍列示·免費·台灣Yes·較費工/未知"
+      "priority_score": 15.1,
+      "priority_tier": "D",
+      "priority_note": "官方來源·已關閉·免費·台灣未標記·較費工/未知"
     },
     {
       "id": "nstc-next-gen-ai-research-program",

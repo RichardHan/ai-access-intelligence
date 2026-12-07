@@ -16,6 +16,8 @@
 
 **Deepgram 資料更正（2026-12-07，兩張資料卡尚待修正）：**[Flux TTS](https://deepgram.com/pricing) 每千輸入字元 PAYG US$0.045、Growth US$0.0405；Growth 每年預付 US$4,000 起。[回饋條款](https://deepgram.com/promotions/2026-09/flux-tts-promo-terms-and-conditions)排除以 US$200 註冊贈額支付的用量，合格付費消耗至 12/31 23:59 Pacific、每專案最多回饋 US$500。新創卡稱註冊贈額無到期日，促銷條款稱 bonus 不過期，但[專案文件](https://developers.deepgram.com/guides/deep-dives/managing-projects)稱免費促銷額度自註冊一年到期；與定價 FAQ 及促銷條款衝突。確認個案效期、台灣付款及自動加值設定後再做預算。
 
+**Warp 與競賽更正（2026-12-07）：**[Warp Factories](https://www.warp.dev/pricing) 的 Start 最多 10 席且不含免費用量，舊稱 10 人以上試點與 US$10,000 是否續發未核；[自動儲值](https://docs.warp.dev/support-and-community/plans-and-billing/add-on-credits/)預設關閉，啟用可能反覆扣款。[Stanford RNA 3D Folding 原賽](https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionName=stanford-rna-3d-folding)已截止，非目前可報名機會。
+
 **查核更正（2026-12-07，相關資料卡已局部修正）：**
 
 - Kaggle [Santa](https://www.kaggle.com/api/v1/competitions/santa-2026/pages?page_name=rules) 與 [Squares](https://www.kaggle.com/api/v1/competitions/squares-in-squares/pages?page_name=rules) 各列 US$50,000 **總獎金池**，不是每人保證利益。入賽截止分別為 2027-01-21、07-11 23:59 UTC，早於最終交件；Squares 入賽日期取自[官方 API](https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionName=squares-in-squares)。台灣未列排除地區，但個人資格及領獎須確認；[平台 GPU 額度](https://www.kaggle.com/docs/efficient-gpu-usage.md)依需求與資源而定，不是競賽保證算力。
