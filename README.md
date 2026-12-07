@@ -26,7 +26,11 @@
 
 **Deepgram 額度區分：**[新創條款](https://deepgram.com/startup-program/terms-of-service)限 PAYG，須先用完普通註冊額度，grant 原則自發放起 12 個月；新創促銷額度支付的 Flux TTS 用量也不產生回饋。[一般條款](https://deepgram.com/terms)另稱部分點數可能隨 Growth 等定期方案提早到期；不可把 bonus 條款的「不過期」套用所有點數。
 
+**點數與關帳：**Deepgram [一般條款 §5.4](https://deepgram.com/terms)另稱帳戶關閉或終止、訂閱取消或終止時點數失效；「不按時間到期」不等於關帳後仍可用。Flux 活動專屬條款與一般條款如何適用於個案，關帳或取消前應先向官方確認。
+
 **校園算力線索（2026-12-08）：**[陽明交大 HPC](https://www.nycu.edu.tw/it/ch/app/artwebsite/view?id=5582&module=artwebsite&serno=6e8b8924-91f7-4041-a209-f903428c1a36) 供校內編制教師與研究員申請，首次申請首月免費；是校園運算資源，不是模型 API 額度。服務頁連結的[收費標準](https://www.nycu.edu.tw/it/ch/app/data/doc?module=nycu0014&detailNo=1230049033616101376&type=s)列 H100 佇列每 GPU 小時 NT$10，但文件未列目前服務頁的 H200 與 MIG 費率。後續先使用後付費，佇列式每月未達 20 GPU 小時可能凍結儲存並刪除帳號資料。申請前請向校方確認 H200／MIG 費率、首月免費涵蓋範圍及儲存費。
+
+**校園算力線索（2026-12-08）：**[北科 VCP-AI](https://cnc.ntut.edu.tw/p/405-1004-102529,c10059.php?Lang=zh-tw) 限教職員申請專案，學生須先建檔並由教師加入；頁面列研究專案預設 30 天，[手冊](https://cnc.ntut.edu.tw/var/file/4/1004/img/874/NTUT-VCP_Manual_Rev.6.pdf)卻列 7 天，費用與可用 GPU 須先向校方確認。[虎科 AI 運算](https://cc.nfu.edu.tw/zh_tw/cloud/aic)限校內教職員工、採付費租用；H200 表格以 GPU（GB）／天計價，另有 CPU、記憶體及儲存費，單卡實際費用與申請入口先問校方。
 
 **開源算力線索（2026-12-08）：**[AWS Cloud Credits for Open Source](https://aws.amazon.com/blogs/opensource/aws-cloud-credits-for-open-source-projects-affirming-our-commitment/) 的 2025 年公告列 OSI 授權、持續維護及非單一供應商主導或創投資助等條件，提供申請表及 email；公告稱 12 月繼續審核但不發額度、1 月恢復核發。金額、效期、台灣資格、能否抵 Bedrock 與現行發放狀態尚未確認，先向 awsopensourcecredits@amazon.com 詢問，勿將 Kubernetes 的年度 US$300 萬承諾當成個人額度。
 
