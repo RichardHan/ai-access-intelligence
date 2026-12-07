@@ -6,7 +6,7 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
-**競賽期限更正（2026-12-08，資料卡待修）：**Smart Buildings 的[平台 API](https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionId=157303)現列入賽及組隊截止 **2027-01-03 23:59:59 UTC**，與[書面 Timeline](https://www.kaggle.com/api/v1/competitions/neurips-2026-smart-buildings/pages?page_name=rules)同為 1 月 3 日；舊卡所稱 API 12 月 3 日已過不再是現值。未登入確認實際入賽。最終交件 API 為 1 月 15 日 17:59:59 UTC，書面為 23:59 UTC，仍有衝突；宜按較早時間準備。
+**競賽期限更正（2026-12-08，資料卡待修）：**Smart Buildings 的[平台 API](https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionId=157303)現列入賽及組隊截止 **2027-01-03 23:59:59 UTC**，與[書面 Timeline](https://www.kaggle.com/api/v1/competitions/neurips-2026-smart-buildings/pages?page_name=rules)同為 1 月 3 日；舊卡所稱 API 12 月 3 日已過不再是現值。未登入確認實際入賽。最終交件 API 為 1 月 15 日 17:59:59 UTC，書面為 23:59 UTC，仍有衝突；宜按較早的**台北 1 月 16 日 01:59:59**前準備並向主辦確認。
 
 **Fireflies 儲存更正（2026-12-08，資料卡已局部修正）：**[Free 指南](https://guide.fireflies.ai/articles/4027724828-learn-about-the-fireflies-free-plan)及[儲存指南](https://guide.fireflies.ai/articles/4777633252-learn-about-meeting-storage-limits)的 Free 列現均為每團隊 400 分鐘，不按月重置；儲存指南的共用段落仍泛稱每人配置、加人增加，是否適用 Free 須確認。20 AI 點每月、一次性及每席／團隊的文件衝突仍未解。
 
@@ -27,6 +27,8 @@
 **Deepgram 額度區分：**[新創條款](https://deepgram.com/startup-program/terms-of-service)限 PAYG，須先用完普通註冊額度，grant 原則自發放起 12 個月；新創促銷額度支付的 Flux TTS 用量也不產生回饋。[一般條款](https://deepgram.com/terms)另稱部分點數可能隨 Growth 等定期方案提早到期；不可把 bonus 條款的「不過期」套用所有點數。
 
 **校園算力線索（2026-12-08）：**[陽明交大 HPC](https://www.nycu.edu.tw/it/ch/app/artwebsite/view?id=5582&module=artwebsite&serno=6e8b8924-91f7-4041-a209-f903428c1a36) 供校內編制教師與研究員申請，首次申請首月免費；是校園運算資源，不是模型 API 額度。服務頁連結的[收費標準](https://www.nycu.edu.tw/it/ch/app/data/doc?module=nycu0014&detailNo=1230049033616101376&type=s)列 H100 佇列每 GPU 小時 NT$10，但文件未列目前服務頁的 H200 與 MIG 費率。後續先使用後付費，佇列式每月未達 20 GPU 小時可能凍結儲存並刪除帳號資料。申請前請向校方確認 H200／MIG 費率、首月免費涵蓋範圍及儲存費。
+
+**開源算力線索（2026-12-08）：**[AWS Cloud Credits for Open Source](https://aws.amazon.com/blogs/opensource/aws-cloud-credits-for-open-source-projects-affirming-our-commitment/) 的 2025 年公告列 OSI 授權、持續維護及非單一供應商主導或創投資助等條件，提供申請表及 email；公告稱 12 月繼續審核但不發額度、1 月恢復核發。金額、效期、台灣資格、能否抵 Bedrock 與現行發放狀態尚未確認，先向 awsopensourcecredits@amazon.com 詢問，勿將 Kubernetes 的年度 US$300 萬承諾當成個人額度。
 
 **Warp 與競賽更正（2026-12-07）：**[Warp Factories](https://www.warp.dev/pricing) 的 Start 最多 10 席且不含免費用量，舊稱 10 人以上試點與 US$10,000 是否續發未核；[自動儲值](https://docs.warp.dev/support-and-community/plans-and-billing/add-on-credits/)預設關閉，啟用可能反覆扣款。[Stanford RNA 3D Folding 原賽](https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionName=stanford-rna-3d-folding)已截止，非目前可報名機會。
 
