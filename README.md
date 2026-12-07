@@ -22,6 +22,8 @@
 
 **Deepgram 額度區分：**[新創條款](https://deepgram.com/startup-program/terms-of-service)限 PAYG，須先用完普通註冊額度，grant 原則自發放起 12 個月；新創促銷額度支付的 Flux TTS 用量也不產生回饋。[一般條款](https://deepgram.com/terms)另稱部分點數可能隨 Growth 等定期方案提早到期；不可把 bonus 條款的「不過期」套用所有點數。
 
+**校園算力線索（2026-12-07）：**[陽明交大 HPC](https://www.nycu.edu.tw/it/ch/app/artwebsite/view?id=5582&module=artwebsite&serno=6e8b8924-91f7-4041-a209-f903428c1a36) 供校內編制教師與研究員申請，首次申請首月免費；是校園運算資源，不是模型 API 額度。後續 GPU 用量按月收費，佇列式每月未達 20 GPU 小時可能凍結儲存並刪除帳號資料。申請前請向校方確認 H200 費率、首月免費涵蓋範圍及儲存費。
+
 **Warp 與競賽更正（2026-12-07）：**[Warp Factories](https://www.warp.dev/pricing) 的 Start 最多 10 席且不含免費用量，舊稱 10 人以上試點與 US$10,000 是否續發未核；[自動儲值](https://docs.warp.dev/support-and-community/plans-and-billing/add-on-credits/)預設關閉，啟用可能反覆扣款。[Stanford RNA 3D Folding 原賽](https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionName=stanford-rna-3d-folding)已截止，非目前可報名機會。
 
 **查核更正（2026-12-07，相關資料卡已局部修正）：**
