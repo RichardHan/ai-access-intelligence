@@ -6,7 +6,9 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
-**資料更正提醒（2026-12-07）：**青年 AI 實戰養成班的卡片仍有已知錯誤，請先看[維護紀錄](MAINTENANCE.md#2026-12-07-01070112-asiataipei研究交接資料卡修復受阻)及官方來源，勿依舊卡判斷班期。
+**資料更正（2026-12-07）：**青年 AI 實戰養成班卡片班期已依各校及主管機關公開資料局部修正；各班實際受理、剩餘名額、時數與獎勵金條件仍須向承辦確認。
+
+**API 額度提醒（2026-12-07）：**[CNCF 維護者六個月免費 Claude Ultra](https://contribute.cncf.io/blog/2026/11/11/free-claude-ultra-for-cncf-maintainers.md) 是否包含一般 Ultra 的每月 US$200 API 點數尚未確認；[官方文件](https://platform.claude.com/docs/en/about-claude/api-credits-for-subscribers)另稱 Console 自動儲值依已購餘額觸發，即使附帶點數仍有餘額也可能扣款。
 
 **研究線索（2026-12-07）：**[Kimi for Science](https://www.kimi.ai/news/kimi-for-science-program) 首梯列 12 月 8 日截止，合格研究者可申請最高 US$20,000 API 額度，非保證或現金；截止時區、台灣資格和額度效期未明。[API 平台](https://platform.kimi.ai/docs/pricing/limits.md)另列最低 US$1 儲值，研究額度是否豁免須先向官方確認。
 
