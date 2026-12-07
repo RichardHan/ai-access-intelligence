@@ -14,7 +14,7 @@
 
 **研習提醒（2026-12-07）：**北科大 12 月 8 日 AI 教學模組場次已截止，報名表顯示額滿；已報名但未收到連結者請洽主辦。另有不同主題的 [12 月 15 日 AI 教材共創工作坊](https://forms.gle/U5kQpXpcDFH8o62YA)，表單列 12 月 14 日 11:00 截止；實際資格、名額與費用請先確認。
 
-**Deepgram 資料更正（2026-12-07，資料卡尚待修正）：**[Flux TTS](https://deepgram.com/pricing) 每千輸入字元 PAYG US$0.045、Growth US$0.0405；舊卡未區分。[回饋條款](https://deepgram.com/promotions/2026-09/flux-tts-promo-terms-and-conditions)排除以 US$200 註冊贈額支付的用量。新創卡稱該額度無到期日，但[專案文件](https://developers.deepgram.com/guides/deep-dives/managing-projects)稱免費促銷額度自註冊一年到期，與定價 FAQ 衝突；確認個案效期後再做預算。
+**Deepgram 資料更正（2026-12-07，兩張資料卡尚待修正）：**[Flux TTS](https://deepgram.com/pricing) 每千輸入字元 PAYG US$0.045、Growth US$0.0405；Growth 每年預付 US$4,000 起。[回饋條款](https://deepgram.com/promotions/2026-09/flux-tts-promo-terms-and-conditions)排除以 US$200 註冊贈額支付的用量，合格付費消耗至 12/31 23:59 Pacific、每專案最多回饋 US$500。新創卡稱註冊贈額無到期日，促銷條款稱 bonus 不過期，但[專案文件](https://developers.deepgram.com/guides/deep-dives/managing-projects)稱免費促銷額度自註冊一年到期；與定價 FAQ 及促銷條款衝突。確認個案效期、台灣付款及自動加值設定後再做預算。
 
 **查核更正（2026-12-07，相關資料卡已局部修正）：**
 
