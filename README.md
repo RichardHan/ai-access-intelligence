@@ -18,6 +18,8 @@
 
 **Supermemory 申請提醒（2026-12-07，資料卡待修）：**[定價頁](https://supermemory.ai/pricing/)列合格早期新創與學術研究團隊可申請 Scale 免費三個月，含每月 US$600 用量；其[申請表](https://binary.so/eQvzzEk)實際要求公司、募資及營收等資料，未見學術團隊專用欄位。舊卡的 email 申請流程及「無獨立申請頁」不再適合當作現況。[官方文章](https://supermemory.ai/blog/empowering-the-next-generation-of-founders-supermemory-startup-program/)正文列三個月，FAQ 卻列六個月、US$1,000；申請前請向官方確認適用版本、學術路徑、台灣資格及期滿收費。
 
+**開源維護者線索（2026-12-07）：**[bf16.ai](https://bf16.ai/open-source) 列 US$50 非現金 API 額度，供合格專案開發、CI 和展示；贈額不過期，但[速率級距](https://bf16.ai/docs)不計促銷額度，未付費帳戶仍為 3 並行／每分鐘 180 次。台灣個案、核發及用盡後是否扣款尚未確認。
+
 **Deepgram 額度區分：**[新創條款](https://deepgram.com/startup-program/terms-of-service)限 PAYG，須先用完普通註冊額度，grant 原則自發放起 12 個月；新創促銷額度支付的 Flux TTS 用量也不產生回饋。[一般條款](https://deepgram.com/terms)另稱部分點數可能隨 Growth 等定期方案提早到期；不可把 bonus 條款的「不過期」套用所有點數。
 
 **Warp 與競賽更正（2026-12-07）：**[Warp Factories](https://www.warp.dev/pricing) 的 Start 最多 10 席且不含免費用量，舊稱 10 人以上試點與 US$10,000 是否續發未核；[自動儲值](https://docs.warp.dev/support-and-community/plans-and-billing/add-on-credits/)預設關閉，啟用可能反覆扣款。[Stanford RNA 3D Folding 原賽](https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionName=stanford-rna-3d-folding)已截止，非目前可報名機會。
