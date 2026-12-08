@@ -6,6 +6,10 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**量子競賽工作檔提醒（2026-12-09）：**[平台 API](https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionId=161954) 已啟用 Team File Drop，並列 2026-12-29 00:00 UTC 截止；[Kaggle 官方 SDK](https://raw.githubusercontent.com/Kaggle/kaggle-sdk-python/main/kagglesdk/competitions/types/host_service.py) 將它與入賽、組隊及最終提交期限分開。這不是最終交件截止；台北時間 12 月 29 日 08:00 前請確認團隊工作檔安排，截止後能否上傳或存取仍須問主辦。入賽與組隊為 2027-01-13 23:59 UTC，最終交件 01-20 23:59 UTC；台灣個人資格及領獎仍須核對。
+
+**海大校內算力線索（2026-12-09）：**[校方平台](https://li.ntou.edu.tw/p/412-1029-13087.php?Lang=zh-tw)列 4 張 A30 共 96 GB 顯存，[使用手冊](https://li.ntou.edu.tw/var/file/29/1029/img/1710/425063974.pdf)限本校教師及學生、單作業最多 7 天、預設 1 GB 儲存並於學期末刪除；資源用滿須排隊。這不是全台優惠；登入現況、費用與擴充條件請先問校方，勿將共享硬體視為保證配額。
+
 **競賽期限更正（2026-12-09 複核，資料卡待修）：**Smart Buildings 的[平台 API](https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionId=157303)列入賽及組隊截止 **2027-01-03 23:59:59 UTC**，與[書面 Timeline](https://www.kaggle.com/api/v1/competitions/neurips-2026-smart-buildings/pages?page_name=rules)同為 1 月 3 日；舊卡所稱 API 12 月 3 日已過不再是現值。未登入確認實際入賽，台灣個人仍須符合帳戶、年齡及其他資格。最終交件 API 為 1 月 15 日 17:59:59 UTC，書面為 23:59 UTC，仍有衝突；宜按較早的**台北 1 月 16 日 01:59:59**前準備並向主辦確認。
 
 **Fireflies 儲存更正（2026-12-08，資料卡已局部修正）：**[Free 指南](https://guide.fireflies.ai/articles/4027724828-learn-about-the-fireflies-free-plan)及[儲存指南](https://guide.fireflies.ai/articles/4777633252-learn-about-meeting-storage-limits)的 Free 列現均為每團隊 400 分鐘，不按月重置；儲存指南的共用段落仍泛稱每人配置、加人增加，是否適用 Free 須確認。20 AI 點每月、一次性及每席／團隊的文件衝突仍未解。
