@@ -53882,8 +53882,8 @@
       "savings_usd": null,
       "valuation_scenario": null,
       "cancellation": "免費月費為零；付款方式、升級及取消條件本次未核。",
-      "usable_duration": "永久免費層；專案閒置 1 週暫停、啟用後恢復",
-      "access_risk": "免費專案 7 天不活動會被暫停；持續超過免費額度會觸發 Fair Use Policy 限制；政策可能改變",
+      "usable_duration": "Free 專案 7 日內資料庫活動不足可能暫停；暫停後可於 1 年內恢復。",
+      "access_risk": "Free 專案 7 日內資料庫活動不足可能暫停；持續超過額度可能使組織的專案暫停、資料庫唯讀或 API 回 402。政策可能改變。",
       "verified_at": "2026-11-23T10:15:00+08:00",
       "discovered_at": "2026-10-24T23:00:00+08:00",
       "announcement_at": null,
@@ -53893,7 +53893,7 @@
       "priority": "watch",
       "eligibility": {
         "service_availability": "Free 方案可原生啟用 vector 擴充；非免費外部模型或 embedding API 額度。",
-        "account_eligibility": "可建 2 個活躍 Free 專案；跨組織計算規則未明。",
+        "account_eligibility": "2 個活躍 Free 專案的限制跨本人為 Owner／Admin 的所有組織計算，暫停的專案不計；同組織其他 Owner／Admin 若用盡其額度，亦不能在該組織再開新專案。",
         "billing_country": "月費 US$0；是否需卡、台灣帳單國家未取得官方明文。",
         "identity_residency": "台灣國別、電話與居住要求未核。",
         "terms_restrictions": "受資料庫容量與產品額度限制，閒置一週暫停；完整 ToS 本輪未複核。",
@@ -53902,11 +53902,9 @@
       "unknowns": [
         "Free 方案是否免信用卡、是否要電話驗證",
         "台灣 billing country 與註冊資格",
-        "2 個免費專案是否跨組織累計計算",
-        "完整 ToS／Fair Use Policy 未本輪複核",
+        "完整 ToS 未本輪複核；Fair Use 限制已局部查閱",
         "Vector Buckets 等新產品是否另有方案限制（定價頁僅見導覽連結）",
-        "免卡與台灣資格：定價頁與 pgvector 文件均無此敘述，需帳務或條款頁補核",
-        "Free 專案跨組織計算規則未公布"
+        "免卡與台灣資格：定價頁與 pgvector 文件均無此敘述，需帳務或條款頁補核"
       ],
       "sources": [
         {
@@ -53922,6 +53920,24 @@
           "scope": "向量擴充的啟用方式與用途（未列方案限制）",
           "evidence": "2026-11-09 直讀：『pgvector is a Postgres extension for vector similarity search.』『Enable the extension — Search for \"vector\" and enable the extension.』文件未提到任何付費方案限制；向量資料存於 Postgres，容量受專案資料庫大小限制。",
           "accessed_at": "2026-11-23T10:15:00+08:00"
+        },
+        {
+          "url": "https://supabase.com/docs/guides/platform/billing-on-supabase",
+          "scope": "免費專案跨組織配額",
+          "evidence": "「The project limit applies across all organizations where you are an Owner or Administrator.」「Paused projects do not count towards your free project limit.」",
+          "accessed_at": "2026-12-09T07:12:06+08:00"
+        },
+        {
+          "url": "https://supabase.com/docs/guides/platform/billing-faq",
+          "scope": "共同管理者配額及 Fair Use 限制",
+          "evidence": "同組織另一 Owner／Admin 用盡其免費專案配額時，不能在該組織新建；持續超額可能導致專案暫停、資料庫唯讀、停止建立專案或 API 回 402，通常適用於受限組織所有專案。",
+          "accessed_at": "2026-12-09T07:12:06+08:00"
+        },
+        {
+          "url": "https://supabase.com/docs/guides/platform/free-project-pausing",
+          "scope": "活動不足暫停及恢復",
+          "evidence": "Free 專案過去 7 日資料庫活動不足可能暫停；「You can restore a paused project for up to 1 year after it was paused」。",
+          "accessed_at": "2026-12-09T07:12:06+08:00"
         }
       ],
       "record_type": "opportunity",
@@ -53935,7 +53951,7 @@
       "priority_score": 23.6,
       "priority_tier": "A",
       "priority_note": "官方來源·方案仍列示·免費·台灣未標記·≤15分鐘",
-      "verification_scope": "2026-11-23 10:10 實讀 Supabase 定價頁與 pgvector 延伸套件指南：Free 方案支援最多 2 個活躍專案、500MB 資料庫、5GB 流量，閒置 1 週自動暫停，pgvector 支援向量檢索。"
+      "verification_scope": "2026-12-09 局部重讀 Supabase 帳務文件、FAQ 與暫停指南：核對免費專案跨組織與共同管理者配額、Fair Use 限制及暫停後恢復期限；台灣資格、付款方式與其他欄位未整筆重核，保留原 verified_at。"
     },
     {
       "id": "pinecone-starter-free",

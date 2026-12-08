@@ -6,6 +6,8 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**Supabase 免費專案限制（2026-12-09 局部複核）：**[帳務文件](https://supabase.com/docs/guides/platform/billing-on-supabase)列 2 個活躍 Free 專案的配額跨本人為 Owner／Admin 的組織計算，暫停專案不計；[FAQ](https://supabase.com/docs/guides/platform/billing-faq)另稱同組織其他 Owner／Admin 已用盡其配額時，也不能在該組織新增。持續超額可能造成組織專案暫停、唯讀或 API 回 402；[暫停指南](https://supabase.com/docs/guides/platform/free-project-pausing)稱活動不足的免費專案可能暫停，暫停後可於一年內恢復。台灣註冊、免卡及電話驗證未核。
+
 **Read AI 超額報告（2026-12-09 局部複核）：**[官方說明](https://support.read.ai/hc/en-us/articles/29129841088787-Why-is-my-report-showing-as-out-of-quota)稱 Free 每月 5 份含他人分享的報告；升級解鎖只涵蓋過去 30 天、助理已加入且成功錄製的會議。[服務條款](https://www.read.ai/termsofservice)稱定期訂閱自動續訂、服務不退款；付款前確認費用、取消條件與台灣帳戶資格。
 
 **Tripo 免費輸出署名衝突（2026-12-09 局部複核）：**[使用條款 §3.3(f) 與 §5.2.1](https://www.tripo3d.ai/terms)稱，對可處分的 Free Outputs，不額外要求署名並允許公眾商用；[Studio 指南](https://www.tripo3d.ai/product-doc/studio/getting-started/pricing-credits)卻寫商用須署名，[商用說明](https://www.tripo3d.ai/help/privacy-policy/how-to-use-tripo-models-commercially)稱 Free 不授予商用。免費輸出預設公開，已生效的公眾授權不因升級或刪除撤回；商業交付前向官方確認適用補充條款及第三方權利，台灣帳戶資格未核。
@@ -21,6 +23,8 @@
 **海大校內算力線索（2026-12-09）：**[校方平台](https://li.ntou.edu.tw/p/412-1029-13087.php?Lang=zh-tw)列 4 張 A30 共 96 GB 顯存，[使用手冊](https://li.ntou.edu.tw/var/file/29/1029/img/1710/425063974.pdf)限本校教師及學生、單作業最多 7 天、預設 1 GB 儲存並於學期末刪除；資源用滿須排隊。這不是全台優惠；登入現況、費用與擴充條件請先問校方，勿將共享硬體視為保證配額。
 
 **競賽期限更正（2026-12-09 複核，資料卡待修）：**Smart Buildings 的[平台 API](https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionId=157303)列入賽及組隊截止 **2027-01-03 23:59:59 UTC**，與[書面 Timeline](https://www.kaggle.com/api/v1/competitions/neurips-2026-smart-buildings/pages?page_name=rules)同為 1 月 3 日；舊卡所稱 API 12 月 3 日已過不再是現值。未登入確認實際入賽，台灣個人仍須符合帳戶、年齡及其他資格。最終交件 API 為 1 月 15 日 17:59:59 UTC，書面為 23:59 UTC，仍有衝突；宜按較早的**台北 1 月 16 日 01:59:59**前準備並向主辦確認。
+
+**入賽操作仍待確認：**[Kaggle 討論區](https://www.kaggle.com/competitions/neurips-2026-smart-buildings/discussion/764882)有參賽者自述 12 月 4–7 日按 Join 時遭拒；這是使用者回報，不是主辦確認，也不能證明 API 更新後仍被拒。未登入實測，規劃參賽前先確認實際入賽狀態。
 
 **學術算力線索（2026-12-09）：**[AMD AI & HPC Cluster](https://www.amd.com/en/corporate/university-program/ai-hpc-cluster.html) 以季度競爭審查提供節點時數，核准專案最長使用一年；11 月 16 日至 2 月 15 日收件，須先加入 AMD University Program。台灣機構資格、實際額度及費用未明，先向 aup@amd.com 確認。[NVIDIA Academic Grant Program](https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/) 雖仍顯示申請按鈕，頁首明稱目前不接受新申請，不宜據按鈕判定開放。
 
