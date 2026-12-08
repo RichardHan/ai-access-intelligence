@@ -6,7 +6,7 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
-**競賽期限更正（2026-12-08，資料卡待修）：**Smart Buildings 的[平台 API](https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionId=157303)現列入賽及組隊截止 **2027-01-03 23:59:59 UTC**，與[書面 Timeline](https://www.kaggle.com/api/v1/competitions/neurips-2026-smart-buildings/pages?page_name=rules)同為 1 月 3 日；舊卡所稱 API 12 月 3 日已過不再是現值。未登入確認實際入賽。最終交件 API 為 1 月 15 日 17:59:59 UTC，書面為 23:59 UTC，仍有衝突；宜按較早的**台北 1 月 16 日 01:59:59**前準備並向主辦確認。
+**競賽期限更正（2026-12-09 複核，資料卡待修）：**Smart Buildings 的[平台 API](https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionId=157303)列入賽及組隊截止 **2027-01-03 23:59:59 UTC**，與[書面 Timeline](https://www.kaggle.com/api/v1/competitions/neurips-2026-smart-buildings/pages?page_name=rules)同為 1 月 3 日；舊卡所稱 API 12 月 3 日已過不再是現值。未登入確認實際入賽，台灣個人仍須符合帳戶、年齡及其他資格。最終交件 API 為 1 月 15 日 17:59:59 UTC，書面為 23:59 UTC，仍有衝突；宜按較早的**台北 1 月 16 日 01:59:59**前準備並向主辦確認。
 
 **Fireflies 儲存更正（2026-12-08，資料卡已局部修正）：**[Free 指南](https://guide.fireflies.ai/articles/4027724828-learn-about-the-fireflies-free-plan)及[儲存指南](https://guide.fireflies.ai/articles/4777633252-learn-about-meeting-storage-limits)的 Free 列現均為每團隊 400 分鐘，不按月重置；儲存指南的共用段落仍泛稱每人配置、加人增加，是否適用 Free 須確認。20 AI 點每月、一次性及每席／團隊的文件衝突仍未解。
 
