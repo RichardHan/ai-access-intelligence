@@ -18,7 +18,7 @@
 
 **研習提醒（2026-12-07）：**北科大 12 月 8 日 AI 教學模組場次已截止，報名表顯示額滿；已報名但未收到連結者請洽主辦。另有不同主題的 [12 月 15 日 AI 教材共創工作坊](https://forms.gle/U5kQpXpcDFH8o62YA)，表單列 12 月 14 日 11:00 截止；實際資格、名額與費用請先確認。
 
-**Deepgram 資料更正（2026-12-07，兩張資料卡尚待修正）：**[Flux TTS](https://deepgram.com/pricing) 每千輸入字元 PAYG US$0.045、Growth US$0.0405；Growth 每年預付 US$4,000 起。[回饋條款](https://deepgram.com/promotions/2026-09/flux-tts-promo-terms-and-conditions)排除以 US$200 註冊贈額支付的用量，合格付費消耗至 12/31 23:59 Pacific、每專案最多回饋 US$500。新創卡稱註冊贈額無到期日，促銷條款稱 bonus 不過期，但[專案文件](https://developers.deepgram.com/guides/deep-dives/managing-projects)稱免費促銷額度自註冊一年到期；與定價 FAQ 及促銷條款衝突。確認個案效期、台灣付款及自動加值設定後再做預算。
+**Deepgram 資料更正（2026-12-08，Flux 卡尚待修）：**[Flux TTS](https://deepgram.com/pricing) 每千輸入字元 PAYG US$0.045、Growth US$0.0405；Growth 每年預付 US$4,000 起。[回饋條款](https://deepgram.com/promotions/2026-09/flux-tts-promo-terms-and-conditions)排除以 US$200 註冊贈額支付的用量，合格付費消耗至 12/31 23:59 Pacific、每專案最多回饋 US$500。新創卡已局部修正：定價 FAQ 稱註冊贈額無到期日，促銷條款稱 bonus 不過期，但[專案文件](https://developers.deepgram.com/guides/deep-dives/managing-projects)稱免費促銷額度自註冊一年到期；適用關係未解。確認個案效期、台灣付款及自動加值設定後再做預算。
 
 **Supermemory 申請提醒（2026-12-07，資料卡待修）：**[定價頁](https://supermemory.ai/pricing/)列合格早期新創與學術研究團隊可申請 Scale 免費三個月，含每月 US$600 用量；其[申請表](https://binary.so/eQvzzEk)實際要求公司、募資及營收等資料，未見學術團隊專用欄位。舊卡的 email 申請流程及「無獨立申請頁」不再適合當作現況。[官方文章](https://supermemory.ai/blog/empowering-the-next-generation-of-founders-supermemory-startup-program/)正文列三個月，FAQ 卻列六個月、US$1,000；申請前請向官方確認適用版本、學術路徑、台灣資格及期滿收費。
 
