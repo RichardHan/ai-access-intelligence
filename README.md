@@ -22,6 +22,8 @@
 
 **競賽期限更正（2026-12-09 複核，資料卡待修）：**Smart Buildings 的[平台 API](https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionId=157303)列入賽及組隊截止 **2027-01-03 23:59:59 UTC**，與[書面 Timeline](https://www.kaggle.com/api/v1/competitions/neurips-2026-smart-buildings/pages?page_name=rules)同為 1 月 3 日；舊卡所稱 API 12 月 3 日已過不再是現值。未登入確認實際入賽，台灣個人仍須符合帳戶、年齡及其他資格。最終交件 API 為 1 月 15 日 17:59:59 UTC，書面為 23:59 UTC，仍有衝突；宜按較早的**台北 1 月 16 日 01:59:59**前準備並向主辦確認。
 
+**學術算力線索（2026-12-09）：**[AMD AI & HPC Cluster](https://www.amd.com/en/corporate/university-program/ai-hpc-cluster.html) 以季度競爭審查提供節點時數，核准專案最長使用一年；11 月 16 日至 2 月 15 日收件，須先加入 AMD University Program。台灣機構資格、實際額度及費用未明，先向 aup@amd.com 確認。[NVIDIA Academic Grant Program](https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/) 雖仍顯示申請按鈕，頁首明稱目前不接受新申請，不宜據按鈕判定開放。
+
 **Fireflies 儲存更正（2026-12-08，資料卡已局部修正）：**[Free 指南](https://guide.fireflies.ai/articles/4027724828-learn-about-the-fireflies-free-plan)及[儲存指南](https://guide.fireflies.ai/articles/4777633252-learn-about-meeting-storage-limits)的 Free 列現均為每團隊 400 分鐘，不按月重置；儲存指南的共用段落仍泛稱每人配置、加人增加，是否適用 Free 須確認。20 AI 點每月、一次性及每席／團隊的文件衝突仍未解。
 
 **資料更正（2026-12-07）：**青年 AI 實戰養成班卡片班期已依各校及主管機關公開資料局部修正；各班實際受理、剩餘名額、時數與獎勵金條件仍須向承辦確認。
