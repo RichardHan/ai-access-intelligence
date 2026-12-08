@@ -6,6 +6,10 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**Read AI 超額報告（2026-12-09 局部複核）：**[官方說明](https://support.read.ai/hc/en-us/articles/29129841088787-Why-is-my-report-showing-as-out-of-quota)稱 Free 每月 5 份含他人分享的報告；升級解鎖只涵蓋過去 30 天、助理已加入且成功錄製的會議。[服務條款](https://www.read.ai/termsofservice)稱定期訂閱自動續訂、服務不退款；付款前確認費用、取消條件與台灣帳戶資格。
+
+**成大敏求算力線索（2026-12-09）：**[免費測試](https://computing.ncku.edu.tw/p/406-1138-217812,r269.php?Lang=zh-tw)限敏求在學生或經核准校內人員，通過後一個月、每月 28 名、每月 25 日前申請次月；8 張 A10 是共享資源，僅 Jobs。表單需登入，本月受理及配額先問校方。[一般運算服務](https://computing.ncku.edu.tw/p/406-1138-216419,r269.php?Lang=zh-tw)則依用量付費；敏求任職未滿三年新進人員須審查通過才免收，非全校自動免費。
+
 **量子競賽工作檔提醒（2026-12-09）：**[平台 API](https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionId=161954) 已啟用 Team File Drop，並列 2026-12-29 00:00 UTC 截止；[Kaggle 官方 SDK](https://raw.githubusercontent.com/Kaggle/kaggle-sdk-python/main/kagglesdk/competitions/types/host_service.py) 將它與入賽、組隊及最終提交期限分開。這不是最終交件截止；台北時間 12 月 29 日 08:00 前請確認團隊工作檔安排，截止後能否上傳或存取仍須問主辦。入賽與組隊為 2027-01-13 23:59 UTC，最終交件 01-20 23:59 UTC；台灣個人資格及領獎仍須核對。
 
 **海大校內算力線索（2026-12-09）：**[校方平台](https://li.ntou.edu.tw/p/412-1029-13087.php?Lang=zh-tw)列 4 張 A30 共 96 GB 顯存，[使用手冊](https://li.ntou.edu.tw/var/file/29/1029/img/1710/425063974.pdf)限本校教師及學生、單作業最多 7 天、預設 1 GB 儲存並於學期末刪除；資源用滿須排隊。這不是全台優惠；登入現況、費用與擴充條件請先問校方，勿將共享硬體視為保證配額。
