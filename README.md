@@ -8,6 +8,12 @@
 
 **Read AI 超額報告（2026-12-09 局部複核）：**[官方說明](https://support.read.ai/hc/en-us/articles/29129841088787-Why-is-my-report-showing-as-out-of-quota)稱 Free 每月 5 份含他人分享的報告；升級解鎖只涵蓋過去 30 天、助理已加入且成功錄製的會議。[服務條款](https://www.read.ai/termsofservice)稱定期訂閱自動續訂、服務不退款；付款前確認費用、取消條件與台灣帳戶資格。
 
+**Tripo 免費輸出署名衝突（2026-12-09 局部複核）：**[使用條款 §3.3(f) 與 §5.2.1](https://www.tripo3d.ai/terms)稱，對可處分的 Free Outputs，不額外要求署名並允許公眾商用；[Studio 指南](https://www.tripo3d.ai/product-doc/studio/getting-started/pricing-credits)卻寫商用須署名，[商用說明](https://www.tripo3d.ai/help/privacy-policy/how-to-use-tripo-models-commercially)稱 Free 不授予商用。免費輸出預設公開，已生效的公眾授權不因升級或刪除撤回；商業交付前向官方確認適用補充條款及第三方權利，台灣帳戶資格未核。
+
+**開源維護者線索（2026-12-09）：**[Free.ai 方案](https://free.ai/open-source/)列合格維護者可申請 1,500 萬平台點數及每月 10 萬次 Pro 級 API 請求，僅涵蓋供應商自託管模型；GPT、Claude、Gemini 等外部模型不適用。須有公開 OSI 授權專案、近 90 日提交或發版，並符合星數、下載或相依專案等使用證據；同帳號在開源、非營利和新創計畫只能領一份。台灣個案、贈額效期及用盡後帳務未核，先向[官方](https://free.ai/contact/)確認，再決定申請。
+
+**高雄大學研習報名截止（2026-12-09 首次觀察）：**12 月 14 日及 16 日線上研習的[第一場表單](https://forms.gle/GxpNa9BDgaUnCADm7)與[第二場表單](https://forms.gle/i7ZEGpLLXw9o76c26)均顯示「已截止報名」；原始截止日與關閉原因未公布，不代表活動已結束。未報名者可向 huifang817@nuk.edu.tw 詢問候補或會後資源。
+
 **成大敏求算力線索（2026-12-09）：**[免費測試](https://computing.ncku.edu.tw/p/406-1138-217812,r269.php?Lang=zh-tw)限敏求在學生或經核准校內人員，通過後一個月、每月 28 名、每月 25 日前申請次月；8 張 A10 是共享資源，僅 Jobs。表單需登入，本月受理及配額先問校方。[一般運算服務](https://computing.ncku.edu.tw/p/406-1138-216419,r269.php?Lang=zh-tw)則依用量付費；敏求任職未滿三年新進人員須審查通過才免收，非全校自動免費。
 
 **量子競賽工作檔提醒（2026-12-09）：**[平台 API](https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionId=161954) 已啟用 Team File Drop，並列 2026-12-29 00:00 UTC 截止；[Kaggle 官方 SDK](https://raw.githubusercontent.com/Kaggle/kaggle-sdk-python/main/kagglesdk/competitions/types/host_service.py) 將它與入賽、組隊及最終提交期限分開。這不是最終交件截止；台北時間 12 月 29 日 08:00 前請確認團隊工作檔安排，截止後能否上傳或存取仍須問主辦。入賽與組隊為 2027-01-13 23:59 UTC，最終交件 01-20 23:59 UTC；台灣個人資格及領獎仍須核對。
