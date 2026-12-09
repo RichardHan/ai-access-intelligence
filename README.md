@@ -6,6 +6,10 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**非營利 Slack AI 的方案界線（2026-12-09）：**[Slack 非營利](https://slack.com/help/articles/204368833-Apply-for-the-Slack-for-Nonprofits-discount)列合格工作區 250 人以下免費升 Pro；[台灣科技濃湯](https://www.techsouptaiwan.org/donor-program/slack)亦列申請入口，但免費門檻寫「少於 250」，恰好 250 人及台灣個案須先問官方。[AI 方案表](https://slack.com/help/articles/25076892548883-Guide-to-AI-features-in-Slack)列 Pro 有對話摘要與 Huddle 筆記；每日回顧、檔案摘要、翻譯及搜尋答案列 Business+。[Slackbot](https://slack.com/help/articles/53579676130195-Slackbot-limits-and-credit-usage)在 Free／Pro 預設僅限試用或預覽，耗盡後須升級或啟用可能計費的 Flex Credits。Slack 寫 Business+ 優惠 85% discount，台灣頁卻寫 85 折；付款前確認實際折扣、工作區資格、AI 功能與管理員設定。學校、政府等被 Slack 排除，未登入申請。
+
+**Warp Factories 試點入口補充（2026-12-09）：**[銷售頁](https://www.warp.dev/contact-sales)仍列 10 名以上工程師團隊可洽免費 Factories 點數，依團隊規模及試點範圍決定；金額、台灣資格及舊封測 US$10,000 是否延續未核。[Start](https://www.warp.dev/pricing)雖零月租但不含用量，執行仍計費；個人訂閱不支付 Factory 執行，啟用自動儲值可能反覆扣款。先向官方確認試點與帳務，勿假定核發。
+
 **在職 AI 課程入口（2026-12-09 局部複核）：**[12/14 零售數據班](https://ievents.iii.org.tw/EventS.aspx?t=0&id=3588)列 12/11 17:00 截止，[表單](https://ievents.iii.org.tw/JoinPNew.aspx?t=0&id=3588)只列線上參與、應付 NT$0；但[政府在職課程總覽](https://serv.gcis.nat.gov.tw/AOCAI/courses/working)未列此班，不能推斷停收或保證收件，先問 candicechen@iii.org.tw。另一梯 [2027/1/6 AI 資安班](https://ievents.iii.org.tw/eventS.aspx?t=0&id=3622)列 1/4 12:12 截止、遴選通過免費，[表單](https://ievents.iii.org.tw/JoinPNew.aspx?t=0&id=3622)列實體及線上；名額與實際受理先問 fong@iii.org.tw。各班期限不同，勿互套。
 
 **Olive 新創優惠與另一產品（2026-12-09 局部複核）：**[原新創入口](https://traversaal.ai/startup)仍轉首頁，[Olive 頁](https://traversaal.ai/olive)未列舊的一年免費、每月 100 次 API 或申請入口；不能據此判定計畫終止。另有 [Traversaal Pro Community](https://traversaal.ai/pro) 每月 500 次文件問答，是不同產品，不是 Olive 贈額。台灣新創請先向 [官方](https://traversaal.ai/contact)確認舊方案是否仍受理、資格和期滿費用；[條款](https://traversaal.ai/terms)稱第三方連接可能產生由使用者負擔的費用。
