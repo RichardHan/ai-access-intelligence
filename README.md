@@ -6,6 +6,8 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**Tripo API 點數與型號價格（2026-12-10 局部複核）：**[Studio 點數不能支付 API](https://www.tripo3d.ai/help/api-plugins/tripo-studiotripo-api)；已有有效 Pro／Max 可依 [CLI 活動](https://studio.tripo3d.ai/cli)用相同電郵另行申領一次 1,000 API 點，Team 由擁有者按有效席次申領，不是訂閱自動入帳。Starter、台灣資格及活動起迄未核。[API 價目](https://developers.tripo3d.ai/en/pricing)文生 3D 的 H3.1 無貼圖／標準貼圖為 US$0.10／0.20，H3.5 為 US$0.30／0.40（預覽價，加項另計），舊卡未限定型號已更正。[Codex 文件](https://developers.tripo3d.ai/en/docs/codex-plugin)稱新帳戶有免費點數但未列數量或條件；[AWS Marketplace](https://aws.amazon.com/marketplace/pp/prodview-hwlbvx7vubh7c)另列 14 天試用 500 點，表中卻標 US$100,000、超額可能收費。兩條路徑不同，台灣個案及結帳金額先向 support@tripo3d.ai／business@tripo3d.ai 確認，勿以試用按鈕推定免付費。
+
 **報名前先核費用（2026-12-10 局部複核）：**[商研院中壢第 12 梯](https://edu.cdri.org.tw/xccourseapply/cont?sid=0L223504865386504381&xsmsid=0L115765309252011195)列訓練費 NT$82,502，並稱後續審核資格不符須自行負擔全部訓練費；已繳新尖兵自付額者開訓前取消退 90%、開訓後離退訓不退，個案仍須核契約。該班結訓證書要求出席率 80% 以上及評量、專題；[計畫](https://ttms.etraining.gov.tw/eYVTR/ePlaninfo/Index16?type=7)自付額返還另要求至少 2/3 出席及取得證書等條件，不能只看 2/3。課頁列 12/11 前完成台灣就業通報名，但實際收件未核；繳費前向 03-4251108 分機 212 核個人資格、金額、退費與入口。
 
 **競賽早期獎項（2026-12-10 局部複核）：**[Squares in Squares 官方規則](https://www.kaggle.com/api/v1/competitions/squares-in-squares/pages?page_name=rules)除 2027 年 7 月最終提交外，另列 1/17、4/18 23:59 UTC 兩次里程碑，各 US$5,000 給截止時排行榜最高隊伍；不是每人可領。台灣參賽者若爭第一個里程碑，應在台北 1/18 07:59 前準備，並先核身分驗證及領獎資格。[Santa API](https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionName=santa-2026)亦標示須身分驗證，台灣證件與流程未測。

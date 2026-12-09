@@ -48516,7 +48516,7 @@
     {
       "id": "tripo-api-free-credits-index-mismatch",
       "title": "Tripo API：一般預付，Studio Pro／Max／Team 可另領 API 點數",
-      "summary": "12/1 起公開價格以美元顯示，未因此改變 API 使用成本。一般路徑採獨立預付，US$1 起；Studio 月點數不能轉用。具名 CLI 活動讓有效 Pro／Max 用同電郵一次領 1,000 API 點，Team 由擁有者按申領時有效席次領 1,000 點／席。Starter 未列，首次建金鑰贈額只有行銷文章提及，不能當作可免預付的保證。",
+      "summary": "12/1 起公開價格以美元顯示，未因此改變 API 使用成本。一般路徑採獨立預付，US$1 起；Studio 月點數不能轉用。CLI 活動讓有效 Pro／Max 用同電郵另行申領一次 1,000 API 點，Team 由擁有者按申領時有效席次領 1,000 點／席，非訂閱即自動入帳。Starter 未列；Codex 文件稱新帳戶有免費點數但未列數量或條件，不可保證入帳。",
       "limit_note": "活動點不會到期，Studio 訂閱終止後仍有效；核准退款時撤回。方案續約、升級、重新訂閱或調整席數不會再送。台灣帳戶、Starter 與活動起迄未核。",
       "setup_cost_basis": "公開 API 充值起點 US$1，不是建立帳號或取得金鑰的已知費用。",
       "categories": [],
@@ -48546,7 +48546,7 @@
       "previous_limit": null,
       "review_cadence": "daily",
       "next_review_at": "2026-12-04T09:00:00+08:00",
-      "quota_details": "H 系列公開價目：文生 3D 無貼圖 US$0.10、標準貼圖 US$0.20；不含另列加項，不可套用 P 系列。無貼圖須檢查 texture 與 pbr 預設值；啟用 PBR 會強制貼圖。",
+      "quota_details": "API 公開價目：H3.1 文生 3D 無貼圖 US$0.10、標準貼圖 US$0.20；H3.5 分別 US$0.30、US$0.40，預覽價且加項另計。不可把 H3.1 價格套到整個 H 系列或 P 系列。無貼圖須檢查 texture 與 pbr 預設值；啟用 PBR 會強制貼圖。",
       "billing_note": "1 credit = US$0.01。既有 balance、frozen、credits_consumed 不改單位；美元對帳讀 balance_amount、frozen_amount、cost_amount 與 currency。未對登入帳戶或 API 實測。",
       "priority": "watch",
       "eligibility": {
@@ -48559,8 +48559,8 @@
       },
       "unknowns": [
         "台灣帳戶資格、付款國家及居住條件",
-        "行銷文章稱首把 API 金鑰有贈額，但公開開通文件無條款；實際入帳、金額、時效與 300／2,000 點索引說法待核。",
-        "CLI 活動的 Starter 資格、台灣帳戶適用性、起迄日及最低付款要求待核。"
+        "Codex 文件稱新帳戶有免費點數、行銷文章稱首把 API 金鑰給點，但現行 API 價目未列發放細則；入帳、金額、時效及台灣資格待核。",
+        "CLI 活動的 Starter 資格、台灣帳戶適用性、起迄日及最低付款要求待核；AWS Marketplace 另列 14 天試用 500 點，但同表標 US$100,000 且超額可能計費，實際結帳條款待核。"
       ],
       "sources": [
         {
@@ -48606,9 +48606,9 @@
         {
           "url": "https://developers.tripo3d.ai/en/pricing",
           "label": "公開 API 美元定價",
-          "scope": "是否已公開美元標價、最低加值及免費單項",
-          "evidence": "「Top up your balance and use it across all API operations」「enter any amount from $1」；Text to 3D 列 $0.10／$0.20（No Texture／Standard Texture），Rig Check 列 Free；未見新戶贈額。",
-          "accessed_time_range": "2026-12-03T11:05:52+08:00/2026-12-03T11:07:24+08:00"
+          "scope": "API 型號價格、最低加值及免費單項",
+          "evidence": "2026-12-10 實讀：Text to 3D 的 H3.1 無貼圖／標準貼圖為 $0.10／$0.20，H3.5 為 $0.30／$0.40；H3.5 為 preview pricing，加項另計。最低加值 $1；Rig Check 列 Free，價目未列新戶贈額。較早紀錄：2026-12-03 僅記 $0.10／$0.20，未限定型號。",
+          "accessed_time_range": "2026-12-10T06:08:00+08:00/2026-12-10T06:09:00+08:00"
         },
         {
           "url": "https://developers.tripo3d.ai/en/docs/billing",
@@ -48681,6 +48681,20 @@
           "evidence": "11/9 公告，自 2026-12-01 生成資產「for a maximum of 7 days」；過期不能用原 task_id 下載或串接，企業另約優先。",
           "accessed_time_range": "2026-12-03T11:11:14+08:00/2026-12-03T11:15:12+08:00",
           "effective_at": "2026-12-01"
+        },
+        {
+          "url": "https://developers.tripo3d.ai/en/docs/codex-plugin",
+          "label": "Tripo Codex 外掛文件",
+          "scope": "新帳戶免費點數主張",
+          "evidence": "「New accounts receive free credits」；未列金額、期限、地區或付款要求，生成會消耗點數。不能推定個案實際入帳。",
+          "accessed_at": "2026-12-10T06:12:00+08:00"
+        },
+        {
+          "url": "https://aws.amazon.com/marketplace/pp/prodview-hwlbvx7vubh7c",
+          "label": "Tripo AWS Marketplace 方案",
+          "scope": "獨立試用途徑與付費風險",
+          "evidence": "賣方為 TRIPO；表列「500 Tripo API credits granted by the 14-day free trial」及「Not for purchase」，同列 $100,000；另稱超出預付額度每點 $0.01、可能另有 AWS 基礎設施費。未登入核實結帳或台灣資格。",
+          "accessed_at": "2026-12-10T06:12:00+08:00"
         }
       ],
       "record_type": "watchlist",
@@ -48692,7 +48706,7 @@
       "priority_score": null,
       "priority_tier": null,
       "priority_note": "非機會紀錄（政策/待覆核），未評級",
-      "verification_scope": "2026-12-03 台北時間局部複核：美元、預付、Studio 分池、CLI 具名贈額、一般入門與行銷贈額異文、帳務欄位、Rig Check、舊模型退場及資產期限。未驗台灣付款、登入顯示、入帳或呼叫。",
+      "verification_scope": "2026-12-10 局部核對 API H3.1／H3.5 價格、Studio 與 API 分池、CLI 申領、Codex 新戶點數說法及 AWS Marketplace 試用與帳務；未驗台灣付款、登入顯示、入帳或 API 呼叫。其他欄位沿用較早研究，整筆核實時間未刷新。",
       "legal_status": "not_verified",
       "status": "unverified",
       "cost_note": "一般開發者先按預付預算，Stripe 加值 US$1 起。已有 Pro／Max／Team 先核對或申領活動點，不要為未列名的 Starter 或首把金鑰贈額付款。Rig Check 單項免費，不是免費生成。自動化流程另檢查 v2.5-20250123 退場與生成資產 7 日期限。"
