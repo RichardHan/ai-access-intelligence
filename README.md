@@ -6,6 +6,10 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**報名前先核費用（2026-12-10 局部複核）：**[商研院中壢第 12 梯](https://edu.cdri.org.tw/xccourseapply/cont?sid=0L223504865386504381&xsmsid=0L115765309252011195)列訓練費 NT$82,502，並稱後續審核資格不符須自行負擔全部訓練費；已繳新尖兵自付額者開訓前取消退 90%、開訓後離退訓不退，個案仍須核契約。該班結訓證書要求出席率 80% 以上及評量、專題；[計畫](https://ttms.etraining.gov.tw/eYVTR/ePlaninfo/Index16?type=7)自付額返還另要求至少 2/3 出席及取得證書等條件，不能只看 2/3。課頁列 12/11 前完成台灣就業通報名，但實際收件未核；繳費前向 03-4251108 分機 212 核個人資格、金額、退費與入口。
+
+**競賽早期獎項（2026-12-10 局部複核）：**[Squares in Squares 官方規則](https://www.kaggle.com/api/v1/competitions/squares-in-squares/pages?page_name=rules)除 2027 年 7 月最終提交外，另列 1/17、4/18 23:59 UTC 兩次里程碑，各 US$5,000 給截止時排行榜最高隊伍；不是每人可領。台灣參賽者若爭第一個里程碑，應在台北 1/18 07:59 前準備，並先核身分驗證及領獎資格。[Santa API](https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionName=santa-2026)亦標示須身分驗證，台灣證件與流程未測。
+
 **免費算力入口別混同（2026-12-10 局部複核）：**[Hugging Face](https://huggingface.co/docs/hub/en/spaces-overview)稱一般 Gradio／Docker Space 須付費，但符合條件的免費個人帳戶可託管最多兩個 Gradio ZeroGPU Space；[ZeroGPU 文件](https://huggingface.co/docs/hub/spaces-zerogpu)列驗證信箱、帳齡逾 30 天與每日用量限制。[官方 Skills](https://github.com/huggingface/skills/blob/main/skills/huggingface-spaces/references/grants.md)另稱名額用完可先建免費 Static Space 申請 GPU grant，核准後再切 Gradio；核准前不能以 Static 實測 GPU 推論。兩種申請入口是否等價、台灣帳戶實際權限及期滿費用未測；付費硬體可能持續計費，先確認。
 
 **青年班別釐清（2026-12-10）：**[商研院第 12 梯](https://edu.cdri.org.tw/xccourseapply/cont?sid=0L223504865386504381&xsmsid=0L115765309252011195)列 12/15 開訓、12/11 前完成台灣就業通報名；其[說明會表單](https://www.surveycake.com/s/Z6blV)未列 12/15 班，[緯育](https://www.tibame.com/goodjob/AI_zhongli)則列同名第 17 期 12/29 開訓。不同日期不能互當改期證據；第 12 梯是否收件、正確入口與名額請先問 03-4251108 分機 212。
