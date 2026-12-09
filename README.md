@@ -8,6 +8,10 @@
 
 **Supabase 免費專案限制（2026-12-09 局部複核）：**[帳務文件](https://supabase.com/docs/guides/platform/billing-on-supabase)列 2 個活躍 Free 專案的配額跨本人為 Owner／Admin 的組織計算，暫停專案不計；[FAQ](https://supabase.com/docs/guides/platform/billing-faq)另稱同組織其他 Owner／Admin 已用盡其配額時，也不能在該組織新增。持續超額可能造成組織專案暫停、唯讀或 API 回 402；[暫停指南](https://supabase.com/docs/guides/platform/free-project-pausing)稱活動不足的免費專案可能暫停，暫停後可於一年內恢復。台灣註冊、免卡及電話驗證未核。
 
+**Claude Academy 完課徽章（2026-12-09 局部複核）：**[AI Fluency 課程](https://academy.claude.com/courses/ai-fluency-framework-foundations)列 14 課、約 4 小時及期末評量；[官方 FAQ](https://academy.claude.com/help/faq)稱可免登入瀏覽，免費 Claude 帳號可保存進度並取得徽章，不需付費方案或工作帳號。須通過課程各測驗及適用的期末評量；重考不限次，但達每日徽章上限時須等美國太平洋時間午夜。免費完課徽章不是另行付費的 Pearson／Credly 認證。台灣帳戶個案及實際領取未測試。
+
+**國科會研究算力線索（2026-12-09）：**[國網中心](https://iservice.nchc.org.tw/nchc_service/nchc_service_qa.php?target=16)稱國科會計畫的高優先資源審查只分配台灣杉三號 CPU 時數，不含 GPU 或儲存，通過後仍按一般資源費率計費；自 113 年起申請時勾選並填 CM17。[116 年度專題計畫徵求](https://www.nstc.gov.tw/folksonomy/rfpDetail/c8d1b079-d884-4df2-be6e-59a72a597ed7)列至 2027-01-07，但本輪未核到該年度表單是否仍有 CM17；先向機構窗口及國網中心確認，勿當成免費 GPU 贈額。
+
 **Read AI 超額報告（2026-12-09 局部複核）：**[官方說明](https://support.read.ai/hc/en-us/articles/29129841088787-Why-is-my-report-showing-as-out-of-quota)稱 Free 每月 5 份含他人分享的報告；升級解鎖只涵蓋過去 30 天、助理已加入且成功錄製的會議。[服務條款](https://www.read.ai/termsofservice)稱定期訂閱自動續訂、服務不退款；付款前確認費用、取消條件與台灣帳戶資格。
 
 **Tripo 免費輸出署名衝突（2026-12-09 局部複核）：**[使用條款 §3.3(f) 與 §5.2.1](https://www.tripo3d.ai/terms)稱，對可處分的 Free Outputs，不額外要求署名並允許公眾商用；[Studio 指南](https://www.tripo3d.ai/product-doc/studio/getting-started/pricing-credits)卻寫商用須署名，[商用說明](https://www.tripo3d.ai/help/privacy-policy/how-to-use-tripo-models-commercially)稱 Free 不授予商用。免費輸出預設公開，已生效的公眾授權不因升級或刪除撤回；商業交付前向官方確認適用補充條款及第三方權利，台灣帳戶資格未核。
