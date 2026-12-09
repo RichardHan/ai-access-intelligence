@@ -6,6 +6,10 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**Olive 新創優惠與另一產品（2026-12-09 局部複核）：**[原新創入口](https://traversaal.ai/startup)仍轉首頁，[Olive 頁](https://traversaal.ai/olive)未列舊的一年免費、每月 100 次 API 或申請入口；不能據此判定計畫終止。另有 [Traversaal Pro Community](https://traversaal.ai/pro) 每月 500 次文件問答，是不同產品，不是 Olive 贈額。台灣新創請先向 [官方](https://traversaal.ai/contact)確認舊方案是否仍受理、資格和期滿費用；[條款](https://traversaal.ai/terms)稱第三方連接可能產生由使用者負擔的費用。
+
+**開源維護者線索（2026-12-09）：**[AI CodeOps](https://aicodeops.dev/pricing/open-source) 開放非商業、OSI 授權公開專案的維護者申請，核准後頁面列每月 300 次平台模型 sessions；商業產品核心不符合其非商業定義。一般 [beta 方案](https://aicodeops.dev/pricing)另以各模型層 token 計額度，兩種限制如何併用尚未確認；自帶金鑰由供應商計費，帳務亦可設定自動加值。台灣個案、免卡及表單實際受理未測，先向 support@aicodeops.dev 確認。
+
 **Claude 方案與模型界線（2026-12-09 局部複核）：**[Free](https://claude.com/pricing) 不含 Claude Code 訂閱用量或 API 贈額；台灣在[支援名單](https://support.claude.com/en/articles/8461763-where-can-i-access-claude)。[官方公告](https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector-and-model-list)稱 12/8 起 Free／Pro／Max／Ultra 的 Claude 模型選單移除 Sonnet 4.6，Team、Enterprise 與 API 不受影響；Pro／Max／Ultra 的 Claude Code 清單自 12/17 移除。舊對話未刪，續用可能改模型。Free 的每週限制在定價與說明文件措辭不一致，帳戶選單與實際限額未測。
 
 **訂閱 API 贈額不等於 Claude Code 用量：**[官方 FAQ](https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans)排除互動式 Claude Code；以已連結組織 API key 自行執行 `claude -p` 與 Agent SDK 可抵，從 GitHub Action、IDE 擴充或桌面 app 啟動則不適用。Console 自動加值依已購餘額觸發，[贈額仍有餘額也可能扣款](https://platform.claude.com/docs/en/about-claude/api-credits-for-subscribers)；API key 環境變數可能優先於訂閱，先以 `/status` 核對認證、檢查帳單設定，勿顯示或分享金鑰。
