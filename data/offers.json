@@ -17936,7 +17936,7 @@
     {
       "id": "couchbase-activate-starter-kit-current-availability-watch",
       "title": "Couchbase Capella 新創 Starter Kit：Google 表單仍在，核發待確認",
-      "summary": "勿把 US$12,750 列入預算。AWS 舊入口改導 Capella 定價；Google Cloud Startup 專頁仍列免費 Develop Starter Kit 並含表單，但未確認當期核發。僅限合格新創，且須是 Capella 新客並經 Couchbase 核准。常態免卡 Free 可做向量搜尋原型，不是 Enterprise 贈額，也不含免費模型推論。",
+      "summary": "勿把 US$12,750 當作可抵帳金額：Google 新創專頁列 5,000 Enterprise credits（標示價值 US$10,000），其餘為顧問與認證；當期核發及台灣資格未確認。合格新創須為 Capella 新客並經核准。常態免卡 Free 是不同方案，閒置超過 30 天會刪除叢集及連結的 App Services，升級付費前也須先備份。",
       "record_type": "watchlist",
       "status": "campaign_current_availability_unverified",
       "verification": "Official",
@@ -17972,8 +17972,8 @@
       },
       "cancellation": "Google 專頁說 5,000 credits 用完仍運行的資源按需收費；一般帳務文件列付費叢集關閉後仍可能有儲存等計費。部署前請確認停表及刪除程序。",
       "usable_duration": "促銷條款說最多 12 個月，可提前取消或撤回；起算點、尚餘名額及申請截止日未明。",
-      "access_risk": "請向 Couchbase Sales 書面確認當期核發、台灣資格、可抵 SKU、效期及超額計費。一般 Free 與 Enterprise 贈額不同；文件稱升級付費方案時既有 Free 叢集會被刪除，先備份並確認實際流程。若仍想領限新客的套件，先問開通 Free 是否影響資格。",
-      "verification_scope": "2026-12-09 局部核對 Google 促銷專頁、申請表標記、合作目錄、Free 升級及帳務：核發、台灣個案、促銷額度可抵項目與其他欄位未整筆核實，保留原核實時間。",
+      "access_risk": "請向 Couchbase Sales 書面確認當期核發、台灣資格、可抵 SKU、效期及超額計費。一般 Free 與 Enterprise 贈額不同；Free 閒置超過 72 小時會關閉，超過 30 天會刪除叢集及連結的 App Services；文件稱升級付費方案時既有 Free 叢集也會被刪除，先以 cbbackupmgr 備份並確認遷移流程。若仍想領限新客的套件，先問開通 Free 是否影響資格。",
+      "verification_scope": "2026-12-10 局部核對 Google 促銷專頁、促銷條款、申請表、Free 閒置刪除及升級備份；核發、台灣個案、促銷額度可抵項目與其他欄位未整筆核實，保留原核實時間。",
       "eligibility": {
         "service_availability": "AWS 舊入口 301 至定價，未見原表單；Google Cloud Startup 具名頁仍有申請文案及表單標記，未驗收件或履約。",
         "account_eligibility": "限 Capella 新客、合格 AWS Activate Startup 或 Google Cloud Startup 參與者、商業用途並經 Couchbase 核准；Google 專頁另列至 Series A（含）、完整公司網站、成立於過去十年內。政府機關及關聯組織、員工及家屬等排除；另適用 Preview 條款。",
@@ -17986,7 +17986,7 @@
         "Google 表單是否仍收件並核發、AWS 是否另有當期具名入口",
         "台灣公司資格、實際額度和效期、開通 Free 是否失去新客資格",
         "Enterprise 贈額可抵 SKU（含 Model Service 與額外費用）及超額管理",
-        "Free 升級時既有叢集是否刪除、備份與遷移流程，先向官方確認",
+        "Free 升級備份可用 cbbackupmgr；現有 Free 帳戶是否喪失促銷新客資格及個案遷移流程仍須確認",
         "法律與監管未核"
       ],
       "sources": [
@@ -18000,7 +18000,7 @@
           "url": "https://info.couchbase.com/google-cloud-startup-perks.html",
           "scope": "Google Cloud 新創專頁：表單、資格、套件與超額",
           "evidence": "「free Capella Develop Starter Kit worth $12,750」「Net-new to Couchbase Capella」「Up to and including Series A funding」「Have a fully-functioning company website」「Founded in the past 10 years」。列 5,000 Enterprise credits（標示價值 US$10,000）及顧問、認證；「default to on-demand pricing for anything still running in Capella after you’ve reached 5,000 credits consumed」。HTML 含 mktoForm_9920；未提交，未驗收件。",
-          "accessed_at": "2026-11-30T07:34:57+08:00"
+          "accessed_at": "2026-12-10T00:11:41+08:00"
         },
         {
           "url": "https://info.couchbase.com/CouchbaseCapella_StarterKit.html",
@@ -18018,7 +18018,7 @@
           "url": "https://docs.couchbase.com/cloud/get-started/create-account.html",
           "scope": "常態 Free 的閒置、升級與資料遷移",
           "evidence": "「Only 1 free tier operational cluster is available per organization and it automatically turns off after 72 hours of inactivity.」超過 30 天未使用刪除 cluster 與連結的 App Services；文件另寫「When upgrading from a free tier plan to a paid Support plan, Couchbase deletes your existing free tier operational cluster」，並列 cbbackupmgr 備份遷移。非促銷核准證據。",
-          "accessed_at": "2026-12-09"
+          "accessed_at": "2026-12-10T00:11:41+08:00"
         },
         {
           "url": "https://info.couchbase.com/index.php/form/getForm?munchkinId=302-GJY-034&form=9920",
@@ -95764,9 +95764,9 @@
     {
       "id": "google-gear-get-certified-special-edition-paa-2026",
       "title": "Google GEAR Get Certified 特別場（Professional Agentic Architect）：免費訓練與認證考試券，申請至 2026-12-09",
-      "summary": "Google Developer Program 的 GEAR（Gemini Agent Ready）skilling 計畫開設 Get Certified 特別場，唯一 track 是全新 Professional Agentic Architect（PAA）認證：完成 on-demand 學習里程碑（並提交公開 Google Skills profile 連結，截止 2027-01-13）、出席 2027-02-01 當週的一日線上講師帶領 capstone 並提交出席表，即可「解鎖一張免費的 Google Cloud 認證考試券」，考試為 proctored 認證考＋Google Skills 上的 2 個 hands-on labs。官方明列這是 no-cost program，但資格限定為 Google Cloud 客戶的員工、必須用與 Google Workspace／Cloud 帳號綁定的公司信箱申請，個人與學生信箱不受理；名額有限、先到先得，通過資格審查後以 email 通知。申請窗口 2026-11-11 至 2026-12-09，on-demand 訓練自錄取起至 2027-01-13。",
+      "summary": "Google GEAR Get Certified 特別場申請頁列至 2026-12-09，但未列截止時區；台北 12/10 重讀仍顯示 Apply Now，未登入測試收件，實際是否關閉待問 gdp-support@google.com。限 Google Cloud 客戶員工使用公司信箱；完成指定學習里程碑與 2027/2/1 當週線上訓練才解鎖一張免費 PAA 考試券，不是報名即得。",
       "record_type": "opportunity",
-      "status": "taiwan_availability_unverified",
+      "status": "expired_unverified",
       "verification": "Official",
       "legal_status": "not_verified",
       "categories": [
@@ -95805,7 +95805,7 @@
       "expires_at": null,
       "review_cadence": "weekly",
       "next_review_at": "2026-12-07",
-      "verification_scope": "2026-11-30 台北時間局部複核：特別場期限精度、公司資格、GEAR 點數與得券門檻、直接報考定價及兩階段認證。台灣收件、券的稅費與兌換細則未核。",
+      "verification_scope": "2026-12-10 局部重讀特別場頁面：仍列 Apply by Dec 9 並顯示 Apply Now，未列時區，未登入測試實際收件；其他欄位保留較早核實時間。",
       "eligibility": {
         "service_availability": "線上（on-demand 課程＋Google Meet 的虛擬講師帶領訓練），官方頁未列國家或地區封鎖。",
         "account_eligibility": "限 Google Cloud 客戶的員工，須以綁定公司 Google Workspace／Cloud 帳號的公司信箱申請；官方逐字「Personal and student email accounts cannot be used」。名額有限、先到先得；完成學習里程碑並出席 2027-02-01 當週的線上講師帶領 capstone 才解鎖免費考試券。",
@@ -95827,8 +95827,8 @@
           "label": "Google for Developers 官方頁（GEAR Get Certified）",
           "url": "https://developers.google.com/program/gear/getcertified",
           "scope": "課程性質、免費範圍、申請窗口、取得考試券的里程碑、資格限制與 FAQ",
-          "evidence": "2026-11-19 19:08 實讀：no-cost，僅 Google Cloud customers with an active Google Workspace corporate account。APPLY Nov 11 - Dec 9。Personal and student email accounts cannot be used。特別場仍 Apply by Dec 9。；較早紀錄：原文：「Prepare for your Google Cloud certification exam with instructor-led training and hands-on labs. This no-cost program is available only for Google Cloud customers who have an active Google Workspace corporate account.」「Special Edition ... TRACKS OFFERED - Professional Agentic Architect」「APPLY Nov 11 - Dec 9」「On-demand training start: Upon acceptance (from Nov 11 - Jan 13)」「Live capstone training start: Week of Feb 1, 2027」「Reach the required milestones in each phase to progress and unlock a certification exam voucher at no cost.」「Personal and student email accounts cannot be used for the Get Certified application, as this program is only available to Google Cloud customers.」「Each cohort has limited capacity ... Spots are filled on a first-come, first-served basis during the registration window.」「Participants use their GEAR monthly credits (35 per month)」「Edition 1 / Edition 2 / Edition 3 — Registration closed」。｜2026-11-16 08:13 重讀（HTTP 200）：仍逐字「This no-cost program is available only for Google Cloud customers who have an active Google Workspace corporate account.」「Personal and student email accounts cannot be used for the Get Certified application」。",
-          "accessed_at": "2026-11-30T05:06:56+08:00"
+          "evidence": "2026-12-10 台北時間重讀仍列「Apply by Dec 9」及「Apply Now」，未列截止時區，未登入或提交，不能證實目前收件或已關閉。｜2026-11-19 19:08 實讀：no-cost，僅 Google Cloud customers with an active Google Workspace corporate account。APPLY Nov 11 - Dec 9。Personal and student email accounts cannot be used。特別場仍 Apply by Dec 9。；較早紀錄：原文：「Prepare for your Google Cloud certification exam with instructor-led training and hands-on labs. This no-cost program is available only for Google Cloud customers who have an active Google Workspace corporate account.」「Special Edition ... TRACKS OFFERED - Professional Agentic Architect」「APPLY Nov 11 - Dec 9」「On-demand training start: Upon acceptance (from Nov 11 - Jan 13)」「Live capstone training start: Week of Feb 1, 2027」「Reach the required milestones in each phase to progress and unlock a certification exam voucher at no cost.」「Personal and student email accounts cannot be used for the Get Certified application, as this program is only available to Google Cloud customers.」「Each cohort has limited capacity ... Spots are filled on a first-come, first-served basis during the registration window.」「Participants use their GEAR monthly credits (35 per month)」「Edition 1 / Edition 2 / Edition 3 — Registration closed」。｜2026-11-16 08:13 重讀（HTTP 200）：仍逐字「This no-cost program is available only for Google Cloud customers who have an active Google Workspace corporate account.」「Personal and student email accounts cannot be used for the Get Certified application」。",
+          "accessed_at": "2026-12-10T00:13:22+08:00"
         },
         {
           "url": "https://developers.google.com/program/plans-and-pricing?hl=en",
@@ -95844,9 +95844,9 @@
           "accessed_at": "2026-11-30T05:07:39+08:00"
         }
       ],
-      "priority_note": "官方來源·台灣可用度待核·免費·台灣未標記·時間未知·有資格門檻",
-      "priority_score": 17.8,
-      "priority_tier": "B"
+      "priority_note": "官方來源·疑似過期・待確認·免費·台灣未標記·時間未知·有資格門檻",
+      "priority_score": 15.1,
+      "priority_tier": "D"
     },
     {
       "id": "coding101-2027-university-software-contest",
@@ -108474,9 +108474,9 @@
     {
       "id": "ntcu-adl-highschool-math-ai-workshop-2026",
       "title": "中教大因材網免費高中生數學互動探究與 AI 工作坊",
-      "summary": "國立臺中教育大學因材網數學素養團隊辦理全國高級中等學校學生免費線上工作坊，12/12 10:00–12:00（台北）實作互動數學試題和 AI 學習歷程。主辦表單仍顯示電子郵件欄與「繼續」，公告報名至 12/9，未列鐘點。會議連結與錄取依主辦通知。",
+      "summary": "國立臺中教育大學因材網數學素養團隊辦理全國高級中等學校學生免費線上工作坊，12/12 10:00–12:00（台北）實作互動數學試題和 AI 學習歷程。主辦表單列報名至 12/9，台北 12/10 重讀仍顯示電子郵件欄與「繼續」，未送件，實際是否延收須問主辦；會議連結與錄取依主辦通知。",
       "record_type": "opportunity",
-      "status": "application_based",
+      "status": "expired_unverified",
       "verification": "Official",
       "legal_status": "not_verified",
       "categories": [
@@ -108510,8 +108510,8 @@
       "announcement_at": "2026-10-28",
       "discovered_at": "2026-11-24T18:09:55+08:00",
       "verified_at": "2026-12-05T13:08:13+08:00",
-      "next_review_at": "2026-12-06T13:10:00+08:00",
-      "review_cadence": "daily",
+      "next_review_at": "2026-12-11",
+      "review_cadence": "event",
       "eligibility": {
         "service_availability": "全國線上活動，主辦以郵件寄發會議室連結。",
         "account_eligibility": "全國高級中等學校學生，表單有 10–12 年級選項，一人一件，依主辦通知錄取。課中須登入教育部因材網。",
@@ -108525,7 +108525,7 @@
         "公開表單可見第一步；未實送，無法保證可送件或錄取",
         "其他 AI 工具名稱、帳戶及用量"
       ],
-      "verification_scope": "2026-12-05 台北時間局部複核：主辦公開表單第一步、善化高中轉知的 12/9 截止及免費學籍範圍。未送出、未核截止鐘點與席次；明德轉知舊鏈 404，保留較早公文讀值。",
+      "verification_scope": "2026-12-10 台北時間局部重讀主辦表單：公告截止 12/9，但第一步仍有欄位，未送出，實際是否延收未知；其他欄位保留較早核實時間。",
       "sources": [
         {
           "url": "https://www.mdhs.ntpc.edu.tw/p/404-1000-22025.php",
@@ -108538,8 +108538,8 @@
           "url": "https://docs.google.com/forms/d/e/1FAIpQLSd5C8Q1AjMll4cmOkcFtHiUj37bM-Dvh2kEPiFlXMFkOd9UWA/viewform",
           "label": "主辦報名表",
           "scope": "報名入口及截止、會議工具、實作及時數證明",
-          "evidence": "「即日起至115年12月9日（三）止」，顯示「電子郵件」和「繼續」；「報名成功與否以錄取通知為準」。較早 2026-11-29 查閱的 Google Meet、因材網登入、錄影、簽到和問卷條件仍在。",
-          "accessed_at": "2026-12-05T13:08:01+08:00"
+          "evidence": "2026-12-10 台北時間重讀：「即日起至115年12月9日（三）止」，仍顯示「電子郵件」和「繼續」；「報名成功與否以錄取通知為準」。未送件，不證明延收。較早 2026-11-29 查閱的 Google Meet、因材網登入、錄影、簽到和問卷條件仍在。",
+          "accessed_at": "2026-12-10T00:13:22+08:00"
         },
         {
           "url": "https://www.shsh.tn.edu.tw/Content/newsdetail.aspx?nsid=16416&ntid=27",
@@ -108550,9 +108550,9 @@
           "announcement_at": "2026-10-29"
         }
       ],
-      "priority_tier": "S",
-      "priority_score": 20.8,
-      "priority_note": "官方來源·申請審核制·免費·台灣Yes·時間未知·有資格門檻",
+      "priority_tier": "D",
+      "priority_score": 18.1,
+      "priority_note": "官方來源·疑似過期・待確認·免費·台灣Yes·時間未知·有資格門檻",
       "cancellation": "主辦表單列最晚於活動前一日來信取消。"
     },
     {
@@ -111792,7 +111792,7 @@
       "record_type": "opportunity",
       "verification": "Official",
       "legal_status": "not_verified",
-      "status": "limited_availability",
+      "status": "applications_closed",
       "taiwan": "Yes",
       "regions": [
         "Taiwan",
@@ -111808,20 +111808,20 @@
       "sources": [
         {
           "url": "https://www.youth.ntpc.gov.tw/youth/ch/app/course/view?id=181&module=course&serno=71c857f8-a330-4870-b220-bf84460fc652",
-          "accessed_at": "2026-12-01T15:07:28+08:00",
+          "accessed_at": "2026-12-10T00:13:22+08:00",
           "scope": "青年局課程、優先資格及公開報名狀態",
-          "evidence": "場次列「115-11-02～115-12-09 12 : 00-15 : 00」在報名時間欄，另列上課 12/10 14:30–17:30 和「報名中」。課前須裝 ChatGPT 與 Codex；「若使用免費帳號參與，請於課前預留完整免費使用額度」，實際額度以各平台公告為準。較早紀錄（11/29）：同場免費入場、18–40 歲優先，列日期與上述課前工具。"
+          "evidence": "2026-12-10 台北時間重讀，場次報名狀態及操作均顯示「報名截止」，未公布實際關閉時刻。較早紀錄：12/01 報名時間欄列「115-11-02～115-12-09 12 : 00-15 : 00」，上課 12/10 14:30–17:30，當時顯示「報名中」；免費入場、18–40 歲優先，須自備 ChatGPT 與 Codex。"
         }
       ],
       "discovered_at": "2026-11-29T04:08:42+08:00",
       "verified_at": "2026-12-01T15:07:28+08:00",
-      "priority_tier": "S",
-      "priority_score": 19.6,
-      "review_cadence": "daily",
-      "next_review_at": "2026-12-02T15:07:28+08:00",
-      "verification_scope": "2026-12-01 台北時間局部複核：核對青年局場次報名標記、日期欄和工具用量措辭。未推定停收時刻，未核實際收件或席次。",
+      "priority_tier": "D",
+      "priority_score": 16.9,
+      "review_cadence": "on_new_signal",
+      "next_review_at": null,
+      "verification_scope": "2026-12-10 台北時間局部重讀青年局場次：報名狀態與操作均為報名截止，未公布關閉時刻；其他欄位保留較早核實時間。",
       "title": "新北市青年局免費 AI 驅動型 SEO 優化實作課",
-      "summary": "新北青年局 12/10 14:30–17:30 在板橋開免費 AI SEO 實作課，18 至 40 歲優先。公開頁列報名至 12/9，請提早報名。需自備筆電、ChatGPT 與 Codex，並預留自己的免費額度；不是主辦發放 Codex。",
+      "summary": "新北青年局 12/10 14:30–17:30 在板橋開免費 AI SEO 實作課，18 至 40 歲優先。12/10 主辦頁顯示「報名截止」；已報名者依通知出席。需自備筆電、ChatGPT 與 Codex，並預留自己的免費額度；不是主辦發放 Codex。",
       "categories": [
         "FREE",
         "QUALIFICATION"
@@ -111833,7 +111833,7 @@
       "limited_confirmed": true,
       "usable_duration": "12/10 14:30–17:30（台北時間），板橋青職基地一樓。",
       "eligibility": {
-        "service_availability": "板橋民權路 170 號青職基地一樓，公開課程頁顯示報名中。",
+        "service_availability": "板橋民權路 170 號青職基地一樓，2026-12-10 公開課程頁顯示報名截止。",
         "account_eligibility": "優先開放 18 至 40 歲民眾。課前安裝 ChatGPT 與 Codex，自備筆電。",
         "billing_country": "免費的是入場；操作按免費額度設計，個人可用額度以各平台帳戶為準。",
         "taiwan_note": "在台灣新北市實體上課，須依主辦優先及出席確認規則。",
@@ -111844,7 +111844,7 @@
         "即時正備取席次、實際收件及個案錄取",
         "12:00–15:00 在報名欄，不是上課時段；是否表示 12/9 15:00 停收，要向主辦確認"
       ],
-      "priority_note": "官方來源·有限度開放·免費·台灣Yes·時間未知·有資格門檻",
+      "priority_note": "官方來源·新申請已截止·免費·台灣Yes·時間未知·有資格門檻",
       "usage_type": "一次性免費實體 AI SEO 實作課程"
     },
     {
