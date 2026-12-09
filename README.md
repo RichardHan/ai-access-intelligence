@@ -6,6 +6,12 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**ARC Prize 舊卡錯誤（2026-12-09 局部複核，資料卡待修）：**`kaggle-arc-prize-agi-abstract-reasoning` 的 US$110 萬及唯一來源屬 [2024 年競賽](https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionName=arc-prize-2024)，其最終提交已於 2024-11-10 23:59 UTC 截止，平台標記停止提交；卡片稱進行中不正確。[2026 年三軌官方頁](https://arcprize.org/competitions/2026/archive)也明列已關閉，US$200 萬是該年度三軌總獎池，不是保證個人獎金。不能依舊卡報名或假定專屬 GPU／TPU 額度；台灣個人資格、領獎及未來梯次另核。
+
+**緯創第三屆算力（2026-12-09 局部複核）：**[正式公告](https://drive.google.com/uc?export=download&id=1q17gsL6QTFpoManip0ZDO9cb9VB_RKbv)列台北 12 月 13 日 23:59 截止，每案申請 5,000–33,000 H100 GPU 小時、按案審核，非保證核配。公告列台灣大專院校及中央研究院，主持人為教授或研究員；[網站 FAQ](https://garageplus.asia/wistronpower)卻稱學研主持人須為教授，英文 FAQ 對申請範本也有異文。[學研表單](https://twepoch.org/WPCA301)需登入，未實測受理；非教授研究員及所有申請者應先向 wen@epoch.org.tw 確認職稱、範本和完整送件要求。
+
+**校園算力線索（2026-12-09）：**[中央大學 GPU 借用表](https://www.cc.ncu.edu.tw/static/file/33/1033/img/2/GPUv1.1.9.pdf)限校內教職員每人一張、最長三個月，列 V100S 及 RTX6000，需公文送電算中心；費用與即時餘額未列，先向承辦確認，不能推定免費。[屏科大申請表](https://bigdata.npust.edu.tw/wp-content/uploads/2026/11/AI-%E9%81%8B%E7%AE%97%E8%88%87%E7%87%9F%E9%81%8B%E4%BC%BA%E6%9C%8D%E5%99%A8%E8%B3%87%E6%BA%90%E7%94%B3%E8%AB%8B%E8%A1%A8_%E5%85%A8%E8%A1%A8%E6%A0%BC%E7%89%886_%E4%BF%AE%E6%AD%A3%E7%89%8820260912.pdf)列 H200 Active GPU 校內／校外每小時 NT$75／150，另可能計 Occupied GPU、CPU 與儲存；實際受理及校外個人資格須問中心。兩者均非保證資源。
+
 **Supabase 免費專案限制（2026-12-09 局部複核）：**[帳務文件](https://supabase.com/docs/guides/platform/billing-on-supabase)列 2 個活躍 Free 專案的配額跨本人為 Owner／Admin 的組織計算，暫停專案不計；[FAQ](https://supabase.com/docs/guides/platform/billing-faq)另稱同組織其他 Owner／Admin 已用盡其配額時，也不能在該組織新增。持續超額可能造成組織專案暫停、唯讀或 API 回 402；[暫停指南](https://supabase.com/docs/guides/platform/free-project-pausing)稱活動不足的免費專案可能暫停，暫停後可於一年內恢復。台灣註冊、免卡及電話驗證未核。
 
 **Claude Academy 完課徽章（2026-12-09 局部複核）：**[AI Fluency 課程](https://academy.claude.com/courses/ai-fluency-framework-foundations)列 14 課、約 4 小時及期末評量；[官方 FAQ](https://academy.claude.com/help/faq)稱可免登入瀏覽，免費 Claude 帳號可保存進度並取得徽章，不需付費方案或工作帳號。須通過課程各測驗及適用的期末評量；重考不限次，但達每日徽章上限時須等美國太平洋時間午夜。免費完課徽章不是另行付費的 Pearson／Credly 認證。台灣帳戶個案及實際領取未測試。
