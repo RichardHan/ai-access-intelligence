@@ -17925,8 +17925,8 @@
       },
       "cancellation": "Google 專頁說 5,000 credits 用完仍運行的資源按需收費；一般帳務文件列付費叢集關閉後仍可能有儲存等計費。部署前請確認停表及刪除程序。",
       "usable_duration": "促銷條款說最多 12 個月，可提前取消或撤回；起算點、尚餘名額及申請截止日未明。",
-      "access_risk": "請向 Couchbase Sales 書面確認當期核發、台灣資格、可抵 SKU、效期及超額計費。需要免費原型可評估 Capella Operational；若仍想領限新客的套件，先問開通 Free 是否影響資格。",
-      "verification_scope": "2026-11-30 台北時間局部複核：AWS 舊入口與定價目的頁、Google 專頁和表單標記、促銷資格、常態 Free、與付費 Enterprise／Model Service 的差別。未送件、未證實活動終止或現行台灣核發。",
+      "access_risk": "請向 Couchbase Sales 書面確認當期核發、台灣資格、可抵 SKU、效期及超額計費。一般 Free 與 Enterprise 贈額不同；文件稱升級付費方案時既有 Free 叢集會被刪除，先備份並確認實際流程。若仍想領限新客的套件，先問開通 Free 是否影響資格。",
+      "verification_scope": "2026-12-09 局部核對 Google 促銷專頁、申請表標記、合作目錄、Free 升級及帳務：核發、台灣個案、促銷額度可抵項目與其他欄位未整筆核實，保留原核實時間。",
       "eligibility": {
         "service_availability": "AWS 舊入口 301 至定價，未見原表單；Google Cloud Startup 具名頁仍有申請文案及表單標記，未驗收件或履約。",
         "account_eligibility": "限 Capella 新客、合格 AWS Activate Startup 或 Google Cloud Startup 參與者、商業用途並經 Couchbase 核准；Google 專頁另列至 Series A（含）、完整公司網站、成立於過去十年內。政府機關及關聯組織、員工及家屬等排除；另適用 Preview 條款。",
@@ -17939,6 +17939,7 @@
         "Google 表單是否仍收件並核發、AWS 是否另有當期具名入口",
         "台灣公司資格、實際額度和效期、開通 Free 是否失去新客資格",
         "Enterprise 贈額可抵 SKU（含 Model Service 與額外費用）及超額管理",
+        "Free 升級時既有叢集是否刪除、備份與遷移流程，先向官方確認",
         "法律與監管未核"
       ],
       "sources": [
@@ -17968,9 +17969,21 @@
         },
         {
           "url": "https://docs.couchbase.com/cloud/get-started/create-account.html",
-          "scope": "常態 Free 的開通與閒置限制",
-          "evidence": "「Only 1 free tier operational cluster is available per organization and it automatically turns off after 72 hours of inactivity.」超過 30 天未使用刪除 cluster 與連結的 App Services；不是促銷申請。",
-          "accessed_at": "2026-11-30T07:33:17+08:00"
+          "scope": "常態 Free 的閒置、升級與資料遷移",
+          "evidence": "「Only 1 free tier operational cluster is available per organization and it automatically turns off after 72 hours of inactivity.」超過 30 天未使用刪除 cluster 與連結的 App Services；文件另寫「When upgrading from a free tier plan to a paid Support plan, Couchbase deletes your existing free tier operational cluster」，並列 cbbackupmgr 備份遷移。非促銷核准證據。",
+          "accessed_at": "2026-12-09"
+        },
+        {
+          "url": "https://info.couchbase.com/index.php/form/getForm?munchkinId=302-GJY-034&form=9920",
+          "scope": "Google 專頁表單定義，不代表實際受理",
+          "evidence": "表單定義的 Country 及 Billing Country 選項含 Taiwan，必填 Google Billing ID、公司及網站；Status 為 approved 是表單狀態，不代表申請獲批或當期有名額。未提交。",
+          "accessed_at": "2026-12-09"
+        },
+        {
+          "url": "https://cloud.google.com/startup/perks",
+          "scope": "Google 夥伴福利目錄",
+          "evidence": "2026-12-09 實讀 Databases and analytics 未列 Couchbase；供應商的獨立專頁仍存在，目錄未列不能證明促銷已終止。",
+          "accessed_at": "2026-12-09"
         },
         {
           "url": "https://info.couchbase.com/rs/302-GJY-034/images/Couchbase%20Capella%20AWS%20Activate%20%26%20Google%20Cloud%20Startup%20Promotion%20Terms%20and%20Conditions.pdf?version=0",
@@ -64537,11 +64550,11 @@
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
-      "cancellation": "免費查詢免卡；付費採另購top-up，無月訂閱。未操作帳戶或付款。",
-      "usable_duration": "一次起始2,500次，免費額度效期未明",
-      "access_risk": "B2B用途限制及台灣帳戶資格未核；第三方搜尋內容仍受原權利約束",
+      "cancellation": "免費查詢免卡；付費採另購 top-up，無月訂閱。首次付款退款邊界有衝突：首頁 FAQ 寫用量不超過 20%，條款寫低於 20%；付款前問官方恰為 20% 如何處理。",
+      "usable_duration": "免費 2,500 次效期及是否重發未明；付費點數依方案列 6 個月。",
+      "access_risk": "B2B用途限制及台灣帳戶資格未核；第三方搜尋內容仍受原權利約束；退款的 20% 邊界兩份官方文案未一致。",
       "verified_at": "2026-11-23T10:15:00+08:00",
-      "verification_scope": "2026-11-23 10:10 實讀 Serper 官網與服務條款：免信用卡提供 2,500 次搜尋 API 查詢，額度用盡停止接收請求，條款明確限制僅限 B2B 商業服務。",
+      "verification_scope": "2026-12-09 局部核對首頁免費查詢、付費點數效期、歸零停查及條款用途與退款門檻；未核台灣個案、免費額度是否重發或實際退款，保留原核實時間。",
       "discovered_at": "2026-10-25T15:48:00+08:00",
       "announcement_at": null,
       "previous_limit": null,
@@ -64561,6 +64574,7 @@
         "免費額度的 QPS／速率限制（只公布付費 tier 的 50–300 QPS）",
         "台灣帳戶與付款接受情況",
         "個人開發者是否符合 B2B 條款仍有解釋空間",
+        "首次付款後 7 日內、用量恰為 20% 的退款資格：首頁 FAQ 與條款不一致，向官方確認",
         "『一次性』性質：官方首頁與條款均未使用 one-time 或 monthly 描述，FAQ 僅稱歸零停止，無法從原文確認是否會補充",
         "/faq、/docs、/signup 皆 404 或空白（已試 3 個替代路徑），無更多免費額度說明"
       ],
@@ -77791,7 +77805,7 @@
         "中英文 FAQ 對有無制式申請範本不同；當屆應使用哪一份未核。",
         "各案實際核配小時與 GPU 張數、行政或平台費，以及入選率未公開核實。"
       ],
-      "verification_scope": "2026-12-03 台北時間局部複核：第三屆 PDF、雙語計畫頁及說明會入口：區分兩個窗口、確認職稱與範本衝突未解、補列資料限制；未重試登入牆，未核個案受理或合約。",
+      "verification_scope": "2026-12-09 局部核對第三屆中英文公告及官網：英文指引只列台灣大專院校，中文公告另列中央研究院；職稱與範本仍衝突，未核個案受理或合約，保留原核實時間。",
       "sources": [
         {
           "url": "https://garageplus.asia/wistronpower",
@@ -77804,6 +77818,12 @@
           "scope": "第三屆正式公告：學研機構、主持人、聯合申請及用途",
           "evidence": "第 2 頁列「中央研究院」、主持人「必須為教授或研究員」、非教學。第 4 頁「逾期恕不受理補件」。第 5 頁聯合申請需有主申請方且共用 GPU Hours 與 PVC；每案申請 5,000 至 33,000 GPU 小時，PVC 初始捐贈上限 1 TB。第 7 頁「開發完成的產品需移出此環境才能進行商業營運」。第 8 頁未盡事宜以計畫網站公告為依據，列主辦聯絡窗口。 第 7 頁另列「不應在此環境中處理與輸入任何未合法取得或敏感的數據」。",
           "accessed_at": "2026-12-03T14:09:05+08:00"
+        },
+        {
+          "url": "https://drive.google.com/uc?export=download&id=1-RZaObnsOrsv7lHWXtdZBB6m-9QkrFVT",
+          "scope": "第三屆英文申請指引：學研機構與主持人",
+          "evidence": "「Legally registered universities or colleges in Taiwan」「The project lead must be a professor or principal investigator (PI)」，未列中央研究院；中文公告另列中央研究院及教授或研究員，英文 FAQ 又稱 only professors。適用關係向主辦確認。",
+          "accessed_at": "2026-12-09"
         },
         {
           "url": "https://garageplus.asia/en/wistronpower",

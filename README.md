@@ -6,6 +6,10 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**Couchbase 新創與一般 Free 的界線（2026-12-09 局部複核）：**[新創專頁](https://info.couchbase.com/google-cloud-startup-perks.html)列 5,000 Enterprise credits，但用盡後仍運行的資源按需計費；不是免費層硬停。申請限 Capella 新客及合格新創、須核准，[表單](https://info.couchbase.com/index.php/form/getForm?munchkinId=302-GJY-034&form=9920)有 Taiwan 選項與 Google Billing ID 必填，不保證台灣核發；[Google 目錄](https://cloud.google.com/startup/perks)未列此項，不足以判定結束。一般 [Free 升級文件](https://docs.couchbase.com/cloud/get-started/create-account.html)稱升級付費時既有 Free 叢集會刪除，先確認新客資格、備份及遷移；[付費叢集關閉後](https://docs.couchbase.com/cloud/billing/billing.html)仍可能有儲存等費用。
+
+**Serper 退款門檻（2026-12-09 局部複核）：**[首頁 FAQ](https://serper.dev/)首次付款 7 日內、用量未超過 20% 可全額退款；[條款](https://serper.dev/terms)則寫用量須低於 20%。恰為 20% 的資格未解，付款前向官方確認；免費 2,500 次搜尋是否重發及效期也未公布，不是模型推論額度。
+
 **ARC Prize 舊卡更正（2026-12-09 局部複核，資料卡已修）：**`kaggle-arc-prize-agi-abstract-reasoning` 舊卡的 US$110 萬及原來源屬 [2024 年競賽](https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionName=arc-prize-2024)，其最終提交已於 2024-11-10 23:59 UTC 截止，平台標記停止提交；[結果頁](https://arcprize.org/competitions/2024)稱大獎未領出。[2026 年三軌官方頁](https://arcprize.org/competitions/2026/archive)也明列已關閉，US$200 萬是該年度三軌總獎池，不是保證個人獎金。不能依舊卡報名或假定專屬 GPU／TPU 額度；台灣個人資格、領獎及未來梯次另核。
 
 **緯創第三屆算力（2026-12-09 局部複核）：**[正式公告](https://drive.google.com/uc?export=download&id=1q17gsL6QTFpoManip0ZDO9cb9VB_RKbv)列台北 12 月 13 日 23:59 截止，每案申請 5,000–33,000 H100 GPU 小時、按案審核，非保證核配。公告列台灣大專院校及中央研究院，主持人為教授或研究員；[網站 FAQ](https://garageplus.asia/wistronpower)卻稱學研主持人須為教授，英文 FAQ 對申請範本也有異文。[學研表單](https://twepoch.org/WPCA301)需登入，未實測受理；非教授研究員及所有申請者應先向 wen@epoch.org.tw 確認職稱、範本和完整送件要求。
