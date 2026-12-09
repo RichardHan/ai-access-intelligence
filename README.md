@@ -6,6 +6,8 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**在職 AI 課程入口（2026-12-09 局部複核）：**[12/14 零售數據班](https://ievents.iii.org.tw/EventS.aspx?t=0&id=3588)列 12/11 17:00 截止，[表單](https://ievents.iii.org.tw/JoinPNew.aspx?t=0&id=3588)只列線上參與、應付 NT$0；但[政府在職課程總覽](https://serv.gcis.nat.gov.tw/AOCAI/courses/working)未列此班，不能推斷停收或保證收件，先問 candicechen@iii.org.tw。另一梯 [2027/1/6 AI 資安班](https://ievents.iii.org.tw/eventS.aspx?t=0&id=3622)列 1/4 12:12 截止、遴選通過免費，[表單](https://ievents.iii.org.tw/JoinPNew.aspx?t=0&id=3622)列實體及線上；名額與實際受理先問 fong@iii.org.tw。各班期限不同，勿互套。
+
 **Olive 新創優惠與另一產品（2026-12-09 局部複核）：**[原新創入口](https://traversaal.ai/startup)仍轉首頁，[Olive 頁](https://traversaal.ai/olive)未列舊的一年免費、每月 100 次 API 或申請入口；不能據此判定計畫終止。另有 [Traversaal Pro Community](https://traversaal.ai/pro) 每月 500 次文件問答，是不同產品，不是 Olive 贈額。台灣新創請先向 [官方](https://traversaal.ai/contact)確認舊方案是否仍受理、資格和期滿費用；[條款](https://traversaal.ai/terms)稱第三方連接可能產生由使用者負擔的費用。
 
 **開源維護者線索（2026-12-09）：**[AI CodeOps](https://aicodeops.dev/pricing/open-source) 開放非商業、OSI 授權公開專案的維護者申請，核准後頁面列每月 300 次平台模型 sessions；商業產品核心不符合其非商業定義。一般 [beta 方案](https://aicodeops.dev/pricing)另以各模型層 token 計額度，兩種限制如何併用尚未確認；自帶金鑰由供應商計費，帳務亦可設定自動加值。台灣個案、免卡及表單實際受理未測，先向 support@aicodeops.dev 確認。
