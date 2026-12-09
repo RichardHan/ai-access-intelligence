@@ -6,6 +6,10 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**免費算力入口別混同（2026-12-10 局部複核）：**[Hugging Face](https://huggingface.co/docs/hub/en/spaces-overview)稱一般 Gradio／Docker Space 須付費，但符合條件的免費個人帳戶可託管最多兩個 Gradio ZeroGPU Space；[ZeroGPU 文件](https://huggingface.co/docs/hub/spaces-zerogpu)列驗證信箱、帳齡逾 30 天與每日用量限制。[官方 Skills](https://github.com/huggingface/skills/blob/main/skills/huggingface-spaces/references/grants.md)另稱名額用完可先建免費 Static Space 申請 GPU grant，核准後再切 Gradio；核准前不能以 Static 實測 GPU 推論。兩種申請入口是否等價、台灣帳戶實際權限及期滿費用未測；付費硬體可能持續計費，先確認。
+
+**青年班別釐清（2026-12-10）：**[商研院第 12 梯](https://edu.cdri.org.tw/xccourseapply/cont?sid=0L223504865386504381&xsmsid=0L115765309252011195)列 12/15 開訓、12/11 前完成台灣就業通報名；其[說明會表單](https://www.surveycake.com/s/Z6blV)未列 12/15 班，[緯育](https://www.tibame.com/goodjob/AI_zhongli)則列同名第 17 期 12/29 開訓。不同日期不能互當改期證據；第 12 梯是否收件、正確入口與名額請先問 03-4251108 分機 212。
+
 **畢業學歷與屆別（2026-12-10 局部複核，資料卡已修）：**[數產署共育 FAQ](https://imo.3t.org.tw/ai-talent/News_Toggle.aspx?n=653&sms=47961)所列第二屆已於 10/2 結束，會員註冊不等於新梯次報名。[最新消息](https://imo.3t.org.tw/ai-talent/News2.aspx?n=637&sms=47956)未見新梯公告，勿把舊的 112–115 年畢業年限或最高 NT$4,000 考照補助視為下一屆保證。FAQ 容許培育期間兼職、報到時須無正職；本國人可持台灣或認可的國外學歷，僑外生須持台灣學歷且不含陸港澳。第一屆免費不保證下一屆費用；下一屆、費用與個案資格先問 aitalentprogram@gmail.com 或 02-2577-2400 分機 812／911。
 
 **非營利付款線索（2026-12-10）：**[Zoho](https://www.zoho.com/nonprofits/)列一次性 US$5,000 錢包額度；[條款](https://www.zoho.com/nonprofits/terms.html)限每筆合格交易最多抵 50%、其餘須付款，核發後五年有效，不是免費現金或免費 API。[台灣科技濃湯](https://www.techsouptaiwan.org/donor-program/zoho)有入口，個案仍須驗證；Zia 功能與加購是否適用先向 support@zohononprofits.com 確認。

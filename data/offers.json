@@ -55974,7 +55974,7 @@
     {
       "id": "huggingface-community-gpu-grant-watch",
       "title": "Hugging Face Community GPU Grant：審核後附加 Space 硬體，非 API／CI 額度",
-      "summary": "Community GPU Grant 可申請補助 Space 硬體，並非 API 或 CI 額度；金額、期限、名額與台灣個案資格未明。一般新建 Gradio／Docker Space 須付費方案，但符合條件的免費個人帳戶可託管最多兩個 Gradio ZeroGPU Space。ZeroGPU 免費帳戶每日 5 分鐘，xlarge 扣兩倍；付費方案超額可能動用預付點數。傳統付費 GPU 按分鐘計費且預設不休眠，申請前先確認費用及補助到期處理。",
+      "summary": "Community GPU Grant 補助 Space 硬體，並非 API 或 CI 額度；金額、期限、名額與台灣個案資格未明。一般新建 Gradio／Docker Space 須付費方案，但符合條件的免費個人帳戶可託管最多兩個 Gradio ZeroGPU Space。官方 Skills 另指免費名額用完者可先建 Static Space 申請，核准後再切 Gradio；Static 在核准前不能實測 GPU 推論，實際受理及切換未測。ZeroGPU 免費帳戶每日 5 分鐘，xlarge 扣兩倍；付費方案超額可能動用預付點數。傳統付費 GPU 按分鐘計費且預設不休眠，申請前先確認費用及補助到期處理。",
       "categories": [
         "QUALIFICATION",
         "BETA-ACCESS"
@@ -56006,7 +56006,7 @@
       "previous_limit": null,
       "review_cadence": "monthly",
       "next_review_at": "2026-12-07T12:08:00+08:00",
-      "verification_scope": "2026-12-07 台北時間局部複核 ZeroGPU 使用額度、託管例外及官方 Skills 的補助定位；未登入，未證兩個申請入口等價、台灣個別權限、補助期限與計費，整筆核實時間保留舊值。",
+      "verification_scope": "2026-12-10 台北時間局部複核 Static 預備申請路徑、ZeroGPU 託管例外與計費；未登入，未證兩個申請入口等價、台灣個別權限、補助期限與計費，整筆核實時間保留舊值。",
       "priority": "watch",
       "eligibility": {
         "service_availability": "產品文件指向 Space 硬體設定的 sleep time settings；官方 Skills 另指 Community Tab 公開討論。一般 Gradio／Docker 新建須付費；靜態 Space 免費。驗證信箱、帳齡逾 30 天且狀態良好的免費個人帳戶可託管最多 2 個 Gradio ZeroGPU Spaces；組織須 Team／Enterprise。",
@@ -56053,8 +56053,8 @@
           "url": "https://github.com/huggingface/skills/blob/main/skills/huggingface-spaces/references/grants.md",
           "label": "Hugging Face 官方 Skills：Community GPU grants",
           "scope": "公開討論申請、Static 預備路徑及核准後硬體",
-          "evidence": "「Submit a Community Tab discussion」「Approval can take days」「Once approved, the hardware is attached automatically」。沒有免費名額可先建 Static Space；「you can't iterate-with-real-inference before the grant」；核准後才把 SDK 改成 Gradio。",
-          "accessed_at": "2026-12-01T11:09:14+08:00"
+          "evidence": "「Submit a Community Tab discussion」「Approval can take days」「Once approved, the hardware is attached automatically」。沒有免費名額可先建 Static Space；「you can't iterate-with-real-inference before the grant」；核准後才把 SDK 改成 Gradio。2026-12-10 重讀，未登入核實實際流程。",
+          "accessed_at": "2026-12-10"
         }
       ],
       "record_type": "watchlist",
@@ -78324,11 +78324,11 @@
       "announcement_at": "2026-10-28",
       "review_cadence": "daily",
       "next_review_at": "2026-12-03T09:00:00+08:00",
-      "verification_scope": "2026-12-10 局部複核勞動部計畫自付額及返還、商研院第 12 梯公告與其報名入口所列不同日期，對照商發署青年 AI 班；未登入核收件、其他班與全部欄位，保留原整筆核實時間。",
+      "verification_scope": "2026-12-10 局部複核勞動部計畫自付額及返還、商研院第 12 梯公告、說明會表單與緯育第 17 期日期，對照商發署青年 AI 班；未登入核收件、其他班與全部欄位，保留原整筆核實時間。",
       "usable_duration": "分班開訓。中壢第 12 梯為 2026/12/15 至 2027/04/23。文大第 10 梯為 2026/12/15 至 2027/05/13，臺北建國、530 小時、名額 28 人、最低開班 20 人。整體方案結束日未公告。",
       "cancellation": "中途離訓或退訓依計畫與訓練單位規定。自付額補助須符合計畫返還條件並經審查。",
       "cost_note": "錄取後須先交 NT$10,000；訓練補助上限 NT$100,000 含自付額及訓練單位代墊費。通常須出席至少 2/3、取得證書、結訓日次日起 90 日內投保就業保險並於 120 日內送文件，審查後才退；服役另有程序。學習獎勵金另依要點：公告政策性產業課程每 30 日 NT$8,000、合計不超過 NT$96,000；全期缺席達 10% 或領失業給付／職訓生活津貼期間不得領取。",
-      "access_risk": "2026/12/09 文大第 10 梯頁面標題寫「停招」，內文仍列 12/10 截止；停招時間、原因及已報名者安排須問校方。商研院中壢第 12 梯列 12/11 前完成台灣就業通報名，實際收件與名額未測。12/02 新站公開查班未查到兩班，不等於停收。文大補助生須高中職以上；班頁列線上書審，簡章列說明會當場甄試與口頭詢問，先確認方式。",
+      "access_risk": "2026/12/09 文大第 10 梯頁面標題寫「停招」，內文仍列 12/10 截止；停招時間、原因及已報名者安排須問校方。商研院中壢第 12 梯列 12/11 前完成台灣就業通報名，實際收件與名額未測；其連結的說明會表單列 12/29 班，未列 12/15 班，先問 03-4251108 分機 212。12/02 新站公開查班未查到兩班，不等於停收。文大補助生須高中職以上；班頁列線上書審，簡章列說明會當場甄試與口頭詢問，先確認方式。",
       "eligibility": {
         "service_availability": "全台由各分署與訓練單位辦理。舊站指向青年職訓資源網；新站可公開查課，申請與查詢個人紀錄須登入台灣就業通，並依辦訓單位流程報名。",
         "account_eligibility": "須為台灣就業通會員、完成職涯興趣測驗、簽署報名及參訓資格切結書；年滿15–29歲本國籍失業或待業青年（不含日間部在學學生）。",
@@ -78342,14 +78342,14 @@
         "各梯次剩餘名額與備取狀況需登入台灣就業通查詢",
         "兩班未見列有 AI 訂閱預算的核定簡章；跨年班適用口徑、首批核定班、工具授權待確認。",
         "各班報名截止日（官方無全國統一期限，逐班公告）",
-        "商研院第 12 梯列 12/15 開訓，其報名入口另列同名 12/29 班；是否不同梯次、12/15 班實際收件及截止須問承辦。",
+        "商研院第 12 梯列 12/15 開訓；緯育頁另列同名第 17 期 12/29 開訓，說明會表單未列 12/15 班。第 12 梯實際收件、名額及正確入口須問承辦。",
         "兩班新站個別連結、實際收件、截止時刻及名額待核。文大停招時間及原因、已報名者安排、頁面與簡章甄試方式、自費信件梯次不同。"
       ],
       "sources": [
         {
           "url": "https://www.surveycake.com/s/Z6blV",
-          "scope": "商研院課程報名入口所列同名班",
-          "evidence": "表單列主辦單位為商研院、使用緯育教材，班級清單列「12/29 AI智慧應用開發實戰養成班」；商研院課頁另列第 12 梯 12/15 開訓。是否不同梯次及第 12 梯收件狀態未核；未送件。",
+          "scope": "商研院課程說明會入口與不同班別",
+          "evidence": "表單列主辦單位為商研院、使用緯育教材，班級清單列「12/29 AI智慧應用開發實戰養成班」，未列 12/15 班；緯育課頁列 12/29 為第 17 期，商研院課頁另列第 12 梯 12/15 開訓。第 12 梯實際收件未核；未送件。",
           "accessed_date": "2026-12-10"
         },
         {
