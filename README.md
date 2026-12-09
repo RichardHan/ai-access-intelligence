@@ -6,6 +6,14 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**Claude 方案與模型界線（2026-12-09 局部複核）：**[Free](https://claude.com/pricing) 不含 Claude Code 訂閱用量或 API 贈額；台灣在[支援名單](https://support.claude.com/en/articles/8461763-where-can-i-access-claude)。[官方公告](https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector-and-model-list)稱 12/8 起 Free／Pro／Max／Ultra 的 Claude 模型選單移除 Sonnet 4.6，Team、Enterprise 與 API 不受影響；Pro／Max／Ultra 的 Claude Code 清單自 12/17 移除。舊對話未刪，續用可能改模型。Free 的每週限制在定價與說明文件措辭不一致，帳戶選單與實際限額未測。
+
+**訂閱 API 贈額不等於 Claude Code 用量：**[官方 FAQ](https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans)排除互動式 Claude Code；以已連結組織 API key 自行執行 `claude -p` 與 Agent SDK 可抵，從 GitHub Action、IDE 擴充或桌面 app 啟動則不適用。Console 自動加值依已購餘額觸發，[贈額仍有餘額也可能扣款](https://platform.claude.com/docs/en/about-claude/api-credits-for-subscribers)；API key 環境變數可能優先於訂閱，先以 `/status` 核對認證、檢查帳單設定，勿顯示或分享金鑰。
+
+**青年課程招生提醒（2026-12-09 首次觀察）：**文大[第 10 梯課程頁](https://www.sce.pccu.edu.tw/courses/0IJTB5120)標題已寫「停招」，內文仍列 12/10 截止；停招時間與已報名者安排未明，先問校方。商研院[中壢第 12 梯](https://edu.cdri.org.tw/xccourseapply/cont?sid=0L223504865386504381&xsmsid=0L115765309252011195)列 12/11 前須完成台灣就業通報名，未測實際受理；核定者先自付 NT$10,000，返還有條件。另一計畫的[樹德班](https://class-center.com.tw/courses/youth-ai-2027/register)表單已寫額滿、送出列候補，未送件；費用模板及候補受理先問承辦。
+
+**開源維護者線索（2026-12-09）：**[Autohand](https://autohand.ai/community/oss/) 列合格開源維護者或活躍貢獻者申請每月 US$500 平台贈額，須公開 GitHub 專案並審核，非現金或保證核准；[服務條款](https://autohand.ai/terms-of-service)稱自帶模型金鑰由外部供應商另計、付費方案自動續訂。台灣資格、US$500 贈額與 Code 點數換算、效期及用盡後收費待向 hey@autohand.ai 確認；不推定免付款。
+
 **Gemini 學術研究額度與預付款（2026-12-09 局部複核）：**[學術方案](https://ai.google.dev/gemini-api/docs/gemini-for-research)接受合格學術研究者申請 API credits，[支援地區](https://ai.google.dev/gemini-api/docs/available-regions)列台灣，但個案仍須審核。[一般帳務](https://ai.google.dev/gemini-api/docs/billing)稱 Prepay 帳戶使用適用的 Google Cloud credits 前須先購買預付額度，預付餘額為零後 Cloud credits 也不再消耗；本計畫核發的額度是否屬該類、金額和效期未確認。Postpay 可能自動扣款；啟用前先向 Google 核額度種類、帳型及付款設定，勿把免費申請視為免預付款。
 
 **AWS 研究額度與模型費（2026-12-09 局部複核）：**[研究申請頁](https://pages.awscloud.com/aws-cloud-credit-for-research.html)稱 Free Tier 帳戶不適用促銷額度，所連 [FAQ](https://aws.amazon.com/free/free-tier-faqs/)明確區分 Free Plan 與 Paid Plan；不是使用 Always Free 用量就失格。研究額度只抵 [AWS 指定服務](https://aws.amazon.com/awscredits/)，除非授權不抵 AWS Marketplace 費用；不能把另一計畫的 Bedrock 條款直接套用。請先向 aws-research-credit@amazon.com 確認台灣資格、具體模型及費用，再決定是否升級；升級後不適用點數的用量可能收費。獲額度後可在 [Billing 明細](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/useconsolidatedbilling-credits.html)查看 Applicable products。台灣區域頁與全球 FAQ 的範圍衝突仍未解。
