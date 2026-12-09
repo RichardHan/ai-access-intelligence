@@ -6,6 +6,10 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**Modal for Builders 付款更正（2026-12-09，資料卡已局部修正）：**[方案](https://modal.com/builders)提供審核制 GPU 運算額度，多數專案落在 US$1,000–5,000，非保證；[一般帳務文件](https://modal.com/docs/guide/billing)稱使用 Modal 須有付款方式，帳期末及跨用量門檻可能自動扣款。舊卡「無自動扣款」不正確；Builders 個案例外、台灣付款及贈額到期仍須確認。
+
+**開源額度界線（2026-12-09）：**[Vultr 開源方案](https://discover.vultr.com/open-source-credits)列 Starter 每年 US$500，限核心雲端服務、不含 GPU；[帳務 FAQ](https://docs.vultr.com/platform/billing/faq)稱服務註冊及促銷須連結信用卡或 PayPal。台灣資格及核發仍待確認，不能當成 GPU 贈額。[Atlas Cloud changelog](https://www.atlascloud.ai/docs/changelog.md)稱 OSS 計畫已結束、申請關閉，舊申請頁快照不能證明重開。
+
 **Couchbase 新創與一般 Free 的界線（2026-12-09 局部複核）：**[新創專頁](https://info.couchbase.com/google-cloud-startup-perks.html)列 5,000 Enterprise credits，但用盡後仍運行的資源按需計費；不是免費層硬停。申請限 Capella 新客及合格新創、須核准，[表單](https://info.couchbase.com/index.php/form/getForm?munchkinId=302-GJY-034&form=9920)有 Taiwan 選項與 Google Billing ID 必填，不保證台灣核發；[Google 目錄](https://cloud.google.com/startup/perks)未列此項，不足以判定結束。一般 [Free 升級文件](https://docs.couchbase.com/cloud/get-started/create-account.html)稱升級付費時既有 Free 叢集會刪除，先確認新客資格、備份及遷移；[付費叢集關閉後](https://docs.couchbase.com/cloud/billing/billing.html)仍可能有儲存等費用。
 
 **Serper 退款門檻（2026-12-09 局部複核）：**[首頁 FAQ](https://serper.dev/)首次付款 7 日內、用量未超過 20% 可全額退款；[條款](https://serper.dev/terms)則寫用量須低於 20%。恰為 20% 的資格未解，付款前向官方確認；免費 2,500 次搜尋是否重發及效期也未公布，不是模型推論額度。
@@ -58,7 +62,7 @@
 
 **JetBrains 開源授權不含 AI 贈額（2026-12-09）：**[開源計畫](https://www.jetbrains.com/opensource/)讓合格維護者申請免費 All Products Pack，但[授權 FAQ](https://sales.jetbrains.com/hc/en-gb/articles/16544922728466-Is-JetBrains-AI-subscription-included-in-the-All-Products-Pack-or-dotUltimate)明確排除免費開源授權的 AI credits；不能把付費 All Products Pack 附的 AI 點數套用免費授權。[AI Free](https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html)另列每 30 天 3 點，仍有 IDE 版本與服務地區限制；台灣及個案啟用資格先向官方確認。
 
-**Supermemory 申請提醒（2026-12-07，資料卡待修）：**[定價頁](https://supermemory.ai/pricing/)列合格早期新創與學術研究團隊可申請 Scale 免費三個月，含每月 US$600 用量；其[申請表](https://binary.so/eQvzzEk)實際要求公司、募資及營收等資料，未見學術團隊專用欄位。舊卡的 email 申請流程及「無獨立申請頁」不再適合當作現況。[官方文章](https://supermemory.ai/blog/empowering-the-next-generation-of-founders-supermemory-startup-program/)正文列三個月，FAQ 卻列六個月、US$1,000；申請前請向官方確認適用版本、學術路徑、台灣資格及期滿收費。
+**Supermemory 申請入口更正（2026-12-09，資料卡已局部修正）：**[定價頁](https://supermemory.ai/pricing/)列合格早期新創與學術研究團隊可申請 Scale 免費三個月，含每月 US$600 用量；實際連結的[表單](https://binary.so/eQvzzEk)要求公司名稱、募資、營收及新創成立時間，學術團隊是否可用此表未確認。舊卡的預填 email 是歷史流程；[官方文章](https://supermemory.ai/blog/empowering-the-next-generation-of-founders-supermemory-startup-program/)正文寫三個月，FAQ 卻列六個月、US$1,000，適用版本未明。先向 startups@supermemory.ai 確認學術入口、台灣資格、起算及期滿收費；未送出申請。
 
 **Supermemory 帳單上限（2026-12-09）：**[官方定價 FAQ](https://supermemory.ai/pricing/)稱付費方案可設定自動加值購買上限，但它不是總帳單上限；訂閱額度每月重置。優惠到期是否自動收費尚未確認，啟用前先核對帳單及加值設定。
 
