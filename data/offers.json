@@ -9545,7 +9545,7 @@
     {
       "id": "gemini-academic-program-api-credits",
       "title": "Gemini Academic Program：學術研究者可申請API額度",
-      "summary": "符合資格的大學及學術研究機構研究者、教師、職員或博士生，可申請Gemini API額度與較高速率；每月審查，金額、期限及核准不保證。台灣列於Gemini API支援地區，個案與活動資格仍須Google審核。",
+      "summary": "符合資格的大學及學術研究機構研究者、教師、職員或博士生，可申請Gemini API額度與較高速率；每月審查，金額、期限及核准不保證。台灣列於Gemini API支援地區，個案仍須Google審核。若核發額度屬適用的Google Cloud credits，Prepay帳戶須先購買預付額度才能使用；本計畫個案是否適用須向Google確認。",
       "record_type": "opportunity",
       "status": "application_based",
       "verification": "Official",
@@ -9575,11 +9575,11 @@
       "announcement_at": null,
       "review_cadence": "monthly",
       "next_review_at": "2026-12-15T04:15:00+08:00",
-      "verification_scope": "2026-11-15 局部複核：核實官方列明之資格條件、額度與現行狀態；台灣個案與未核欄位沿用既有紀錄。",
+      "verification_scope": "2026-12-09 局部複核：學術申請身分、台灣服務地區及Gemini API一般Prepay與Postpay帳務；研究額度的帳務類別、個案核准、金額及效期未核，整筆核實時間保留原值。",
       "eligibility": {
         "service_availability": "具有效學術機構或學術研究組織身分的合格研究人員。",
         "account_eligibility": "具有效學術機構或學術研究組織身分的合格研究人員。",
-        "billing_country": "台灣付款及帳戶個案未核。",
+        "billing_country": "台灣付款及帳戶個案未核。一般Prepay須先購買預付額度才能使用適用的Google Cloud credits；本計畫額度是否屬該類未核。",
         "identity_residency": "台灣個案資格未核。",
         "terms_restrictions": "須符合官方資格與條款；未申請、付款或繞過限制。",
         "taiwan_note": "Unknown；地區服務可用不保證申請人符合資格。"
@@ -9587,7 +9587,8 @@
       "unknowns": [
         "額度金額及效期",
         "台灣申請個案及帳單",
-        "資料使用及超額收費",
+        "本計畫核發額度是否屬一般帳務文件所稱Google Cloud credits、適用模型、超額及資料使用條款",
+        "Prepay自動加值及Postpay個案設定與費用",
         "適用法律與監管限制未核實；符合服務條款不構成法律意見。"
       ],
       "sources": [
@@ -9595,14 +9596,20 @@
           "url": "https://ai.google.dev/gemini-api/docs/gemini-for-research",
           "scope": "本次官方頁所列方案與資格",
           "evidence": "學術研究人員可申請API credits及較高速率；每月審核，Google決定授予及撤回。",
-          "accessed_at": "2026-11-15T04:15:00+08:00"
+          "accessed_at": "2026-12-09T15:08:07+08:00"
         },
         {
           "url": "https://ai.google.dev/gemini-api/docs/available-regions",
           "scope": "Gemini API服務地區，非個案獲准證明",
           "evidence": "支援地區列Taiwan；仍須符合學術方案及帳戶條件。",
           "accessed_time_range": "2026-11-01T17:05:57+08:00/2026-11-01T17:07:58+08:00",
-          "accessed_at": "2026-11-15T04:15:00+08:00"
+          "accessed_at": "2026-12-09T15:08:07+08:00"
+        },
+        {
+          "url": "https://ai.google.dev/gemini-api/docs/billing",
+          "scope": "Gemini API一般帳務：Prepay抵用條件與Postpay扣款；本計畫額度分類未核",
+          "evidence": "官方稱「If you have a prepay billing account, you must add funds to your account before you can use promotional Cloud Credits」；合格Cloud credits先於預付款消耗，預付款餘額為零後Cloud credits不再消耗。Postpay於月底或達門檻自動扣款；Prepay自動加值為選用。",
+          "accessed_at": "2026-12-09T15:08:07+08:00"
         }
       ],
       "priority_score": 15.3,
@@ -11070,10 +11077,10 @@
       "announcement_at": null,
       "review_cadence": "monthly",
       "next_review_at": "2026-12-01T08:09:36+08:00",
-      "verification_scope": "2026-12-06 局部重讀產品頁、方案定價與標題文件：Free 面向既有 assistant-ui 應用、200 MAU 的硬停、500 個雲端標題及自備模型金鑰費用；未登入核台灣帳戶、免卡或其他欄位，整筆核實時間保留原值。",
+      "verification_scope": "2026-12-09 局部重讀方案、標題與產品文件：Free 200 MAU 硬停及 500 個雲端標題、Pro 超額計價及自備模型金鑰費用；未登入核台灣帳戶、免卡或其他欄位，整筆核實時間保留原值。",
       "usable_duration": "UTC曆月重置，未列活動截止",
       "cancellation": "超額新使用者首則訊息回402，當月既有活躍使用者可繼續；付費升級另計。",
-      "access_risk": "不含通用模型推論贈額，須先有 assistant-ui 應用及 Cloud 專案；自有應用及外部模型可能收費。自備供應商金鑰產生標題不受方案標題上限限制，但使用自己金鑰計價；B2C用途須聯絡官方。",
+      "access_risk": "不含通用模型推論贈額，須先有 assistant-ui 應用及 Cloud 專案；自有應用及外部模型可能收費。自備供應商金鑰產生標題不受方案標題上限限制，但使用自己金鑰計價；B2C用途須聯絡官方。Pro 每月 US$50 含 500 MAU，超過後至上限 5,000 人按每人 US$0.10 計費，不適用於 Free 硬停。",
       "eligibility": {
         "service_availability": "產品頁列 Free 適用既有 assistant-ui 應用，須有應用與 Cloud 專案；實際註冊未操作。",
         "account_eligibility": "活躍使用者為UTC曆月內至少送一則訊息者，匿名者也計入；同人當月只計一次。",
@@ -11108,9 +11115,9 @@
         {
           "url": "https://www.assistant-ui.com/docs/cloud/pricing.md",
           "label": "Assistant Cloud 官方文件｜Plans and pricing",
-          "scope": "200 MAU 為硬停、超額回 402 的行為、UTC 曆月計量（2026-11-11 重讀）",
-          "evidence": "「| Free | $0 | 200 | Hard stop |」「When a new user would exceed the plan's cap, their first message is refused with `402` … Users who were already active this month keep working, and nothing else is refused.」「A user becomes active on their first user message of a UTC calendar month and is counted once, however many threads and messages follow. Anonymous visitors count like signed in users.」",
-          "accessed_at": "2026-11-23T10:15:00+08:00"
+          "scope": "Free 硬停、Pro 超額及 UTC 曆月計量",
+          "evidence": "「Free | $0 | 200 | Hard stop」；「Pro | $50 a month | 500 included | $0.10 per additional user, up to 5,000」；超額新使用者首則訊息回 402，當月既有活躍使用者可繼續。",
+          "accessed_at": "2026-12-09T15:08:07+08:00"
         },
         {
           "url": "https://www.assistant-ui.com/components/cloud",

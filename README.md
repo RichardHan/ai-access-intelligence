@@ -6,6 +6,8 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**Gemini 學術研究額度與預付款（2026-12-09 局部複核）：**[學術方案](https://ai.google.dev/gemini-api/docs/gemini-for-research)接受合格學術研究者申請 API credits，[支援地區](https://ai.google.dev/gemini-api/docs/available-regions)列台灣，但個案仍須審核。[一般帳務](https://ai.google.dev/gemini-api/docs/billing)稱 Prepay 帳戶使用適用的 Google Cloud credits 前須先購買預付額度，預付餘額為零後 Cloud credits 也不再消耗；本計畫核發的額度是否屬該類、金額和效期未確認。Postpay 可能自動扣款；啟用前先向 Google 核額度種類、帳型及付款設定，勿把免費申請視為免預付款。
+
 **AWS 研究額度與模型費（2026-12-09 局部複核）：**[研究申請頁](https://pages.awscloud.com/aws-cloud-credit-for-research.html)稱 Free Tier 帳戶不適用促銷額度，所連 [FAQ](https://aws.amazon.com/free/free-tier-faqs/)明確區分 Free Plan 與 Paid Plan；不是使用 Always Free 用量就失格。研究額度只抵 [AWS 指定服務](https://aws.amazon.com/awscredits/)，除非授權不抵 AWS Marketplace 費用；不能把另一計畫的 Bedrock 條款直接套用。請先向 aws-research-credit@amazon.com 確認台灣資格、具體模型及費用，再決定是否升級；升級後不適用點數的用量可能收費。獲額度後可在 [Billing 明細](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/useconsolidatedbilling-credits.html)查看 Applicable products。台灣區域頁與全球 FAQ 的範圍衝突仍未解。
 
 **Modal for Builders 付款更正（2026-12-09，資料卡已局部修正）：**[方案](https://modal.com/builders)提供審核制 GPU 運算額度，多數專案落在 US$1,000–5,000，非保證；[一般帳務文件](https://modal.com/docs/guide/billing)稱使用 Modal 須有付款方式，帳期末及跨用量門檻可能自動扣款。舊卡「無自動扣款」不正確；Builders 個案例外、台灣付款及贈額到期仍須確認。
