@@ -83583,7 +83583,7 @@
     },
     {
       "id": "aws-cloud-credit-for-research",
-      "title": "AWS Cloud Credit for Research：學生最高 US$5,000，Free Plan 不適用",
+      "title": "AWS Cloud Credit for Research：學生最高 US$5,000，Free Plan 不可兌換",
       "summary": "AWS 研究用促銷額度：學生申請最高 US$5,000，教職員與研究人員「not capped」，額度為 AWS Promotional Credit（可抵合格 AWS 服務，EC2 僅限 on-demand 與 spot）。資格為認可研究機構的全職教職員、研究人員或研究生／博士生，須用機構核發信箱（.edu、.org 或同等）並先開好 AWS 帳號；不受理「實驗室一般營運經費」的申請，須是有限期間、可公開的科學即服務應用、PoC 基準測試或工作坊。官方稱滾動審查、典型 90–120 天，無法加速。全球可申請，唯一明文排除「greater China region」，未點名台灣。",
       "status": "application_based",
       "categories": [
@@ -83614,7 +83614,7 @@
       "next_review_at": "2026-12-07T07:13:55+08:00",
       "usable_duration": "申請頁寫套用到帳號起一年或用完為止；促銷條款 §10(b) 寫收到點數碼或 AWS 入帳，取較早者起算一年。依條款及核准通知，不假設晚兌換能延後到期。",
       "cancellation": "非訂閱制，無取消流程；超額使用依 AWS 帳號一般計費。",
-      "cost_note": "申請免費，額度不是現金；不抵預付費，EC2 僅 on-demand／spot。付費帳型的未涵蓋用量及超額會收費。",
+      "cost_note": "申請免費，額度不是現金；只抵 AWS 指定的合格服務，除非另獲授權，AWS Marketplace 費用不抵，預付費不抵，EC2 僅 on-demand／spot。Bedrock 各模型費用是否適用須向 AWS 確認；付費帳型的未涵蓋用量及超額會收費。",
       "access_risk": "官方主頁典型審查 90–120 天、申請頁 30–60 天，兩者均稱滾動審查；主頁明示不加速。排期先按較長區間、核准前不依賴點數。",
       "eligibility": {
         "service_availability": "AWS 全球服務；官方 FAQ 稱鼓勵全球研究者申請，唯一例外為 greater China region。",
@@ -83625,7 +83625,7 @@
         "taiwan_note": "Unknown：AWS 區域頁列台灣研究機構，但全球 FAQ 排除未定義範圍的 greater China；區域頁未標現行梯次，無法判定兩頁是否同一梯次。申請前向 AWS 確認台灣機構與帳型。"
       },
       "unknowns": [
-        "Bedrock 等 AI 服務是否在允許服務清單（allowed services FAQ 連到通用頁，未取得逐項清單）",
+        "Bedrock 指定模型與費用是否在該筆獎助的合格服務內；申請書列出服務並請 AWS 確認，獲額度後可在 Billing 的 Credits 明細查看 Applicable products。Marketplace 費用除非授權不抵，第三方模型實際帳務歸類須確認。",
         "教職員獎助的實際金額（官方只寫不設上限）",
         "兩頁典型審查期的差異、台灣帳型與付款、核准通知的到期日",
         "台灣機構是否被歸入 greater China 排除範圍；區域頁是否仍受理及與全球 FAQ 是否同一梯次"
@@ -83662,6 +83662,18 @@
           "accessed_time_range": "2026-12-01T10:10:30+08:00/2026-12-01T10:10:50+08:00"
         },
         {
+          "url": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/useconsolidatedbilling-credits.html",
+          "scope": "獲額度後查適用產品",
+          "evidence": "點數明細的「Applicable products」列該額度可抵的 AWS 服務；帳單只自動套用合格額度，未證明特定 Bedrock 模型可抵。",
+          "accessed_at": "2026-12-09T14:08:54+08:00"
+        },
+        {
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-marketplace-subscribe-to-a-model.html",
+          "scope": "Bedrock Marketplace 模型費與基礎設施",
+          "evidence": "訂閱模型時須核對供應商價格；「The costs are for the software costs only. You will be billed a separate SageMaker AI infrastructure cost」。是否屬可抵項仍依具體帳單與獎助確認。",
+          "accessed_at": "2026-12-09T14:08:54+08:00"
+        },
+        {
           "url": "https://pages.awscloud.com/hk-aws-for-researchers-2023.html",
           "scope": "AWS 區域研究補助頁：台灣、金額與受理狀態限制",
           "evidence": "「universities and research institutions in Hong Kong, Macau, and Taiwan」；「up to US$100,000 of AWS Credit to the local research community」。未標現行梯次；金額不是個人保證，與全球 FAQ 的 greater China 排除適用關係未明。",
@@ -83678,7 +83690,7 @@
       "announcement_at": null,
       "discovered_at": "2026-11-09T13:22:32+08:00",
       "verified_at": "2026-12-06T07:13:55+08:00",
-      "verification_scope": "2026-12-06 台北時間局部核對 AWS 區域頁、全球研究 FAQ、申請頁及 Free Plan FAQ：區域頁列台灣，全球 FAQ 排除 greater China 且未定義範圍；區域頁現行受理和兩頁梯次關係未核。未登入、申請或驗證台灣帳戶及 Bedrock。",
+      "verification_scope": "2026-12-09 局部核對研究申請、Free Plan、促銷條款、AWS 帳務及 Bedrock Marketplace 文件：Free Plan 不適用其他促銷點數，合格服務由 AWS 指定，Marketplace 費用原則排除。未登入、申請或確認台灣個案及特定模型可抵性；保留原整筆核實時間。",
       "priority_score": 16.3,
       "priority_tier": "C",
       "priority_note": "官方來源·申請審核制·免費·台灣未標記·較費工/未知·有資格門檻"
