@@ -6,7 +6,7 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
-**ARC Prize 舊卡錯誤（2026-12-09 局部複核，資料卡待修）：**`kaggle-arc-prize-agi-abstract-reasoning` 的 US$110 萬及唯一來源屬 [2024 年競賽](https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionName=arc-prize-2024)，其最終提交已於 2024-11-10 23:59 UTC 截止，平台標記停止提交；卡片稱進行中不正確。[2026 年三軌官方頁](https://arcprize.org/competitions/2026/archive)也明列已關閉，US$200 萬是該年度三軌總獎池，不是保證個人獎金。不能依舊卡報名或假定專屬 GPU／TPU 額度；台灣個人資格、領獎及未來梯次另核。
+**ARC Prize 舊卡更正（2026-12-09 局部複核，資料卡已修）：**`kaggle-arc-prize-agi-abstract-reasoning` 舊卡的 US$110 萬及原來源屬 [2024 年競賽](https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionName=arc-prize-2024)，其最終提交已於 2024-11-10 23:59 UTC 截止，平台標記停止提交；[結果頁](https://arcprize.org/competitions/2024)稱大獎未領出。[2026 年三軌官方頁](https://arcprize.org/competitions/2026/archive)也明列已關閉，US$200 萬是該年度三軌總獎池，不是保證個人獎金。不能依舊卡報名或假定專屬 GPU／TPU 額度；台灣個人資格、領獎及未來梯次另核。
 
 **緯創第三屆算力（2026-12-09 局部複核）：**[正式公告](https://drive.google.com/uc?export=download&id=1q17gsL6QTFpoManip0ZDO9cb9VB_RKbv)列台北 12 月 13 日 23:59 截止，每案申請 5,000–33,000 H100 GPU 小時、按案審核，非保證核配。公告列台灣大專院校及中央研究院，主持人為教授或研究員；[網站 FAQ](https://garageplus.asia/wistronpower)卻稱學研主持人須為教授，英文 FAQ 對申請範本也有異文。[學研表單](https://twepoch.org/WPCA301)需登入，未實測受理；非教授研究員及所有申請者應先向 wen@epoch.org.tw 確認職稱、範本和完整送件要求。
 
@@ -32,7 +32,7 @@
 
 **海大校內算力線索（2026-12-09）：**[校方平台](https://li.ntou.edu.tw/p/412-1029-13087.php?Lang=zh-tw)列 4 張 A30 共 96 GB 顯存，[使用手冊](https://li.ntou.edu.tw/var/file/29/1029/img/1710/425063974.pdf)限本校教師及學生、單作業最多 7 天、預設 1 GB 儲存並於學期末刪除；資源用滿須排隊。這不是全台優惠；登入現況、費用與擴充條件請先問校方，勿將共享硬體視為保證配額。
 
-**競賽期限更正（2026-12-09 複核，資料卡待修）：**Smart Buildings 的[平台 API](https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionId=157303)列入賽及組隊截止 **2027-01-03 23:59:59 UTC**，與[書面 Timeline](https://www.kaggle.com/api/v1/competitions/neurips-2026-smart-buildings/pages?page_name=rules)同為 1 月 3 日；舊卡所稱 API 12 月 3 日已過不再是現值。未登入確認實際入賽，台灣個人仍須符合帳戶、年齡及其他資格。最終交件 API 為 1 月 15 日 17:59:59 UTC，書面為 23:59 UTC，仍有衝突；宜按較早的**台北 1 月 16 日 01:59:59**前準備並向主辦確認。
+**競賽期限更正（2026-12-09 局部複核，資料卡已修）：**Smart Buildings 的[平台 API](https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionId=157303)列入賽及組隊截止 **2027-01-03 23:59:59 UTC**，與[書面 Timeline](https://www.kaggle.com/api/v1/competitions/neurips-2026-smart-buildings/pages?page_name=rules)同為 1 月 3 日；舊卡所稱 API 12 月 3 日已過不再是現值。未登入確認實際入賽，台灣個人仍須符合帳戶、年齡及其他資格。最終交件 API 為 1 月 15 日 17:59:59 UTC，書面為 23:59 UTC，仍有衝突；宜按較早的**台北 1 月 16 日 01:59:59**前準備並向主辦確認。
 
 **入賽操作仍待確認：**[Kaggle 討論區](https://www.kaggle.com/competitions/neurips-2026-smart-buildings/discussion/764882)有參賽者自述 12 月 4–7 日按 Join 時遭拒；這是使用者回報，不是主辦確認，也不能證明 API 更新後仍被拒。未登入實測，規劃參賽前先確認實際入賽狀態。
 
@@ -48,7 +48,7 @@
 
 **研習提醒（2026-12-07）：**北科大 12 月 8 日 AI 教學模組場次已截止，報名表顯示額滿；已報名但未收到連結者請洽主辦。另有不同主題的 [12 月 15 日 AI 教材共創工作坊](https://forms.gle/U5kQpXpcDFH8o62YA)，表單列 12 月 14 日 11:00 截止；實際資格、名額與費用請先確認。
 
-**Deepgram 資料更正（2026-12-08，Flux 卡尚待修）：**[Flux TTS](https://deepgram.com/pricing) 每千輸入字元 PAYG US$0.045、Growth US$0.0405；Growth 每年預付 US$4,000 起。[回饋條款](https://deepgram.com/promotions/2026-09/flux-tts-promo-terms-and-conditions)排除以 US$200 註冊贈額支付的用量，合格付費消耗至 12/31 23:59 Pacific、每專案最多回饋 US$500。新創卡已局部修正：定價 FAQ 稱註冊贈額無到期日，促銷條款稱 bonus 不過期，但[專案文件](https://developers.deepgram.com/guides/deep-dives/managing-projects)稱免費促銷額度自註冊一年到期；適用關係未解。確認個案效期、台灣付款及自動加值設定後再做預算。
+**Deepgram 資料更正（2026-12-09，Flux 卡已局部修正）：**[Flux TTS](https://deepgram.com/pricing) 每千輸入字元 PAYG US$0.045、Growth US$0.0405；Growth 每年預付 US$4,000 起。[回饋條款](https://deepgram.com/promotions/2026-09/flux-tts-promo-terms-and-conditions)排除以 US$200 註冊贈額支付的用量，合格付費消耗至 12/31 23:59 Pacific、每專案最多回饋 US$500。新創卡已局部修正：定價 FAQ 稱註冊贈額無到期日，促銷條款稱 bonus 不過期，但[專案文件](https://developers.deepgram.com/guides/deep-dives/managing-projects)稱免費促銷額度自註冊一年到期；適用關係未解。確認個案效期、台灣付款及自動加值設定後再做預算。
 
 **Flux 價格與方案界線（2026-12-09 局部複核）：**[活動頁](https://deepgram.com/product/text-to-speech-promo)寫 TTS「as low as US$0.015」並在 FAQ 寫 US$0.15，不能把任一數字當成 Flux TTS 報價；[定價表](https://deepgram.com/pricing)的 US$0.015 是 Aura-1 PAYG，Flux PAYG 為 US$0.0450、Growth 為 US$0.0405／千輸入字元。[2026-11-08 快照](https://web.archive.org/web/20261108045030/https://deepgram.com/pricing)的 Flux 兩方案均列 US$0.0450，調價生效日未知。普通 PAYG 免費試用可免卡，但取得本次回饋的合格專案須有有效付款方式；先確認台灣付款、帳戶自動加值與點數失效條件。
 
