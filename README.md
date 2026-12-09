@@ -6,7 +6,9 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
-**畢業學歷與屆別（2026-12-10 局部複核）：**[數產署共育 FAQ](https://imo.3t.org.tw/ai-talent/News_Toggle.aspx?n=653&sms=47961)所列第二屆已於 10/2 結束，會員註冊不等於新梯次報名。[最新消息](https://imo.3t.org.tw/ai-talent/News2.aspx?n=637&sms=47956)未見新梯公告，勿把舊的 112–115 年畢業年限或最高 NT$4,000 考照補助視為下一屆保證。FAQ 容許培育期間兼職、報到時須無正職；本國人可持台灣或認可的國外學歷，僑外生須持台灣學歷且不含陸港澳。資料卡的免費及學歷敘述尚待更正；下一屆、費用與個案資格先問 aitalentprogram@gmail.com 或 02-2577-2400 分機 812／911。
+**畢業學歷與屆別（2026-12-10 局部複核，資料卡已修）：**[數產署共育 FAQ](https://imo.3t.org.tw/ai-talent/News_Toggle.aspx?n=653&sms=47961)所列第二屆已於 10/2 結束，會員註冊不等於新梯次報名。[最新消息](https://imo.3t.org.tw/ai-talent/News2.aspx?n=637&sms=47956)未見新梯公告，勿把舊的 112–115 年畢業年限或最高 NT$4,000 考照補助視為下一屆保證。FAQ 容許培育期間兼職、報到時須無正職；本國人可持台灣或認可的國外學歷，僑外生須持台灣學歷且不含陸港澳。第一屆免費不保證下一屆費用；下一屆、費用與個案資格先問 aitalentprogram@gmail.com 或 02-2577-2400 分機 812／911。
+
+**非營利付款線索（2026-12-10）：**[Zoho](https://www.zoho.com/nonprofits/)列一次性 US$5,000 錢包額度；[條款](https://www.zoho.com/nonprofits/terms.html)限每筆合格交易最多抵 50%、其餘須付款，核發後五年有效，不是免費現金或免費 API。[台灣科技濃湯](https://www.techsouptaiwan.org/donor-program/zoho)有入口，個案仍須驗證；Zia 功能與加購是否適用先向 support@zohononprofits.com 確認。
 
 **非營利工具線索（2026-12-10）：**[Perplexity 方案說明](https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you)列合格非營利組織可申請 Enterprise 席位 25% 折扣；[申請表](https://perplexity.typeform.com/npoandedu25)正文同寫 25%，頁面描述卻寫 50%，實際折扣及台灣資格先問官方。[Enterprise 帳務](https://www.perplexity.ai/help-center/en/articles/10352986-enterprise-pricing-and-billing-frequently-asked-questions)列 API 不含在訂閱內，另購額度；不是免費 API。Zoom 非營利仍須 Goodstack 審核及確認台灣個案、年繳實付與 AI 地區限制。
 
