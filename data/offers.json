@@ -38185,9 +38185,9 @@
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
-      "cancellation": "教育年繳優惠不自動續訂／扣款，期滿回Sandbox；既有付費訂閱須先取消並等帳期結束後再申請。",
+      "cancellation": "教育帳務文件稱教育訂閱不自動續訂或扣款，期滿回 Sandbox；一般服務條款另稱訂閱未取消會自動續約、付費訂閱授權扣款，教育優惠與一般條款的個案適用先向 Dify 確認。既有付費訂閱須先取消並等帳期結束後再申請。",
       "usable_duration": "完成教育折扣結帳後為一年，每次驗證限一個工作區。下一年折扣要重新驗證現行在學或任職資格，原信箱可用不能代替重驗。",
-      "access_risk": "結帳須確認 Yearly Professional 和折扣已套用，Monthly 收全額；既有付費訂閱須取消並等帳期結束。使用自備模型金鑰時先確認 Usage Priority 與供應商預算，避免點數耗盡後產生外部費用。",
+      "access_risk": "結帳須確認 Yearly Professional 和折扣已套用，Monthly 收全額；既有付費訂閱須取消並等帳期結束。教育訂閱期滿回 Sandbox 時，2026-12-14 起降回的工作區受每月 500 次 App Runs 限制，自備金鑰也計次；先查 Settings > Billing 的續約狀態及模型供應商預算。",
       "verified_at": "2026-11-30T16:09:41+08:00",
       "discovered_at": "2026-10-24T00:08:00+08:00",
       "announcement_at": null,
@@ -38208,9 +38208,21 @@
         "帳號內教育認證和工作區訂閱的個別到期日；未見原校信箱仍有效的離校者獲下一年折扣的公開例外",
         "個人節省金額未估",
         "自備模型供應商費用與台灣使用條件",
-        "教育年繳折扣結帳是否須留付款方式"
+        "教育年繳折扣結帳是否須留付款方式；一般自動續約條款與教育訂閱不續約文件如何適用於個案"
       ],
       "sources": [
+        {
+          "url": "https://dify.ai/blog/dify-cloud-plan-updates-december-2026",
+          "scope": "2026-11-30 公告：2026-12-14 起降回 Sandbox 的工作區適用 App Runs 限制",
+          "evidence": "「If a paid workspace moves back to Sandbox on or after December 14, 2026, the Sandbox limit applies when the downgrade takes effect.」「500 App Runs per workspace per calendar month」「the same monthly allowance applies when you use your own model provider API key」。",
+          "accessed_at": "2026-12-10T07:12:08+08:00"
+        },
+        {
+          "url": "https://dify.ai/legal/terms-of-service",
+          "scope": "一般訂閱續約條款，與教育訂閱專屬文件適用關係待確認",
+          "evidence": "一般條款 3.1.5：「Unless you downgrade or cancel your subscription prior to your renewal date, your subscription will automatically renew」；3.3.5 對購買付費訂閱授權續約扣款。教育帳務 FAQ 另稱教育訂閱不自動續約。",
+          "accessed_at": "2026-12-10T07:12:08+08:00"
+        },
         {
           "url": "https://www.dify.ai/education",
           "label": "Dify 教育方案",
@@ -99858,7 +99870,7 @@
       "cancellation": "不適用（補助申請非訂閱）；手冊未載撤回或解約機制。",
       "cost_note": "無報名費；自籌款須大於輔導款，實際申請輔導款低於總經費 50%。僅經常門指定科目，資本性設備不可編列；簽約後須依期限繳付自籌款，逾期視同放棄。",
       "usable_duration": "收件至 2026-12-15 17:00（郵戳為憑）；執行期自 116 年計畫核定日至 116-11-30。",
-      "access_risk": "個人農民或未登記團隊不能提案；每案只收一個申請人。表單有登錄「申請中」選項，但應備文件另列有效登錄公文，勿假定可先送後補。各型名額及總預算未核。",
+      "access_risk": "個人農民或未登記團隊不能提案；每案只收一個申請人。表單有登錄「申請中」選項，但應備文件另列有效登錄公文，勿假定可先送後補。手冊稱場域負責人不得重複，同案不同場域負責人不得為二、三等親；具體場域認定及各型名額、總預算未核。",
       "verified_at": "2026-11-30T14:09:19+08:00",
       "discovered_at": "2026-11-16T10:23:29+08:00",
       "announcement_at": "2026-11-06",
@@ -99866,11 +99878,11 @@
       "next_review_at": "2026-12-01T14:09:00+08:00",
       "deadline_at": "2026-12-15T17:00:00+08:00",
       "eligibility": {
-        "service_availability": "農業部全球資訊網公告頁與申請作業手冊 PDF 皆可讀；收件採掛號郵寄、郵戳為憑，公告未列線上送件系統。",
+        "service_availability": "農業部公告連結修正版手冊；收件採掛號郵寄、郵戳為憑，公告未列線上送件系統。原手冊連結 2026-12-10 顯示檔案不存在。",
         "account_eligibility": "單一導入／技術套組只收技服業者；整廠擴散另收國內登記農企業及依法設立的農會、漁會、農業合作社。農企業不得為陸資投資企業，公司須前一年度淨值為正且非拒絕往來戶。技服能量登錄正文列 115-12-07，腳註對新登錄列 115-12-31；申請表有「申請中」，但文件表仍列有效公文。",
         "billing_country": "以新臺幣核撥；申請人須為國內登記主體，無報名費，但自籌款為必要條件。",
         "identity_residency": "以法人或團體登記身分為準；個人農民須透過農企業或農民團體提案。",
-        "terms_restrictions": "技術套組型至少串接 3 項農業部智慧農業技術；整廠擴散型至少 2 項，須涵蓋資料蒐集、自動控制、決策應用。兩型另須導入至少 2 項官網列表技術，不等於套組型總數可降至 2。補正限一次，不得實質變更計畫。",
+        "terms_restrictions": "技術套組型至少串接 3 項智慧農業技術，其中至少 2 項須為智慧農業官網技術專區列表技術；申請書另列業者自行開發技術欄位，不能把 3 項全寫成農業部技術。整廠擴散型至少 2 項農業部智慧農業技術，須涵蓋資料蒐集、自動控制、決策應用，且須符合官網列表要求。手冊例子中同一農場跨鄉鎮三區算 1 場域；不同場域負責人不得重複，同案不同場域負責人不得為二、三等親。補正限一次，不得實質變更計畫。",
         "taiwan_note": "Yes：依國內登記及各型資格。農企業／農民團體不可自行投單一導入或技術套組；整廠案仍須自籌超過半數。"
       },
       "unknowns": [
@@ -99881,8 +99893,14 @@
         "說明會報名方式（公告稱詳 EDM，未取得連結）",
         "適用法律與監管未核"
       ],
-      "verification_scope": "2026-11-30 台北時間局部複核公告與手冊：申請人分流、技術數量、經費、期限與應備文件。未核個案登錄受理或契約。",
+      "verification_scope": "2026-12-10 局部核對農業部公告及修正版手冊：截止、申請人分流、套組技術數量、場域例子、登錄文件與經費比例；未核個案受理、契約及其餘欄位，保留整筆核實時間。",
       "sources": [
+        {
+          "url": "https://www.moa.gov.tw/redirect_files.php?id=62264",
+          "scope": "公告所連修正版手冊表 1、註 2／4、申請書與場域限制；修訂生效日未列",
+          "evidence": "表 1「串接 3 項以上智慧農業技術」；註 2 套組及整廠「均須導入至少 2 項」官網列表技術；申請書分列農業部技術與業者自行開發技術。註 4 例子稱同一農場不同鄉鎮 A、B、C 三區「仍視為該農場 1 個場域」。另稱場域負責人不得重複、同案不同場域負責人不得為二、三等親。正文列新登錄者須於 115 年 12 月 31 日前完成登錄及通過審查；應備文件仍列有效登錄公文。",
+          "accessed_at": "2026-12-10T07:10:43+08:00"
+        },
         {
           "url": "https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=hot&id=10343",
           "scope": "收件截止日、說明會場次與公告日期（2026-11-16 實讀）",
