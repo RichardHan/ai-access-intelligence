@@ -40,6 +40,10 @@
 
 **Deepgram 資料更正（2026-12-08，Flux 卡尚待修）：**[Flux TTS](https://deepgram.com/pricing) 每千輸入字元 PAYG US$0.045、Growth US$0.0405；Growth 每年預付 US$4,000 起。[回饋條款](https://deepgram.com/promotions/2026-09/flux-tts-promo-terms-and-conditions)排除以 US$200 註冊贈額支付的用量，合格付費消耗至 12/31 23:59 Pacific、每專案最多回饋 US$500。新創卡已局部修正：定價 FAQ 稱註冊贈額無到期日，促銷條款稱 bonus 不過期，但[專案文件](https://developers.deepgram.com/guides/deep-dives/managing-projects)稱免費促銷額度自註冊一年到期；適用關係未解。確認個案效期、台灣付款及自動加值設定後再做預算。
 
+**Flux 價格與方案界線（2026-12-09 局部複核）：**[活動頁](https://deepgram.com/product/text-to-speech-promo)寫 TTS「as low as US$0.015」並在 FAQ 寫 US$0.15，不能把任一數字當成 Flux TTS 報價；[定價表](https://deepgram.com/pricing)的 US$0.015 是 Aura-1 PAYG，Flux PAYG 為 US$0.0450、Growth 為 US$0.0405／千輸入字元。[2026-11-08 快照](https://web.archive.org/web/20261108045030/https://deepgram.com/pricing)的 Flux 兩方案均列 US$0.0450，調價生效日未知。普通 PAYG 免費試用可免卡，但取得本次回饋的合格專案須有有效付款方式；先確認台灣付款、帳戶自動加值與點數失效條件。
+
+**JetBrains 開源授權不含 AI 贈額（2026-12-09）：**[開源計畫](https://www.jetbrains.com/opensource/)讓合格維護者申請免費 All Products Pack，但[授權 FAQ](https://sales.jetbrains.com/hc/en-gb/articles/16544922728466-Is-JetBrains-AI-subscription-included-in-the-All-Products-Pack-or-dotUltimate)明確排除免費開源授權的 AI credits；不能把付費 All Products Pack 附的 AI 點數套用免費授權。[AI Free](https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html)另列每 30 天 3 點，仍有 IDE 版本與服務地區限制；台灣及個案啟用資格先向官方確認。
+
 **Supermemory 申請提醒（2026-12-07，資料卡待修）：**[定價頁](https://supermemory.ai/pricing/)列合格早期新創與學術研究團隊可申請 Scale 免費三個月，含每月 US$600 用量；其[申請表](https://binary.so/eQvzzEk)實際要求公司、募資及營收等資料，未見學術團隊專用欄位。舊卡的 email 申請流程及「無獨立申請頁」不再適合當作現況。[官方文章](https://supermemory.ai/blog/empowering-the-next-generation-of-founders-supermemory-startup-program/)正文列三個月，FAQ 卻列六個月、US$1,000；申請前請向官方確認適用版本、學術路徑、台灣資格及期滿收費。
 
 **Supermemory 帳單上限（2026-12-09）：**[官方定價 FAQ](https://supermemory.ai/pricing/)稱付費方案可設定自動加值購買上限，但它不是總帳單上限；訂閱額度每月重置。優惠到期是否自動收費尚未確認，啟用前先核對帳單及加值設定。
