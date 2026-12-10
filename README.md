@@ -6,6 +6,8 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**開發者試用與付款界線（2026-12-10 局部複核）：**[OVHcloud 亞洲券條款](https://www.ovhcloud.com/asia/public-cloud/free-trial/)要求先存有效付款方式，贈額耗盡後後續用量自動計費；[AI Endpoints 文件](https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-capabilities.md)稱尚無 API 用量上限功能。台灣帳戶券額、付款與停止方式先確認。[Zencoder 試用 FAQ](https://docs.zencoder.ai/faq/refund-policy)稱七日免信用卡，[條款](https://zencoder.ai/legal/terms-of-service)對無付款方式試用列若 Free 可用則期滿降級；另有需付款方式的試用可能自動轉付費，依實際註冊條款確認。Free 與 Trial 的內容訓練授權不同，台灣資格未核。
+
 **學生免費方案的 AI 界線（2026-12-10 局部複核）：**[Notion 一般教育方案](https://www.notion.com/help/notion-for-education)供合格高教師生使用，Free／Plus 的 AI 僅列[有限試用](https://www.notion.com/help/upgrade-or-downgrade-your-plan)；[GitHub 學生專屬入口](https://app.notion.com/githubstudentpack)另列免費額外 AI 回覆，但數量、重置及台灣個案未核，不可當成每月額度。一般入口須學校主信箱，K–12 不適用；付費升級會永久終止該工作區教育資格。
 
 **Canva 教育 AI 額度（2026-12-10 局部複核）：**[現行用量頁](https://www.canva.com/help/ai-access/)列 Education 有 AI allowance，達限後可續用但可能短暫暫停；頁面已不再列舊稱 Free 方案 10 倍及教育成員各自額度。具體功能、額度與台灣個案先問 Canva；文件文字變動的生效時間未明。

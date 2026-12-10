@@ -4852,20 +4852,20 @@
       "review_cadence": "monthly",
       "next_review_at": "2026-12-07T13:08:00+08:00",
       "verification_scope": "2026-11-23 13:08 實讀 Zencoder 定價頁（https://zencoder.support.brightcove.com/getting-started/frequently-asked-questions-zencoder.html），確認 7 天試用期及點數配額說明有效。",
-      "cancellation": "取消、付款方式及自動續費條件未全面核實。",
-      "access_risk": "額度、資格與條款可能變動；未驗證個別帳戶。",
+      "cancellation": "無付款方式的試用未升級時，條款稱若 Free 可用則降回 Free；需付款方式的試用若未取消可能自動轉付費。付費訂閱自動續期；以個案訂單為準。",
+      "access_risk": "條款第4.1節對 Free 帳戶授權內容供模型微調或訓練；Trial 或付費帳戶的模型訓練另須同意。試用結束前先確認資料與帳戶狀態，勿輸入敏感內容；台灣個案未核。",
       "eligibility": {
         "service_availability": "公開定價列Pro試用",
         "account_eligibility": "個案與地區資格未核",
-        "billing_country": "是否需卡、自動扣費及取消未核",
+        "billing_country": "退款 FAQ 稱七日試用免信用卡；個案註冊條件、台灣帳單及付款方式未測。",
         "identity_residency": "台灣資格未核",
-        "terms_restrictions": "試用剩餘點不帶入付費；Free自備金鑰不代表模型免費",
+        "terms_restrictions": "須年滿18歲或居住地成年年齡、供商業用途；原則一人一帳號及一個試用。Free 自備金鑰不代表模型免費；加購點數除另有約定外購買12個月後到期且不退款。",
         "taiwan_note": "台灣帳戶及付款未核"
       },
       "unknowns": [
-        "試用是否在結帳步驟才要求卡片，期滿是否自動扣費",
-        "台灣帳戶與付款方式資格",
-        "trial是否限新客戶或每帳戶一次"
+        "台灣帳戶、試用受理與付款方式資格",
+        "實際註冊時適用的試用付款及轉換條款",
+        "Free 與 Trial 的資料處理及個案適用範圍"
       ],
       "sources": [
         {
@@ -4879,6 +4879,18 @@
           "scope": "本次公開官方來源所列主張",
           "evidence": "試用餘額不轉入付費；Free採BYOK，自備供應商可能收費。",
           "accessed_at": "2026-11-23T13:08:00+08:00"
+        },
+        {
+          "url": "https://docs.zencoder.ai/faq/refund-policy",
+          "scope": "七日試用的信用卡要求",
+          "evidence": "「The 7-day trial is free with no credit card required.」個案註冊未測。",
+          "accessed_at": "2026-12-10T15:11:38+08:00"
+        },
+        {
+          "url": "https://zencoder.ai/legal/terms-of-service",
+          "scope": "不同試用的轉換、資料授權及加購點數",
+          "evidence": "2026-06-15 版 §2.6：無付款方式的 Trial 未升級時若 Free 可用自動降級；需付款方式的 Trial 未取消可能轉付費；§4.1 Free 授權訓練，Trial／Paid 的訓練須 further consent；§2.3 加購點數除另有約定外12個月到期。",
+          "accessed_at": "2026-12-10T15:11:38+08:00"
         }
       ],
       "priority_score": null,
@@ -6108,7 +6120,7 @@
     {
       "id": "ovh-public-cloud-first-project-two-hundred-month",
       "title": "OVHcloud Public Cloud：首個專案US$200試用",
-      "summary": "亞洲試用正文列首個 Public Cloud 專案 US$200、一個月，可折抵 AI Endpoints。試用頁步驟把加付款方式放在試用後的續用情境，FAQ 卻要求開始前設定。AI Endpoints 開通文件明列，沒有付款方式的 Discovery 專案金鑰不能用。額度耗盡後的後續用量會自動扣款，不是免卡 API 或免費硬停；先核對台灣付款與專案券額。",
+      "summary": "亞洲試用正文列首個 Public Cloud 專案 US$200、一個月，Worldwide AI 頁稱可抵 AI Endpoints。亞洲券條款及 FAQ 均要求先存有效付款方式，頁面步驟卻把加付款方式放在試用後續用情境；Discovery 專案金鑰不能使用 AI Endpoints。額度耗盡後的後續用量自動扣款，AI Endpoints 文件另稱尚無用量上限功能；先確認台灣付款、券額與停止方式。",
       "record_type": "opportunity",
       "status": "terms_conflict",
       "verification": "Official",
@@ -6141,7 +6153,7 @@
       "eligibility": {
         "service_availability": "首個Public Cloud專案，額度適用AI Endpoints。",
         "account_eligibility": "之前不得建立 Public Cloud 專案。券限首個專案、效期一個月；亞洲頁寫自建立，英國導向文件寫自啟用。Discovery 空殼不等於可用資源。",
-        "billing_country": "亞洲頁付款方式時點不一致。使用 AI Endpoints 專案金鑰前須設定付款方式；台灣付款及帳單資格未核。",
+        "billing_country": "亞洲券條款與 FAQ 要求先存有效付款方式；使用 AI Endpoints 專案金鑰也須設定付款方式。頁面步驟另有不同說法；台灣付款及帳單資格未核。",
         "identity_residency": "台灣居住與個案資格未核。",
         "terms_restrictions": "額度耗盡後後續用量自動扣款；不得視為免費硬停。",
         "taiwan_note": "Unknown：公開方案不保證台灣帳戶、付款或個別申請資格。"
@@ -6180,9 +6192,15 @@
           "scope": "英國導向的專案指南：分開建立、付款及啟用",
           "evidence": "Discovery「you cannot yet create resources」；「validate a payment method」後「Activate project」；「a £175 free trial credit is applied if you are eligible」。部分帳戶無 Discovery；不可用英國券額或起算替台灣帳戶下結論。",
           "accessed_at": "2026-12-02T16:09:58+08:00"
+        },
+        {
+          "url": "https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-capabilities.md",
+          "scope": "AI Endpoints 的速率與用量上限",
+          "evidence": "「the AI Endpoints platform does not impose any usage limits for API requests, apart from the rate and payload size limiting」；用量上限功能列為考慮中的未來功能。匿名與金鑰速率分列，不證匿名可在台灣作為免卡 API 使用。",
+          "accessed_at": "2026-12-10T15:11:38+08:00"
         }
       ],
-      "cost_note": "擬用 AI Endpoints 專案金鑰須先設定付款方式；額度耗盡後後續用量自動扣款。先查券額、效期、按量費率及停止資源方式。",
+      "cost_note": "亞洲券條款要求帳戶存有效付款方式；AI Endpoints 金鑰須先在專案設定付款方式，額度耗盡後後續用量自動扣款。官方稱尚無 API 用量上限功能；先查券額、費率及停止資源方式。",
       "usable_duration": "試用一個月；亞洲頁稱建立起算，英國導向文件寫啟用起算，以專案券頁確認。未見申請截止。",
       "cancellation": "需另確認資源停止計費及取消條件；勿假設額度耗盡會硬停。",
       "priority_score": 15.3,
