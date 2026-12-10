@@ -6,6 +6,12 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**Qodo 試用與開源方案別混同（2026-12-10 局部複核）：**[定價頁](https://www.qodo.ai/pricing/)稱 14 天免卡試用不限審查，[使用文件](https://docs.qodo.ai/pricing-and-usage.md)卻列每工作區跨所有 repo 每日最多 100 次、00:00 UTC（台北 08:00）重置；實際執行未測，先按較低上限規劃。定價 FAQ 稱程式碼不供訓練，但[一般條款 §4.4](https://www.qodo.ai/terms/)授權使用客戶資料訓練及改善模型，兩者適用關係未明；授權私有 repo 前先向 Qodo 書面確認。[開源方案](https://docs.qodo.ai/open-source-program)是另一入口：公開 GitHub 專案須持續維護，該 repo 或其組織至少一個公開 repo 達 200 星，含基本審查，Rules 等進階功能列付費；台灣個案、限額及與試用的關係未核。
+
+**開源團隊的 CI 與 AI 額度（2026-12-10）：**[GitLab for Open Source](https://about.gitlab.com/solutions/open-source/join/)提供合格專案 Ultimate 及運算分鐘；[文件](https://docs.gitlab.com/subscriptions/community_programs/)列每月 50,000 compute minutes，但計費須套方案專用成本係數，且社群訂閱不含內建 GitLab Credits。申請頁稱目前社群訂閱不能購買 Duo Agent Platform credits，文件另列可使用部分其他類型額度，適用關係未明；不要把 CI 分鐘當成 AI 贈額。GitLab.com 須有自有 Free group、合格公開專案及 OSI 授權，須每年續約；台灣個案、AI 功能及超額費用先問 opensource@gitlab.com。
+
+**工研院課程的時間成本（2026-12-10）：**[商業 AI 培訓 2326100087](https://college.itri.org.tw/Lesson/LessonData/9054C118-1E42-47D1-A293-96C06BD55B9B)列 12/14 截止、共 30 小時，其中 4 小時線上自學須於結訓日前完成；受訓證明須出席達 80% 以上並完成前後測。報名成功後兩次以上無故缺席或臨時取消，可能影響後續參與本計畫免費課程的權益。名額、收件及截止時刻先問 02-2370-1111 分機 303／313。
+
 **非營利語音 AI 的額度界線（2026-12-10）：**[Twilio Impact Access](https://help.twilio.com/articles/360019772314)列通過驗證並升級後，合格組織獲逐產品免費單位，非營利加成包含 Conversation Relay；[一般升級表](https://www.twilio.com/docs/usage/trials)列 Relay 30 單位，另有 Memory 等一般免費單位，不代表都享非營利加成。[2023 條款](https://www.twilio.com/en-us/legal/iap-terms)另稱一次性 US$100 額度，兩者是否併存及 AI 費用能否抵扣未明。[試用支援名單](https://www.twilio.com/docs/usage/trials#supported-countries)列台灣，不保證組織核准。Relay [定價](https://www.twilio.com/en-us/products/conversational-ai/pricing)列每分鐘 US$0.07、語音費另計；免費單位耗盡後啟用自動加值可能扣款，未設自動付款則可能停用。申請前向[官方](https://www.twilio.org/en-us/talk-to-an-expert)確認台灣組織、具體 SKU、升級付款及效期。
 
 **語音工具的身分界線（2026-12-10）：**[ElevenLabs](https://elevenlabs.io/impact)的非營利授權限核准組織，列免費 Pro 12 個月；Impact 首頁另列有無障礙需求的個人、教授及學生，不可把非營利授權的「限組織」擴大成整個計畫拒絕個人。其他入口是否同享 Pro、台灣資格及費用仍須另核。
