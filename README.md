@@ -6,6 +6,16 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**華梵高雄班付款與錄取（2026-12-10 局部複核）：**[現掛招生簡章](https://elite.taiwanjobs.gov.tw/Files/a1f4df31-574d-431f-8959-7f284b5769cd.pdf)列新尖兵計畫生先繳 NT$10,000；通過測驗與口試者的優先錄取依資料完整性（含繳清自付額）及報名順序，自費生則收到錄取通知後才繳費。未錄取或退訓如何退費未列，付款前問 0975-606-662。因個人因素退訓須提前 5 日申請；未到課達 280 小時的 10% 無青年學習獎勵金。自付額補助另須符合結訓及就保等條件。
+
+**工研院資格範圍（2026-12-10 局部複核）：**[2326100087 課頁](https://college.itri.org.tw/Lesson/LessonData/9054C118-1E42-47D1-A293-96C06BD55B9B)列 12/14 截止；既有簡章以服務業相關人才為對象，[計畫 FAQ](https://serv.gcis.nat.gov.tw/AOCAI/contact)另列有志服務業的待業者、應屆畢業生及轉職者，並列本國籍、年滿 18 歲等條件。本班是否適用較廣資格及實際受理先問 02-2370-1111 分機 303／313；FAQ 的證書考試 70 分等要求也應確認。
+
+**Nscale 遷移提醒（2026-12-10 局部複核）：**[模型表](https://docs.nscale.com/docs/ai-services/models)列 12/11 起 Qwen3-Embedding-8B 退出 Serverless，且目前沒有其他 Serverless embedding 模型；先向 helpdesk@nscale.com 確認替代。Mistral 大模型轉專用部署，[文件](https://docs.nscale.com/docs/dedicated-models/deploy-a-model)所述環境部署為 private cloud 組織 beta、需 Ready 環境；個案資格及費用未核。生效時刻及時區未公布。
+
+**資安班早鳥標價（2026-12-10 局部複核）：**[青創學院 12/18 課頁](https://www.niea.org.tw/course/normal/673)要求 12/4 前報名並繳費才享早鳥，12/10 卻仍列 NT$5,525 購物車連結；能否依標價成交未核。[聯盟免費表單](https://docs.google.com/forms/d/e/1FAIpQLSclJ_bXadjO0e6OWJm4SkG0do3PjliL-7e_4FvPcrH_bbCCIQ/viewform)仍停收，付費與免費入口不同；12/11 截止前先向 352@careernet.org.tw 確認席次、票價及替代入口。
+
+**研究與開源工具線索（2026-12-10）：**[Factory for Science](https://factory.com/science)提供研究者及實驗室申請免費 Droid，[開源入口](https://factory.com/oss)則面向開源貢獻者；審核、台灣資格、託管模型額度及期滿費用未核。[一般 Free](https://factory.com/pricing)須自備推論，不能推定兩個申請方案含免費模型用量；先向 [Factory](https://factory.com/contact)確認。
+
 **Sentry 開源贊助的 Seer 改制（2026-12-10 局部複核）：**[官方幫助中心](https://www.sentry.help/en/articles/18300945-seer-pricing-changes-code-review-deprecation-december-8-2026)稱 12/8 起 Sponsored 方案改為每帳期 US$5 Seer 點數、全組織共用且不累積，自動加值預設關閉；啟用後可能自動付款。[開源頁](https://sentry.io/for/open-source/)仍列 5 名活躍貢獻者，個別帳戶適用及遷移須問 support@sentry.io。開源專案須申請並經審核，台灣個案未保證。AI Code Review 另於 12/8 停用，與 Autofix 不同。
 
 **Qodo 試用與開源方案別混同（2026-12-10 局部複核）：**[定價頁](https://www.qodo.ai/pricing/)稱 14 天免卡試用不限審查，[使用文件](https://docs.qodo.ai/pricing-and-usage.md)卻列每工作區跨所有 repo 每日最多 100 次、00:00 UTC（台北 08:00）重置；實際執行未測，先按較低上限規劃。定價 FAQ 稱程式碼不供訓練，但[一般條款 §4.4](https://www.qodo.ai/terms/)授權使用客戶資料訓練及改善模型，兩者適用關係未明；授權私有 repo 前先向 Qodo 書面確認。[開源方案](https://docs.qodo.ai/open-source-program)是另一入口：公開 GitHub 專案須持續維護，該 repo 或其組織至少一個公開 repo 達 200 星，含基本審查，Rules 等進階功能列付費；台灣個案、限額及與試用的關係未核。
