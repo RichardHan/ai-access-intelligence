@@ -6,6 +6,12 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**北市英語接力跑（2026-12-10 局部複核）：**[實施計畫](https://reurl.cc/xeKeE1)的 96 包只屬 AI 口說互動，另兩條影音課程各 12 包；舊卡「全活動 96 包」已更正。影音課程須先看指定影片，登入後可看本月及上月影片，逾期可能影響作答。[教育局名冊](https://www.doe.gov.taipei/News_Content.aspx?n=598EE3B9B4BAC9CD&sms=DDAA880EFAADF5F3&s=7472A783D2FDD6F7)包含國立學校，但不保證活動個案資格；先問學校資訊組或 @cooc。學生帳號可於 12/28 中午前依[公告](https://cooc.tp.edu.tw/news/637)訂閱及作答。
+
+**成大學術 AI 線索（2026-12-10）：**[圖書館](https://www.lib.ncku.edu.tw/news/news_show_ch_news.php?news_id=6200)列 Web of Science Research Assistant 訂至 2026/12/31；[校外連線](https://www.lib.ncku.edu.tw/service/usage/outcampus.php)限成大教職員工生及附醫同仁，須依身分使用校方 VPN。實際模組權限、配額、醫院個案及 2027 續訂先問 em65780@email.ncku.edu.tw；不是免費 API 額度。
+
+**付款及報名界線（2026-12-10）：**[Emergent 用量文件](https://help.emergent.sh/managing-credit-usage)稱餘額歸零暫停並無超額計費，但[一般條款 §4.2](https://app.emergent.sh/terms-of-service)仍稱超限可能另收費；免費帳戶如何適用先問官方，付費訂閱另有自動續期。[淡江黑客松](https://enroll.tku.edu.tw/course.aspx?cid=ASBX1212AI)活動免費、12/11 中午截止，工具帳號費用未列，舊卡「不必先購買」已移除；實際收件及工具先問主辦。
+
 **Postman 免費 AI 額度（2026-12-10 局部複核）：**[現行定價](https://www.postman.com/pricing/)方案卡和比較表均列 Free 每月 100 AI credits，惟[官方 FAQ](https://support.postman.com/api/v2/help_center/en-us/articles/36477089888791.json)仍列每人每月 50，且混列新舊方案；台灣帳戶實際額度先查看帳單用量，不推定衝突已解。[帳務文件](https://learning.postman.com/docs/billing/agent-mode-usage)稱 AI 點數每月重置、不累積，定價表列 Free 的 AI 超額不可用；自帶模型 key 由供應商收費。Context Graph 每月 1,000 次後列每次 US$0.01，Free 如何扣款或擋停未核。
 
 **資安班替代入口（2026-12-10）：**12/18 班的[聯盟活動頁](https://tinai.org.tw/programmes-events-genai-ml-blue-team)除已停收的 Google 表單外另有頁內登記表，列 12/11 截止、聯盟企業成員免費及須收到確認信；實際收件、剩餘名額與適用資格未測，先向 352@careernet.org.tw 確認，勿以表單存在保證報名成功。
