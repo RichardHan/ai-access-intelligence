@@ -6,6 +6,10 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**Postman 免費 AI 額度（2026-12-10 局部複核）：**[現行定價](https://www.postman.com/pricing/)方案卡和比較表均列 Free 每月 100 AI credits，惟[官方 FAQ](https://support.postman.com/api/v2/help_center/en-us/articles/36477089888791.json)仍列每人每月 50，且混列新舊方案；台灣帳戶實際額度先查看帳單用量，不推定衝突已解。[帳務文件](https://learning.postman.com/docs/billing/agent-mode-usage)稱 AI 點數每月重置、不累積，定價表列 Free 的 AI 超額不可用；自帶模型 key 由供應商收費。Context Graph 每月 1,000 次後列每次 US$0.01，Free 如何扣款或擋停未核。
+
+**資安班替代入口（2026-12-10）：**12/18 班的[聯盟活動頁](https://tinai.org.tw/programmes-events-genai-ml-blue-team)除已停收的 Google 表單外另有頁內登記表，列 12/11 截止、聯盟企業成員免費及須收到確認信；實際收件、剩餘名額與適用資格未測，先向 352@careernet.org.tw 確認，勿以表單存在保證報名成功。
+
 **開發者試用與付款界線（2026-12-10 局部複核）：**[OVHcloud 亞洲券條款](https://www.ovhcloud.com/asia/public-cloud/free-trial/)要求先存有效付款方式，贈額耗盡後後續用量自動計費；[AI Endpoints 文件](https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-capabilities.md)稱尚無 API 用量上限功能。台灣帳戶券額、付款與停止方式先確認。[Zencoder 試用 FAQ](https://docs.zencoder.ai/faq/refund-policy)稱七日免信用卡，[條款](https://zencoder.ai/legal/terms-of-service)對無付款方式試用列若 Free 可用則期滿降級；另有需付款方式的試用可能自動轉付費，依實際註冊條款確認。Free 與 Trial 的內容訓練授權不同，台灣資格未核。
 
 **學生免費方案的 AI 界線（2026-12-10 局部複核）：**[Notion 一般教育方案](https://www.notion.com/help/notion-for-education)供合格高教師生使用，Free／Plus 的 AI 僅列[有限試用](https://www.notion.com/help/upgrade-or-downgrade-your-plan)；[GitHub 學生專屬入口](https://app.notion.com/githubstudentpack)另列免費額外 AI 回覆，但數量、重置及台灣個案未核，不可當成每月額度。一般入口須學校主信箱，K–12 不適用；付費升級會永久終止該工作區教育資格。

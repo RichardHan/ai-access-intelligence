@@ -82644,8 +82644,8 @@
     },
     {
       "id": "postman-free-ai-credits-context-graph",
-      "title": "Postman Free：AI credits 官方兩說（100／50 每月），Context Graph 每月 1,000 次查詢",
-      "summary": "Free 方案 US$0、1 位使用者。AI credits 仍兩說且 2026-11-16 重讀並存：方案卡寫「100 AI credits」（卡片說明另寫「100 AI credits per month」「Credits reset monthly and do not roll over」），同頁比較表 Free 欄與頁面 JSON 皆寫「50 / month」，官方 docs 只寫每月依帳單日發放、不累積、僅付費帳號可加購，不裁決數字，規劃用量請取 50／月。自帶 API key 跑 Agent Mode 不消耗 Postman AI credits。Context Graph 擷取與 24 小時刷新免費、API 查詢 1,000 次／月（超出每次 US$0.01）；Automation Flows 25 credits／月。未登入驗證實際發放數；台灣帳號與付款未核。",
+      "title": "Postman Free：定價列每月 100 AI credits，FAQ 仍列 50",
+      "summary": "2026-12-10 局部查核：現行 Free 方案卡及比較表均列每月 100 AI credits，但官方 FAQ 仍列每位使用者每月 50，且同時列新舊方案，適用關係未獲官方釐清。Free 限一人；AI 點數每月重置、不累積，定價表列 Free 不提供 AI 超額計費；自帶 API key 使用 Agent Mode 由模型供應商計費。Context Graph API 每月 1,000 次，定價列超額每次 US$0.01，Free 的實際扣款或擋停方式未核。台灣資格與帳戶實發額度未實測。",
       "record_type": "opportunity",
       "status": "terms_conflict",
       "verification": "Official",
@@ -82676,12 +82676,12 @@
       "announcement_at": null,
       "review_cadence": "biweekly",
       "next_review_at": "2026-12-07T09:00:00+08:00",
-      "verification_scope": "2026-11-23 05:10 實讀 Postman 官方定價頁面（postman.com/pricing）：官網 Free 卡片仍載明 100 AI credits，但功能比較表載明每月 50 Postman AI credits，官方條款衝突持續存在；維持 terms_conflict 追蹤。",
-      "usable_duration": "AI credits 每月重置、不累積（數量兩說）；Context Graph 查詢每月 1,000 次。",
-      "cancellation": "免費方案無訂閱；Free 不提供 AI PAYG 超額，不會自動扣款。",
-      "access_risk": "AI credits 數量官方自相矛盾（方案卡 100 vs 比較表 50），規劃用量請以 50／月估計；Context Graph 超出後每次 US$0.01，需帳單管理員開啟 pay-as-you-go 才可能產生費用（Free 不提供 AI PAYG）。未確認台灣帳號與資料地區；Agent Mode 的資料處理與保留條款未核。",
+      "verification_scope": "2026-11-23 05:10 局部核對定價頁；2026-12-10 另局部核對 Free AI 額度、方案世代及帳務，未核所有欄位、實際帳戶、台灣資格或 Context Graph 超額方式。舊的同頁 100／50 已不再出現，但官方 FAQ 另列 50，衝突仍待釐清。",
+      "usable_duration": "AI credits 每月重置、不累積；Context Graph 查詢每月 1,000 次。",
+      "cancellation": "現行定價表列 Free 不提供 AI 按量超額；未啟用 AI 按量計費時 Agent Mode 在額度用盡後暫停至重置。其他產品的費用須另核。",
+      "access_risk": "現行定價表列 Free 每月 100 AI credits，官方 FAQ 仍列每人每月 50，應在帳戶內核對實發；Free AI 超額標示不可用。Context Graph 超過每月 1,000 次的定價列每次 US$0.01，但 Free 實際扣款或擋停方式未核；自帶 API key 由供應商另計費。台灣帳號與資料地區未核。",
       "eligibility": {
-        "service_availability": "Free 方案為全球自助註冊；頁面未列國家清單，資料地區 EU-only 僅 Enterprise 提供。",
+        "service_availability": "現行 Free 定價頁提供自助註冊入口；未列台灣資格，未實測註冊。",
         "account_eligibility": "個人帳號即可使用 Free；1 位使用者，未列學籍或企業條件。",
         "billing_country": "US$0；Context Graph 超額每次 US$0.01，付款方式與稅費未核。",
         "identity_residency": "頁面未列居住或國籍條件。",
@@ -82689,29 +82689,42 @@
         "taiwan_note": "Unknown：頁面未列台灣或地區限制；未註冊實測。"
       },
       "unknowns": [
-        "Free 方案實際發放的 AI credits 是 100 或 50／月（pricing 頁兩處仍在，docs 不裁決）",
+        "現行 Free 定價列 100／月、FAQ 列 50／人／月；實際帳戶額度及 FAQ 適用方案未核",
+        "Context Graph 超額對 Free 帳戶如何收費或擋停、Free 實際重置日期",
         "Agent Mode 的資料處理與保留條款",
         "台灣帳號與付款方式"
       ],
       "sources": [
         {
           "url": "https://www.postman.com/pricing/",
-          "scope": "Free 方案卡 100 vs 比較表 50／month、Context Graph 與其他額度（2026-11-11 重讀）",
-          "evidence": "2026-11-23 05:10 實讀確認：Postman 官網 Free 卡片寫 100 AI credits，定價比較表寫 50 credits/mo，官方文宣與條款衝突持續存在。",
-          "accessed_at": "2026-11-23T05:15:00+08:00"
+          "scope": "現行 Free AI 額度與 Context Graph 定價；保留較早同頁衝突紀錄",
+          "evidence": "2026-12-10 16:09 Asia/Taipei 實讀及瀏覽器核對：Free 方案卡列「100 AI credits」，比較表列「100 / month」，AI overages 標示 Unavailable；Context Graph API 列「1,000 / month, then $0.01 / query」。2026-11-23 較早紀錄：同頁方案卡 100、比較表 50。",
+          "accessed_at": "2026-12-10T16:09:42+08:00"
         },
         {
           "url": "https://learning.postman.com/docs/billing/agent-mode-usage",
-          "scope": "AI credits 發放與重置、只有付費帳號可加購、自帶 API key 不計 credits",
-          "evidence": "2026-11-23 05:10 實讀確認：Postman 官網 Free 卡片寫 100 AI credits，定價比較表寫 50 credits/mo，官方文宣與條款衝突持續存在。",
-          "accessed_at": "2026-11-23T05:15:00+08:00"
+          "scope": "AI credits 重置、付費帳號超額及自帶 API key 計費",
+          "evidence": "2026-12-10 實讀：每位使用者每月有額度，Enterprise 共用；AI credits 依帳單日每月重置且不累積，只有付費帳號可購額外點數，PAYG 預設關閉，未啟用時 Agent Mode 暫停；自帶 key 由供應商計費。",
+          "accessed_at": "2026-12-10T16:09:42+08:00"
+        },
+        {
+          "url": "https://support.postman.com/api/v2/help_center/en-us/articles/36477089888791.json",
+          "scope": "官方 FAQ 的不同額度與加購說法",
+          "evidence": "2026-12-10 實讀：FAQ 的 Free 列「50 per user/month」，同表並列 Solo、Team、Basic、Professional；正文另稱 Free 可購 AI add-on。與現行定價及文件並存，不能單憑舊方案存在就認定整份 FAQ 僅適用舊版。",
+          "accessed_at": "2026-12-10T16:14:25+08:00"
+        },
+        {
+          "url": "https://learning.postman.com/docs/billing/about-plans/",
+          "scope": "2026 年 3 月方案更替及舊方案保留",
+          "evidence": "2026-12-10 實讀：方案於 2026 年 3 月改版，舊方案可持續使用至續約；新 Free 限一人且不可建立團隊。文件未逐一裁決 FAQ 的 Free 額度。",
+          "accessed_at": "2026-12-10T16:14:25+08:00"
         }
       ],
       "effort_basis": "分析者估計：註冊 Postman 帳號；未含實際使用 Agent Mode。",
       "priority_score": 17.9,
       "priority_tier": "B",
       "priority_note": "官方來源·官方條款有差異·免費·台灣未標記·≤15分鐘",
-      "quota_details": "Free：AI credits 兩說（方案卡「100 AI credits」、比較表「50 / month」，官方未同步）；官方 docs 只說每月依帳單日發放、不累積，不列各方案數字。Context Graph 擷取與每 24 小時刷新免費；Context Graph API 查詢 1,000 次／月（超出每次 US$0.01）。Automation Flows 25 credits／月；Postman API 呼叫 10,000 次／月；API 監控 1,000 requests；整合最多 5 個；Free 共 1 位使用者。Free 的 AI 超額欄為「—」且 docs 稱只有付費帳號可加購，額度用完 Agent Mode 暫停到下次重置。"
+      "quota_details": "現行定價頁 Free 方案卡與比較表均列每月 100 AI credits；官方 FAQ 仍列每位使用者每月 50，且混列新舊方案，個案及適用關係待確認。Free 限 1 人；AI credits 每月重置、不累積，定價表標示 Free AI 超額不可用。自帶 API key 由模型供應商計費。Context Graph 擷取及每 24 小時刷新免費，API 查詢每月 1,000 次後定價每次 US$0.01，Free 超額處理未核。Automation Flows 25 credits／月；Postman API 10,000 次／月；API 監控 1,000 requests；整合最多 5 個。"
     },
     {
       "id": "amazon-polly-free-tier-monthly-characters",
