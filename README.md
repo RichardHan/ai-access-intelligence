@@ -6,6 +6,8 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**Sentry 開源贊助的 Seer 改制（2026-12-10 局部複核）：**[官方幫助中心](https://www.sentry.help/en/articles/18300945-seer-pricing-changes-code-review-deprecation-december-8-2026)稱 12/8 起 Sponsored 方案改為每帳期 US$5 Seer 點數、全組織共用且不累積，自動加值預設關閉；啟用後可能自動付款。[開源頁](https://sentry.io/for/open-source/)仍列 5 名活躍貢獻者，個別帳戶適用及遷移須問 support@sentry.io。開源專案須申請並經審核，台灣個案未保證。AI Code Review 另於 12/8 停用，與 Autofix 不同。
+
 **Qodo 試用與開源方案別混同（2026-12-10 局部複核）：**[定價頁](https://www.qodo.ai/pricing/)稱 14 天免卡試用不限審查，[使用文件](https://docs.qodo.ai/pricing-and-usage.md)卻列每工作區跨所有 repo 每日最多 100 次、00:00 UTC（台北 08:00）重置；實際執行未測，先按較低上限規劃。定價 FAQ 稱程式碼不供訓練，但[一般條款 §4.4](https://www.qodo.ai/terms/)授權使用客戶資料訓練及改善模型，兩者適用關係未明；授權私有 repo 前先向 Qodo 書面確認。[開源方案](https://docs.qodo.ai/open-source-program)是另一入口：公開 GitHub 專案須持續維護，該 repo 或其組織至少一個公開 repo 達 200 星，含基本審查，Rules 等進階功能列付費；台灣個案、限額及與試用的關係未核。
 
 **開源團隊的 CI 與 AI 額度（2026-12-10）：**[GitLab for Open Source](https://about.gitlab.com/solutions/open-source/join/)提供合格專案 Ultimate 及運算分鐘；[文件](https://docs.gitlab.com/subscriptions/community_programs/)列每月 50,000 compute minutes，但計費須套方案專用成本係數，且社群訂閱不含內建 GitLab Credits。申請頁稱目前社群訂閱不能購買 Duo Agent Platform credits，文件另列可使用部分其他類型額度，適用關係未明；不要把 CI 分鐘當成 AI 贈額。GitLab.com 須有自有 Free group、合格公開專案及 OSI 授權，須每年續約；台灣個案、AI 功能及超額費用先問 opensource@gitlab.com。

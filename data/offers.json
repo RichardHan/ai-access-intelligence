@@ -87884,8 +87884,8 @@
       "id": "sentry-for-good-sponsored-nonprofit-oss",
       "record_type": "opportunity",
       "legal_status": "not_verified",
-      "title": "Sentry for Good：開源／非營利贊助列 Seer 5 席，12/8 改制後額度待核",
-      "summary": "Sentry 公益贊助方案：登記有案的 501(c)(3) 非營利組織與開源專案可申請贊助帳號，額度含每月 5M errors、5,000GB logs、5,000GB metrics、1B spans、100K replays、500 cron／25 uptime monitors、3K 連續 profiling 小時，以及「5 Seer active contributor seats」；師生教學用途另有較小額度（50K errors、1 席 Seer）。贊助為裁量制、免費，但非營利路徑逐字要求美國 501(c)(3) 身分；營利組織（含 B-Corp 與社會企業）明文不符。",
+      "title": "Sentry 公益贊助：Seer 改為每期 US$5 點數，開源頁仍列舊席次",
+      "summary": "Sentry 公益贊助接受開源專案與符合資格的非營利組織申請，須經審核。官方幫助中心稱 2026-12-08 起 Sponsored 方案改為全組織共用 Seer 每帳期 US$5 點數，不累積；開源頁仍列 5 名活躍貢獻者，與新制並存，個案請先確認。非營利頁列 501(c)(3)，台灣組織是否核准未知。",
       "categories": [
         "FREE",
         "QUALIFICATION",
@@ -87905,10 +87905,10 @@
       "usage_type": "Observability sponsorship",
       "quota_classification": "HIGH BUT LIMITED",
       "limited_confirmed": true,
-      "quota_details": "贊助帳號（非營利／開源）：每月 5M errors、5,000GB logs、5,000GB metrics、1B spans、100K replays、500 cron monitors、25 uptime monitors、3K 連續 profile 小時、5 Seer active contributor seats。教學用途：50K errors、5GB logs、1 席 Seer。",
+      "quota_details": "贊助帳號（非營利／開源）：每月 5M errors、5,000GB logs、5,000GB metrics、1B spans、100K replays、500 cron monitors、25 uptime monitors、3K 連續 profile 小時。Seer：官方幫助中心列 Sponsored 每帳期 US$5 組織共用、不累積；開源頁仍列 5 名活躍貢獻者，個案適用待核。教學贊助的其他條件另核。",
       "setup_cost_usd": 0,
       "recurring_cost_usd": 0,
-      "cost_note": "贊助基本方案不另收費。一般監測的超額預算和 Seer 帳務分開，不要把原監測預算當成 Seer 錢包，也不要預先假設贊助超額免費。",
+      "cost_note": "贊助基本方案不另收費。幫助中心稱 Seer 自動加值預設關閉；啟用後餘額達門檻會自動購買點數。Seer 費用與一般監測 PAYG 預算分開；贊助帳戶的個別設定及超額費用先確認。",
       "benefit_cost_ratio": null,
       "effort_minutes_max": 60,
       "effort_basis": "需提出組織登記或專案證明並經審核，時間依補件而定。",
@@ -87917,7 +87917,7 @@
       "valuation_scenario": null,
       "cancellation": "贊助為裁量制，Sentry 保留隨時終止或拒絕帳號的權利。",
       "usable_duration": "開源贊助頁標示 No term limit，仍為裁量制且可終止；非營利路徑未另列期限。",
-      "access_risk": "非營利贊助要求 501(c)(3)；開源路徑可從專案入口申請，須以 Apache、MIT 等友善授權公開。開源與教學頁未列國別門檻，不保證台灣個案通過。12/8 後先核對贊助組織的 Seer Wallet 及收費開關。",
+      "access_risk": "非營利贊助頁列 501(c)(3)；開源路徑須以 Apache、MIT 等友善授權公開，台灣個案仍須審核。Seer 新制已列 Sponsored，但開源專頁仍列 5 席；使用前核帳戶內點數、遷移與自動加值設定。官方稱 12/8 停用 AI Code Review，勿與 Autofix 混同。",
       "eligibility": {
         "service_availability": "Sentry 雲端 SaaS。",
         "account_eligibility": "非營利須為登記 501(c)(3)；開源專案與教學用途可另行申請；營利組織（含 B-Corp／社會企業）明文不符。",
@@ -87928,28 +87928,34 @@
       },
       "unknowns": [
         "台灣登記之非營利組織是否被視為 501(c)(3) 同等（官方未寫）",
-        "12/8 一般 Seer 改制後，贊助席次是否沿用或換點、換算量、週期、功能及超額收費未核。",
+        "Sponsored 帳戶實際遷移、開源頁 5 席與每期 US$5 點數的適用關係，以及個別帳單與台灣資格待向 Sentry 確認。",
         "非營利及教學贊助期限與續期條件未核。"
       ],
-      "verification_scope": "2026-12-03 台北時間局部複核。對照贊助總頁、開源申請入口與一般方案帳務；未核贊助帳戶改制後的點數、功能或個別帳單。",
+      "verification_scope": "2026-12-10 台北時間局部複核開源贊助頁、公益贊助頁及 Seer 改制與帳務；未登入確認個別遷移、台灣資格或其他欄位，整筆 verified_at 保留。",
       "sources": [
         {
           "url": "https://sentry.io/for/good/",
           "scope": "贊助額度、501(c)(3) 要求與裁量制",
-          "evidence": "2026-11-10 07:20 實讀：「Registered 501c3 organizations can qualify for a sponsored account.」「Sponsored accounts for non-profits and open source organizations get 5M errors, 5,000GB logs, 5,000GB application metrics, 1B spans, 100K replays, 500 cron monitors, 25 uptime monitors, 3K continuous … 5 Seer active contributor seats.」「Probably, but sponsorships are provided at our discretion」「If I'm a social enterprise or a B-Corp do I qualify for this? No」",
-          "accessed_at": "2026-11-10T07:20:00+08:00"
+          "evidence": "2026-11-10 07:20 實讀：「Registered 501c3 organizations can qualify for a sponsored account.」「Sponsored accounts for non-profits and open source organizations get 5M errors, 5,000GB logs, 5,000GB application metrics, 1B spans, 100K replays, 500 cron monitors, 25 uptime monitors, 3K continuous … 5 Seer active contributor seats.」「Probably, but sponsorships are provided at our discretion」「If I'm a social enterprise or a B-Corp do I qualify for this? No」 2026-12-10 原始 HTML 實讀：公益及開源贊助列「Seer. $5 in credits per month」；文字替代頁僅標題，未含方案表。",
+          "accessed_at": "2026-12-10T11:10:07+08:00"
         },
         {
           "url": "https://sentry.io/for/open-source/",
           "scope": "開源贊助資格、Seer 席次及期限",
-          "evidence": "「Apply for a free Sentry account for your open source project」；須以 Apache 或 MIT 等友善授權發布。專頁仍列「Seer for 5 active contributors」「No term limit」，未載改制後換算或收費。",
-          "accessed_at": "2026-12-03T10:08:40+08:00"
+          "evidence": "2026-12-10 實讀：「Apply for a free Sentry account for your open source project」、Apache 或 MIT 等友善授權；仍列「Seer for 5 active contributors」「No term limit」，與幫助中心 Sponsored 每期點數新制並存。",
+          "accessed_at": "2026-12-10T11:10:07+08:00"
         },
         {
           "url": "https://docs.sentry.io/pricing/quotas/manage-seer-budget/",
           "scope": "一般 Team／Business 加購的 Seer 帳務公告",
           "evidence": "「Seer is only available when added to an existing Team or Business plan. On December 8, 2026, Seer moves from active-contributor pricing to usage-based credits.」改由 Seer Wallet 加值、設每日上限及開關；沒有交代贊助帳戶，也未列公告日期、生效時刻或時區。",
           "accessed_at": "2026-12-03T10:08:56+08:00"
+        },
+        {
+          "url": "https://www.sentry.help/en/articles/18300945-seer-pricing-changes-code-review-deprecation-december-8-2026",
+          "scope": "Sponsored 改制生效日期、組織點數及自動加值",
+          "evidence": "2026-12-10 實讀：「Starting December 8, 2026」「Every Sponsored, Team or Business plan comes with $5 of free credit, refreshing monthly」；每帳期重置不累積、全組織共用，自動加值預設關閉，啟用後自動購買；另稱 AI Code Review 12/8 停用。未列生效時刻或時區。",
+          "accessed_at": "2026-12-10T11:10:07+08:00"
         }
       ],
       "verified_at": "2026-12-03T10:08:56+08:00",
