@@ -6,6 +6,10 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**學生免費方案的 AI 界線（2026-12-10 局部複核）：**[Notion 一般教育方案](https://www.notion.com/help/notion-for-education)供合格高教師生使用，Free／Plus 的 AI 僅列[有限試用](https://www.notion.com/help/upgrade-or-downgrade-your-plan)；[GitHub 學生專屬入口](https://app.notion.com/githubstudentpack)另列免費額外 AI 回覆，但數量、重置及台灣個案未核，不可當成每月額度。一般入口須學校主信箱，K–12 不適用；付費升級會永久終止該工作區教育資格。
+
+**Canva 教育 AI 額度（2026-12-10 局部複核）：**[現行用量頁](https://www.canva.com/help/ai-access/)列 Education 有 AI allowance，達限後可續用但可能短暫暫停；頁面已不再列舊稱 Free 方案 10 倍及教育成員各自額度。具體功能、額度與台灣個案先問 Canva；文件文字變動的生效時間未明。
+
 **Google 教學額度的模型界線（2026-12-10 局部複核）：**台灣合格高教教師可為課程申請，學生須透過教師；[兌換免信用卡](https://support.google.com/google-cloud-higher-ed/answer/10322773?hl=en)不代表所有模型免費。[Cloud Billing](https://docs.cloud.google.com/billing/docs/how-to/edu-grants)明列僅抵合格第一方服務，Vertex AI 第三方合作模型服務（如 Claude）及 Marketplace 另計至付款方式。第一方 Gemini 的具體 SKU、台灣付款與額度到期日先向 CloudEduGrants@google.com 確認。
 
 **Together 研究贈額的付款與組織（2026-12-10 局部複核）：**[研究補助](https://www.together.ai/research-credits-program-request)限課外學生研究、邀請制；[一般帳務](https://docs.together.ai/docs/billing-credits)要求新組織首購 US$15，免費點數不計入，首購前不能建立 API key；客服仍寫 US$5。研究案是否豁免或提供已付費組織未核。[組織文件](https://docs.together.ai/docs/organizations.md)稱唯一成員的帳單擁有者接受他組織邀請會刪除原組織，且須先無欠款及預付餘額；先確認帳單歸屬與資料，不要假設邀請不影響原帳戶。
