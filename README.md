@@ -6,6 +6,12 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**Google 教學額度的模型界線（2026-12-10 局部複核）：**台灣合格高教教師可為課程申請，學生須透過教師；[兌換免信用卡](https://support.google.com/google-cloud-higher-ed/answer/10322773?hl=en)不代表所有模型免費。[Cloud Billing](https://docs.cloud.google.com/billing/docs/how-to/edu-grants)明列僅抵合格第一方服務，Vertex AI 第三方合作模型服務（如 Claude）及 Marketplace 另計至付款方式。第一方 Gemini 的具體 SKU、台灣付款與額度到期日先向 CloudEduGrants@google.com 確認。
+
+**Together 研究贈額的付款與組織（2026-12-10 局部複核）：**[研究補助](https://www.together.ai/research-credits-program-request)限課外學生研究、邀請制；[一般帳務](https://docs.together.ai/docs/billing-credits)要求新組織首購 US$15，免費點數不計入，首購前不能建立 API key；客服仍寫 US$5。研究案是否豁免或提供已付費組織未核。[組織文件](https://docs.together.ai/docs/organizations.md)稱唯一成員的帳單擁有者接受他組織邀請會刪除原組織，且須先無欠款及預付餘額；先確認帳單歸屬與資料，不要假設邀請不影響原帳戶。
+
+**音訊分軌及板橋班（2026-12-10 局部複核）：**[Vocal Separator](https://vocalseparator.com/pricing)現列 US$9.99／90 分鐘，現行 Dodo 包確認付款後 366 天有效；[條款](https://vocalseparator.com/terms)的 12 個月是舊 Waffo／Creem 訂單。畫面有購買按鈕，不保證台灣可結帳。華梵板橋班[新簡章](https://elite.taiwanjobs.gov.tw/Files/79123ad8-f5e1-41a3-a13a-d73c4814ec05.pdf)列 12/16 截止、計畫生先付 NT$10,000；收件信箱與先前校方頁不同，寄個資前先向 0905-948-478 確認。
+
 **華梵高雄班付款與錄取（2026-12-10 局部複核）：**[現掛招生簡章](https://elite.taiwanjobs.gov.tw/Files/a1f4df31-574d-431f-8959-7f284b5769cd.pdf)列新尖兵計畫生先繳 NT$10,000；通過測驗與口試者的優先錄取依資料完整性（含繳清自付額）及報名順序，自費生則收到錄取通知後才繳費。未錄取或退訓如何退費未列，付款前問 0975-606-662。因個人因素退訓須提前 5 日申請；未到課達 280 小時的 10% 無青年學習獎勵金。自付額補助另須符合結訓及就保等條件。
 
 **工研院資格範圍（2026-12-10 局部複核）：**[2326100087 課頁](https://college.itri.org.tw/Lesson/LessonData/9054C118-1E42-47D1-A293-96C06BD55B9B)列 12/14 截止；既有簡章以服務業相關人才為對象，[計畫 FAQ](https://serv.gcis.nat.gov.tw/AOCAI/contact)另列有志服務業的待業者、應屆畢業生及轉職者，並列本國籍、年滿 18 歲等條件。本班是否適用較廣資格及實際受理先問 02-2370-1111 分機 303／313；FAQ 的證書考試 70 分等要求也應確認。

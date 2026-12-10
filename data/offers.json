@@ -38587,7 +38587,7 @@
       "valuation_scenario": null,
       "cancellation": null,
       "usable_duration": null,
-      "access_risk": "資格、容量及政策可能改變",
+      "access_risk": "一般新組織的免費點數不抵 US$15 首購門檻；研究案是否豁免或提供既有組織未核。接受組織邀請可能影響原組織；自動加值可反覆扣款，零餘額停用也因計量延遲不保證精確費用上限。",
       "verified_at": "2026-12-01T08:07:19+08:00",
       "discovered_at": "2026-10-24T00:08:00+08:00",
       "announcement_at": null,
@@ -38610,7 +38610,7 @@
         "台灣學生帳戶與付款",
         "詳細帳務文件與客服 FAQ 的首購口徑在不同帳戶是否一致"
       ],
-      "verification_scope": "2026-12-01 台北時間局部複核。核對研究邀請範圍、一般首購與客服金鑰門檻差異、組織合併計費與專案權限。未核發放方式、個案豁免、送件及台灣資格或付款。",
+      "verification_scope": "2026-12-10 台北時間局部重讀研究頁、一般帳務、客服及組織與支出控制文件；研究案豁免、帳單歸屬、送件與台灣個案未核，保留原整筆核實時間。",
       "sources": [
         {
           "url": "https://www.together.ai/research-credits-program-request",
@@ -38648,14 +38648,21 @@
         {
           "url": "https://docs.together.ai/docs/organizations.md",
           "scope": "組織合併帳務與成員邀請",
-          "evidence": "「Admins in paid tier organizations can invite members by email.」「Individual members are not billed separately.」不等於研究補助發放規則。",
-          "accessed_time_range": "2026-12-01T08:07:02+08:00–2026-12-01T08:07:19+08:00"
+          "evidence": "2026-12-10：付費組織管理員可邀成員，帳務由組織合併。文件稱一次只能屬於一個組織；若原帳單擁有者是唯一成員，接受邀請會刪除原組織，且須先無欠款及預付餘額。研究計畫是否提供組織未核。較早紀錄：Individual members are not billed separately。",
+          "accessed_time_range": "2026-12-01T08:07:02+08:00–2026-12-01T08:07:19+08:00",
+          "accessed_at": "2026-12-10T13:09:22+08:00"
         },
         {
           "url": "https://docs.together.ai/docs/roles-permissions.md",
           "scope": "專案金鑰權限",
           "evidence": "Project permissions 表列 admin 和 editor 均可 Create API keys；外部協作者為 beta，無法進入組織帳務。並非研究專案的承諾。",
           "accessed_time_range": "2026-12-01T08:07:02+08:00–2026-12-01T08:07:19+08:00"
+        },
+        {
+          "url": "https://docs.together.ai/docs/billing-spend-controls.md",
+          "scope": "預付帳戶零餘額停用、自動加值與計量延遲",
+          "evidence": "「Metering has a short delay」「The cut-off does not guarantee an exact spending cap」；auto-recharge 可持續購買，通知不會停止用量。研究補助個案是否適用未核。",
+          "accessed_at": "2026-12-10T13:09:22+08:00"
         }
       ],
       "record_type": "opportunity",
@@ -63970,6 +63977,7 @@
         "education"
       ],
       "setup_cost_usd": 0,
+      "setup_cost_basis": "教育額度兌換免卡；僅抵合格第一方服務，Vertex AI 的第三方合作模型服務（如 Claude）及 Marketplace 費用另計。",
       "recurring_cost_usd": 0,
       "effort_minutes_max": null,
       "effort_basis": "分析者估計；不含教師申請審核或課程設定",
@@ -63986,8 +63994,8 @@
       "savings_usd": null,
       "valuation_scenario": null,
       "cancellation": "無需信用卡；credits用罄後VM停止，儲存及磁碟保留30日後移除；未見訂閱自動續費",
-      "usable_duration": "須於課程開始後16週內兌換；方案FAQ稱有效至課程開始日起12個月，Cloud Billing文件稱兌換日起一年，兩者衝突，以個別優惠券及帳單顯示為準。",
-      "access_risk": "僅 faculty 可申請；學生須由授課教師申請並以學校信箱驗證。額度由 Google 裁量，不得用於課程基礎設施、商業或個人用途。GPU 預設未啟用。",
+      "usable_duration": "申請頁稱核准後至課程開始後16週可兌換、至課程開始日起最多一年；Cloud Billing文件稱兌換日起一年，條款稱券面日期，三說未解，先核券面及帳單。",
+      "access_risk": "僅 faculty 可申請；學生須由授課教師申請並以學校信箱驗證。額度限合格的第一方服務，Vertex AI 第三方合作模型服務及 Marketplace 另計至付款方式。額度由 Google 裁量，不得用於課程基礎設施、商業或個人用途。GPU 預設未啟用。",
       "verified_at": "2026-11-17T03:36:10+08:00",
       "discovered_at": "2026-10-25T14:45:00+08:00",
       "announcement_at": null,
@@ -63995,19 +64003,19 @@
       "review_cadence": "monthly",
       "next_review_at": "2026-12-17T09:00:00+08:00",
       "priority": "watch",
-      "verification_scope": "2026-11-17 03:12–03:16（Asia/Taipei）重讀教學額度申請頁、合格國家頁、額度 FAQ、方案 FAQ、條款與 Cloud Billing edu-grants：faculty US$100、學生最高 US$50、兌換免信用卡、台灣仍在國家清單。一年效期起算日三份官方文件仍不一致，不任選。未申請。",
+      "verification_scope": "2026-12-10 局部重讀申請頁、台灣資格、兌換 FAQ 與 Cloud Billing：確認免卡兌換、第一方服務限制及第三方模型另計；未申請、核 Gemini 個別 SKU、台灣付款或整筆其他欄位，保留原整筆核實時間。",
       "eligibility": {
-        "service_availability": "Google Cloud課程教學/學習額度，可用於多數GCP產品；GPU預設未開啟且需申請、配額依供應；非保證的AI/GPU專用福利。",
+        "service_availability": "Google Cloud課程教學／學習額度，限合格第一方服務；Vertex AI 第三方合作模型服務及 Marketplace 不可抵。GPU預設未開啟且需申請、配額依供應；非保證的AI/GPU專用福利。",
         "account_eligibility": "申請頁寫 Eligibility is limited to faculty only。學生須請授課教師申請。機構須授予學位且非營利；教師須正在教合格課程，學生須正在修該課。",
-        "billing_country": "兌換此instrumentless教育credits免信用卡/付款資料；不是一般Cloud Free Trial。",
+        "billing_country": "兌換教育 credits 免信用卡，不是一般 Cloud Free Trial；第三方模型服務及 Marketplace 費用另計至付款方式，台灣個案付款及啟用方式未核。",
         "identity_residency": "官方Teaching & Learning合格國家清單明列Taiwan；學籍/教師職務、學校與課程仍須核實。",
-        "terms_restrictions": "僅供教育機構及課程技能培養，不得個人或商業用途、轉讓、出售或挖礦；不得支付課程基礎設施；額度由Google裁量，GPU/CPU及其他配額可能受限。",
+        "terms_restrictions": "僅供教育機構及課程技能培養，不得個人或商業用途、轉讓、出售或挖礦；不得支付課程基礎設施；僅抵合格第一方服務，第三方 Marketplace 與 Vertex AI 合作模型服務另計。額度由Google裁量，GPU/CPU及其他配額可能受限。",
         "taiwan_note": "Yes：合格國家清單逐字含 Taiwan。仍須符合教師或在學、以及學位授予且非營利的機構條件，不是所有台灣使用者都能申請。"
       },
       "unknowns": [
         "一年效期起算日：方案 FAQ 為課程開始日後 12 個月，Cloud Billing 文件為兌換後一年，條款為券面日期，三說未解",
         "特定台灣學校與課程是否核准、實際核發額度",
-        "GPU 與特定 AI SKU 能否啟用及配額",
+        "GPU 與特定 AI SKU（含第一方 Gemini）能否啟用、是否符合抵用資格及配額",
         "適用台灣法律或監管結論未查核"
       ],
       "sources": [
@@ -64050,6 +64058,12 @@
           "scope": "Cloud Billing 對一年效期的第三種寫法",
           "evidence": "2026-11-17 實讀（頁面 Last updated 2026-11-10 UTC）：教師與學生兩段都寫「Your credits are valid for one year after you redeem them.」與方案 FAQ 的課程開始日起算不同。 較早紀錄：文件標示2026-10-26 UTC更新，faculty及student額度稱兌換後一年有效；與方案FAQ的課程開始日起12個月不同。學生須驗證學校email，各課程獨立Cloud Billing account。",
           "accessed_at": "2026-11-17T03:36:10+08:00"
+        },
+        {
+          "url": "https://docs.cloud.google.com/billing/docs/how-to/edu-grants.md.txt",
+          "scope": "合格服務、第三方模型另計及效期",
+          "evidence": "2026-12-10 實讀：「Education credits apply only to eligible first-party Google Cloud services」；第三方 Marketplace 與 Vertex AI partner models（如 Claude）不可抵，費用另計至付款方式。教師與學生均稱「Your credits are valid for one year after you redeem them.」與方案 FAQ 課程開始日起算不同。",
+          "accessed_at": "2026-12-10T13:13:50+08:00"
         }
       ],
       "record_type": "opportunity",
@@ -81691,7 +81705,7 @@
       ],
       "setup_cost_usd": 0,
       "recurring_cost_usd": 0,
-      "cost_note": "免費雲端免卡。定價仍寫雲端點數不可用；公開商品目錄改為未暫停，列 US$9.99／90 分鐘、Dodo。11/11 條款列一次付款含稅、12 個月效期、不續訂，付款商卻列 Waffo Pancake 或 Creem。未核實際可購，不預算此包。",
+      "cost_note": "免費雲端免卡。2026-12-10 定價列一次 US$9.99／90 分鐘；現行包經 Dodo，確認付款後 366 天到期、不續訂。舊 Waffo Pancake／Creem 訂單條款列 12 個月。實際結帳、台灣付款與最終金額未核。",
       "effort_minutes_max": 2,
       "effort_basis": "分析者估計：瀏覽器上傳音檔即可，無需註冊",
       "taiwan": "Unknown",
@@ -81706,17 +81720,17 @@
       "valuation_scenario": null,
       "usable_duration": "每日 00:00 UTC 重置；結果須在完成後 55 分鐘內下載；無活動截止日。",
       "cancellation": "付費包一次付款，無續訂。整包未使用可於購買後七日內申請全額退款，須先結清活躍或保留中的工作。已用過的方案或交付爭議由客服審查。",
-      "access_risk": "定價與商品目錄的付費可用性、目錄與條款的付款商不一致；不得視為恢復結帳。免費雲端容量或網路保護可能先於每日額度擋住新工作，55 分鐘是下載期限；不想上傳可另用本機雙軌，不是雲端四軌的替代。",
+      "access_risk": "2026-12-10 定價頁可見購買按鈕，不代表結帳成功；現行與舊訂單的付款商及效期不同。免費雲端容量或網路保護可能先於每日額度擋住新工作，55 分鐘是下載期限；不想上傳可另用本機雙軌，不是雲端四軌的替代。",
       "eligibility": {
         "service_availability": "瀏覽器工具（vocalseparator.com），免帳號。",
-        "account_eligibility": "免費雲端免帳號。付費用量須以結帳信箱完成帳戶驗證。",
+        "account_eligibility": "免費雲端免帳號。現行付費包的訪客結帳是否可用依結帳狀態；若使用 Google 登入，須以付款帳號查看分鐘。",
         "billing_country": "免費使用不需付款資料。",
         "identity_residency": "頁面未列居住或國籍條件。",
         "terms_restrictions": "僅上傳有權處理的音檔。業者稱上傳檔案不用於訓練自家模型；處理商各自的訓練承諾待查。",
         "taiwan_note": "Unknown：頁面未列台灣或國別限制；未實測上傳。"
       },
       "unknowns": [
-        "實際台灣存取、付費包能否購買、付款商與付款方式",
+        "實際台灣存取、付費包能否完成購買及付款方式",
         "實體刪除的精確時刻與處理商訓練承諾",
         "站台容量造成的實際可用率"
       ],
@@ -81731,7 +81745,7 @@
       "previous_limit": null,
       "review_cadence": "daily",
       "next_review_at": "2026-12-02T15:07:56+08:00",
-      "verification_scope": "2026-12-01 台北時間局部複核：核對雲端免費限制、定價實際畫面、公開商品目錄、11/11 條款與本機雙軌入口。未核台灣可購、商戶、既有餘額或實際分軌。",
+      "verification_scope": "2026-12-10 局部重讀定價與條款，並檢視定價頁實際畫面：確認現行與舊付費包、免費額度；未付款、未核台灣個案或實際分軌，保留原整筆核實時間。",
       "offer_validity": "officially_advertised",
       "terms_compliance": "conditional_on_anonymous_fair_use_and_capacity",
       "sources": [
@@ -81773,14 +81787,14 @@
         {
           "url": "https://vocalseparator.com/pricing",
           "scope": "免費配額、失敗工作處理及付費公開正文",
-          "evidence": "Chrome 實讀仍顯示「Cloud credits are currently unavailable.」。免費「Up to 2 online jobs per browser per UTC day」且兩軌／四軌共用。較早紀錄（11/29）：定價同樣稱不可用；確認失敗或取消歸還原 UTC 日瀏覽器額度一次。",
-          "accessed_at": "2026-12-01T15:07:56+08:00"
+          "evidence": "2026-12-10：US$9.99 一次 90 分鐘，付款確認後 366 天有效、不續訂；付費 WAV 可下載 7 天。免費每瀏覽器每 UTC 日最多 2 次、每檔 10 分鐘及 100 MB、完成後 55 分鐘下載。瀏覽器可見購買按鈕，未實測結帳。較早紀錄：2026-12-01 畫面稱「Cloud credits are currently unavailable.」",
+          "accessed_at": "2026-12-10T13:13:50+08:00"
         },
         {
           "url": "https://vocalseparator.com/terms",
           "scope": "既有付費包條款及失敗時的額度處理",
-          "evidence": "11/11 版：「$9.99 USD once, tax inclusive, for 90 processing minutes」「does not automatically renew」「expire 12 months after the verified payment time」；「Waffo Pancake or Creem」為條款付款商。較早紀錄（11/29）：同價及效期，失敗或取消的瀏覽器額度規則與站網限制分開。",
-          "accessed_at": "2026-12-01T15:07:56+08:00"
+          "evidence": "2026-12-10：現行包由 Dodo Payments 處理、付款確認後 366 天到期；舊 Waffo Pancake 或 Creem 訂單適用 12 個月條款。較早紀錄：2026-12-01 所見 11/11 版列舊訂單 12 個月；修訂生效日未明。",
+          "accessed_at": "2026-12-10T13:13:50+08:00"
         },
         {
           "url": "https://vocalseparator.com/_pay/products",
@@ -81798,7 +81812,7 @@
       "priority_score": 19.4,
       "priority_tier": "A",
       "priority_note": "官方來源·需符合條件·免費·台灣未標記·≤2分鐘",
-      "summary": "免費雲端免帳號免卡，每瀏覽器每日 2 次，兩軌與四軌共用，台北 08:00 重置（00:00 UTC）。不願上傳可改用本機免費雙軌，首次約下載 100 MB。付費定價仍寫不可用，公開目錄卻列 US$9.99／90 分鐘；這不證明已能付費。"
+      "summary": "免費雲端免帳號免卡，每瀏覽器每日 2 次，兩軌與四軌共用，台北 08:00 重置（00:00 UTC）。不願上傳可改用本機免費雙軌。現行付費包列 US$9.99／90 分鐘、付款確認後 366 天有效；定價頁可見購買按鈕，但台灣付款及實際結帳未核。"
     },
     {
       "record_type": "opportunity",
@@ -112066,7 +112080,7 @@
       "usable_duration": "2026/12/18 至 2027/3/10，400 小時。",
       "cost_note": "班別課程總費每人 NT$65,438。 計畫學員先繳 NT$10,000。取得結訓證書並達出席要求後，通常須於結訓次日起 90 日內參加就業保險，再於 120 日內申請並經審查，服役另有例外。",
       "cancellation": "簡章第 6 頁：報到日前取消可向校方申請返還；報到日後若分署審核資格不符，轉自費續讀以 NT$65,438 扣除已繳 NT$10,000，若不參訓不退自付額。第 8 頁另列離訓或退訓無法申請返還。",
-      "access_risk": "須經主辦甄選與分署審查。校方招生頁、簡章列校方信箱，政府班級頁備註列另一信箱；請先以校方招生頁所列電話確認收件信箱，再傳切結書或其他個資，不要寄到兩處。",
+      "access_risk": "須經主辦甄選與分署審查。2026-12-10 新簡章列 hsf.edu.tw@gmail.com、0905948478；先前校方招生頁列 cce@gm.hfu.edu.tw、02-2591-2238。先電話確認收件信箱再傳切結書或其他個資，不要寄到兩處。",
       "eligibility": {
         "service_availability": "華梵大學新北板橋中心實體課程。",
         "account_eligibility": "高中職以上。開訓日年滿 15 至 29 歲，為本國籍失業或待業青年，排除日間部在學者。依計畫登入臺灣就業通並完成職涯測評，再向訓練單位提交要求資料。",
@@ -112079,7 +112093,7 @@
         "精確收件截止時刻、即時剩餘席次、切結書實際收件信箱及個別錄取",
         "個案補助核准、撥付時點及額外費用"
       ],
-      "verification_scope": "2026-12-02 台北時間局部複核：對讀班級頁、華梵招生頁、簡章及計畫切結書，核對先繳、退費、資格不符的全額風險與收件信箱差異。個別名額或補助待核。",
+      "verification_scope": "2026-12-10 局部重讀現掛簡章，確認資格、先繳、退費及新收件信箱；政府班頁由讀取工具錯誤返回 PDF，未由主編重核，即時名額與個案補助未核，保留原整筆核實時間。",
       "sources": [
         {
           "url": "https://ttms.etraining.gov.tw/eYVTR/YipClassApply/Detail?UUID=2D28A5A7C3FF450DA67DC63BDDA41D0B",
@@ -112098,6 +112112,12 @@
           "scope": "正式簡章：報到日前取消、資格不符與甄試交件",
           "evidence": "第 5 頁收件信箱同主辦頁。第 6 頁「於報到日前因故取消報名，可向本校申請退費返還」；報到日後資格不符可自費續讀「自行負擔全額訓練費用（扣除 1 萬元）」，「如不參訓則不予返還自付額」。第 7 頁另列甄試日中午 12:00 交件。",
           "accessed_at": "2026-12-02T01:10:20+08:00"
+        },
+        {
+          "url": "https://elite.taiwanjobs.gov.tw/Files/79123ad8-f5e1-41a3-a13a-d73c4814ec05.pdf",
+          "scope": "現掛簡章：報名、付款與收件信箱",
+          "evidence": "第 5 頁列 12/16 報名截止及 hsf.edu.tw@gmail.com、0905948478；第 6 頁列總費 NT$65,438、先繳 NT$10,000，報到後資格不符不參訓不退自付額。第 7 頁列完整資料含自付額，通過甄試後依成績排序。",
+          "accessed_at": "2026-12-10T13:13:50+08:00"
         },
         {
           "url": "https://elite.taiwanjobs.gov.tw/eNews/Detail?EN_ID=1",
