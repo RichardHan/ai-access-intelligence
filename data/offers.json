@@ -80920,7 +80920,7 @@
       ],
       "setup_cost_usd": null,
       "recurring_cost_usd": 0,
-      "cost_note": "一般新 API 預付帳戶首購最低 US$5，預設 US$10，自動加值預設開啟；贈額仍需正餘額。Build／Launch／Grow 的 US$5／100／500 是用量層級累計購買門檻，不保證贈額。關閉自動加值或設定加值上限只限制買點數；預付餘額用完仍可能因處理延遲而成負值。組織／專案須開啟 Enforce a hard limit 才會在達月度支出上限後擋請求，執行有延遲；僅設通知不會停流量。零超額預算應按模型群組先保留輸入及輸出額度，不確定就停。",
+      "cost_note": "一般新 API 預付帳戶首購最低 US$5，預設 US$10，自動加值預設開啟；贈額仍需正餘額。Build／Launch／Grow 一般按累計購買 US$5／100／500 升級；Grow 可依使用歷史等因素提前升級，層級不保證贈額。關閉自動加值或設定加值上限只限制買點數；預付餘額用完仍可能因處理延遲而成負值。組織／專案可啟用月度支出硬上限，API key 亦可單獨設定；執行有延遲；僅設通知不會停流量。零超額預算應按模型群組先保留輸入及輸出額度，不確定就停。",
       "setup_cost_basis": "單筆活動的固定設定費未公布。一般新 API 預付系統的最低購買額為 US$5。",
       "effort_minutes_max": 15,
       "effort_basis": "分析者估計：組織擁有者先在 Data Controls 確認資格提示，再決定是否只對選定專案開啟共享",
@@ -80941,7 +80941,7 @@
       "access_risk": "開啟後會共享指定專案的 API 輸入輸出，OpenAI 可能用於評估或改進模型。Enterprise 與 ZDR 無此共享設定。回饋資格依個別組織顯示。 官方另列少數未啟用調整後留存且非業務團隊管理的 API 客戶，API 內容可能用於安全分類器訓練及評測，這項用途無須選擇加入基礎模型訓練。",
       "eligibility": {
         "service_availability": "OpenAI API 服務本身；優惠是資料共享設定上的回饋，不是獨立產品。",
-        "account_eligibility": "組織擁有者可開啟共享。累計購買額 Build US$5、Launch US$100、Grow US$500；仍須在 Data Controls 看到組織資格提示。",
+        "account_eligibility": "組織擁有者可開啟共享。Build／Launch／Grow 一般於累計購買 US$5／100／500 自動升級，但官方稱 Grow 可依使用歷史及其他帳戶因素在未滿 US$500 前升級；回饋仍須在 Data Controls 看到組織資格提示。",
         "billing_country": "需帳戶餘額為正；官方支援國家清單逐字含 Taiwan。",
         "identity_residency": "支援國家與地區清單含 Taiwan；「Accessing or offering access to our services outside of the countries and territories listed below may result in your account being blocked or suspended.」",
         "terms_restrictions": "「Accounts with Zero Data Retention enabled cannot opt in to our data sharing mechanisms.」輸入輸出共享不適用 Enterprise；共享資料會用於評估與訓練；不得包含敏感、機密或專有資訊。",
@@ -80964,7 +80964,7 @@
       "announcement_at": null,
       "review_cadence": "daily",
       "next_review_at": "2026-12-01T18:11:27+08:00",
-      "verification_scope": "2026-11-30 台北時間局部複核：核對共享贈額同節兩個超額例子、Usage Dashboard 顯示、預付自動加值及月度支出上限。台灣 API 支援已見官方清單；未核個別組織資格、硬上限與贈額超額的先後或實際帳單。",
+      "verification_scope": "2026-12-10 台北時間局部複核：共享贈額兩個超額例子、正餘額、用量層級提前升級例外、預付自動加值與支出硬上限。台灣 API 支援已見官方清單；未核個別組織資格、硬上限與贈額超額的先後或實際帳單。",
       "sources": [
         {
           "url": "https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai",
@@ -81001,6 +81001,12 @@
           "scope": "組織／專案月度支出硬上限與執行延遲",
           "evidence": "「Spend alerts do not enforce a cap.」開啟 Enforce a hard limit 後達已記帳金額的適用請求回 429；「Enforcement is not instantaneous, so recorded spend can slightly exceed the configured amount.」不是零超額承諾。",
           "accessed_at": "2026-11-30T18:09:22+08:00"
+        },
+        {
+          "url": "https://help.openai.com/en/articles/6614457-troubleshooting-api-usage-and-spend-limits",
+          "scope": "用量層級提前升級例外及支出控制",
+          "evidence": "「Your organization may be upgraded automatically to Grow based on usage history and other account factors, even before reaching $500 in total credit purchases.」另列組織、專案及 API key 硬上限可同時適用，執行非即時。",
+          "accessed_at": "2026-12-10T08:11:25+08:00"
         }
       ],
       "priority_score": 23.4,
@@ -106221,17 +106227,17 @@
       "access_risk": "招生 25 不是剩餘名額，班頁尚未公布錄取名單。沒有新北卡且本季已正取兩次者，先向主辦確認本班會否改列備取。",
       "eligibility": {
         "service_availability": "八里下庄市場活動中心開課。12/1 公開免帳密路徑可到年齡確認；未選年齡、填寫或送件。",
-        "account_eligibility": "可用免帳密、新北卡或 Google。數位學院 FAQ 列一般市民每季 2 次正取、新北卡上限 6 次；9/15 須知列三種入口後寫每季 6 次，未證本班採哪個版本，依正式錄取通知。",
+        "account_eligibility": "可用免帳密、新北卡或 Google。數位學院 FAQ 列一般市民每季 2 次正取、新北卡上限 6 次；9/15 須知列三種入口後寫每季 6 次，未證本班採哪個版本。FAQ 另稱每季同樣課程第 2 次後之報名（含報名後缺席）改列備取，個案先向主辦確認。",
         "billing_country": "官方詳頁列報名費及其他費用各 NT$0。",
         "identity_residency": "報名須如實提交資料，報到須出示載有姓名、身分證與生日資料的證件。個別證件及設籍條件待確認。",
         "terms_restrictions": "須自備可上網裝置。正取須於報名截止前或開課前三個工作天取消。適用兒童程序時，報名須填家長資料，報名家長須到場陪同，每位家長最多陪兩名兒童。",
         "taiwan_note": "Yes：新北市政府在八里開辦實體課程，須符合主辦報到查驗及錄取條件。"
       },
       "unknowns": [
-        "實際剩餘名額、個案錄取及本班套用的季度正取計次",
+        "實際剩餘名額、個案錄取及本班套用的季度正取計次；FAQ 與須知對每季缺席兩次後是否停止報名或改備取亦有差異",
         "無本地身分證者可用的替代身分文件及是否有個別設籍要求"
       ],
-      "verification_scope": "2026-12-01 台北時間局部複核：核對班頁名額與費用、總覽截止、免帳密到年齡確認，以及 FAQ 和 9/15 須知的正取次數；未核席次、個案資格或實際送件。",
+      "verification_scope": "2026-12-10 台北時間局部複核：班頁名額及費用、總覽截止，以及 FAQ 和 9/15 須知的正取次數、同課重複與缺席規則；未核席次、個案資格或實際送件。免帳密入口沿用 12/1 證據。",
       "sources": [
         {
           "url": "https://ezlearn.ntpc.gov.tw/courses/detail/22367",
@@ -106254,8 +106260,8 @@
         {
           "url": "https://ezlearn.ntpc.gov.tw/faq",
           "scope": "一般市民與新北卡正取次數分流",
-          "evidence": "「每季每位市民報名以2次正取為原則、持有新北卡者上限以6次正取為原則；超過報名次數者將列為備取。」9/15 須知在列完三種入口後稱「每季享有6次正取上課權利」。八里班未明示適用版本。",
-          "accessed_at": "2026-12-01T15:07:28+08:00"
+          "evidence": "「每季每位市民報名以2次正取為原則、持有新北卡者上限以6次正取為原則」；「每季同樣課程第2次後之報名（報名後缺席亦算一次）將改為備取」；FAQ 另稱每季缺席達 2 次當季不再接受報名，9/15 須知則稱轉備取。八里班適用版本未明。",
+          "accessed_at": "2026-12-10T08:11:25+08:00"
         },
         {
           "url": "https://ezlearn.ntpc.gov.tw/latestNew/detail/133",

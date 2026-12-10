@@ -6,6 +6,12 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**API 分享贈額與層級例外（2026-12-10 局部複核）：**[OpenAI](https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai) 的逐筆規則與表例稱跨越每日額度的請求整筆計費，同節另例卻只計超額，差異未解；先按整筆估算、確認組織資格與正餘額。一般累計購買 US$500 可升 Grow，但[官方另載](https://help.openai.com/en/articles/6614457-troubleshooting-api-usage-and-spend-limits)可依使用歷史等因素提前升級，不等於必定取得贈額。組織、專案或 API key 可設月度硬上限，但執行有延遲，非零超額保證。
+
+**非營利 Box 方案界線（2026-12-10）：**[Box.org](https://www.box.org/use-box/nonprofit)列合格組織免費 Starter 及付費方案折扣，[台灣科技濃湯](https://www.techsouptaiwan.org/donor-program/box)提供驗證入口；個案仍須審核。免費 Starter 卡未列 AI；[Box 文件](https://support.box.com/hc/en-us/articles/43797379758739-Box-AI-Features-in-Business-Plans)稱 AI 從 Business 起，卻又在隱私 FAQ 提到新 Starter 客戶啟用 AI，適用關係未明。Business／Business Plus 的 AI API 需另購 AI Units；付款前先確認 Starter 功能、台灣資格、席次與實付。
+
+**新北八里班報名條件（2026-12-10 局部複核）：**[課程總覽](https://ezlearn.ntpc.gov.tw/courses?college=5&page=1&perPages=12)列 12/13 00:00 截止；[FAQ](https://ezlearn.ntpc.gov.tw/faq)另稱同季同樣課程「第2次後」報名改備取，含報名後缺席。FAQ 稱每季缺席兩次後當季不再接受報名，[9/15 須知](https://ezlearn.ntpc.gov.tw/latestNew/detail/131)卻稱轉備取；季度正取次數亦有差異。剩餘名額及適用版本先問 02-2960-3456 分機 8763／8783。
+
 **智慧農業套組與場域更正（2026-12-10 局部複核）：**[農業部修正版手冊](https://www.moa.gov.tw/redirect_files.php?id=62264)的技術套組型要求至少 3 項智慧農業技術，其中至少 2 項須為官網列表技術；申請書另列業者自行開發技術，舊卡把 3 項全寫成農業部技術過窄。手冊例子把同一農場跨鄉鎮的 3 區算成 1 場域，不能直接算滿套組型的 3 場域。公告列 12/15 17:00、掛號郵寄以郵戳為憑；新登錄者的送件證明及個案場域認定先問 02-2312-4007。修訂生效日未明。
 
 **Dify 教育方案期滿（2026-12-10 局部複核）：**[教育帳務文件](https://docs.dify.ai/en/cloud/use-dify/workspace/subscription-management)稱教育訂閱不自動續約、期滿回 Sandbox；[一般條款](https://dify.ai/legal/terms-of-service)另列訂閱自動續約及付費訂閱扣款，個案適用先向 Dify 確認。[11/30 公告](https://dify.ai/blog/dify-cloud-plan-updates-december-2026)稱 12/14 起付費工作區降回 Sandbox 時適用每工作區每月 500 次 App Runs，自備模型金鑰也計次；不是教育方案的 200 個內建模型點數。
