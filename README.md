@@ -6,6 +6,14 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**學術寫作與學生方案（2026-12-10 局部複核）：**[Jenni Free 定價](https://jenni.ai/pricing)列 Chat、Edit、Ask Jenni 共用 5 次，[帳務文件](https://docs.jenni.ai/docs/account/plans-and-billing/)仍分列一次性 3 次編輯與 5 則對話；實際扣抵和共用池週期未核，先以 5 次規劃並看 Settings > Usage。[匯出文件](https://docs.jenni.ai/docs/export-and-import/exporting/)稱免費 DOCX 不附參考文獻表，LaTeX 附 `.bib` 但不含列印書目指令；可另匯出書目資料。台灣帳戶未測。
+
+**Mistral 學生價與 API（2026-12-10 局部複核）：**舊卡的學生 US$5.99／月與 Education API 權益已無法按原文確認。[現行訂閱文件](https://docs.mistral.ai/admin/billing-usage/subscriptions)列 Pro／Team 有獨立 API 月用量，未列 Education，所連教育折扣說明回 404；這不證明優惠終止。免費方案能建 key 但[模型請求可能遇 402](https://docs.mistral.ai/admin/billing-usage/usage-limits)，不能當免費 API。學生先向 [Mistral](https://help.mistral.ai/)核優惠、台灣校域、API 權益及實際結帳；文件變更生效日與舊戶影響未知。
+
+**X API 首購資格（2026-12-10 局部複核）：**[官方條款](https://docs.x.com/x-api/getting-started/free-credits.md)稱 US$20 首購贈點須無先前成功付款、合格卡為唯一付款方式；帳戶曾有卡存檔，即使移除重加也不合格。另有首次成功自動儲值配對最高 US$50，須實際扣款，並非開啟即發；逐戶推出與台灣付款未核。
+
+**校園研究線索（2026-12-10）：**成大 Scopus AI 的[公告](https://www.lib.ncku.edu.tw/news/news_show_ch_news.php?news_id=6346)正文列訂至 2027/2/28，[館藏紀錄](https://research.lib.ncku.edu.tw/er/search/db/?query_term=Scopus&query_field=ti&query_op=&filter_term=DB&filter_field=type.raw&filter_op=term)卻列 2026/2/28；實際權限先問 em65780@email.ncku.edu.tw。[臺大圖書館](https://tul.blog.ntu.edu.tw/archives/36299)稱在校學生與教職員登入 SLIM 可用 AI 研究助理查文獻；不支援連續追問、排除部分來源，實際登入與額度未測。
+
 **北市英語接力跑（2026-12-10 局部複核）：**[實施計畫](https://reurl.cc/xeKeE1)的 96 包只屬 AI 口說互動，另兩條影音課程各 12 包；舊卡「全活動 96 包」已更正。影音課程須先看指定影片，登入後可看本月及上月影片，逾期可能影響作答。[教育局名冊](https://www.doe.gov.taipei/News_Content.aspx?n=598EE3B9B4BAC9CD&sms=DDAA880EFAADF5F3&s=7472A783D2FDD6F7)包含國立學校，但不保證活動個案資格；先問學校資訊組或 @cooc。學生帳號可於 12/28 中午前依[公告](https://cooc.tp.edu.tw/news/637)訂閱及作答。
 
 **成大學術 AI 線索（2026-12-10）：**[圖書館](https://www.lib.ncku.edu.tw/news/news_show_ch_news.php?news_id=6200)列 Web of Science Research Assistant 訂至 2026/12/31；[校外連線](https://www.lib.ncku.edu.tw/service/usage/outcampus.php)限成大教職員工生及附醫同仁，須依身分使用校方 VPN。實際模組權限、配額、醫院個案及 2027 續訂先問 em65780@email.ncku.edu.tw；不是免費 API 額度。

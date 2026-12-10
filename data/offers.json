@@ -22537,7 +22537,7 @@
       "savings_usd": null,
       "cancellation": "一般新帳號是 Free，沒有自動試用；機構安排且信箱符合資格才會自動取得試用，未訂閱則回到 Free。若要付費只用一個月，升級視窗須改選 Monthly（預設 Annual）；訂閱會自動續費，須從桌面瀏覽器取消。",
       "usable_duration": "計費文件明列 Free 補全於美國太平洋時間午夜每日重置；Autocomplete 專頁也寫每日 10 次，但有泛稱按帳期重置。手動 Reviews 依計費文件一次性 3 次，Workflows 終身 3 次。現行定價 FAQ 未寫共用請求的週期，不要當成每日或每月重置。",
-      "access_risk": "舊定價快照與現行計費文件都曾分列 Chat 與 Edit，現行定價 FAQ 則明列共用。不要假設舊戶／新戶或台灣帳戶套用不同規則；先看本人帳戶 Settings > Usage，升級前看結帳總額及扣款週期。",
+      "access_risk": "舊定價快照與現行計費文件都曾分列 Chat 與 Edit，現行定價 FAQ 則明列共用。免費匯出 DOCX 不附參考文獻表；LaTeX 含 .bib 但不含列印書目指令，書目資料可另匯出。先看本人帳戶 Settings > Usage，升級前看結帳總額及扣款週期。",
       "verified_at": "2026-11-30T15:11:09+08:00",
       "discovered_at": "2026-10-29T12:08:37+08:00",
       "announcement_at": null,
@@ -22611,6 +22611,12 @@
           "scope": "每日補全額度與重置文案差異",
           "evidence": "Free 表格與 FAQ 均為「10 per day」，但表下泛稱「Limits reset at the start of each billing period.」Free 重置較具體的文件為計費與疑難排解：午夜 Pacific Time。",
           "accessed_at": "2026-11-30T15:11:09+08:00"
+        },
+        {
+          "url": "https://docs.jenni.ai/docs/export-and-import/exporting/",
+          "scope": "Free 文件匯出的參考文獻與替代入口",
+          "evidence": "「On the free plan your inline citations still export normally, but the reference list is left out」；DOCX 不附書目，LaTeX 含 .bib 但不含 \\printbibliography，書目資料可從 References 另匯出 BibTeX 或 RIS。",
+          "accessed_at": "2026-12-10T18:08:58+08:00"
         }
       ],
       "record_type": "opportunity",
@@ -30903,7 +30909,7 @@
     {
       "id": "mistral-free-api-policy",
       "title": "Mistral Free mode：可建立 key，但不含模型 API 用量",
-      "summary": "Free mode 可在 Studio 建 API key，但官方列明模型呼叫會收到 HTTP 402（代碼 2314），除非啟用有預付額度的按量計費，或改用含 API 用量的 Pro、Education、Team。免費 Vibe／Studio 月用量不是 API 贈額。2026-08-12 客服文仍寫有低限額供原型測試，但不能從建 key 推論可免費呼叫模型。",
+      "summary": "Free mode 可在 Studio 建 API key，但官方列明模型呼叫會收到 HTTP 402（代碼 2314），除非啟用有預付額度的按量計費，或改用含 API 用量的 Pro 或 Team。現行文件不再列 Education；是否影響既有教育帳戶未核。免費 Vibe／Studio 月用量不是 API 贈額；客服文仍泛稱 Free 有低限額供原型測試。",
       "categories": [
         "QUALIFICATION"
       ],
@@ -30957,14 +30963,16 @@
           "url": "https://docs.mistral.ai/admin/billing-usage/usage-limits",
           "label": "官方使用限額文件",
           "scope": "建 key、模型呼叫與開通條件",
-          "evidence": "「In Free mode, you can create API keys」；「Model requests made with them, such as chat completions, fail with HTTP status 402 (code 2314) until you enable pay-as-you-go with prepaid credits, or move to a plan that includes API usage: Pro, Education, or Team.」較早紀錄（2026-11-23）：同頁曾稱「Creating API keys and using the API require billing activation and pay-as-you-go.」",
-          "accessed_time_range": "2026-12-01T02:06:00+08:00/2026-12-01T02:07:17+08:00"
+          "evidence": "2026-12-10 重讀：Free mode 模型請求失敗至啟用預付 PAYG 或「Pro or Team」。較早紀錄（2026-12-01）：同頁列「Pro, Education, or Team」；2026-11-23 曾稱建 key 與 API 需開啟帳務。改版生效日及教育帳戶實際權益未知。",
+          "accessed_time_range": "2026-12-01T02:06:00+08:00/2026-12-01T02:07:17+08:00",
+          "accessed_at": "2026-12-10T18:10:54+08:00"
         },
         {
           "url": "https://docs.mistral.ai/admin/billing-usage/subscriptions",
           "scope": "API 月用量與 Vibe／Studio 分開",
-          "evidence": "「Pro, Education, and Team plans include both Vibe & Studio usage and API usage, as two separate monthly allowances. Free mode includes only Vibe & Studio usage」",
-          "accessed_time_range": "2026-12-01T02:07:17+08:00/2026-12-01T02:07:26+08:00"
+          "evidence": "2026-12-10：「Pro and Team plans include both Vibe usage and API usage, as two separate monthly allowances.」Free 只列 Vibe；較早紀錄：曾列「Pro, Education, and Team」及 Vibe／Studio。",
+          "accessed_time_range": "2026-12-01T02:07:17+08:00/2026-12-01T02:07:26+08:00",
+          "accessed_at": "2026-12-10T18:10:54+08:00"
         },
         {
           "url": "https://docs.mistral.ai/admin/billing-usage/billing",
@@ -30988,30 +30996,29 @@
     },
     {
       "id": "mistral-education-unresolved",
-      "title": "Mistral Education：學生 US$5.99／月，另含 API 月用量",
-      "summary": "定價 FAQ 列已驗證學生 US$5.99／月（一般 Pro US$14.99，未稅）。Education 的 API 月用量與 Vibe／Studio 分開；現行公開定價未見較早的 US$15 或 US$25.5，不能把兩者當作實發額。訂閱前核台灣校域、實際月用量、結帳價及按量計費設定。",
+      "title": "Mistral Education：學生優惠及 API 月用量現況待確認",
+      "summary": "舊定價 FAQ 曾列驗證學生 US$5.99／月，官方現行定價未見該價格；教育折扣說明連結返回 404，不能據此斷定優惠結束。訂閱文件現列 Pro、Team 含獨立 API 月用量，不再列 Education；舊教育帳戶是否屬折扣 Pro、台灣資格及實際價格先問 Mistral，付款前查看結帳與帳單。",
       "categories": [
-        "LOW-COST",
         "QUALIFICATION"
       ],
       "views": [],
       "setup_cost_usd": 0,
-      "recurring_cost_usd": 5.99,
+      "recurring_cost_usd": null,
       "effort_minutes_max": 20,
       "effort_basis": "分析者估計；已具資格且取得學校機構email後，不含驗證等待",
       "taiwan": "Unknown",
       "regions": [],
       "verification": "Official",
       "usage_type": null,
-      "quota_classification": "HIGH BUT LIMITED",
-      "limited_confirmed": true,
+      "quota_classification": "UNKNOWN",
+      "limited_confirmed": false,
       "usable_benefit_usd": null,
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
       "cancellation": "非EEA消費者條款：按週期自動續費至取消；可由帳戶設定或Help Center取消，除法律要求外不退款。優惠期後實際價格未核。",
       "usable_duration": "較早定價卡曾列最長 12 個月；現行期間未核。",
-      "access_risk": "不要以舊點數金額估價。啟用按量計費後，超出 API 月用量會動用預付額度；自動加值另由組織設定。",
+      "access_risk": "舊教育價與 API 權益現況未核，不要據舊價付款或假定含 API。啟用按量計費後可能動用預付額度；自動加值另由組織設定。",
       "verified_at": "2026-12-01T02:08:26+08:00",
       "discovered_at": "2026-10-23T14:02:00+08:00",
       "announcement_at": null,
@@ -31020,18 +31027,17 @@
       "next_review_at": "2026-12-11T09:00:00+08:00",
       "priority": "watch",
       "eligibility": {
-        "service_availability": "付費 Education 有獨立 API 月用量；定價 FAQ 列已驗證學生 US$5.99／月。",
-        "account_eligibility": "合格學生與教師須驗證機構電郵；可新開或更改既有帳戶電郵，學生證不能替代。較早卡片曾限高教學生且未用過 Vibe／Le Chat，現行適用範圍未核。",
-        "billing_country": "官方Pricing顯示USD學生價US$5.99/月，稅額另計；台灣實際幣別/付款方式與價格未核。",
-        "identity_residency": "以機構email驗證；官方未列國籍/居住地限制，但台灣學校網域是否受支援需確認。",
-        "terms_restrictions": "須機構email；非EEA條款禁止共用、轉售或多帳規避限制，訂閱自動續費至取消。學校網域未識別可向客服要求審查；教育卡片新用戶限制與既有帳戶流程的關係未核。",
-        "taiwan_note": "目前無官方明確台灣資格清單；持台灣學校機構email仍須Mistral識別該網域並完成驗證，故台灣標Unknown。"
+        "service_availability": "舊 FAQ 列 Education 為合格師生的折扣 Pro；2026-12-10 說明連結返回 404，現行方案及 API 權益未核。",
+        "account_eligibility": "較早說明列合格學生及教師須驗證機構電郵、學生證不能替代；現行資格及入口未核。",
+        "billing_country": "舊 FAQ 學生價 US$5.99／月未稅；現行價格及台灣結帳未核。",
+        "identity_residency": "台灣學校網域是否受支援及現行身分規則未核。",
+        "terms_restrictions": "較早說明要求機構電郵；非EEA條款列訂閱自動續費至取消。現行優惠條款及個案適用未核。",
+        "taiwan_note": "Unknown：台灣學校網域、帳戶資格及實際結帳未核。"
       },
       "unknowns": [
-        "實際 API 月用量、計量及剩額是否可結轉",
-        "教師是否享同價及權益",
-        "台灣校域、結帳幣別與稅額",
-        "較早最長 12 個月及使用歷史限制是否仍適用、期滿價格"
+        "Education 是否仍受理、是否屬折扣 Pro 及現行 API 月用量",
+        "現行學生及教師價格、資格、台灣校域、結帳幣別與稅額",
+        "舊戶權益、期間、用量結轉、期滿價格及文件變更生效日"
       ],
       "sources": [
         {
@@ -31055,14 +31061,16 @@
         {
           "url": "https://mistral.ai/pricing/",
           "scope": "學生 FAQ 價與渲染後卡片",
-          "evidence": "「Verified students can get Mistral Pro for $5.99 / month (normally $14.99).」Chrome 操作學生控制後未見舊金額。較早紀錄（2026-11-11）：同卡曾列「$25.5 /mo in API credits.」「$15 /mo in API credits.」及高教驗證、未用過 Vibe／Le Chat、最長 12 個月。",
-          "accessed_time_range": "2026-12-01T02:07:37+08:00/2026-12-01T02:08:26+08:00"
+          "evidence": "2026-12-10 文字頁列 Free、Pro、Team、Enterprise，未見學生價格；未登入檢查結帳。較早紀錄：FAQ 曾寫「Verified students can get Mistral Pro for $5.99 / month (normally $14.99).」2026-11-11 曾列不同 API credits。",
+          "accessed_time_range": "2026-12-01T02:07:37+08:00/2026-12-01T02:08:26+08:00",
+          "accessed_at": "2026-12-10T18:11:02+08:00"
         },
         {
           "url": "https://docs.mistral.ai/admin/billing-usage/subscriptions",
           "scope": "Education 的 API 月用量與超額",
-          "evidence": "「as two separate monthly allowances」；第三方 API 工具計入，超額開啟 PAYG 則扣預付額度，未開啟可能暫停至下期。未列 Education 金額。",
-          "accessed_time_range": "2026-12-01T02:07:17+08:00/2026-12-01T02:07:26+08:00"
+          "evidence": "2026-12-10：「Pro and Team plans include both Vibe usage and API usage, as two separate monthly allowances.」未列 Education；第三方工具用量計入 API。較早紀錄：同頁曾列 Education，未列數量。",
+          "accessed_time_range": "2026-12-01T02:07:17+08:00/2026-12-01T02:07:26+08:00",
+          "accessed_at": "2026-12-10T18:10:54+08:00"
         }
       ],
       "record_type": "opportunity",
@@ -31073,14 +31081,14 @@
         "eligibility_note": "VPN僅是網路情境；不授予身分、居住、門號或帳單資格。未推薦或操作跨區繞限制。"
       },
       "status": "conditional",
-      "priority_score": 15.1,
-      "priority_tier": "C",
+      "priority_score": 12.4,
+      "priority_tier": "D",
       "priority_note": "官方來源·需符合條件·零設定費·台灣未標記·≤20分鐘·有資格門檻",
-      "setup_cost_basis": "未見另收設定費；定價 FAQ 學生價 US$5.99／月，不含稅。",
+      "setup_cost_basis": "較早紀錄未見另收設定費；教育優惠現行費用待核。",
       "model_cost_usd": null,
       "legal_status": "not_verified",
-      "quota_details": "Education 有獨立 API 月用量，第三方工具計入；公開文件未列數量。用盡後依組織按量計費設定。",
-      "cost_note": "已驗證學生 US$5.99／月，一般 Pro US$14.99／月，未稅。台灣實際結帳、教師同價及期滿價格未核。"
+      "quota_details": "現行文件列 Pro／Team 有獨立 API 月用量，未列 Education；舊教育帳戶是否適用未核。",
+      "cost_note": "舊 FAQ 曾列學生 US$5.99／月未稅；現行優惠、台灣實際結帳、教師同價及期滿價格未核。"
     },
     {
       "id": "lovable-student",
@@ -72972,7 +72980,7 @@
       "priority": "watch",
       "eligibility": {
         "service_availability": "首購及自動儲值贈點逐戶推出；xAI回饋需連結團隊並於X API帳單週期累積購買credits達US$200起。",
-        "account_eligibility": "首購贈點限新付費戶、首次存信用卡或簽帳金融卡及未曾獲獎勵的卡；預付卡不合格。自動儲值配對限首次成功扣款，每帳戶／實體卡各一次。",
+        "account_eligibility": "首購贈點限未曾付款的新付費戶；合格信用卡或簽帳卡須為帳戶唯一付款方式，曾有卡存檔者即使移除重加亦不合格；預付卡不合格，每張實體卡跨帳戶一次。自動儲值配對另限首次成功扣款，每帳戶／實體卡各一次。",
         "billing_country": "首購最低金額未保證；xAI回饋門檻是每週期購買X API credits累積US$200/500/1000，台灣卡未核。",
         "identity_residency": "開發者協議要求居住於所用服務支援國家且具締約能力；未見X API完整台灣支援清單。",
         "terms_restrictions": "不得用X API內容訓練或微調foundation/frontier模型；不得共享API金鑰、轉讓贈點或以多帳戶／重複卡領取。",
@@ -72989,6 +72997,12 @@
           "scope": "首購 US$20、自動儲值配對上限 US$50、3 個月到期與資格（2026-11-10 重讀）",
           "evidence": "「A one-time $20 in free credits after an account with its first eligible card completes its first purchase of API credits.」「A one-time free credit matching the first automatic recharge, up to $50.」「A new account that earns both receives $70 in free credits in total.」「Free credits from these incentives expire 3 months after they are granted.」「Adding a card on its own no longer qualifies (updated October 13, 2026).」「These incentives are currently rolling out. Until they are fully enabled for an account, saving a card or enabling auto-recharge behaves exactly as before and no credit is issued.」「$5 (the minimum)」｜較早紀錄：首購與自動儲值贈點金額、資格、效期與 spending 規則（2026-11-09 03:17 重讀）｜「A one-time $20 in free credits after an account with its first eligible card completes its first purchase of API credits.」；「A one-time free credit matching the first automatic recharge, up to $50.」；「A new account that earns both receives $70 in free credits in total.」；「expire 3 months after they are granted」；「Adding a card on its own no longer qualifies (updated October 13, 2026).」；較早紀錄：逐戶推出；合格新戶首次購點獲US$20，首次成功自動儲值配對最高US$50、最低自動儲值US$5；僅信用卡及簽帳金融卡，預付卡不合格，贈點三個月到期，每帳戶及實體卡各限一次。／2026-10-27 02:10 Asia/Taipei查閱：10/13起須首購才給US$20，首筆成功自動儲值配對最多US$50；逐戶推出、贈點三個月失效，不得重複卡領取。／2026-11-07 15:15 CST查閱：首次自動儲值成功配對等額贈點，上限US$50，最低儲值門檻為US$5；贈點三個月有效；逐戶推出中。（2026-11-09T03:20:38+08:00）",
           "accessed_at": "2026-11-23T10:15:00+08:00"
+        },
+        {
+          "url": "https://docs.x.com/x-api/getting-started/free-credits.md",
+          "scope": "首購 US$20 的既有卡與付款排除",
+          "evidence": "「The saved card must be the only payment method on the account. Accounts that already have a card on file do not qualify, even if that card is later removed and re-added.」帳戶亦須無先前成功付款；卡片須合格且未曾領取。",
+          "accessed_at": "2026-12-10T18:16:43+08:00"
         },
         {
           "url": "https://docs.x.com/x-api/getting-started/pricing.md",
