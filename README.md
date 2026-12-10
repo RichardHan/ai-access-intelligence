@@ -6,6 +6,10 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**非營利語音 AI 的額度界線（2026-12-10）：**[Twilio Impact Access](https://help.twilio.com/articles/360019772314)列通過驗證並升級後，合格組織獲逐產品免費單位，非營利加成包含 Conversation Relay；[一般升級表](https://www.twilio.com/docs/usage/trials)列 Relay 30 單位，另有 Memory 等一般免費單位，不代表都享非營利加成。[2023 條款](https://www.twilio.com/en-us/legal/iap-terms)另稱一次性 US$100 額度，兩者是否併存及 AI 費用能否抵扣未明。[試用支援名單](https://www.twilio.com/docs/usage/trials#supported-countries)列台灣，不保證組織核准。Relay [定價](https://www.twilio.com/en-us/products/conversational-ai/pricing)列每分鐘 US$0.07、語音費另計；免費單位耗盡後啟用自動加值可能扣款，未設自動付款則可能停用。申請前向[官方](https://www.twilio.org/en-us/talk-to-an-expert)確認台灣組織、具體 SKU、升級付款及效期。
+
+**語音工具的身分界線（2026-12-10）：**[ElevenLabs](https://elevenlabs.io/impact)的非營利授權限核准組織，列免費 Pro 12 個月；Impact 首頁另列有無障礙需求的個人、教授及學生，不可把非營利授權的「限組織」擴大成整個計畫拒絕個人。其他入口是否同享 Pro、台灣資格及費用仍須另核。
+
 **API 分享贈額與層級例外（2026-12-10 局部複核）：**[OpenAI](https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai) 的逐筆規則與表例稱跨越每日額度的請求整筆計費，同節另例卻只計超額，差異未解；先按整筆估算、確認組織資格與正餘額。一般累計購買 US$500 可升 Grow，但[官方另載](https://help.openai.com/en/articles/6614457-troubleshooting-api-usage-and-spend-limits)可依使用歷史等因素提前升級，不等於必定取得贈額。組織、專案或 API key 可設月度硬上限，但執行有延遲，非零超額保證。
 
 **非營利 Box 方案界線（2026-12-10）：**[Box.org](https://www.box.org/use-box/nonprofit)列合格組織免費 Starter 及付費方案折扣，[台灣科技濃湯](https://www.techsouptaiwan.org/donor-program/box)提供驗證入口；個案仍須審核。免費 Starter 卡未列 AI；[Box 文件](https://support.box.com/hc/en-us/articles/43797379758739-Box-AI-Features-in-Business-Plans)稱 AI 從 Business 起，卻又在隱私 FAQ 提到新 Starter 客戶啟用 AI，適用關係未明。Business／Business Plus 的 AI API 需另購 AI Units；付款前先確認 Starter 功能、台灣資格、席次與實付。
