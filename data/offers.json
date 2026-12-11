@@ -11827,10 +11827,10 @@
       "announcement_at": null,
       "review_cadence": "monthly",
       "next_review_at": "2026-12-01T05:08:18+08:00",
-      "verification_scope": "2026-12-09 局部核對免費額度、超額報告回補、付費定價及條款；未核台灣帳戶、企業使用者定義、補充條款或全部方案欄位，整筆核實時間保留舊值。2026-12-06 另核模型訓練說明。",
+      "verification_scope": "2026-12-09 局部核對免費額度、超額報告回補、付費定價及條款；2026-12-11 局部核對報告預設分享及私密設定。未核台灣帳戶、企業使用者定義、補充條款或全部方案欄位，整筆核實時間保留舊值。2026-12-06 另核模型訓練說明。",
       "id": "read-ai-free-monthly-five-shared-meeting-reports",
       "title": "Read AI Free：每月5份共用會議報告、每場1小時",
-      "summary": "Free每月5份會議報告，自己擁有及他人分享的報告共扣額度；單場最多1小時、免卡，免費版不含錄音錄影播放。官方稱未主動 opt-in 時會議內容不訓練 Read AI 模型，但仍用於帳戶個人化；敏感會議先確認參與者同意、分享與保留設定。",
+      "summary": "Free每月5份會議報告，自己擁有及他人分享的報告共扣額度；單場最多1小時、免卡，免費版不含錄音錄影播放。報告預設自動分享給所有受邀者，只有報告擁有者可設為私密，工作區團隊分享可能仍生效。官方稱未主動 opt-in 時會議內容不訓練 Read AI 模型，但仍用於帳戶個人化；先確認參與者同意與分享設定。",
       "usage_type": "會議逐字稿及AI摘要",
       "cost_note": "Free 免卡；付費方案價格及稅額以結帳為準。一般條款稱定期訂閱自動續訂、服務不退款，提前取消亦不退已付訂閱費；台灣付款是否可行未核。",
       "access_risk": "一般條款 §5(b) 僅允許分享非機密且有權揭露的內容；§7(b) 授權個人非商用，或企業使用者內部商業用途。Free 工作會議是否適用企業使用者或補充條款未核，使用前向官方確認，並核對參與者同意及分享設定。",
@@ -11844,10 +11844,16 @@
       },
       "unknowns": [
         "台灣帳戶資格、中文品質及實際個人／工作區設定未核",
-        "Free 工作帳戶是否屬條款所稱企業使用者及有無適用補充條款；自動入會與報告分享預設、退出後資料處理未核",
+        "Free 工作帳戶是否屬條款所稱企業使用者及有無適用補充條款；自動入會預設、工作區團隊分享的免費方案適用情況及退出後資料處理未核",
         "適用法律與監管"
       ],
       "sources": [
+        {
+          "url": "https://support.read.ai/hc/en-us/articles/40479237381011-How-do-I-make-my-meeting-reports-private",
+          "scope": "報告預設分享、擁有者私密設定及團隊分享例外",
+          "evidence": "官方指南稱「the default ... is to automatically share reports with everyone invited to the meeting」；Make report private 僅報告擁有者可設定，且不阻止已啟用的工作區 Team Report Access。",
+          "accessed_at": "2026-12-11T15:11:29+08:00"
+        },
         {
           "url": "https://www.read.ai/plans-pricing",
           "scope": "免費會議報告及每場上限",
@@ -48491,7 +48497,7 @@
     {
       "id": "tripo-studio-free-200-monthly",
       "title": "Tripo Studio：免費每月 200 credits，免費輸出預設公開",
-      "summary": "Studio 指南列每月免費 200 credits、免綁卡、只可匯出 H2.5；圖片生成定價列有限存取、指南列無免費額度。11/13 條款對可處分的免費輸出列預設公開及公眾免署名商用，但定價及商用 Help 稱非商用、指南要求署名、11/19 教學稱 CC BY 4.0。隱私 Help 引用 2025 年舊條款並稱資產預設私有，不宜據此承諾免費輸出可保密或獨占。商業交付前請確認適用補充條款。API 點數另購。",
+      "summary": "Studio 指南列每月免費 200 credits、免綁卡、只可匯出 H2.5；圖片生成定價列有限存取、指南列無免費額度。11/13 條款對可處分的免費輸出列預設公開及公眾免署名商用，但定價、商用 Help 及 12/8 教學稱非商用，指南要求署名。隱私 Help 引用 2025 年舊條款並稱資產預設私有，不宜據此承諾免費輸出可保密或獨占。商業交付前請確認適用補充條款。API 點數另購。",
       "categories": [
         "FREE"
       ],
@@ -48562,9 +48568,9 @@
         {
           "url": "https://www.tripo3d.ai/blog/prompt-to-3d",
           "label": "Tripo Studio 官方教學",
-          "scope": "Free 輸出的 CC BY 4.0 說明",
-          "evidence": "11/19 更新的教學將免費輸出描述為以 CC BY 4.0 公開，並將私人模型與商用功能列在付費方案。",
-          "accessed_at": "2026-11-25T02:09:44+08:00",
+          "scope": "Free 輸出的公開及商用說明",
+          "evidence": "2026-12-11 實讀：頁面標示 12/8 更新，稱「The free plan’s models are public and for non-commercial use」，未見先前的 CC BY 4.0。較早紀錄：11/19 更新的教學將免費輸出描述為以 CC BY 4.0 公開，並將私人模型與商用功能列在付費方案；文字改動的實際生效日未明。",
+          "accessed_at": "2026-12-11T15:11:29+08:00",
           "announcement_at": "2026-11-19"
         },
         {
@@ -48608,7 +48614,7 @@
       "priority_tier": "B",
       "priority_note": "官方來源·官方條款有差異·免費·台灣未標記·≤20分鐘",
       "legal_status": "not_verified",
-      "verification_scope": "2026-11-30 局部複核條款、定價、指南、教學及 Help；2026-12-06 17:12 僅重讀定價，確認 Free 每月 200 credits 由 Studio 與 MCP 共用。未核台灣帳戶、補充條款、實際圖片額度或法律效果；整筆核實時間保留舊值。",
+      "verification_scope": "2026-11-30 局部複核條款、定價、指南、教學及 Help；2026-12-06 僅重讀定價，2026-12-11 局部重讀條款、定價、指南、教學及商用與隱私 Help。未核台灣帳戶、補充條款、實際圖片額度或法律效果；整筆核實時間保留舊值。",
       "status": "terms_conflict"
     },
     {

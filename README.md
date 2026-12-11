@@ -5,6 +5,12 @@
 線上網站：[AI Access Intelligence · AI 超值福利研究](https://richardhan.github.io/ai-access-intelligence/)
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
+**Tripo 免費成品與商案（2026-12-11 局部複核）：**[條款](https://www.tripo3d.ai/terms)稱免費輸出預設公開，對使用者可處分的權利允許公眾免署名商用，已生效授權不因升級或刪除撤回；原始上傳素材與 Agent 對話不屬此公開安排。[定價](https://www.tripo3d.ai/pricing)及 [12/8 更新的教學](https://www.tripo3d.ai/blog/prompt-to-3d)卻稱免費模型非商用，教學已不再列先前的 CC BY 4.0。不要以免費方案承諾客戶保密或獨占；商用範圍、台灣帳戶及補充條款先向 support@tripo3d.ai 確認，付費方案也要確認實際隱私設定。
+
+**Read AI 報告分享（2026-12-11 局部複核）：**[官方說明](https://support.read.ai/hc/en-us/articles/40479237381011-How-do-I-make-my-meeting-reports-private)稱預設自動分享報告給所有受邀者；只有報告擁有者可事先設為私密，已啟用的工作區團隊分享仍可能生效。先確認會議同意、報告擁有者與工作區設定；這是分享權限，不等同模型訓練同意。
+
+**中山校園線索（2026-12-11）：**[圖資處](https://lis.nsysu.edu.tw/p/406-1001-375922,r1689.php?Lang=zh-tw)稱本校 M365 帳號可登入 Copilot 使用「灣plus」校務助理；[AI 資源頁](https://lis.nsysu.edu.tw/p/412-1001-27735.php?Lang=zh-tw)同時提醒部分資料庫 AI 須另付費，Adobe 每月 500 點限定參加學校統購的教職員。個案資格、額度與授權期限未登入核實，先問 soft@mail.nsysu.edu.tw；不是通用 API 額度。
+
 **Deepgram 回饋的入帳與抵用（2026-12-11 局部複核）：**[活動條款](https://deepgram.com/promotions/2026-09/flux-tts-promo-terms-and-conditions)排除以註冊免費點數或其他產品付費用量產生回饋；PAYG／Growth 合格專案須以付費點數使用 Flux TTS，1:1 回饋每專案最高 US$500，通常使用後一週內入帳，只抵同專案後續 Deepgram API，不能抵稅或第三方費用。活動不要求自動加值，但啟用會依設定扣款；須維持有效付款方式。台灣付款、免費與付費點數扣抵順序及關帳後效期先向官方確認。
 
 **淡江黑客松報名已過期限（2026-12-11）：**[報名頁](https://enroll.tku.edu.tw/course.aspx?cid=ASBX1212AI)與[校曆](https://icalendar.az.tku.edu.tw/enrollinfo?id=ASBX1212AI)仍列 12/11 12:00 截止，未見延期；未登入核實逾期是否收件。頁列 4 人次不代表剩餘席次或錄取；想補報或確認工具費用，先問 startkup.org@gmail.com。
