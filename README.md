@@ -5,6 +5,8 @@
 線上網站：[AI Access Intelligence · AI 超值福利研究](https://richardhan.github.io/ai-access-intelligence/)
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
+**Deepgram 回饋的入帳與抵用（2026-12-11 局部複核）：**[活動條款](https://deepgram.com/promotions/2026-09/flux-tts-promo-terms-and-conditions)排除以註冊免費點數或其他產品付費用量產生回饋；PAYG／Growth 合格專案須以付費點數使用 Flux TTS，1:1 回饋每專案最高 US$500，通常使用後一週內入帳，只抵同專案後續 Deepgram API，不能抵稅或第三方費用。活動不要求自動加值，但啟用會依設定扣款；須維持有效付款方式。台灣付款、免費與付費點數扣抵順序及關帳後效期先向官方確認。
+
 **淡江黑客松報名已過期限（2026-12-11）：**[報名頁](https://enroll.tku.edu.tw/course.aspx?cid=ASBX1212AI)與[校曆](https://icalendar.az.tku.edu.tw/enrollinfo?id=ASBX1212AI)仍列 12/11 12:00 截止，未見延期；未登入核實逾期是否收件。頁列 4 人次不代表剩餘席次或錄取；想補報或確認工具費用，先問 startkup.org@gmail.com。
 
 **Fireflies 免費逐字稿的隱私代價（2026-12-11 局部複核）：**[官方指南](https://guide.fireflies.ai/articles/8632872350-unlock-unlimited-transcriptions-on-the-fireflies-free-plan)稱 2026/9/1 起註冊的 Free 帳戶，要解鎖不限逐字稿須自動加入所有含會議連結的行事曆會議，並將摘要信寄給所有受邀者；之前已享不限量的舊戶不受該限制。[隱私指南](https://guide.fireflies.ai/articles/5319481450-how-to-configure-privacy-settings-for-your-meeting-recaps)稱全文預設供隊友與持連結者存取，可另調整；但摘要信本身含摘要，限制全文權限不會撤回已寄內容。兩項設定能否同時維持不限量未實測；台灣資格及錄音同意先確認。Free 的 20 AI 點每月或一次性仍有[官方衝突](https://guide.fireflies.ai/articles/9606045468-fireflies-billing-terms)，付費試用另有續費風險。
