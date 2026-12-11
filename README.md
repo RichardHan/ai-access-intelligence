@@ -5,6 +5,10 @@
 線上網站：[AI Access Intelligence · AI 超值福利研究](https://richardhan.github.io/ai-access-intelligence/)
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
+
+**Smart Buildings 交件時刻衝突（2026-12-12 局部複核）：**[平台 API](https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionId=157303) 列最終截止 2027/1/15 17:59:59 UTC（台北 1/16 01:59:59），[書面 Timeline](https://www.kaggle.com/api/v1/competitions/neurips-2026-smart-buildings/pages?page_name=rules) 列 1/15 23:59 UTC（台北 1/16 07:59）。兩者差近六小時且原因未明；已入賽者按較早時刻預留上傳時間並向主辦確認。入賽及組隊同列 1/3，平台列 23:59:59 UTC、書面僅到分鐘；未登入核實是否仍可加入。台灣未列排除地區，不保證個人資格或領獎。
+
+**DataCamp 班級年齡與 AI 課程（2026-12-12 局部複核）：**[Classrooms 條款 §2.5](https://www.datacamp.com/terms-of-use)要求使用者至少 13 歲，[客服 FAQ](https://support.datacamp.com/en-us/articles/17599022-datacamp-classrooms-frequently-asked-questions)稱超過 16 歲、列美國 13–15 歲例外，[申請頁](https://www.datacamp.com/universities)列 17 歲以上；台灣未滿 17 歲學生能否受邀先問官方，未成年需家長或監護人同意。台灣認可高教授課教師可申請、核准後六個月，學生不能自行建班；AI Tutor 個人訂閱點數不是班級福利。這是首次補記衝突，非證實本輪政策變更。
 **期限提醒（2026-12-12）：**新北三重 AI 音樂工作坊[上午](https://ezlearn.ntpc.gov.tw/courses/detail/22365)及[下午班](https://ezlearn.ntpc.gov.tw/courses/detail/22366)均顯示已關閉報名，候補或現場遞補先問承辦。[資安藍隊課](https://www.niea.org.tw/course/normal/673)及[聯盟頁](https://tinai.org.tw/programmes-events-genai-ml-blue-team)列 12/11 截止，聯盟頁仍顯示報名中，逾期收件須問主辦；[東京都補助](https://www.metro.tokyo.lg.jp/ja/information/press/2026/11/2026110405)原列 12/11 必着，未見延期。
 
 **工研院班截止日衝突（2026-12-12 局部複核）：**商業 AI 班 2326100087 [課頁](https://college.itri.org.tw/Lesson/LessonData/9054C118-1E42-47D1-A293-96C06BD55B9B)現列 12/15 截止，[報名頁](https://vip.asia-learning.com/ITRIC/course/courseintro/106829/l/1)的實體與線上班仍列 12/14，兩頁均未列時刻；先按 12/14 準備並問 02-2370-1111 分機 303／313。簡章列預計 100 人、實體可到者優先，學費限資格遴選通過者免費；剩餘名額及待業者個案資格未核。不能由課頁日期改動推定已正式延長。
