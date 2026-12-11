@@ -7,6 +7,10 @@
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 **淡江黑客松報名已過期限（2026-12-11）：**[報名頁](https://enroll.tku.edu.tw/course.aspx?cid=ASBX1212AI)與[校曆](https://icalendar.az.tku.edu.tw/enrollinfo?id=ASBX1212AI)仍列 12/11 12:00 截止，未見延期；未登入核實逾期是否收件。頁列 4 人次不代表剩餘席次或錄取；想補報或確認工具費用，先問 startkup.org@gmail.com。
 
+**Fireflies 免費逐字稿的隱私代價（2026-12-11 局部複核）：**[官方指南](https://guide.fireflies.ai/articles/8632872350-unlock-unlimited-transcriptions-on-the-fireflies-free-plan)稱 2026/9/1 起註冊的 Free 帳戶，要解鎖不限逐字稿須自動加入所有含會議連結的行事曆會議，並將摘要信寄給所有受邀者；之前已享不限量的舊戶不受該限制。[隱私指南](https://guide.fireflies.ai/articles/5319481450-how-to-configure-privacy-settings-for-your-meeting-recaps)稱全文預設供隊友與持連結者存取，可另調整；但摘要信本身含摘要，限制全文權限不會撤回已寄內容。兩項設定能否同時維持不限量未實測；台灣資格及錄音同意先確認。Free 的 20 AI 點每月或一次性仍有[官方衝突](https://guide.fireflies.ai/articles/9606045468-fireflies-billing-terms)，付費試用另有續費風險。
+
+**北醫校園線索（2026-12-11）：**[圖書館](https://library.tmu.edu.tw/ai@tmu/tools.html)列 Scopus AI 須北醫體系信箱；另列體系教職員工生可持證向圖書館櫃台登記 AI 工具帳號，單組兩小時、每人每日最多四小時。實際供應、費用、點數及授權期未登入核實；勿與一般個人 API 額度混同，先向館方確認。
+
 
 **GitBook 開源站的 AI 界線（2026-12-11 局部複核）：**[開源頁](https://www.gitbook.com/solutions/open-source)列免費 Sponsored 站有 AI Assistant，但[帳務](https://gitbook.com/docs/account-and-billing/plans/ai-credits.md)只列付費 Essential／Ultimate 站每月點數，不能把 Ultimate 的 10,000 點直接套給免費站。[一般 Free 站](https://gitbook.com/docs/account-and-billing/billing-faq/ai-credits-and-usage.md)可發布 Markdown、`llms.txt` 與 MCP，供外部 AI 讀取，並非站內問答。繁中為主或流量不足是[廣告審查](https://gitbook.com/docs/account-and-billing/plans/community/sponsored-site-plan.md)可能拒件原因；一個月未送審會降回 Free。申請前向 support@gitbook.com 確認台灣資格、免費站點數、廣告及扣費；一般點數包按月續費，耗盡可依設定繼續，免費站是否適用未核。
 
