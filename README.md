@@ -6,6 +6,12 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**Make 自籌新創與付款（2026-12-11 局部複核）：**[申請表](https://f.make.com/startup-program)列自籌或投資人未入網者三個月／240,000 點，合作夥伴新創六個月／480,000 點；[行銷頁](https://www.make.com/startup-program)的「最多六個月」不是人人保證。表單與行銷頁資格措辭不同，先確認核准條款及台灣資格。[一般 coupon 文件](https://help.make.com/coupons)稱無有效付款方式時到期回 Free，但未證本方案採 coupon；自備模型連線的 token 費另向供應商支付。
+
+**教育方案與課程（2026-12-11 局部複核）：**[Perplexity Education Pro](https://www.perplexity.ai/help-center/en/articles/12590157-what-is-education-pro)月繳 US$10、亦可年繳；折扣限網站結帳，非 PayPal 或 app 商店訂閱。[比較表](https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you)現列 Pro 搜尋週限額，未公布數字；訂閱未取消會續期，台灣院校及稅費先核。教育部[磨課師專區清單](https://moocs.moe.edu.tw/api/v1/courses?size=40&offset=0&orderby=begin_date&sort=desc&majored=false&feature=20)列 20 門，部分適用對象未列一般民眾；是否限制報名及原首波 18 門是否全在清單未核。
+
+**報名期限與地點（2026-12-11）：**[長榮大學 12/11 工作坊](https://eweb.cjcu.edu.tw/act/act.aspx?id=20322)已截止報名，官方公告改至 L20101（計網中心 1 樓 01 教室），已報名者依主辦通知確認。[文化大學秋季線上班](https://www.ewant.org/admin/tool/mooccourse/mnetcourseinfo.php?hostid=35&id=17891)原列 12/10 報名截止，公開頁顯示 Course is Time End；未登入確認是否延收。
+
 **學術寫作與學生方案（2026-12-10 局部複核）：**[Jenni Free 定價](https://jenni.ai/pricing)列 Chat、Edit、Ask Jenni 共用 5 次，[帳務文件](https://docs.jenni.ai/docs/account/plans-and-billing/)仍分列一次性 3 次編輯與 5 則對話；實際扣抵和共用池週期未核，先以 5 次規劃並看 Settings > Usage。[匯出文件](https://docs.jenni.ai/docs/export-and-import/exporting/)稱免費 DOCX 不附參考文獻表，LaTeX 附 `.bib` 但不含列印書目指令；可另匯出書目資料。台灣帳戶未測。
 
 **Mistral 學生價與 API（2026-12-10 局部複核）：**舊卡的學生 US$5.99／月與 Education API 權益已無法按原文確認。[現行訂閱文件](https://docs.mistral.ai/admin/billing-usage/subscriptions)列 Pro／Team 有獨立 API 月用量，未列 Education，所連教育折扣說明回 404；這不證明優惠終止。免費方案能建 key 但[模型請求可能遇 402](https://docs.mistral.ai/admin/billing-usage/usage-limits)，不能當免費 API。學生先向 [Mistral](https://help.mistral.ai/)核優惠、台灣校域、API 權益及實際結帳；文件變更生效日與舊戶影響未知。

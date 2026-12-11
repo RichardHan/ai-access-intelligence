@@ -25684,8 +25684,8 @@
     },
     {
       "id": "taiwan-moe-moocs-eighteen-free-ai-courses",
-      "title": "教育部磨課師：18門免費AI線上推薦課程，全體民眾登入即可修讀",
-      "summary": "教育部磨課師「未來人才AI能力圖像」專區現列 20 門課，2026 年 5 月首波推薦的 18 門全數仍在列；平台免費開放全民學習、修畢可取得修課證明（教育部新聞稿引資訊及科技司司長語），正式學分抵免依各校規定。選課期間並非全部「無限期」：20 門中 19 門標示無限期，1 門（[資通安全]生成式AI對數位素養的挑戰）選課與開課期間為 2026-04-16～2027-04-16（課程清單 API 2026-11-10 實查）。",
+      "title": "教育部磨課師：AI 能力專區 20 門課，先確認個別對象",
+      "summary": "教育部公告首波推薦 18 門 AI 課程；2026-12-11 專區清單列 20 門，但未取得首波完整名單，不能確認原 18 門全數仍在。平台免費開放全民學習、修畢可取得修課證明，學分抵免依各校規定。部分課程的適用對象未列一般民眾，是否限制報名須先確認；未登入實測。清單中 19 門選課期間列無限期，資通安全課程列至 2027-04-16。",
       "categories": [
         "FREE",
         "EASY-EFFORT"
@@ -25701,16 +25701,16 @@
         "Taiwan"
       ],
       "verification": "Official",
-      "usage_type": "官方開放推薦之18門AI線上課程全數開放選課與修讀，不設總時數上限",
-      "quota_classification": "OFFICIALLY UNLIMITED",
-      "limited_confirmed": null,
+      "usage_type": "20 門線上課程；各課適用對象與期限不同",
+      "quota_classification": "HIGH BUT LIMITED",
+      "limited_confirmed": true,
       "usable_benefit_usd": null,
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
       "cancellation": "免費課程無已證實訂閱扣款；第三方連結、報名流程及資料刪除未核。",
-      "usable_duration": "公告未載統一截止日；各課程時程未核。",
-      "access_risk": "平台本輪無法完成TLS憑證驗證，不能確認目前可選課；不繞過憑證檢查。",
+      "usable_duration": "專區 20 門中 19 門選課期間標示無限期，資通安全課程列至 2027-04-16；實際報名未測。",
+      "access_risk": "本次 HTTPS 可讀課程清單 API；未登入測試選課，部分課程的對象未列一般民眾，是否限制報名須確認。",
       "verified_at": "2026-11-10T07:17:00+08:00",
       "discovered_at": "2026-10-27T18:42:00+08:00",
       "announcement_at": "2026-09-01",
@@ -25721,14 +25721,15 @@
       "status": "conditional",
       "legal_status": "no_restriction_found",
       "eligibility": {
-        "service_availability": "教育部磨課師線上學習平臺正常運作，全體民眾均可連線存取專區與各課程詳情。",
-        "account_eligibility": "需以電子郵件或教育體系單一簽入建立平台帳號；適用對象明列一般民眾，部分專業進階課程建議具備基礎程式語法。",
+        "service_availability": "教育部公告平台免費開放全民學習；專區清單可讀，但未登入驗證個別課程報名。",
+        "account_eligibility": "部分課程適用對象未列一般民眾，例如深度學習實務應用列大專院校；對象欄是否構成硬性限制未核。部分課程建議具備基礎程式語法。",
         "billing_country": "完全免費，無註冊費、無學費、免綁信用卡。",
         "identity_residency": "面向全民開放學習；修課證明登載姓名，若需公務人員認證時數需提供身分證號。",
         "terms_restrictions": "課程內容受著作權保護；修課證明不保證抵免大專學分，需依各校規定審查；禁止冒用他人身分修課或代測。",
-        "taiwan_note": "Yes：教育部主辦之國家級線上學習平臺，明確開放台灣全體民眾免學費修讀。"
+        "taiwan_note": "Yes：教育部平台面向全民免費學習；個別課程對象與實際報名仍須確認。"
       },
       "unknowns": [
+        "首波 18 門完整名單未取得，不能確認是否全部仍在專區；個別對象欄是否限制報名未核。",
         "個別課程作業批改與測驗通過之具體百分比標準（未登入視圖未載明數值）",
         "各公私立大專院校實際採認折抵通識或專業學分之個別校規",
         "未列入本專區的其他 AI 課程是否同樣免費（專區只涵蓋 20 門）"
@@ -25753,16 +25754,16 @@
         },
         {
           "url": "https://moocs.moe.edu.tw/api/v1/courses?size=40&offset=0&orderby=begin_date&sort=desc&majored=false&feature=20",
-          "scope": "專區 20 門課程與逐門選課／開課期間（2026-11-10 實查）",
-          "evidence": "2026-11-10 07:17 實查：JSON pagination.total=20；19 門 sign_period 與 period 皆為「<起始日> ~ 無限期」；「[資通安全]生成式AI對數位素養的挑戰」為「2026-04-16 ~ 2027-04-16」。先前「18 門均標示無限期」的說法在此更正。",
-          "accessed_at": "2026-11-10T07:17:00+08:00"
+          "scope": "專區課程數、選課期間與適用對象",
+          "evidence": "2026-12-11 實讀：pagination.total=20；資通安全課程 sign_period 為 2026-04-16 ~ 2027-04-16、object 未列一般民眾；深度學習實務應用 object 列大專院校。2026-11-10 曾逐門核選課與開課期間。",
+          "accessed_at": "2026-12-11T08:54:22+08:00"
         }
       ],
       "record_type": "opportunity",
-      "priority_score": 23.5,
+      "priority_score": 22.3,
       "priority_tier": "S",
       "priority_note": "官方來源·需符合條件·免費·台灣Yes·時間未知",
-      "verification_scope": "2026-11-10 07:16–07:17 重讀教育部公告與磨課師平臺課程專區：以瀏覽器渲染 theme/20 頁面並讀 api/v1/courses?feature=20（pagination.total=20）逐門取得選課／開課期間；未登入、未報名。"
+      "verification_scope": "2026-12-11 局部重讀教育部公告及專區清單 API，核課程數、期間與部分適用對象；首波名單、個別報名及其他欄位未整筆核實，保留原 verified_at。"
     },
     {
       "id": "google-gemini-notebook-standard-free",
@@ -29138,8 +29139,8 @@
     },
     {
       "id": "perplexity-education",
-      "title": "Perplexity Education Pro：SheerID 驗證 US$10／月，搜尋額度官方兩說",
-      "summary": "Perplexity Education Pro：SheerID 驗證的學生與教職員折扣，US$10／月字串只出現在方案總覽頁 11187416（教育專文 12590157 只寫 at a discount、無價格），同頁另列 Education/NPO 折扣為 auto-applied。搜尋額度兩說並存且無法收斂：11187416 正文與 12590157 都寫「unlimited Pro Searches」，但同一份 11187416（頁尾 Last modified on November 6, 2026）的比較表 Education Pro 欄仍寫「Weekly limits (average use)」，官方沒有任何文章給出 Education Pro 的週額度數字或說明孰先。www.perplexity.ai 全站 403（cf-mitigated: challenge），正文取自官方 Help Center 的 Mintlify 鏡像與 Wayback 存檔。 2026-11-16 重讀：教育專文仍寫「offered to verified students and educators at a discount」，未見免費方案。",
+      "title": "Perplexity Education Pro：US$10／月，Pro 搜尋有週限額",
+      "summary": "Education Pro 供 SheerID 驗證的學生與教職員以 US$10／月訂閱，亦可年繳；折扣限 perplexity.ai 網站結帳，PayPal、App Store 和 Google Play 訂閱不適用。現行方案比較表列 Pro 搜尋有週限額，未列具體次數；先前文件的 unlimited 文字本次未見，不能視為不限量。未取消的訂閱會續期，刪帳號不會取消。台灣院校驗證、實際結帳及稅費未測。",
       "categories": [
         "LOW-COST",
         "QUALIFICATION"
@@ -29161,9 +29162,9 @@
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
-      "cancellation": null,
-      "usable_duration": "US$10/月（SheerID 驗證後自動套用折扣）；月繳或年繳未載；資格需持續通過驗證。",
-      "access_risk": "資格、審核、限額與政策可能變更",
+      "cancellation": "未於帳期結束前取消會續期；刪除帳號不會終止訂閱，須先在原購買平台取消。",
+      "usable_duration": "US$10／月或年繳，年繳月均較低；SheerID 教育資格每年重新驗證。",
+      "access_risk": "週限額數字、台灣院校驗證、付款及稅費未核；訂閱會續期，購買前確認實際結帳條件。",
       "verified_at": "2026-11-23T04:13:00+08:00",
       "last_review_attempt_at": "2026-11-09T17:46:09+08:00",
       "last_review_attempt_note": null,
@@ -29175,20 +29176,17 @@
       "priority": "watch",
       "eligibility": {
         "service_availability": "方案與 Help Center 頁面在線可讀；未登入、未進行 SheerID 驗證。",
-        "account_eligibility": "須以 SheerID 驗證學生或教職員身分（專文：verified students and educators），驗證後折扣於桌面版結帳套用。",
-        "billing_country": "Help Center 付款方式頁僅列 Visa/Mastercard/AMEX、Cash App、Google/Apple Pay、ACH，未列國家白名單或台灣排除。",
+        "account_eligibility": "學生經 SheerID 驗證，教職員使用 faculty 驗證；每年重新驗證。折扣限 perplexity.ai 網站結帳。",
+        "billing_country": "教育專文稱折扣不適用 PayPal、App Store 或 Google Play 訂閱；台灣卡與實際稅費未測。",
         "identity_residency": "官方未公布逐國資格或院校清單；SheerID 允許使用者申請新增學校。2026-11-11 另見 SheerID 該計畫頁面內嵌設定列 233 國且含 TW（頁面 config、非文件正文），不能當作台灣院校可驗證的證明。",
         "terms_restrictions": "不得以換 IP 取得身分資格；折扣不可轉移，換 email 需重新以 SheerID 驗證。",
         "taiwan_note": "Unknown：官方無台灣院校清單、未實測台灣付款；僅能確認文件未排除台灣。"
       },
       "unknowns": [
-        "Education Pro 週額度：正文 unlimited（兩篇）vs 同頁表格 Weekly limits，官方未說明優先序",
-        "表格「average use」未定義，實際次數官方從未公布",
-        "Education Pro 是否有年繳（文件僅 Enterprise 明列 per-seat US$40/月或 US$400/年）",
-        "SheerID 當下核准的台灣院校名單（官方未公布）",
-        "台灣信用卡結帳與稅費",
-        "canonical 教育頁與 pricing 仍 403，正文取自官方 Help Center 的 Mintlify 鏡像",
-        "官方文件只寫學生／教職員折扣，未見「學生免費 Pro」方案；外部整理的免費說法查無官方依據"
+        "Education Pro 的 Pro 搜尋週限額與 average use 的具體數字未公布；現行兩份文件未見舊的 unlimited 字樣。",
+        "SheerID 當下核准的台灣院校名單未公布；個案驗證未測。",
+        "台灣信用卡、結帳幣別、稅費及年繳實際金額未測。",
+        "官方 pricing 頁本次研究員遇 403；教育專文及方案比較頁已可讀。"
       ],
       "sources": [
         {
@@ -29211,15 +29209,33 @@
         },
         {
           "url": "https://www.perplexity.ai/help-center/en/articles/12590157-what-is-education-pro",
-          "scope": "canonical 頁（本輪仍 403）",
-          "evidence": "HTTP 403，Cloudflare bot protection；正文改由官方 Mintlify 鏡像取得。",
-          "accessed_at": "2026-11-23T04:13:00+08:00"
+          "scope": "Education Pro 價格、結帳途徑及資格",
+          "evidence": "2026-12-11 實讀：「Education Pro costs $10/month, or a lower per-month equivalent when billed yearly」；教育折扣限 perplexity.ai 結帳，不適用 PayPal、App Store 或 Google Play。較早此網址曾回 403。",
+          "accessed_at": "2026-12-11T08:54:22+08:00"
         },
         {
           "url": "https://www.perplexity.ai/pricing",
           "scope": "定價頁（本輪仍 403）",
           "evidence": "HTTP 403，Cloudflare bot protection；未取得價格正文。",
           "accessed_at": "2026-11-23T04:13:00+08:00"
+        },
+        {
+          "url": "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you",
+          "scope": "Education Pro 搜尋額度及方案比較",
+          "evidence": "2026-12-11 實讀：Education Pro 的 Pro Searches 比較表列「Weekly limits (average use)」；正文僅稱 Pro Searches，未再見舊版 unlimited 字樣。頁面標示 2026-12-08 修改，實際生效日未明。",
+          "accessed_at": "2026-12-11T08:54:22+08:00"
+        },
+        {
+          "url": "https://www.perplexity.ai/help-center/en/articles/10354283-canceling-a-subscription",
+          "scope": "續訂及取消",
+          "evidence": "「If you don’t set your subscription to cancel at the end of your cycle, it continues to renew.」「Deleting your account doesn’t terminate your subscription.」",
+          "accessed_at": "2026-12-11T08:54:22+08:00"
+        },
+        {
+          "url": "https://www.perplexity.ai/help-center/en/articles/12162294-how-to-verify-your-student-status",
+          "scope": "教職員及年度身分驗證",
+          "evidence": "教職員使用 faculty verification；「Education Pro verification is renewed once a year.」",
+          "accessed_at": "2026-12-11T08:54:22+08:00"
         }
       ],
       "record_type": "opportunity",
@@ -29229,13 +29245,13 @@
         "eligibility_note": "VPN僅是網路情境；不授予身分、居住、門號或帳單資格。未推薦或操作跨區繞限制。"
       },
       "legal_status": "not_verified",
-      "status": "conflicting_official_usage_claims",
+      "status": "conditional",
       "priority_score": 14.3,
       "priority_tier": "C",
-      "priority_note": "官方來源·官方說法有差異·零設定費·台灣未標記·時間未知·有資格門檻",
+      "priority_note": "官方來源·需符合條件·零設定費·台灣未標記·時間未知·有資格門檻",
       "last_review_attempt_reason": "www.perplexity.ai 全面被 Cloudflare 擋下：reader 與 headless 瀏覽器皆停在「Performing security verification」頁（Ray ID a57be030），未取得 Help Center 正文；本輪未刷新 verified_at。",
-      "verification_scope": "於 2026-11-23 04:13 (Asia/Taipei) 實測 Perplexity Help Center（HTTP 200）。Education Pro 專文已載明價格為 $10/月，但內文承諾 unlimited Pro Searches 與同文件比較表每週使用上限 (Weekly limits) 之矛盾仍存。",
-      "cost_note": "Education Pro US$10/月；Pro 為 US$20/月或200/年，Max 為 US$200/月。台灣稅費與付款方式未載。"
+      "verification_scope": "2026-12-11 局部重讀教育專文、方案比較、驗證及取消文件：核價格、結帳途徑、週限額文字與續訂；台灣個案及其他欄位未整筆核實，保留原 verified_at。",
+      "cost_note": "Education Pro 月繳 US$10；年繳月均較低，具體年價、台灣稅費與付款實況未核。"
     },
     {
       "id": "laya-free-oct2026",
@@ -77207,7 +77223,7 @@
     {
       "id": "make-startup-partner-six-month-bootstrap-three-month-credits",
       "title": "Make新創：合作夥伴48萬點／六個月，自籌24萬點／三個月",
-      "summary": "2026-11-16 07:06 重讀：官方申請表仍開放（內嵌 Tally「isClosed:false」，無 closeDate、無 submissionsLimit），逐字分兩級：合作網絡投資人旗下「6 months + 50% discount on Pro or Teams Plan with 480k credits (>$1,500)」；「If your investor is not part of our network yet or if you're bootstrapped」為「3 months + 50% discount on Pro or Teams Plan with 240k credits (>$800)」。行銷頁仍不分級：FAQ 對「沒有 VC／加速器支持」者答「free access to Make for up to six months」，並寫「80K operations every month, free for up to 6 months」「Nearly 500K credits … valued at over $1,200」。兩說並存不擇一，個案 3 或 6 個月以核准信為準。台灣僅確認表單國別欄有 Taiwan，未送件；期滿五折與轉付費條件未核。",
+      "summary": "Make 新創申請表將合作夥伴新創列六個月／480,000 credits，自籌或投資人不在網絡內者列三個月／240,000 credits，均另提五折；行銷頁稱最多六個月、近 500,000 點，但未在該概述逐級區分，不能當成每人保證。表單與行銷頁的資格措辭亦不同，個案以核准條款為準。台灣核准、是否需卡及實際收件未測；自備 AI 供應商連線的 token 費另計。",
       "record_type": "opportunity",
       "status": "terms_conflict",
       "categories": [
@@ -77238,35 +77254,35 @@
       "review_cadence": "biweekly",
       "next_review_at": "2026-12-07T09:00:00+08:00",
       "legal_status": "not_verified",
-      "verification_scope": "2026-11-23 06:08 實讀 f.make.com Tally 申請表 JSON 與 make.com 行銷頁 FAQ：Tally 表單開放中（isClosed: false），分級為合作夥伴 6 個月/480k 點與自籌 3 個月/240k 點，但行銷頁依然宣稱所有人最多 6 個月/近 500k 點（80k/月），雙軌矛盾持續存在。",
+      "verification_scope": "2026-12-11 局部重讀新創申請表、行銷頁、credits、額外點數及 coupon 文件：核不同路徑、資格、AI 扣點與一般付款規則；台灣個案、核准條款與其他欄位未整筆核實，保留原 verified_at。",
       "usable_duration": "申請表：合作夥伴新創六個月／480,000點，自籌或投資人未入網者三個月／240,000點。行銷FAQ稱每月80,000 operations；未用點數一般於方案週期末到期。行銷頁另稱接續三個月五折，實際以核准條款確認。",
-      "cancellation": "一般方案可隨時取消，於原週期末停止付費服務；應在扣款前取消並關閉額外點數自動加購。一般合約規定促銷到期可能轉標準費率，不能把新創優惠理解為到期必定自動停止或自動降Free。",
+      "cancellation": "一般促銷可能在期滿後轉標準價；訂閱 coupon 文件稱有已存付款方式時維持方案，無有效付款方式則到期回 Free。新創優惠是否以 coupon 發放及是否需卡未核；先查核准信、續訂與額外點數自動加購設定。",
       "cost_note": "核准免費期內所含平台方案與額度無訂閱費，但非永久免費。自備API金鑰時，模型tokens另向供應商付費；Make代接模型則從共用點數按tokens及操作扣除。優惠後費用依方案與用量而定，故經常費用填null。額外點數加價25%，啟用自動加購後會自動扣卡。",
       "access_risk": "申請表與行銷頁條件不同，不應僅憑宣傳申請六個月。AI與一般流程共用額度；複雜代理可快速耗盡。付款方式及自動加購需逐項確認，並在免費期結束前處理續訂。台灣僅確認表單國別選項，尚無帳戶兌領證據。",
       "sources": [
         {
           "url": "https://f.make.com/startup-program",
           "scope": "申請表頁面版本（2026-11-09 14:26 重讀）",
-          "evidence": "2026-11-23 06:08 實讀確認：Tally 表單維持夥伴 6 個月/480k vs 自籌 3 個月/240k 分級，與行銷頁宣傳之全員 6 個月/500k 點矛盾持續存在。",
-          "accessed_at": "2026-11-23T06:10:00+08:00"
+          "evidence": "2026-12-11 實讀：合作夥伴「6 months ... 480k credits」；自籌或投資人不在網絡內「3 months ... 240k credits」。表單列非付費客戶、成立未滿五年、未滿 50 人及不提供 AI 自動化服務；未送件。較早紀錄：2026-11-23 同列兩級。",
+          "accessed_at": "2026-12-11T08:52:07+08:00"
         },
         {
           "url": "https://www.make.com/startup-program",
           "scope": "行銷頁：免費期與 credits 宣稱、申請表嵌入狀態（2026-11-09 14:26 重讀）",
-          "evidence": "2026-11-23 06:08 實讀確認：Tally 表單維持夥伴 6 個月/480k vs 自籌 3 個月/240k 分級，與行銷頁宣傳之全員 6 個月/500k 點矛盾持續存在。",
-          "accessed_at": "2026-11-23T06:10:00+08:00"
+          "evidence": "2026-12-11 實讀：行銷頁列「up to 6 months」「Nearly 500K credits」，自籌 FAQ 亦稱最多六個月；另列募資最高 US$5 million，FAQ 稱近三個月使用付費方案者不合格，與表單資格措辭不同。",
+          "accessed_at": "2026-12-11T08:52:07+08:00"
         },
         {
           "url": "https://help.make.com/credits",
           "scope": "AI使用範圍及第三方費用",
-          "evidence": "2026-11-23 06:08 實讀確認：Tally 表單維持夥伴 6 個月/480k vs 自籌 3 個月/240k 分級，與行銷頁宣傳之全員 6 個月/500k 點矛盾持續存在。",
-          "accessed_at": "2026-11-23T06:10:00+08:00"
+          "evidence": "2026-12-11 實讀：自備第三方 AI 連線時，Make 按操作扣 credits，AI 供應商另收 token 費；Make 自有 AI Provider 則依操作和 tokens 扣 Make credits。",
+          "accessed_at": "2026-12-11T08:52:30+08:00"
         },
         {
           "url": "https://help.make.com/extra-credits",
           "scope": "超額付款、卡片及自動加購",
-          "evidence": "2026-11-23 06:08 實讀確認：Tally 表單維持夥伴 6 個月/480k vs 自籌 3 個月/240k 分級，與行銷頁宣傳之全員 6 個月/500k 點矛盾持續存在。",
-          "accessed_at": "2026-11-23T06:10:00+08:00"
+          "evidence": "2026-12-11 實讀：啟用自動加購後每次購買 10,000 點並扣款，額外點數加價 25%；資料傳輸用盡亦可能觸發，實際開關未測。",
+          "accessed_at": "2026-12-11T08:52:30+08:00"
         },
         {
           "url": "https://www.make.com/pricing",
@@ -77279,20 +77295,26 @@
           "scope": "法律條款中的續訂、促銷轉付費及用途限制",
           "evidence": "2026-11-23 06:08 實讀確認：Tally 表單維持夥伴 6 個月/480k vs 自籌 3 個月/240k 分級，與行銷頁宣傳之全員 6 個月/500k 點矛盾持續存在。",
           "accessed_at": "2026-11-23T06:10:00+08:00"
+        },
+        {
+          "url": "https://help.make.com/coupons",
+          "scope": "一般訂閱 coupon 到期與付款方式",
+          "evidence": "「Using a coupon for a subscription plan places you on that plan if you have a saved payment method.」「If you do not have a valid payment method saved, you will have a Free plan when your coupon expires.」未證本新創優惠以 coupon 發放。",
+          "accessed_at": "2026-12-11T08:52:30+08:00"
         }
       ],
       "eligibility": {
-        "service_availability": "2026-11-09 14:26 重讀：申請表嵌入資料仍為 isClosed\":false（未關閉），行銷頁與申請表對免費期長度（6 個月 vs 3 個月）與合作網絡資格的敘述差異仍在；未送出申請。",
-        "account_eligibility": "申請表分兩類：合作夥伴網絡（VC／加速器）旗下新創 6 個月＋480k credits；自籌或投資人未在網絡內者 3 個月＋240k credits；兩者均含 Pro 或 Teams 五折。行銷頁寫所有合資格者最長 6 個月、近 500K credits。",
+        "service_availability": "2026-12-11 公開申請入口列三頁表單；未送件，實際受理及核准未核。",
+        "account_eligibility": "申請表列非付費客戶、成立未滿五年、未滿 50 人且不提供 AI 自動化服務；行銷頁另列募資最高 US$5 million、近三個月使用付費方案者不合格，適用關係須向 Make 確認。",
         "billing_country": "既有記錄未載付款國別限制；本輪未新核。",
         "identity_residency": "既有記錄未載居住地限制；本輪未新核。",
         "terms_restrictions": "免費期須經核准；期滿轉付費或五折續約條件以核准信為準，行銷頁與申請表文字不一致處不得自行擇一。",
         "taiwan_note": "Unknown：台灣個案資格與核准未核；行銷頁與申請表的地區欄位本輪未取得可引用文字，不以「表單可開」推論台灣可核准。"
       },
       "unknowns": [
-        "行銷頁（一律六個月）與申請表（自籌三個月）何者適用個案，須以核准信為準",
-        "行銷 FAQ 的「80K operations／月」是否已改稱 credits（官方僅說 credits 取代 operations）",
-        "免費優惠是否需綁卡，以及核准條款是否排除一般促銷到期轉付費規則",
+        "行銷頁的最多六個月與申請表自籌三個月如何適用個案，須看核准信；最多六個月本身不保證每人六個月。",
+        "申請表和行銷頁的付費客戶、募資及成立年限條件如何併用。",
+        "免費優惠是否需綁卡、是否以 coupon 發放，以及核准條款如何處理到期續費。",
         "台灣帳戶實際核准、開通、帳單與卡別接受情形",
         "後續三個月五折的實際折算金額與最終續費"
       ],
@@ -107816,9 +107838,9 @@
     {
       "id": "cjcu-google-ai-creative-workshop-2026",
       "title": "長榮大學｜12/11 Google AI 智慧應用與創意實作工作坊",
-      "summary": "長榮大學教學資源中心 12/11 舉辦 Gemini 實作與 Google AI 證照工作坊。單場頁及主辦索引皆標額滿，48 席已核准 48 人，未見公開候補入口；頁面仍列原 12/10 報名期限，不代表仍收件。報名免費，考照費未列。",
+      "summary": "長榮大學 12/11 Google AI 工作坊報名已截止；官方活動頁改列地點 L20101（計網中心 1 樓 01 教室），已報名者請依主辦通知確認。活動免費，考照費未列。",
       "record_type": "opportunity",
-      "status": "paused",
+      "status": "applications_closed",
       "verification": "Official",
       "legal_status": "not_verified",
       "categories": [
@@ -107846,18 +107868,18 @@
       "quota_classification": "HIGH BUT LIMITED",
       "limited_confirmed": true,
       "quota_details": "2026-12-03 公開快照：上限 48 人、報名 53 人、已核准 48 人，兩頁均標額滿。未核准的 5 人不能視為候補名單。",
-      "usable_duration": "2026-12-11 09:00–16:00，長榮大學 T30310。",
+      "usable_duration": "2026-12-11 09:00–16:00，官方頁改列長榮大學 L20101（計網中心 1 樓 01 教室）。",
       "discovered_at": "2026-11-24T15:08:33+08:00",
       "verified_at": "2026-12-03T14:07:36+08:00",
       "announcement_at": null,
       "deadline_at": "2026-12-10",
-      "review_cadence": "daily",
+      "review_cadence": "monthly_or_new_signal",
       "next_review_at": "2026-12-04T14:07:36+08:00",
-      "priority_tier": "S",
-      "priority_score": 20.8,
+      "priority_tier": "D",
+      "priority_score": 18.1,
       "cancellation": null,
       "eligibility": {
-        "service_availability": "主辦索引及單場頁均標額滿，未見公開候補入口。保留原公告報名日期；有意候補請先向教學資源中心確認，不要依日期推定可以報名或到場。",
+        "service_availability": "官方活動頁顯示已截止；未見延期或候補公告，有疑問請向教學資源中心確認。",
         "account_eligibility": "活動對象列學生、教師、教職員。優先學院不限，官方歡迎非資訊科系同學。",
         "billing_country": "官方活動頁明列報名免費。",
         "identity_residency": "須到校參加。校外人士能否報名或獲核准待核。",
@@ -107868,7 +107890,7 @@
         "是否受理非公開候補、是否釋位或加開，以及校外資格。",
         "證照考試是否另收費，以及 Gemini 用量與帳戶要求。"
       ],
-      "verification_scope": "2026-12-03 台北時間局部複核：單場頁與主辦索引的額滿標記、核准人數、公開候補入口及報名費；未登入，未核非公開候補及考照費。",
+      "verification_scope": "2026-12-11 局部重讀單場頁：報名顯示已截止，活動地點改列 L20101；未核已報名者個案及考照費，保留原 verified_at。",
       "sources": [
         {
           "url": "https://eweb.cjcu.edu.tw/act/act.aspx?id=20322",
@@ -107886,9 +107908,9 @@
         },
         {
           "url": "https://eweb.cjcu.edu.tw/act/act.aspx?id=20322",
-          "scope": "單場額滿、已核准數、報名日與費用",
-          "evidence": "2026-12-03 額滿：名額 48、報名 53、核准 48，仍列 12/10 原報名期限及報名免費；未見候補控制項。11/29 快照：報名 54、核准 48，同樣額滿。",
-          "accessed_at": "2026-12-03T14:07:36+08:00"
+          "scope": "單場報名狀態、地點與活動日期",
+          "evidence": "2026-12-11 實讀：頁面標「已截止」，報名期限 2026/11/06～2026/12/10；注意事項稱因場地因素改至「L20101」（計網中心1樓01教室）。2026-12-03 曾標額滿、核准 48 人。",
+          "accessed_at": "2026-12-11T09:02:58+08:00"
         },
         {
           "url": "https://eweb.cjcu.edu.tw/act/ActiveList.aspx?siteid=B2800",
@@ -107897,7 +107919,7 @@
           "accessed_at": "2026-12-03T14:07:36+08:00"
         }
       ],
-      "priority_note": "官方來源·暫停開放·免費·台灣Yes·時間未知·有資格門檻"
+      "priority_note": "官方來源·新申請已截止·免費·台灣Yes·時間未知·有資格門檻"
     },
     {
       "id": "gdg-devfest-changhua-2026",
@@ -110720,9 +110742,9 @@
     {
       "id": "pccu-ewant-chatgpt-mooc-2026-fall",
       "title": "文化大學｜生成式 AI 與 ChatGPT 應用（2026 秋季班）",
-      "summary": "文化大學 2026 秋季班開放一般民眾免費選修，作業可用免費 AI 工具，付費版只作進階示範。12/10 報名截止，課程至 12/31。一般學員若要 ewant 電子證書，須另走證書費確認及繳費流程；本課實收金額待核，證書不等於 iPAS 證照。",
+      "summary": "文化大學 2026 秋季班原列 12/10 報名截止；12/11 公開頁顯示 Course is Time End，未登入測試是否延收。課程至 12/31，已選課者依平台通知修讀；一般學員申請電子證書需確認費用，實收金額未核。",
       "record_type": "opportunity",
-      "status": "conditional",
+      "status": "applications_closed",
       "verification": "Official",
       "legal_status": "not_verified",
       "categories": [
@@ -110755,13 +110777,13 @@
       "announcement_at": null,
       "deadline_at": "2026-12-10",
       "expires_at": null,
-      "review_cadence": "daily",
+      "review_cadence": "monthly_or_new_signal",
       "next_review_at": "2026-12-06T11:00:00+08:00",
-      "priority_tier": "S",
-      "priority_score": 19.6,
+      "priority_tier": "D",
+      "priority_score": 16.9,
       "cancellation": null,
       "eligibility": {
-        "service_availability": "ewant 課程頁有報名按鈕，官方目錄列開放報名中。登入後的實際選課待核。",
+        "service_availability": "原列 12/10 報名截止；12/11 公開頁顯示 Course is Time End，未登入測試是否延收。",
         "account_eligibility": "一般民眾可建立 ewant 帳號並確認電子郵件後選課。學分生依各校選課流程辦理。",
         "billing_country": "一般學員免費修課；選擇申請校外自學的 ewant 電子證書者，依平台流程查該課費用與折抵。學分生走各校辦法。",
         "identity_residency": "台灣一般學員可依平台規則選修。",
@@ -110772,14 +110794,14 @@
         "報名截止時刻、實際收件與剩餘席次。",
         "課號 17891 電子證書的實收金額、折抵與開放下載日；第三方工具帳戶與用量。"
       ],
-      "verification_scope": "2026-12-05 台北時間局部複核：課號 17891 的報名日、一般學員與免費工具作業，及課頁所連電子證書手冊的一般繳費流程和合作高中職例外。未登入或付款；實際選課與該課證書金額未查得。",
+      "verification_scope": "2026-12-11 局部重讀課號 17891 公開頁，顯示 Course is Time End；未登入或測試延收及證書實收，保留原 verified_at。",
       "sources": [
         {
           "url": "https://www.ewant.org/admin/tool/mooccourse/mnetcourseinfo.php?hostid=35&id=17891",
           "label": "ewant 文大課號 17891",
-          "scope": "課號 17891 的日期、一般學員、工具與證書手冊入口",
-          "evidence": "課頁列「亦開放一般學員選修」、2026/12/10 報名截止，課程至 12/31、36 小時。明列「同學也將以這些工具完成作業」，指前句免費版 ChatGPT 與其他免費 AI 工具；付費版是進階示範。證書段連 ewant 證書申請流程；較早紀錄有 Enroll 入口，本輪未驗登入後收件。",
-          "accessed_at": "2026-12-05T03:09:26+08:00",
+          "scope": "課號 17891 的課程及報名狀態",
+          "evidence": "2026-12-11 公開頁顯示「Course is Time End」及課程 2026/09/14～12/31；2026-12-05 課頁列 12/10 報名截止。未登入測試延收；課程使用免費版 ChatGPT 等工具。",
+          "accessed_at": "2026-12-11T09:02:58+08:00",
           "deadline_at": "2026-12-10"
         },
         {
@@ -110811,7 +110833,7 @@
           "accessed_at": "2026-12-05T03:10:05+08:00"
         }
       ],
-      "priority_note": "官方來源·需符合條件·免費·台灣Yes·時間未知"
+      "priority_note": "官方來源·新申請已截止·免費·台灣Yes·時間未知"
     },
     {
       "id": "scu-ewant-ai-chatbot-mooc-2026-fall",

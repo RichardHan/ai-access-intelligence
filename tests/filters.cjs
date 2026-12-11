@@ -282,8 +282,7 @@ for(const o of unlimitedByQuota){
   // 專區只收可行動的紀錄；已截止者由下一段單獨驗證退出專區但仍在全庫。
   if(!unavailableStatuses.has(o.status)) assert(f(o,{view:'unlimited'}),'unlimited preset must derive from quota_classification: '+o.id);
 }
-const freeTextUsage=d.offers.find(o=>o.id==='taiwan-moe-moocs-eighteen-free-ai-courses');
-assert(freeTextUsage&&freeTextUsage.usage_type!=='Unlimited'&&freeTextUsage.quota_classification==='OFFICIALLY UNLIMITED');
+const freeTextUsage={...d.offers[0],usage_type:'自由文字',quota_classification:'OFFICIALLY UNLIMITED'};
 assert(f(freeTextUsage,{usage:'OFFICIALLY UNLIMITED'}),'usage filter must not depend on the free-text usage_type');
 assert(!f(freeTextUsage,{usage:'HIGH BUT LIMITED'}));
 const highLimited=d.offers.find(o=>o.quota_classification==='HIGH BUT LIMITED');
