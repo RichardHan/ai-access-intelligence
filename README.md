@@ -5,6 +5,10 @@
 線上網站：[AI Access Intelligence · AI 超值福利研究](https://richardhan.github.io/ai-access-intelligence/)
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
+**Semantic Scholar 文獻 API 的取得門檻（2026-12-11 局部複核）：**[產品頁](https://www.semanticscholar.org/product/api)稱多數端點免 key、匿名使用者共享每秒 1,000 次且尖峰可能限流；[教學](https://www.semanticscholar.org/product/api/tutorial)稱個別 key 的入門 1 RPS 跨所有端點，較高速率須經審查。官網嵌入的[申請表](https://forms.hsforms.com/embed/v3/form/5910970/105f3885-cfd8-4b57-a570-6174c5c1650a/json)優先學研、非營利與政府，其他逐案審查，送件後訊息稱有積壓；有 Taiwan 選項不保證核准。表單要求機構資訊與至少 50 字用途，約 60 日未用 key 可能移除。這是文獻資料，不是模型 API 點數；資料商用授權與 key 分享規則先確認。
+
+**Kaggle 驗證與領獎（2026-12-11 局部複核）：**[官方公告](https://www.kaggle.com/discussions/general/490841)稱獎金等競賽的 Persona 帳戶驗證不要求提供證件或聯絡資訊；Santa 與 Squares 的平台資料標示須驗證，但台灣帳戶實際流程未測，不推定個案必定免其他文件。[Santa 規則](https://www.kaggle.com/api/v1/competitions/santa-2026/pages?page_name=rules)及 [Squares 規則](https://www.kaggle.com/api/v1/competitions/squares-in-squares/pages?page_name=rules)另要求得獎通知一週內回覆、收到文件要求後兩週內交回；外國居民稅表列 W-8BEN 為例。帳戶驗證與領獎文件是不同階段。
+
 **Warp Factories 與個人 Agent 別混同（2026-12-11 局部複核）：**[Start](https://www.warp.dev/pricing?product=factories) 零月租但不含用量，Factory 使用團隊共用資金，個人訂閱內含額度不能抵；餘額或合約按量資金不足時[可能擋停](https://docs.warp.dev/support-and-community/plans-and-billing/plans-pricing-refunds/)。Start 列 Warp Agent，Claude Code／Codex 等 Factory harness 列 Scale；不要把 Terminal 個人方案權益套進 Factory。自備推論由供應商另計，也不免除適用的平台及雲端算力費。[銷售頁](https://www.warp.dev/contact-sales)列 10 名以上工程師團隊可洽免費試點，但金額、台灣資格及能否抵 Start 待確認；自動儲值啟用可能反覆扣款。
 
 **實踐台中青年班期衝突（2026-12-11）：**[課頁](https://usc-sai-youth.github.io/usc-sai-youth/)及[報名表](https://forms.gle/rqz6VSu5NSuQJFMy5)說明列 12/14 開訓，表單班別選項卻列 12/01；表單稱額滿為止且有提交按鈕，未送出、不能保證受理。先問 0972-104-456 或 sheba@g2.usc.edu.tw 正確班期、截止與名額。成大第 2 班仍列 12/15 截止，登入後收件未核。

@@ -85366,7 +85366,7 @@
     {
       "id": "semantic-scholar-graph-api-free",
       "title": "Semantic Scholar Graph API：多數端點免金鑰，免費 key 入門 1 RPS",
-      "summary": "Ai2 的 Semantic Scholar Academic Graph API 多數端點免驗證即可用，未驗證流量共享每秒 1,000 次（尖峰可能再限流）；免費 API key 經 email 發送，入門速率為所有端點每秒 1 次。無費用、免付款方式；提供論文、作者、引用網路、推薦與 SPECTER2 向量等端點。條件：須在網站或出版物標註「Semantic Scholar」、不得轉售或再包裝 API、不得分享 key；資料依各筆附帶授權（如 CC BY-NC 或 ODC-BY，部分非商用）；授權為 at will，Ai2 可隨時終止；並受美國出口管制法規拘束。",
+      "summary": "多數 Semantic Scholar 文獻 API 端點免 key，匿名用戶共享每秒 1,000 次且尖峰可能限流；個別 key 入門跨端點每秒 1 次，部分個案審查後可獲略高速度。申請優先學研、非營利及政府，其他個案逐案審查；表單提示積壓、列 Taiwan 選項但不保證核准。這不是模型推論額度；資料各有授權，部分非商用，須標註來源。",
       "record_type": "opportunity",
       "status": "active_verified",
       "verification": "Official",
@@ -85381,7 +85381,7 @@
       "setup_cost_usd": 0,
       "recurring_cost_usd": 0,
       "effort_minutes_max": 15,
-      "effort_basis": "分析者估計：免 key 可先呼叫，申請 key 只需線上表單與 email",
+      "effort_basis": "分析者估計：免 key 可先呼叫；申請 key 須填機構與用途，不含審查等待時間。",
       "taiwan": "Unknown",
       "usage_type": "免費 API 速率限制（key 入門 1 RPS）",
       "quota_classification": "HIGH BUT LIMITED",
@@ -85391,9 +85391,9 @@
       "savings_usd": null,
       "valuation_scenario": null,
       "cancellation": "無訂閱、無付款；停止使用即可。",
-      "cost_note": "免費；無付費層可加購，超量只能降低頻率或自行部署資料集。",
-      "usable_duration": "無到期日；授權 at will，Ai2 可隨時終止。",
-      "access_risk": "免費 key 入門僅 1 RPS、且未驗證流量與所有匿名使用者共用 1,000 RPS；部分資料為 CC BY-NC（商用受限）；須標註來源；at will 授權可隨時終止。",
+      "cost_note": "免費；可申請較高速率，是否核准須審查，亦可考慮下載資料集。",
+      "usable_duration": "未公布固定到期日；申請表稱約 60 日以上未使用的 key 可能移除；授權 at will。",
+      "access_risk": "個別 key 入門跨端點共 1 RPS；匿名流量共享 1,000 RPS，尖峰可能再限流。申請有積壓，不保證核准；約 60 日未使用的 key 可能移除。部分資料商用受限，須標註來源。",
       "verified_at": "2026-11-09T17:30:50+08:00",
       "discovered_at": "2026-11-09T17:30:50+08:00",
       "announcement_at": null,
@@ -85404,10 +85404,10 @@
       "expires_at": null,
       "eligibility": {
         "service_availability": "官方產品頁與授權頁公開說明端點可用性與速率；API 可直接呼叫。",
-        "account_eligibility": "多數端點免註冊；要 key 需線上申請並以 email 收取，不得分享。",
+        "account_eligibility": "多數端點免驗證；key 須申請，表單優先學研、非營利與政府，其他逐案審查；要求學術或公司電郵、機構與網站和至少 50 字用途。",
         "billing_country": "無費用、無付款方式。",
         "identity_residency": "無國別限制陳述；但授權要求遵守美國出口管制法規。",
-        "terms_restrictions": "須標註 Semantic Scholar、不得轉售／再包裝／轉授權 API、不得分享 key、依隨附授權使用資料（部分非商用）、授權 at will。",
+        "terms_restrictions": "須標註 Semantic Scholar、不得轉售或再包裝 API；資料依隨附授權使用。產品頁稱勿分享 key，授權條款 §1.1 對組織授權人員有例外，適用關係先向官方確認。",
         "taiwan_note": "Unknown；官方未點名台灣，也未列排除；美國出口管制條款仍適用。"
       },
       "unknowns": [
@@ -85416,7 +85416,7 @@
         "哪些端點屬 CC BY-NC（商用限制範圍）",
         "是否有地區封鎖"
       ],
-      "verification_scope": "2026-11-09T17:30 由平行研究於 17:22 讀取官方產品頁與授權頁並逐字引用：免驗證端點共享 1,000 RPS、免費 key 入門 1 RPS、key 不得分享、須標註、不得轉售或再包裝、資料依 CC BY-NC 或 ODC-BY、at will 終止、美國出口管制。主 agent 未重讀該兩頁，未申請 key、未實測呼叫。",
+      "verification_scope": "2026-12-11 局部重讀產品頁、教學、申請表及授權條款：核速率、申請優先順序、積壓、閒置移除及 key 分享措辭；未申請或測台灣帳戶，整筆 verified_at 保留原值。",
       "sources": [
         {
           "url": "https://www.semanticscholar.org/product/api",
@@ -85429,6 +85429,24 @@
           "scope": "資料授權、標註義務、轉售限制、終止與出口管制",
           "evidence": "「Licensee’s use of S2 Data accessed via the API are separately governed by the licenses that accompany such S2 Data, such as CC BY-NC or ODC-BY」「Licensee will include an attribution to “Semantic Scholar”」「repackage, sell, rent, lease, lend, distribute, or sublicense the API」「Licensee’s use of the API is “at will” and may be terminated by AI2 any time」「The API utilizes software and technology that may be subject to US export control laws」。",
           "accessed_at": "2026-11-09T17:22:17+08:00"
+        },
+        {
+          "url": "https://www.semanticscholar.org/product/api/tutorial",
+          "scope": "個別 key 速率及較高速率審查",
+          "evidence": "「using an individual API key automatically gives a user a 1 request per second rate across all endpoints」「In some cases, users may be granted a slightly higher rate following a review」。",
+          "accessed_at": "2026-12-11T17:10:13+08:00"
+        },
+        {
+          "url": "https://forms.hsforms.com/embed/v3/form/5910970/105f3885-cfd8-4b57-a570-6174c5c1650a/json",
+          "scope": "官網嵌入申請表的申請優先、積壓及閒置",
+          "evidence": "表單優先學研、非營利、政府，其他逐案審查；送件後訊息稱有 backlog；要求至少 50 字用途、約 60 日未用 key 可能移除，國家選項含 Taiwan。未送件。",
+          "accessed_at": "2026-12-11T17:10:13+08:00"
+        },
+        {
+          "url": "https://www.semanticscholar.org/product/api/license",
+          "scope": "金鑰提供組織授權使用者的條款",
+          "evidence": "§1.1 容許向組織授權的員工、承包商及代理人提供 key；產品頁另稱「Do not share your key with anyone」，適用關係未核。",
+          "accessed_at": "2026-12-11T17:10:13+08:00"
         }
       ],
       "priority_score": 20.6,
