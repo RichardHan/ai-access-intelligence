@@ -85476,7 +85476,7 @@
     {
       "id": "qualcomm-ai-hub-workbench-free",
       "title": "Qualcomm AI Hub Workbench：編譯與雲端實機推論目前免費",
-      "summary": "Qualcomm 官方 FAQ 明寫 AI Hub Workbench「目前完全免費」（currently completely free）：可用自帶模型（BYOM）編譯與量化，並在雲端代管的 50+ 種真實 Qualcomm 裝置農場上跑推論與效能剖析，成品可下載整合進 App。免費聲明未公布任何額度、job 數或重置週期，且用字為 currently，代表可隨時改為收費。需 Qualcomm ID 並在註冊時選擇 work location（未公布可用國家清單）。上傳的模型與資料預設私有，任務結束後會自裝置清除；模型大於 2GB 等情況會編譯失敗。AI Hub Models 中標示「download now」者為免費可用，商用授權依各模型而異。",
+      "summary": "Qualcomm 官方 FAQ 稱 AI Hub Workbench 目前免費，可編譯自帶模型並在雲端實機測試，再下載成品整合 App；模型需依個別授權。頁尾通用條款 §7.4 對下載內容列個人非商用及授權例外，與自帶模型成品如何適用未明，商用發布前先問 Qualcomm。FAQ 稱內容私有，但任務可能自動分享至組織；上傳機密前先確認預設專案、成員與資料條款。註冊需 Qualcomm ID 與工作地點，台灣個案未核。",
       "record_type": "opportunity",
       "status": "conditional",
       "verification": "Official",
@@ -85503,7 +85503,7 @@
       "cancellation": "無訂閱與付款；不使用即停止。",
       "cost_note": "官方稱 Workbench 目前完全免費，但未承諾期限或額度；未來若改收費，需自行評估。",
       "usable_duration": "未公布；官方僅稱 currently completely free，保留隨時調整權利。",
-      "access_risk": "免費為官方現況陳述、無 SLA 與額度承諾；模型 >2GB 或非支援架構會失敗；需 Qualcomm ID 與 API token；工作地點必須在註冊時選擇，未公布可用國家。",
+      "access_risk": "免費不保證額度或期限；任務可能分享至組織，請確認預設專案與成員。FAQ 與通用條款對下載成品商用及上傳資料的適用關係未明；工作地點須註冊時選擇，台灣未核。",
       "verified_at": "2026-11-09T17:30:50+08:00",
       "discovered_at": "2026-11-09T17:30:50+08:00",
       "announcement_at": null,
@@ -85517,17 +85517,17 @@
         "account_eligibility": "需建立 Qualcomm ID（email 驗證）並於註冊流程選擇工作地點；官方未列年齡或機構限制。",
         "billing_country": "文件未要求付款方式或信用卡。",
         "identity_residency": "註冊要求填 work location，但官方未公布可用國家清單；台灣未點名。",
-        "terms_restrictions": "上傳內容預設私有，任務結束後自裝置清除；AI Hub Models 僅標示「download now」者可免費使用，商用依各模型授權；服務條款頁 aihub.qualcomm.com/terms 回 404，授權與商用細節未核。",
+        "terms_restrictions": "FAQ 稱資料私有、任務完成清除實體裝置及雲端運算環境的暫存；另稱任務可能自動分享至組織。專案文件稱權限由專案成員控制。頁尾通用條款 §2.2 限制上傳醫療、可識別生物特徵等敏感資料（有服務所需例外）；§6.1 就上傳內容列永久、不可撤回等授權，適用範圍及與 Workbench 專用條款關係須確認；§7.4 對下載內容列個人非商用及另有指示或授權例外。模型頁另列個別授權。",
         "taiwan_note": "Unknown；註冊需選工作地點但無公開國家清單，台灣是否在內未核。"
       },
       "unknowns": [
-        "免費是否有人數、job 數上限或佇列優先權（官方只寫 currently completely free）",
+        "每位使用者的工作併發上限數字、免費額度及重置週期未公布；官方更新紀錄稱超過個人上限會排隊",
         "可用國家／地區清單（註冊要求 work location 但未公開名單）",
         "是否需信用卡（文件未要求）",
-        "服務條款全文（aihub.qualcomm.com/terms 回 404），授權與商用細節未核",
-        "是否有配額重置週期或公平使用條款"
+        "通用條款 §6.1、§7.4 是否及如何適用 Workbench 私有上傳與自帶模型成品，及是否存在另行適用的服務條款",
+        "預設個人專案與組織自動共享在實際帳戶如何互動，未登入驗證"
       ],
-      "verification_scope": "2026-11-09T17:30 由平行研究於 17:22 讀取官方 FAQ 與 get-started 並逐字引用：currently completely free、數千台真實裝置、上傳內容私有且任務結束清除、需 Qualcomm ID 與 API token、註冊需選 work location、>2GB 模型失敗。主 agent 未重讀該兩頁；未註冊、未提交任務、未核條款全文。",
+      "verification_scope": "2026-12-11 局部核對官方 FAQ、入門、專案／組織文件、版本紀錄及頁尾通用條款：免費、授權、資料與共享界線；未登入測試台灣資格、實際權限或商用，保留整筆核實時間。",
       "sources": [
         {
           "url": "https://workbench.aihub.qualcomm.com/docs/hub/faq.html",
@@ -85540,6 +85540,30 @@
           "scope": "需 Qualcomm ID 與 API token、註冊時選工作地點",
           "evidence": "「To use AI Hub Workbench and export certain models from AI Hub Models, you will first need to create a Qualcomm ID and authenticate with your AI Hub API token.」「Choose your work location」。",
           "accessed_at": "2026-11-09T17:22:17+08:00"
+        },
+        {
+          "url": "https://workbench.aihub.qualcomm.com/docs/hub/collab_projects.html",
+          "scope": "專案存取控制與預設專案",
+          "evidence": "「All access control on Workbench is at the project level.」「Every user starts with a personal project ... default project」；可更改預設專案，實際成員與權限未登入核實。",
+          "accessed_at": "2026-12-11T19:12:17+08:00"
+        },
+        {
+          "url": "https://workbench.aihub.qualcomm.com/docs/hub/collab_orgs.html",
+          "scope": "新用戶組織與組織隔離",
+          "evidence": "「By default, new ... users join our open Community organization」；私人企業組織與外部訪客有另列權限。不能推定 Community 中所有人均能查看個人專案。",
+          "accessed_at": "2026-12-11T19:12:17+08:00"
+        },
+        {
+          "url": "https://www.qualcomm.com/site/terms-of-use",
+          "scope": "頁尾通用條款：資料與下載限制",
+          "evidence": "2026-11-03 修訂；§2.2 限制 Restricted Data 並有服務所需例外；§6.1 列上傳內容 perpetual、irrevocable 等授權及平台運作目的；§7.4 列下載內容 personal and not commercial use，另有指示及適用授權例外。與 Workbench 及各模型授權的適用關係未核。",
+          "accessed_at": "2026-12-11T19:12:17+08:00"
+        },
+        {
+          "url": "https://workbench.aihub.qualcomm.com/docs/hub/release_notes.html",
+          "scope": "協作功能與工作排隊",
+          "evidence": "2026-10-27 版本列 Projects、Teams、Organizations；2024-08-12 版本稱 jobs past per-user max limits 自動排隊，未列數字。",
+          "accessed_at": "2026-12-11T19:12:17+08:00"
         }
       ],
       "priority_score": 17.1,
