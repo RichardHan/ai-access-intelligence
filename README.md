@@ -6,6 +6,12 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**GitBook 開源站的 AI 界線（2026-12-11 局部複核）：**[開源頁](https://www.gitbook.com/solutions/open-source)列免費 Sponsored 站有 AI Assistant，但[帳務](https://gitbook.com/docs/account-and-billing/plans/ai-credits.md)只列付費 Essential／Ultimate 站每月點數，不能把 Ultimate 的 10,000 點直接套給免費站。[一般 Free 站](https://gitbook.com/docs/account-and-billing/billing-faq/ai-credits-and-usage.md)可發布 Markdown、`llms.txt` 與 MCP，供外部 AI 讀取，並非站內問答。繁中為主或流量不足是[廣告審查](https://gitbook.com/docs/account-and-billing/plans/community/sponsored-site-plan.md)可能拒件原因；一個月未送審會降回 Free。申請前向 support@gitbook.com 確認台灣資格、免費站點數、廣告及扣費；一般點數包按月續費，耗盡可依設定繼續，免費站是否適用未核。
+
+**QNX 送件後的義務（2026-12-11 局部複核）：**[正式規則](https://qnx.devpost.com/rules)要求參賽作品供主辦、承辦及評審免費且無限制地測試、評估及使用，直到評審於 2027/1/29 17:00 Eastern Time 結束；台灣參賽者須預留維護時間。報名及提交至台北 12/16 03:00，台灣未列排除地區但個案及領獎仍須確認。
+
+**無障礙探索線索（2026-12-11）：**Google [即時轉錄](https://support.google.com/accessibility/android/answer/9158064?hl=zh-Hant)提供 Android 對話轉文字；[商店頁](https://play.google.com/store/apps/details?id=com.google.audio.hearing.visualization.accessibility.scribe&hl=zh_TW&gl=TW)列 Android 12 以上與安裝，繁中轉錄、個案費用及實機表現待核。手語功能列美國手語轉英文，不等於台灣手語。[ElevenLabs](https://elevenlabs.io/impact-healthcare)另列永久失聲者可申請五年可續 Pro；美國盲人及低視能者可申請一年可續 ElevenReader Ultra，台灣個案須先確認，不能套用非營利組織方案。
+
 **Assistant Cloud 免費層的兩種上限（2026-12-11 局部複核）：**[Free](https://www.assistant-ui.com/docs/cloud/pricing.md) 每個 UTC 月含 200 名活躍使用者；達限後新使用者首則訊息回 402，當月已活躍者仍可使用。[500 個雲端標題](https://www.assistant-ui.com/docs/cloud/thread-titles.md)是標題生成，不是 500 次聊天推論；額度用完標題暫停至下月。自備金鑰生成標題不受此上限，但按供應商計費；[雲端助理](https://www.assistant-ui.com/docs/cloud/assistants.md)的每次執行也使用供應商金鑰計費。標題文件另列 gateway 費率，實際帳單、台灣資格及免卡先向 support@assistant-ui.com 確認。預設自動標題會將第一則使用者訊息及已有的第一則回覆文字送入模型；可在 Settings › Thread titles 關閉，敏感內容先確認處理條款。
 
 **長庚校園研究線索（2026-12-11）：**[圖書館公告](https://www.cgu.edu.tw/library/Subject/Detail/77119?nodeId=17772)稱新訂 Scopus AI，校內師生可由 Scopus 頁籤進入；[校外連線](https://www.cgu.edu.tw/library/Contents?nodeId=12573)限在職教職員與在學學生，使用圖書館認證，校方 VPN 不提供校外電子資源連線。實際模組、配額及訂期未登入核實，先問 libdb@mail.cgu.edu.tw；這是校園資料庫功能，不是通用 API 額度。
