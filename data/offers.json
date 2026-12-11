@@ -6626,7 +6626,7 @@
       },
       "unknowns": [
         "成大第 2 班 12/15 的確切截止時間、剩餘名額與登入後表單受理",
-        "實踐台中班報名截止日與剩餘名額",
+        "實踐台中班截止日、剩餘名額及表單班別選項和課頁的日期衝突，請向 0972-104-456 或 sheba@g2.usc.edu.tw 確認",
         "清華現行文件截止日、適用梯次、完整郵寄地址及收件人須向培訓單位確認",
         "未讀班次是否另收雜費",
         "各班剩餘名額與獎勵金實際核發",
@@ -6634,6 +6634,12 @@
         "樹德科大候補受理、12/20 精確停收、實際費用或是否套用通用繳費模板須向承辦確認。"
       ],
       "sources": [
+        {
+          "url": "https://forms.gle/rqz6VSu5NSuQJFMy5",
+          "scope": "實踐台中班表單的班期、名額及報名入口",
+          "evidence": "表單說明列台中班 2026/12/14–2027/01/26、每班預計錄取 30 名額滿為止、錄取學員免費；班別選項卻寫 115/12/01–116/01/15。可見提交按鈕但未送出，實際受理與正確班期待確認。",
+          "accessed_at": "2026-12-11T16:10:18+08:00"
+        },
         {
           "url": "https://ncku-ihq-gif.github.io/ncku-ai-class/",
           "scope": "成大第 2 班費用、獎勵與期限",
@@ -43308,12 +43314,12 @@
         "account_eligibility": "現行定價列 Start 最多 10 席、Scale 最多 50 席；銷售頁另列 10 名以上工程師團隊可洽免費 Factories 試點點數，依團隊規模及試點範圍決定，實際受理與核發須問官方。",
         "billing_country": "未核",
         "identity_residency": "未核；地區標籤不代表該國所有人均符合",
-        "terms_restrictions": "Factory 執行使用團隊或工作區共用資金，不能使用個人內含用量；雲端第三方 harness 使用團隊 API 憑證，外部供應商另計費。",
+        "terms_restrictions": "Factory 使用團隊或工作區共用資金，不能使用個人內含用量或消費者 AI 訂閱；Start 列 Warp Agent，第三方 harness 列 Scale。自備推論由外部供應商另計，適用的平台及雲端算力費仍在。",
         "taiwan_note": "未充分核實台灣可合法領取及使用者資格，維持Unknown"
       },
       "unknowns": [
         "Start 與 Scale 新價生效日、既有帳戶遷移時間與條件",
-        "舊封測 US$10,000 是否延續；銷售頁試點點數的金額、效期、核發及台灣資格",
+        "舊封測 US$10,000 是否延續；銷售頁試點點數的金額、效期、入帳方式、能否抵用 Start 或與 Scale 共用及台灣資格",
         "台灣帳戶、付款及取消條件",
         "適用法律與監管限制未核實"
       ],
@@ -43370,6 +43376,18 @@
           "accessed_at": "2026-12-07T16:09:08+08:00"
         },
         {
+          "url": "https://docs.warp.dev/support-and-community/plans-and-billing/plans-pricing-refunds/",
+          "scope": "Factory 共用資金、餘額耗盡與自備推論",
+          "evidence": "「A member’s included personal allowance does not fund factory runs」；若無可用餘額或合約按量資金，run 可能因 insufficient credits 擋停。自備推論由供應商另計，並不免除平台或 Warp 託管算力費。",
+          "accessed_at": "2026-12-11T16:10:18+08:00"
+        },
+        {
+          "url": "https://docs.warp.dev/support-and-community/plans-and-billing/platform-credits/",
+          "scope": "Factory 平台費與外部 CLI 的界線",
+          "evidence": "Factory runs 在 Start、Scale、Enterprise 按可計費代理時間收平台費，與 harness、推論供應商或算力主機無關；直接在 Warp 管理的 run 外執行第三方 CLI 不收 Warp 平台費，不代表模型供應商免費。",
+          "accessed_at": "2026-12-11T16:10:18+08:00"
+        },
+        {
           "url": "https://www.warp.dev/contact-sales",
           "scope": "10 名以上工程師團隊的試點點數入口",
           "evidence": "Teams of 10+ engineers can get personalized help plus free Factories credits；based on team size and pilot scope。金額、效期及台灣資格未列；首次觀察非政策生效日。",
@@ -43387,7 +43405,7 @@
       "priority_note": "非機會紀錄（政策/待覆核），未評級",
       "legal_status": "not_verified",
       "status": "conditional",
-      "verification_scope": "2026-12-09 台北時間局部核對銷售頁的 10 人以上試點點數、定價及自動加值文件；未核實際開通、試點核發、舊戶遷移或台灣付款，整筆核實時間保留原值。",
+      "verification_scope": "2026-12-11 台北時間局部核對 Factory 方案、harness、共用資金、耗盡及平台費，並重讀銷售頁；未核實際開通、試點核發、舊戶遷移或台灣付款，整筆核實時間保留原值。",
       "cost_note": "Start 零月租但執行計費，Scale 每隊每月 US$250 加超額用量。共用池與個人額度分開，auto-reload 啟用可能扣款。",
       "quota_details": "Start 最多 10 席且內含用量 US$0；Scale 最多 50 席、每隊每月 US$150 共用用量，不結轉。銷售頁試點金額及舊封測 US$10,000 是否延續待核。"
     },

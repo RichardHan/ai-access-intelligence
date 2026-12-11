@@ -5,6 +5,12 @@
 線上網站：[AI Access Intelligence · AI 超值福利研究](https://richardhan.github.io/ai-access-intelligence/)
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
+**Warp Factories 與個人 Agent 別混同（2026-12-11 局部複核）：**[Start](https://www.warp.dev/pricing?product=factories) 零月租但不含用量，Factory 使用團隊共用資金，個人訂閱內含額度不能抵；餘額或合約按量資金不足時[可能擋停](https://docs.warp.dev/support-and-community/plans-and-billing/plans-pricing-refunds/)。Start 列 Warp Agent，Claude Code／Codex 等 Factory harness 列 Scale；不要把 Terminal 個人方案權益套進 Factory。自備推論由供應商另計，也不免除適用的平台及雲端算力費。[銷售頁](https://www.warp.dev/contact-sales)列 10 名以上工程師團隊可洽免費試點，但金額、台灣資格及能否抵 Start 待確認；自動儲值啟用可能反覆扣款。
+
+**實踐台中青年班期衝突（2026-12-11）：**[課頁](https://usc-sai-youth.github.io/usc-sai-youth/)及[報名表](https://forms.gle/rqz6VSu5NSuQJFMy5)說明列 12/14 開訓，表單班別選項卻列 12/01；表單稱額滿為止且有提交按鈕，未送出、不能保證受理。先問 0972-104-456 或 sheba@g2.usc.edu.tw 正確班期、截止與名額。成大第 2 班仍列 12/15 截止，登入後收件未核。
+
+**輔大 JSTOR AI 線索（2026-12-11）：**[館方公告](https://home.lib.fju.edu.tw/TC/node/4849)稱師生可使用限時測試的 AI research tool，須在校園網域註冊並登入 JSTOR 個人帳號；[資料庫入口](https://home.lib.fju.edu.tw/TC/index.php/node/485)另列 OpenAthens 校外連線。[原廠](https://support.jstor.org/hc/en-us/articles/25755478251159-JSTOR-s-AI-Research-Tool-Overview)要求經參與機構登入；個人帳號不是通用免費 AI 權益。首次註冊能否全程校外、試用截止及現行開通狀況未登入核實，先問 library@mail.fju.edu.tw。
+
 **Tripo 免費成品與商案（2026-12-11 局部複核）：**[條款](https://www.tripo3d.ai/terms)稱免費輸出預設公開，對使用者可處分的權利允許公眾免署名商用，已生效授權不因升級或刪除撤回；原始上傳素材與 Agent 對話不屬此公開安排。[定價](https://www.tripo3d.ai/pricing)及 [12/8 更新的教學](https://www.tripo3d.ai/blog/prompt-to-3d)卻稱免費模型非商用，教學已不再列先前的 CC BY 4.0。不要以免費方案承諾客戶保密或獨占；商用範圍、台灣帳戶及補充條款先向 support@tripo3d.ai 確認，付費方案也要確認實際隱私設定。
 
 **Read AI 報告分享（2026-12-11 局部複核）：**[官方說明](https://support.read.ai/hc/en-us/articles/40479237381011-How-do-I-make-my-meeting-reports-private)稱預設自動分享報告給所有受邀者；只有報告擁有者可事先設為私密，已啟用的工作區團隊分享仍可能生效。先確認會議同意、報告擁有者與工作區設定；這是分享權限，不等同模型訓練同意。
