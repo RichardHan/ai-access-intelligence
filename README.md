@@ -7,6 +7,10 @@
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 **期限提醒（2026-12-12）：**新北三重 AI 音樂工作坊[上午](https://ezlearn.ntpc.gov.tw/courses/detail/22365)及[下午班](https://ezlearn.ntpc.gov.tw/courses/detail/22366)均顯示已關閉報名，候補或現場遞補先問承辦。[資安藍隊課](https://www.niea.org.tw/course/normal/673)及[聯盟頁](https://tinai.org.tw/programmes-events-genai-ml-blue-team)列 12/11 截止，聯盟頁仍顯示報名中，逾期收件須問主辦；[東京都補助](https://www.metro.tokyo.lg.jp/ja/information/press/2026/11/2026110405)原列 12/11 必着，未見延期。
 
+**工研院班截止日衝突（2026-12-12 局部複核）：**商業 AI 班 2326100087 [課頁](https://college.itri.org.tw/Lesson/LessonData/9054C118-1E42-47D1-A293-96C06BD55B9B)現列 12/15 截止，[報名頁](https://vip.asia-learning.com/ITRIC/course/courseintro/106829/l/1)的實體與線上班仍列 12/14，兩頁均未列時刻；先按 12/14 準備並問 02-2370-1111 分機 303／313。簡章列預計 100 人、實體可到者優先，學費限資格遴選通過者免費；剩餘名額及待業者個案資格未核。不能由課頁日期改動推定已正式延長。
+
+**桃園兒童 AI 繪本線索（2026-12-12）：**[桃園市立圖書館](https://www.typl.gov.tw/zh-tw/Activity/Content/10329)列 12/19 免費實體課，限國小四至六年級，自備筆電或平板，課前須使用 Canva、Dreamina 及 CapCut；現場攝錄影並用於紀錄與宣傳。名額、年齡適用的帳號及工具費用先問 03-3166345 分機 4004，勿以不實年齡註冊。未登入或送件。
+
 **青年 AI 培訓的出席與退訓（2026-12-12 局部複核）：**[商發署目錄](https://serv.gcis.nat.gov.tw/AOCAI/courses/youth)對兩階段獎勵均寫出席率「> 90%」，[成大](https://ncku-ihq-gif.github.io/ncku-ai-class/)與[實踐](https://usc-sai-youth.github.io/usc-sai-youth/)寫「90% 以上」；恰為 90% 能否請領先問主辦。第一階段還需測驗、第二階段需專題發表評核，兩階段合計最高 NT$50,000，非報名即得。兩校列未經認定或非不可歸責退訓須繳回且不得再申請；實踐要求終止前 7 日申請，成大通知期留「OO 日」，不可互套。實踐台中[課頁版本](https://github.com/usc-sai-youth/usc-sai-youth/commit/24b6a37f6fc2)於 12/1 將班期改為 12/14–2027/1/26，[表單](https://forms.gle/rqz6VSu5NSuQJFMy5)選項仍列舊日期；先問 0972-104-456 正確選項及是否收件。成大第 2 班列 12/15 截止、未列時刻，實際收件未核。
 
 **北市高中機器人營線索（2026-12-12）：**[教育局實施計畫](https://www.ymsh.tp.edu.tw/wp-content/uploads/doc/ym114/29928843_11531160912_ATTCH1.pdf)限北市公私立高中職學生、免收費、每場 20 人，需家長同意書及全程出席。1/9 場列 12/24 截止，1/26、1/27 場列 2027/1/12 截止；12 月兩場的報名期限已過。[表單](https://forms.gle/gWGMceafdfc5XVWv9)需登入，未核實收件及餘額，先向南港高工 02-27825432 分機 1104 或大安高工 02-27091630 分機 1509 確認。
