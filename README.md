@@ -6,6 +6,7 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**Claude Academy 徽章的帳號門檻（2026-12-12 局部複核）：**[課程](https://academy.claude.com/courses/ai-fluency-framework-foundations)免費，可先瀏覽與讀取；[FAQ](https://academy.claude.com/help/faq)稱保存進度及取得徽章須登入免費個人 Claude 帳號，不必付費訂閱或工作帳號。[測驗](https://academy.claude.com/courses/ai-fluency-framework-foundations/certificate-of-completion)為 10 題、80% 以上通過；可重考，達每日徽章上限時須等美西午夜。台灣在 [Claude 支援地區](https://support.claude.com/en/articles/8461763-where-can-i-access-claude)，新帳號須以[支援地區手機簡訊驗證](https://support.claude.com/en/articles/8287232-verify-your-phone-number)，不接受 VoIP 或市話；個人 Claude 條款最低 18 歲。台灣個案未登入實測；免費完成徽章不是另付費的監考證照。
 **Serper 免費搜尋不是每月保證（2026-12-12 局部複核）：**[首頁](https://serper.dev/)列 2,500 次免費查詢、免卡，餘額歸零停止新查詢；[註冊頁](https://serper.dev/signup)亦列免卡。官方未說免費額度是否重發或何時到期，不可寫成每月重置，也不能斷言只發一次；不是模型 API 額度。[條款](https://serper.dev/terms)限 B2B、禁止多帳號，台灣個人用途及資格先確認；未註冊。付費包所列六個月效期不可直接套用免費額度。
 
 **StackOne 達額與付款（2026-12-12 局部複核）：**[開發文件](https://docs.stackone.com/platform-api/rate-limiting)稱組織點數耗盡時 API／MCP 等請求回 429 `quota_exceeded`，加點或下一個含點數帳期前拒絕；[Starter 消費附表 §5.2](https://www.stackone.com/terms/service-consumption-schedule/)另列超額每次 US$0.003、按月後付且須有付款資料。點數耗盡與 Action Calls 上限可能不同，無卡或有卡 Starter 的實際適用關係未明；正式使用或加卡前向 support@stackone.com 確認，勿保證硬停或自動扣款。
