@@ -6,6 +6,12 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**Serper 免費搜尋不是每月保證（2026-12-12 局部複核）：**[首頁](https://serper.dev/)列 2,500 次免費查詢、免卡，餘額歸零停止新查詢；[註冊頁](https://serper.dev/signup)亦列免卡。官方未說免費額度是否重發或何時到期，不可寫成每月重置，也不能斷言只發一次；不是模型 API 額度。[條款](https://serper.dev/terms)限 B2B、禁止多帳號，台灣個人用途及資格先確認；未註冊。付費包所列六個月效期不可直接套用免費額度。
+
+**StackOne 達額與付款（2026-12-12 局部複核）：**[開發文件](https://docs.stackone.com/platform-api/rate-limiting)稱組織點數耗盡時 API／MCP 等請求回 429 `quota_exceeded`，加點或下一個含點數帳期前拒絕；[Starter 消費附表 §5.2](https://www.stackone.com/terms/service-consumption-schedule/)另列超額每次 US$0.003、按月後付且須有付款資料。點數耗盡與 Action Calls 上限可能不同，無卡或有卡 Starter 的實際適用關係未明；正式使用或加卡前向 support@stackone.com 確認，勿保證硬停或自動扣款。
+
+**AMD 學研叢集線索（2026-12-12）：**[AMD](https://www.amd.com/en/corporate/university-program/ai-hpc-cluster.html)稱受理全球大學及研究機構提案，時程表列 11/16–2/15，實際收件、台灣個案、費用及獲配節點時數未核；先加入 AUP 並向 aup@amd.com 確認。[條款](https://www.amd.com/content/dam/amd/en/documents/legal/hpc-research-cluster-terms-of-use.pdf)限核准的非商業學術研究、禁止存放個資，AMD 不備份資料；期滿或終止後五日內移出。此為學研叢集，不是工研院已截止的台灣梯次。
+
 **新創 Copilot 額度別混同（2026-12-12 局部複核）：**[GitHub for Startups](https://github.com/enterprise/startups) 的 US$10,000 共用額度可抵申請的 Enterprise Cloud 帳戶之 Copilot 授權、進階模型等合格費用，最長 12 個月；[Microsoft for Startups 另一項 20 席優惠](https://learn.microsoft.com/en-us/startups/investor-network-benefits/technical-benefits/github-enterprise)則明列 Copilot 各方案另計。兩者資格及入口不同，台灣公司先核夥伴與個案。額度用罄或期滿，仍啟用的產品轉付費；[預算文件](https://docs.github.com/en/billing/concepts/budgets-and-alerts)稱多數授權費預算只警示，按量產品可設達限停止，且新設預算不計建立前用量，不能當全帳單零費保證。
 
 **近期期限（2026-12-12）：**[八里 AI Agent 課](https://ezlearn.ntpc.gov.tw/courses/detail/22367)頁面列「立即報名」，[總覽](https://ezlearn.ntpc.gov.tw/courses?college=5&page=1&perPages=12)列 12/13 00:00 截止，即 12/12 深夜跨日；25 人是招生數而非剩餘名額，未送件，先問 02-2960-3456 分機 8763／8783。[Kaggle 量子賽 API](https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionId=161954)另列 Team File Drop 台北 12/29 08:00，與最終交件台北 2027/1/21 07:59 不同；截止後是否可讀或上傳未核，向主辦確認。

@@ -10860,9 +10860,9 @@
       "announcement_at": null,
       "review_cadence": "daily",
       "next_review_at": "2026-12-02T13:08:00+08:00",
-      "verification_scope": "2026-12-01 台北時間局部複核。核對 Gateway／OEM 區別、Starter 定價、消費附表適用與例外、SaaS 超額開票及組織提示。未核個別訂單、無卡達額後實際行為或台灣帳戶與付款。",
+      "verification_scope": "2026-12-12 局部核對定價、消費附表及開發文件的點數耗盡處理；文件未明列無卡 Starter 是否適用。未核個別訂單、實際行為或台灣帳戶與付款，整筆核實時間保留舊值。",
       "usable_duration": "定價稱每月重置；計量單位有官方衝突。",
-      "cancellation": "更新公告列含組織共用額度的席次方案可先用共用池，組織達方案上限且呼叫停止時顯示 API／MCP 暫停與重置時間。Starter 實際超額處理待核。",
+      "cancellation": "官方開發文件稱組織點數耗盡時 action、API 與 MCP 請求回 429 quota_exceeded，直到加點或下個含點數帳期；未明列無卡 Starter 是否適用。消費附表另列 Starter 超額後付，兩者的個案適用關係待核。",
       "access_risk": "若不能中斷，先向 StackOne 確認 Starter 帳戶以何種單位扣量、有無不收超額費的硬上限，以及加卡是否啟用按量後付。未註冊或付款。",
       "eligibility": {
         "service_availability": "Starter免費方案與Start Free連結在線；app註冊流程未測。",
@@ -10875,11 +10875,17 @@
       "unknowns": [
         "定價的每席 credits、免費不計失敗與契約的成敗皆計 Action Calls 如何套用",
         "定價 1 個專案、契約 2 個專案的適用",
-        "Starter 無卡達額會停用多久、重置後是否自動恢復、加卡是否直接觸發按量後付，以及哪些訂單改用點數加購",
+        "開發文件的點數耗盡 429 擋停與附表 Starter 超額後付如何適用；無卡及有卡個案是否不同、是否自動恢復，以及哪些訂單改用點數加購",
         "台灣帳戶建立與付款",
         "定價與消費附表的自訂連接器限制如何適用"
       ],
       "sources": [
+        {
+          "url": "https://docs.stackone.com/platform-api/rate-limiting",
+          "scope": "組織點數耗盡的 429，未明列無卡 Starter 適用",
+          "evidence": "「429 when your organization is out of credits」；errorCode 為 quota_exceeded，無 Retry-After，拒絕至加點或下一個含點數帳期；action、API 和 MCP 請求均受影響。與附表 Starter 超額後付的個案關係未明。",
+          "accessed_at": "2026-12-12T05:11:00+08:00"
+        },
         {
           "url": "https://www.stackone.com/pricing/",
           "scope": "Gateway Starter 與 OEM Core 分列；免卡開始、每席配額、加購與失敗呼叫",
@@ -64889,7 +64895,7 @@
       "usable_duration": "免費 2,500 次效期及是否重發未明；付費點數依方案列 6 個月。",
       "access_risk": "B2B用途限制及台灣帳戶資格未核；第三方搜尋內容仍受原權利約束；退款的 20% 邊界兩份官方文案未一致。",
       "verified_at": "2026-11-23T10:15:00+08:00",
-      "verification_scope": "2026-12-09 局部核對首頁免費查詢、付費點數效期、歸零停查及條款用途與退款門檻；未核台灣個案、免費額度是否重發或實際退款，保留原核實時間。",
+      "verification_scope": "2026-12-12 局部核對首頁、註冊入口免卡及 B2B 條款；未註冊或核實台灣個案、免費額度是否重發或實際退款，保留原整筆核實時間。",
       "discovered_at": "2026-10-25T15:48:00+08:00",
       "announcement_at": null,
       "previous_limit": null,
@@ -64911,9 +64917,15 @@
         "個人開發者是否符合 B2B 條款仍有解釋空間",
         "首次付款後 7 日內、用量恰為 20% 的退款資格：首頁 FAQ 與條款不一致，向官方確認",
         "『一次性』性質：官方首頁與條款均未使用 one-time 或 monthly 描述，FAQ 僅稱歸零停止，無法從原文確認是否會補充",
-        "/faq、/docs、/signup 皆 404 或空白（已試 3 個替代路徑），無更多免費額度說明"
+        "先前 /signup 曾無法讀取；2026-12-12 已可讀免卡註冊表單，但免費額度效期及重發仍未明。"
       ],
       "sources": [
+        {
+          "url": "https://serper.dev/signup",
+          "scope": "公開註冊入口與免信用卡，不證個案獲得額度",
+          "evidence": "「Create a free account, no credit-card needed.」表單列 Name、Email、Password；未填寫、註冊或測試台灣帳戶。",
+          "accessed_at": "2026-12-12T05:08:00+08:00"
+        },
         {
           "url": "https://serper.dev/",
           "label": "Serper 官方首頁、方案與 FAQ",
