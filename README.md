@@ -6,6 +6,10 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**Assistant Cloud 免費層的兩種上限（2026-12-11 局部複核）：**[Free](https://www.assistant-ui.com/docs/cloud/pricing.md) 每個 UTC 月含 200 名活躍使用者；達限後新使用者首則訊息回 402，當月已活躍者仍可使用。[500 個雲端標題](https://www.assistant-ui.com/docs/cloud/thread-titles.md)是標題生成，不是 500 次聊天推論；額度用完標題暫停至下月。自備金鑰生成標題不受此上限，但按供應商計費；[雲端助理](https://www.assistant-ui.com/docs/cloud/assistants.md)的每次執行也使用供應商金鑰計費。標題文件另列 gateway 費率，實際帳單、台灣資格及免卡先向 support@assistant-ui.com 確認。預設自動標題會將第一則使用者訊息及已有的第一則回覆文字送入模型；可在 Settings › Thread titles 關閉，敏感內容先確認處理條款。
+
+**長庚校園研究線索（2026-12-11）：**[圖書館公告](https://www.cgu.edu.tw/library/Subject/Detail/77119?nodeId=17772)稱新訂 Scopus AI，校內師生可由 Scopus 頁籤進入；[校外連線](https://www.cgu.edu.tw/library/Contents?nodeId=12573)限在職教職員與在學學生，使用圖書館認證，校方 VPN 不提供校外電子資源連線。實際模組、配額及訂期未登入核實，先問 libdb@mail.cgu.edu.tw；這是校園資料庫功能，不是通用 API 額度。
+
 **Make 自籌新創與付款（2026-12-11 局部複核）：**[申請表](https://f.make.com/startup-program)列自籌或投資人未入網者三個月／240,000 點，合作夥伴新創六個月／480,000 點；[行銷頁](https://www.make.com/startup-program)的「最多六個月」不是人人保證。表單與行銷頁資格措辭不同，先確認核准條款及台灣資格。[一般 coupon 文件](https://help.make.com/coupons)稱無有效付款方式時到期回 Free，但未證本方案採 coupon；自備模型連線的 token 費另向供應商支付。
 
 **教育方案與課程（2026-12-11 局部複核）：**[Perplexity Education Pro](https://www.perplexity.ai/help-center/en/articles/12590157-what-is-education-pro)月繳 US$10、亦可年繳；折扣限網站結帳，非 PayPal 或 app 商店訂閱。[比較表](https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you)現列 Pro 搜尋週限額，未公布數字；訂閱未取消會續期，台灣院校及稅費先核。教育部[磨課師專區清單](https://moocs.moe.edu.tw/api/v1/courses?size=40&offset=0&orderby=begin_date&sort=desc&majored=false&feature=20)列 20 門，部分適用對象未列一般民眾；是否限制報名及原首波 18 門是否全在清單未核。
