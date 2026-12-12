@@ -68127,7 +68127,7 @@
       "valuation_scenario": null,
       "cancellation": "餘額用盡服務阻擋；若自行啟用Automatic Purchase Feature則自動購點扣款，訂閱訂單另有自動續期規則。",
       "usable_duration": "§10.2額度發放後原則一年到期，除非另訂；§19免費／試用服務未指定期間時為30天，不可視為一年免費服務。",
-      "access_risk": "實際起始贈額待核。開啟自動購點後可能依設定扣款。標準條款允許餘額連續至少 90 天未為正數時終止帳戶及按條款刪除資料。",
+      "access_risk": "實際起始贈額待核。Tier 0 的 sandbox 最長 TTL 為 7 天，到期自動刪除，先備份並確認個案設定；待機不收運算費，但快照及 volume 儲存可能計費。開啟自動購點後可能依設定扣款。標準條款允許餘額連續至少 90 天未為正數時終止帳戶及按條款刪除資料。",
       "verified_at": "2026-11-30T19:07:29+08:00",
       "discovered_at": "2026-10-26T01:48:00+08:00",
       "announcement_at": null,
@@ -68199,6 +68199,20 @@
           "scope": "Tier 0 一般提額條件與例外",
           "evidence": "「Tier 0 users must add a payment method and upgrade to Tier 1 before requesting an increase.」另稱例外大工作負載可聯絡支援由官方裁量，不是免卡保證。",
           "accessed_at": "2026-11-30T19:07:29+08:00"
+        },
+        {
+          "url": "https://docs.blaxel.ai/knowledge-base/configuration-and-operation/understanding-sandbox-ttl-and-expiration-policies",
+          "label": "Blaxel sandbox TTL",
+          "scope": "不同 tier 的自動刪除期限",
+          "evidence": "2026-12-12 局部實讀：「Tier 0: A maximum TTL of 7 days is enforced」；Tier 1 的最長存續時間為 30 天，到期後終止並刪除 sandbox。",
+          "accessed_at": "2026-12-12T14:13:31+08:00"
+        },
+        {
+          "url": "https://docs.blaxel.ai/Sandboxes/Overview",
+          "label": "Blaxel sandbox 狀態",
+          "scope": "待機費用與資料存續",
+          "evidence": "2026-12-12 局部實讀：待機不收記憶體費，但 snapshot 及／或 volume 儲存計費；刪除不同於待機，已刪除 sandbox 無法恢復。",
+          "accessed_at": "2026-12-12T14:13:31+08:00"
         }
       ],
       "record_type": "opportunity",
@@ -107344,7 +107358,7 @@
       "usage_type": "按工作區每曆月的免費書目 Resolve API 呼叫",
       "quota_classification": "HIGH BUT LIMITED",
       "limited_confirmed": true,
-      "quota_details": "每工作區每曆月前 5,000 次 Resolve 呼叫。單次最多 100 個識別碼與 50 個篇名；額度按呼叫計。工作區另受速率限制，數值待核。",
+      "quota_details": "每工作區每曆月前 5,000 次 Resolve 呼叫。單次最多 100 個識別碼與 50 個篇名；額度按呼叫計。官方 Search 文件列工作區跨金鑰每分鐘 120 次，search/total 另有每分鐘 120 次限制；實際套用及重置時區待核。",
       "discovered_at": "2026-11-24T10:09:20+08:00",
       "review_cadence": "weekly",
       "next_review_at": "2026-12-01T10:00:00+08:00",
@@ -107354,12 +107368,12 @@
         "account_eligibility": "工作區擁有者或管理員可建立具 papers scope 的正式金鑰；預覽金鑰不適用正式 API。一般 Free 工作區能否開通正式 API 待核。",
         "billing_country": "免費區間無須正餘額。需要付費時該 API 採工作區預付；台灣付款方式待核。",
         "identity_residency": "公開 API 文件未列台灣適用條件。",
-        "terms_restrictions": "文件列 HIPAA 工作區無法使用 Papers。獨立於網頁 Free 工作區的每日額度，也不含付費 Search。",
+        "terms_restrictions": "文件列 HIPAA 工作區無法使用 Papers；API 計費文件列 Resolve 免費池與預付餘額，FAQ 卻稱 API requests 使用一般 allowance，兩者如何併用待核。Search 查詢另計費；search/total 估算呼叫免費，但餘額不足以支付對應搜尋時回 402。",
         "taiwan_note": "台灣個別帳戶能否取得正式金鑰及啟用服務待核。"
       },
       "unknowns": [
         "正式開放日期、各方案開通條件及台灣可用性",
-        "工作區速率數值、曆月重置使用的時區與未來費率"
+        "曆月重置使用的時區、未來費率，以及 FAQ 的一般 allowance 與 API 免費池如何併用"
       ],
       "verification_scope": "2026-11-24 實讀 Resolve、計費、金鑰、OpenAPI 與狀態文件，核對可見的端點、費率、曆月池、付款和方案限制。個別帳戶存取待核。",
       "sources": [
@@ -107404,6 +107418,18 @@
           "scope": "公開平台登入頁",
           "evidence": "控制台公共畫面列 Anara 登入；未登入時無法確認正式金鑰發給哪些方案。",
           "accessed_at": "2026-11-24T10:09:53+08:00"
+        },
+        {
+          "url": "https://docs.anara.com/api/search",
+          "scope": "工作區速率與 search/total",
+          "evidence": "2026-12-12 局部實讀：「Workspace requests are limited to 120 per minute across API keys」；search/total 另限每分鐘 120 次，估算免費但餘額不足以支付對應搜尋時回 402。",
+          "accessed_at": "2026-12-12T14:13:31+08:00"
+        },
+        {
+          "url": "https://anara.com/faqs",
+          "scope": "一般用量與 API 的未解關係",
+          "evidence": "2026-12-12 局部實讀：FAQ 稱「API requests draw from your usage allowance」；API 計費頁另列工作區預付及每月 Resolve 免費池，適用關係未明。",
+          "accessed_at": "2026-12-12T14:13:31+08:00"
         }
       ],
       "verified_at": "2026-11-24T10:09:53+08:00",

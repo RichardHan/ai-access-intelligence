@@ -6,6 +6,12 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**Blaxel 免費沙箱的配額與資料（2026-12-12 局部複核）：**[產品頁](https://blaxel.ai/platform/batch-jobs)稱免卡起步、最高 US$200，[計費文章](https://blaxel.ai/blog/stop-paying-for-idle-how-we-built-per-second-metering-for-blaxel-sandboxes)另稱加付款方式或首購才加碼至起始總額 US$200；免卡實得與現行加碼條件未核。[配額文件](https://docs.blaxel.ai/Security/Quotas)稱促銷額度不升 tier；Tier 1 須近 30 天實付加值，非固定月費。[TTL 文件](https://docs.blaxel.ai/knowledge-base/configuration-and-operation/understanding-sandbox-ttl-and-expiration-policies)列 Tier 0 最長 7 天，Tier 1 最長 30 天，sandbox 到期會刪除；先備份並確認個案設定。[待機說明](https://docs.blaxel.ai/Sandboxes/Overview)稱快照及／或 volume 儲存仍計費。台灣資格、實際入帳與付款未測，先向官方確認；不是政策變更證據。
+
+**Anara 文獻 API 用量界線（2026-12-12 局部複核）：**[Resolve](https://docs.anara.com/api/resolve)每工作區每曆月前 5,000 次呼叫免費；[API 計費](https://docs.anara.com/api/billing)稱免費區間不須正餘額，Search 查詢另計、啟用自動加值會扣卡。[FAQ](https://anara.com/faqs)卻稱 API requests 使用一般 allowance，兩者如何併用未明；Free 工作區能否建正式金鑰及台灣付款也未核。[Search 文件](https://docs.anara.com/api/search)列工作區跨金鑰每分鐘 120 次；search/total 估算免費，但餘額不足支付對應搜尋時仍回 402。申請或加值前先問 Anara。
+
+**台灣非營利 CRM 線索（2026-12-12）：**[科技濃湯](https://www.techsouptaiwan.org/content/neticrm-%E5%BE%AE%E5%9E%8B%E7%B5%84%E7%B9%94%E6%96%B9%E6%A1%88%EF%BC%88%E9%A6%96%E5%B9%B4%E4%BA%94%E6%8A%98%E5%84%AA%E6%83%A0%EF%BC%89)列 netiCRM 新客首年五折，微型方案先付不可退行政費 NT$2,000，導入後若續用另付兩年租用費 NT$19,440；[原廠](https://neticrm.tw/features/next)列 AI 文案與圖片工具，但科技濃湯優惠頁未逐項保證 AI 權益。是否仍受理、方案包含的功能、費用與資料處理先向[客服](https://www.techsouptaiwan.org/contact)確認；不是免費 API 額度。
+
 **Vizard Free API 與 MCP（2026-12-12 局部複核）：**[定價比較表](https://vizard.ai/pricing)列 Free 含 Clipping API 與 MCP、API 每分鐘 1 次／每小時 10 次；[API 快速開始](https://docs.vizard.ai/docs/quickstart)卻寫僅付費用戶可用，文件標記 2025/4/12 更新，實際 Free 金鑰未測。[MCP 說明](https://help.vizard.ai/en/articles/18710722-how-to-use-vizard-mcp)另稱登入授權、不需 API key，但 Free 個案仍須確認。免費剪輯匯出帶浮水印；先向 support@vizard.ai 確認 API、點數扣抵、台灣帳戶及費用，再規劃自動化。不能以文件日期推定政策已變。
 
 **光華 AI 探險營期限（2026-12-12）：**[校方轉知](https://fyjh.tc.edu.tw/p/406-1138-653555,r231.php)列本梯 12/12 09:00–12:00，活動時段已過；[協辦舊公告](https://www.khvs.tc.edu.tw/8906/)仍留表單，不代表有新梯或仍收件。後續課程先問光華高工 04-2394-9009。
