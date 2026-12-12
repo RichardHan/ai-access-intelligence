@@ -56897,7 +56897,7 @@
       "valuation_scenario": null,
       "cancellation": null,
       "usable_duration": "US$250 一次性 introductory credit；官方文件對「綁卡窗口＋效期」並存四種說法（FAQ 21 天內綁卡且領用後1個月／FAQ 發放次月底／註冊頁 3 個月內綁卡且發放次月底／條款附表 31 天），無官方仲裁。",
-      "access_risk": "停機仍計費，點數用盡不自動停機；帳務警示只通知。開帳先抵可用點數，餘額會嘗試扣卡；FAQ 與帳務文件對到期後前月用量是否抵用的敘述不一致，勿把可能跨期的用量算進可抵預算。帳務文件列每月第 8 日仍欠款會停用；停用兩週內未聯絡或付款可能刪資源並追收。",
+      "access_risk": "停機仍計費，點數用盡不自動停機；帳務警示只通知。執行個體刪除立即且不可逆，先取回資料；另檢查儲存等資源與費用。開帳先抵可用點數，餘額會嘗試扣卡；FAQ 對到期後前月用量是否抵用同頁有不同說法，帳務文件稱月底到期點數可抵當月用量，個案先確認。帳務文件列每月第 8 日仍欠款會停用；停用兩週內未聯絡或付款可能刪資源並追收。",
       "verified_at": "2026-12-01T19:08:31+08:00",
       "discovered_at": "2026-10-25T02:48:00+08:00",
       "announcement_at": null,
@@ -56918,8 +56918,14 @@
         "台灣門號與個別台灣信用卡能否通過驗證",
         "台灣個別帳戶顯示的抵用餘額、實際到期日、可建的 GPU 機型與區域；未證通用優惠涵蓋跨期、合約型或代管推論費用"
       ],
-      "verification_scope": "2026-12-01 局部複核：公開註冊優惠文字、正式條款、FAQ、帳務及開戶文件與 GPU 自助用途、區域和 A100 40GB 隨用隨付價。未登入、未驗台灣門號或卡，也未建立資源或核對實際帳單。",
+      "verification_scope": "2026-12-12 局部核對新戶優惠、條款、FAQ、計費及刪除文件；未登入、未驗台灣門號或卡，也未建立資源或核對實際帳單，其他欄位沿用較早研究。",
       "sources": [
+        {
+          "url": "https://www.civo.com/docs/compute/delete-an-instance",
+          "scope": "停機計費及刪除執行個體的資料風險",
+          "evidence": "「Instances that are in your account, even if switched off, remain billable」；「Instance deletion is immediate and irreversible. Make sure you have retrieved any data you may need」。",
+          "accessed_at": "2026-12-12T19:08:40+08:00"
+        },
         {
           "url": "https://www.civo.com/pricing",
           "scope": "單張 A100 40GB 隨用隨付與承諾期費率",
@@ -75980,8 +75986,8 @@
       "savings_usd": null,
       "valuation_scenario": null,
       "usable_duration": "新客戶首100萬tokens與60分鐘轉錄；超額開始計費。",
-      "cancellation": "需於用盡前自行刪除API金鑰或停止發送請求；官方FAQ明確指出目前無法設定超過預算即自動阻擋之硬性billing threshold。",
-      "access_risk": "需綁定有效信用卡（含€1暫時驗證授權，不接受虛擬預付卡）；超額直接按量扣款，無硬性止付。",
+      "cancellation": "超額前自行停止請求；FAQ 稱無達金額即自動阻擋的帳務門檻，速率文件另列可設定個別使用者每日或每月預算，適用範圍及達限處理先向官方確認。",
+      "access_risk": "需綁定有效信用卡（含€1暫時驗證授權，不接受虛擬預付卡）；超額按量計費。個別使用者預算是否能阻止超額帳單未核，不能視為全帳單硬性止付。",
       "verified_at": "2026-12-02T10:08:07+08:00",
       "discovered_at": "2026-11-08",
       "announcement_at": null,
@@ -75999,19 +76005,25 @@
         "account_eligibility": "需Scaleway帳戶、Organization適當IAM權限及有效API key。產品頁稱Every new customer gets 1,000,000 free tokens。",
         "billing_country": "一般帳戶文件稱訂購資源需有效信用卡；€1授權於2日內返還，需3D Secure，不接受virtual prepaid cards。台灣發卡／帳單國接受未證實；未確認Generative APIs是否有免卡例外。",
         "identity_residency": "註冊需選國家及填帳單地址；公司不在法國可手動填寫。電話驗證除Dedibox外屬選填；未取得Taiwan可選及帳戶核准證據。",
-        "terms_restrictions": "超額依模型及 token 類型計費，最低單位 1,000 tokens；先抵最昂貴 tokens，多專案依 Generative APIs 消耗比例攤抵。無硬性帳務門檻。",
+        "terms_restrictions": "超額依模型及 token 類型計費，最低單位 1,000 tokens；先抵最昂貴 tokens，多專案依 Generative APIs 消耗比例攤抵。FAQ 稱不能設達限自動阻擋的帳務門檻；個別使用者預算與帳單門檻的關係未明。",
         "taiwan_note": "Unknown：公開全球註冊流程不等於台灣帳戶、信用卡或個人資格已確認；不得以VPN推定資格。"
       },
       "unknowns": [
         "免費額度是否依帳期補充；官方未明列，不能宣稱每月100萬tokens。",
         "免費額度有效期及既有客戶是否同樣享有初始額度。",
         "台灣註冊國家、證件及信用卡接受條件；Generative APIs免費層是否有一般綁卡規則的例外。",
-        "沒有硬性billing threshold；實際使用須另行控制token消耗，避免超額帳單。",
+        "FAQ 的帳務門檻與速率文件的使用者日／月預算如何併用、達限如何處理及是否涵蓋所有用量未核；先自行控制 token 消耗。",
         "產品頁 FAQ 仍寫「This service is totally free while in beta. Once in general availability stage… pay-as-you-go」，與同頁「1,000,000 free tokens、第 1,000,001 個 token 起計費」衝突，官方未更新該段"
       ],
       "legal_status": "not_verified",
-      "verification_scope": "2026-12-02 台北時間局部核對 Serverless 定價、比例攤抵、帳務提醒及產品頁 beta 衝突；不推定帳期重置、台灣信用卡通過或帳戶實扣。",
+      "verification_scope": "2026-12-12 局部核對 Serverless FAQ 與使用者日／月預算文件；未實測達限、台灣信用卡或帳戶實扣，其他欄位沿用較早研究。",
       "sources": [
+        {
+          "url": "https://www.scaleway.com/en/docs/generative-apis/costs-and-limits/rate-limits.md",
+          "scope": "Serverless 使用者預算與帳務門檻的界線",
+          "evidence": "「User budgets: Usage limits set per end user (enforced on a daily or monthly timeframe, and measured in token volume)」；比較表另列「Daily / Monthly allowance ($ or tokens)」。FAQ 仍稱無達金額自動阻擋的帳務門檻，兩者涵蓋範圍及實際達限行為未核。",
+          "accessed_at": "2026-12-12T19:11:39+08:00"
+        },
         {
           "url": "https://www.scaleway.com/en/docs/generative-apis/faq.md",
           "scope": "Serverless免費數量、超額計費、抵扣順序與無硬性預算停止（2026-11-14 重讀複核）",

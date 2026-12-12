@@ -6,6 +6,10 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**Civo GPU 停機與資料（2026-12-12 局部複核）：**[註冊優惠](https://dashboard.civo.com/signup)稱新戶 US$250 可抵 Civo 服務，但須加卡；台灣門號、卡片與 GPU 機型仍須確認。[帳務](https://www.civo.com/docs/account/billing)稱關機仍計費、資源不會因額度用盡自動停止，超額會嘗試扣卡；[刪除文件](https://www.civo.com/docs/compute/delete-an-instance)稱執行個體刪除立即且不可逆，先取回資料，再檢查其他儲存與費用。FAQ、註冊優惠與條款的加卡及效期不同，帳單抵扣也有衝突；先向 [Civo](https://www.civo.com/contact) 確認適用日期。這是補充安全操作證據，非證實政策變更。
+
+**Scaleway 預算與帳單門檻（2026-12-12 局部複核）：**[Serverless FAQ](https://www.scaleway.com/en/docs/generative-apis/faq.md)稱不能設達金額自動阻擋的帳務門檻；[速率文件](https://www.scaleway.com/en/docs/generative-apis/costs-and-limits/rate-limits.md)另列每位使用者每日或每月預算。兩者範圍及達限後如何處理未核，不能當全帳單止付保證；免費額度耗盡按量計費，使用前先確認台灣資格與實際設定。
+
 **AWS 學研額度與帳型（2026-12-12 局部複核）：**[全球 FAQ](https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/faqs/)排除未定義的 greater China；[港澳台頁](https://pages.awscloud.com/hk-aws-for-researchers-2023.html)列台灣但未標現行梯次，不能保證受理。[Free Plan FAQ](https://aws.amazon.com/free/free-tier-faqs/)稱升級 Paid 可解除其他促銷點數限制，卻不能再降回 Free；額度不適用或超額可能收費。先問 aws-research-credit@amazon.com 與 aws-hk@amazon.com：台灣資格、能否先以 Free 送件後升級、指定 Bedrock 模型能否抵用。這是補充已存規則，非證實政策變更。
 
 **青年 AI 班新入口（2026-12-12 局部複核）：**[商發署目錄](https://serv.gcis.nat.gov.tw/AOCAI/courses/youth)列 32 班，包含已截止班，非可報名數；[樹德班](https://class-center.com.tw/courses/youth-ai-2027/register)列 12/20 截止、目前額滿，送出列候補。頁面同時有全程免費與通用繳費文字，是否適用本班及候補實際受理先問 07-615-8000 分機 2501–2508；未送件。
