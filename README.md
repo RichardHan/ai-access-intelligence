@@ -6,6 +6,8 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**Cohere Catalyst 暫停新申請（2026-12-13 局部複核）：**[計畫頁](https://cohere.com/research/grants)所連[通知表單](https://forms.gle/yXjabhrVLPUbcpax5)明說目前不接受申請；原卡的 Open／rolling 已不能當作現況。表單是登記重開通知，不是申請補助；停止及重開時間、台灣個案和既有補助權益未列，先問 labs@cohere.com。這是首次觀察到差異，不是已知生效日。
+
 **工研院班資格與缺席（2026-12-13 局部複核）：**待業或轉職者可先依[計畫 FAQ](https://serv.gcis.nat.gov.tw/AOCAI/contact)確認資格，但[本班簡章](https://college.itri.org.tw/Lesson/LessonData/9054C118-1E42-47D1-A293-96C06BD55B9B)列的對象較窄，是否適用個案及錄取須問 02-2370-1111 分機 303／313。課頁列 12/15 截止，[實體與線上報名頁](https://vip.asia-learning.com/ITRIC/course/courseintro/106829/l/1)皆列 12/14，均無時刻；先按較早日期準備。通過遴選者免學費，30 小時含 4 小時自學；簡章稱達 2 次以上無故缺席或臨時取消，將影響後續參加計畫免費課程的權益，臨時取消的適用次數先問主辦。本次補充既有條件，非證實政策變更。
 
 **師大校園研究線索（2026-12-13）：**[圖書館清單](https://database.lib.ntnu.edu.tw/db/index.html)列 Scopus（含 Scopus AI）訂期至 2026/12/31、LeapSpace 至 2027/2/28；[使用規範](https://www.lib.ntnu.edu.tw/service/database_01.jsp)限本校教職員生學術研究或教學。[校外連線](https://www.lib.ntnu.edu.tw/service/database_03.jsp)以 LeapSpace 示範機構登入，個人帳號不等同機構訂購權限。實際權限、費用、續訂與配額未登入核實，先問 e53044@ntnu.edu.tw；不是通用 API 額度。
