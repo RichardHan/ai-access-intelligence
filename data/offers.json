@@ -11178,7 +11178,7 @@
     {
       "id": "assistant-cloud-free-monthly-two-hundred-active-users",
       "title": "Assistant Cloud Free：每月200活躍使用者及500個對話標題",
-      "summary": "Free每月200名活躍使用者，提供對話儲存、歷史及授權，另含每月最多500個雲端模型對話標題。UTC曆月重置；超額新使用者首則訊息遭拒，當月既有活躍使用者仍可使用。不是通用模型API額度；台灣資格、免卡及外部模型費用未核。",
+      "summary": "Free每月200名活躍使用者及最多500個雲端模型對話標題；UTC曆月重置，超額新使用者首則訊息遭拒，既有活躍使用者仍可用。官方方案針對B2B設計，B2C另詢報價，不能保證Free適用；不是通用模型API額度，台灣資格、免卡及標題額度內費用未核。",
       "record_type": "opportunity",
       "status": "conditional",
       "verification": "Official",
@@ -11207,28 +11207,29 @@
       "announcement_at": null,
       "review_cadence": "monthly",
       "next_review_at": "2026-12-01T08:09:36+08:00",
-      "verification_scope": "2026-12-09 局部重讀方案、標題與產品文件：Free 200 MAU 硬停及 500 個雲端標題、Pro 超額計價及自備模型金鑰費用；未登入核台灣帳戶、免卡或其他欄位，整筆核實時間保留原值。",
+      "verification_scope": "2026-12-13 局部重讀定價、標題及雲端助理文件：B2B與B2C定價範圍、Free上限、模型與標題計價；未登入核台灣帳戶、免卡或B2C個案，整筆核實時間保留原值。",
       "usable_duration": "UTC曆月重置，未列活動截止",
       "cancellation": "超額新使用者首則訊息回402，當月既有活躍使用者可繼續；付費升級另計。",
-      "access_risk": "不含通用模型推論贈額，須先有 assistant-ui 應用及 Cloud 專案；自有應用及外部模型可能收費。自備供應商金鑰產生標題不受方案標題上限限制，但使用自己金鑰計價；B2C用途須聯絡官方。Pro 每月 US$50 含 500 MAU，超過後至上限 5,000 人按每人 US$0.10 計費，不適用於 Free 硬停。",
+      "access_risk": "不含通用模型推論贈額，須先有 assistant-ui 應用及 Cloud 專案；自有應用及外部模型可能收費。官方稱公開方案針對B2B產品設計，B2C價格須洽 b2c-pricing@assistant.dev；未明文禁止B2C使用Free，但不能保證適用。自備供應商金鑰產生標題不受方案標題上限限制，使用自己金鑰計價；Free所含500個雲端標題是否另計gateway費用待確認。Pro 每月 US$50 含 500 MAU，超過後至上限 5,000 人按每人 US$0.10 計費，不適用於 Free 硬停。",
       "eligibility": {
         "service_availability": "產品頁列 Free 適用既有 assistant-ui 應用，須有應用與 Cloud 專案；實際註冊未操作。",
         "account_eligibility": "活躍使用者為UTC曆月內至少送一則訊息者，匿名者也計入；同人當月只計一次。",
         "billing_country": "台灣付款與免卡未核。",
         "identity_residency": "台灣帳戶資格未公布。",
-        "terms_restrictions": "Free不含Intelligence、evaluators、exports或harnesses；B2C須聯絡官方。",
+        "terms_restrictions": "Free不含Intelligence、evaluators、exports或harnesses；公開方案按B2B產品設計，B2C另詢報價，Free對B2C是否適用未核。",
         "taiwan_note": "Unknown；未登入或確認台灣帳戶資格。"
       },
       "unknowns": [
         "台灣帳戶及免卡資格",
-        "外部模型與應用成本及個別條款"
+        "外部模型與應用成本及個別條款",
+        "B2C能否使用Free及其實際報價；Free內含的500個gateway標題是否另計費"
       ],
       "sources": [
         {
           "url": "https://www.assistant-ui.com/pricing",
-          "scope": "Free價格及方案範圍",
-          "evidence": "Free US$0、200月活使用者；不包含Intelligence、evaluators、exports及harnesses，B2C應聯絡官方。",
-          "accessed_at": "2026-11-23T10:15:00+08:00"
+          "scope": "Free價格、B2B與B2C方案範圍",
+          "evidence": "2026-12-13實讀：「The plans above are sized for B2B products. For B2C pricing, write to b2c-pricing@assistant.dev.」Free US$0、200 MAU；頁面未明文禁止B2C使用Free。開源MIT程式庫可商用、可自備後端，Cloud非必須。",
+          "accessed_at": "2026-12-13"
         },
         {
           "url": "https://www.assistant-ui.com/docs/cloud/limits",
@@ -11258,8 +11259,8 @@
         {
           "url": "https://www.assistant-ui.com/docs/cloud/thread-titles.md",
           "scope": "免費雲端標題上限與自備金鑰計費",
-          "evidence": "「Free includes 500 titles a month and stops there」；「Titles on your own key are counted and never limited」，但依自有模型價格列帳；不等於通用模型免費。",
-          "accessed_at": "2026-12-06T15:11:24+08:00"
+          "evidence": "2026-12-13實讀：「Free includes 500 titles a month and stops there」；同表gateway標題價格列「From the catalog, at the gateway's own rate」，額度內是否另收費待確認。自備金鑰標題不受上限但按自有模型價列帳；不等於通用模型免費。",
+          "accessed_at": "2026-12-13"
         }
       ],
       "priority_score": 15.8,
