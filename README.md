@@ -6,6 +6,10 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**AWS 學研額度與帳型（2026-12-12 局部複核）：**[全球 FAQ](https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/faqs/)排除未定義的 greater China；[港澳台頁](https://pages.awscloud.com/hk-aws-for-researchers-2023.html)列台灣但未標現行梯次，不能保證受理。[Free Plan FAQ](https://aws.amazon.com/free/free-tier-faqs/)稱升級 Paid 可解除其他促銷點數限制，卻不能再降回 Free；額度不適用或超額可能收費。先問 aws-research-credit@amazon.com 與 aws-hk@amazon.com：台灣資格、能否先以 Free 送件後升級、指定 Bedrock 模型能否抵用。這是補充已存規則，非證實政策變更。
+
+**青年 AI 班新入口（2026-12-12 局部複核）：**[商發署目錄](https://serv.gcis.nat.gov.tw/AOCAI/courses/youth)列 32 班，包含已截止班，非可報名數；[樹德班](https://class-center.com.tw/courses/youth-ai-2027/register)列 12/20 截止、目前額滿，送出列候補。頁面同時有全程免費與通用繳費文字，是否適用本班及候補實際受理先問 07-615-8000 分機 2501–2508；未送件。
+
 **Deepgram 回饋效期的條款優先規則（2026-12-12 局部複核）：**[活動條款](https://deepgram.com/promotions/2026-09/flux-tts-promo-terms-and-conditions)只將付費點數消耗於 Flux TTS 計入回饋，註冊贈額不計；§3.4 稱 bonus 不到期，§6.1 列衝突時促銷、資格及 bonus 機制以活動條款為準。[一般條款 §5.4](https://deepgram.com/terms)仍稱關帳或取消訂閱時點數失效，是否適用 bonus 未明；先向官方確認再關帳。台灣付款、實際扣點與自動加值未測；本次是補充條款證據，不是已證政策變更。
 
 **Couchbase 升級前先備份（2026-12-12 局部複核）：**[新創優惠](https://info.couchbase.com/google-cloud-startup-perks.html)限 Capella 新客，[條款](https://info.couchbase.com/rs/302-GJY-034/images/Couchbase%20Capella%20AWS%20Activate%20%26%20Google%20Cloud%20Startup%20Promotion%20Terms%20and%20Conditions.pdf?version=0)排除現有客戶，未定義免卡 Free 帳戶是否算現有客戶；先向 Couchbase 書面確認台灣資格及當期核發，再決定開戶順序。[升級文件](https://docs.couchbase.com/cloud/billing/upgrade-account.html)稱升級付費 Support plan 會刪除舊 Free 叢集；[備份文件](https://docs.couchbase.com/cloud/clusters/cli-backup-restore.html)要求先建目標 bucket，還原索引定義後仍須建立索引。促銷是否要求升級、App Services 遷移及費用先確認；不是已證政策變更。
