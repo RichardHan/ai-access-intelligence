@@ -17328,7 +17328,7 @@
     {
       "id": "nebius-research-grants-gpu-token-tavily",
       "title": "Nebius研究補助：GPU、模型及Tavily額度按提案核定",
-      "summary": "全年收件，學術或非營利研究者申請GPU雲、Token Factory及Tavily額度，數量依提案核定；每項研究僅一人申請，無保證獲選。",
+      "summary": "全年收件，學術或非營利研究者可申請 GPU 雲、Token Factory 及 Tavily 額度，數量依提案核定，不保證獲選。Token Factory 一般帳務要求綁卡，負餘額可能自動扣款；研究計畫是否豁免須先確認。台灣資格及各資源實際額度、效期與抵用範圍未核。",
       "record_type": "opportunity",
       "status": "application_based",
       "verification": "Official",
@@ -17361,18 +17361,36 @@
       "eligibility": {
         "service_availability": "官方列GPU雲、Token Factory tokens與Tavily額度；數量依提案及資源供應決定。",
         "account_eligibility": "研究所學生、博士生、博士後、認可學術機構教師及學術或非營利研究機構研究者；需審查及身分資格核驗。",
-        "billing_country": "未核實",
+        "billing_country": "Token Factory 一般帳務文件要求開通帳務時綁銀行卡，負餘額於月初或達門檻時自動扣款；研究獎助是否有例外、台灣付款及額度不足後行為須確認。AI Cloud 的促銷碼另有免卡規則，不可直接套用推論服務。",
         "identity_residency": "台灣機構與個人資格未核實。",
-        "terms_restrictions": "同一研究僅一人提出（額度發給該人）；同一 Research Credits Program 僅能申請一次，不得為同一專案追加額度；不保證獲選，次月底前未獲聯繫即視為未獲選（可修正後於未來週期重投）；獲選需接受計畫條款並通過 onboarding 與身分／資格核驗；申請前應先讀官方優先領域頁。",
+        "terms_restrictions": "同一研究僅一人提出（額度發給該人）；同一 Research Credits Program 僅能申請一次，不得為同一專案追加額度；不保證獲選，次月底前未獲聯繫即視為未獲選（可修正後於未來週期重投）；獲選需接受計畫條款並通過 onboarding 與身分／資格核驗；申請前應先讀官方優先領域頁。另一份未標日期的 Research Program 條款列非商用、30 天啟用及提供日起 365 天失效，但現行計畫頁未連結該條款，適用性須以核准條款確認。",
         "taiwan_note": "台灣個案資格、付款與法律／監管未核。"
       },
       "unknowns": [
-        "實際核准額度、效期、超額費用、付款方式與台灣資格",
-        "獲選後條款及是否有服務成本",
-        "獎助實際金額上限、效期與超額計費仍未公布"
+        "實際核准額度、效期、超額費用及台灣資格；未標日期的 Research Program 條款是否適用本次核准。",
+        "Token Factory 研究贈額是否豁免綁卡、指定模型及專用端點能否抵用、超額是否停用。",
+        "Tavily 額度與 GPU 雲、推論 tokens 是否分別核發，以及各自效期。"
       ],
-      "verification_scope": "2026-11-10 01:10 重讀官方研究補助頁並新增優先領域頁：滾動申請與每月審查、金額個別核定、一次性申請限制、次月底未聯繫即未獲選、條款與核驗要求；未登入或送件，金額上限與台灣適用性仍無官方依據。",
+      "verification_scope": "2026-12-13 局部核對研究補助範圍、無日期候選條款、Token Factory 及 AI Cloud 一般帳務差異；未核獎助個案、台灣資格或全部欄位，保留整筆核實時間。",
       "sources": [
+        {
+          "url": "https://docs.tokenfactory.nebius.com/other-capabilities/billing-new",
+          "scope": "Token Factory 一般帳務開通及扣款；研究獎助例外未核",
+          "evidence": "「Billing setup is mandatory」「Setting up a billing account requires a bank card」；負餘額月初或達設定門檻時自動扣卡。不能將 AI Cloud 的免卡促銷規則直接套用。",
+          "accessed_date": "2026-12-13"
+        },
+        {
+          "url": "https://docs.nebius.com/signup-billing/payments/promo-codes",
+          "scope": "AI Cloud 一般促銷碼免卡條件，非研究獎助保證",
+          "evidence": "面額 US$25 以上的促銷碼可免卡開通；未加卡時餘額用盡資源停止。是否以此方式核發研究補助未明。",
+          "accessed_date": "2026-12-13"
+        },
+        {
+          "url": "https://nebius.com/nebius-research-credits-program/terms-and-condiitions",
+          "scope": "未標日期的 Research Program 候選條款；是否適用現行獎助未核",
+          "evidence": "「activated within 30 days of the project start date」「expire 365 days from the date of provision」「may not be used for commercial purposes」；所列機構或博士生與現行計畫頁受眾不完全相同，後者稱獲選後提供適用條款。",
+          "accessed_date": "2026-12-13"
+        },
         {
           "url": "https://nebius.com/nebius-research-grants",
           "scope": "研究資格、獎助內容、滾動申請與審查時程、一次性申請限制、核驗要求（2026-11-10 重讀）",
