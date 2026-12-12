@@ -6,6 +6,12 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**光華 AI 探險營期限（2026-12-12）：**[校方轉知](https://fyjh.tc.edu.tw/p/406-1138-653555,r231.php)列本梯 12/12 09:00–12:00，活動時段已過；[協辦舊公告](https://www.khvs.tc.edu.tw/8906/)仍留表單，不代表有新梯或仍收件。後續課程先問光華高工 04-2394-9009。
+
+**Deepnote 教育版與 Agent（2026-12-12 局部複核）：**[教育 FAQ](https://deepnote.com/docs/education-faqs)列每位教育工作區成員可免費使用不限時的 Basic 機器（最高 5 GB RAM、2 vCPU），但排除 Deepnote AI；[舊 AI 文件](https://deepnote.com/docs/deepnote-ai)現指向 Agent。[GitHub 學生包](https://education.github.com/pack)稱 Team，Deepnote [驗證頁](https://deepnote.com/docs/edu-verification)卻把該路徑稱 Education；不要保證含 Agent 或付費 Team 點數。一般 [Free](https://deepnote.com/pricing)列每月 5 次 Agent，不能直接套給教育工作區。台灣校域及兌換後權限未實測；先問 help@deepnote.com。[資料處理](https://deepnote.com/docs/ai-data-privacy)可能涉及程式與中繼資料，開啟輸出存取可包含逐列資料。
+
+**Foundry Copilot harness 日本東費率（2026-12-12 局部複核）：**[Azure 價目](https://azure.microsoft.com/en-us/pricing/details/foundry-agent-service/)現區分一般 prompt agent 與另計算力、記憶體的 Copilot harness；[零售 API](https://prices.azure.com/api/retail/prices?$filter=contains(meterName,%27Harness%27))列日本東 Harness 為 US$0.122262/vCPU-hour、US$0.014514/GiB-hour，價目起算 2026/12/1 00:00 UTC。模型及工具另計，個案折扣、帳單及閒置收費未核，勿套 Hosted agents 規則。
+
 **AI for Pets 初賽與作品權利（2026-12-12 局部複核）：**[FAQ](https://contest.bhuntr.com/tw/AIforPets/faq)稱初賽不一定須完成可操作作品，但仍須交 PDF 提案與 3 分鐘內 Demo 影片；[模板](https://cdn.bountyhunter.co/file-presign/c3330c71-e4d8-4497-adca-d34a366b8cec.pptx)列正文 15 頁內。決賽首頁要求可操作原型與依通知交 GitHub，FAQ 卻列系統示意圖等展示方式，是否可替代先問 AIforPets@bhuntr.com。[注意事項](https://cdn.bountyhunter.co/file-presign/eb587015-f46f-48ee-bce1-d1f9619a7425.pdf)稱作品智財歸參賽者，但提案等內容可供主辦宣傳；得獎作品公告翌日起三個月主辦享優先洽談權，與第三方洽談前須先確認。報名須同意的授權文件全文及費用未核；2027/1/6 17:00 台北截止，須年滿 18 歲、具中華民國國籍，另有利害關係排除。
 
 **緯創第三屆算力：資格與使用義務（2026-12-12 局部複核）：**[公告](https://drive.google.com/uc?export=download&id=1q17gsL6QTFpoManip0ZDO9cb9VB_RKbv)列中央研究院及教授或研究員，[官網 FAQ](https://garageplus.asia/wistronpower)卻稱學研主持人須為教授；無法由文件判定非教授必可受理。12/13 23:59 台北時間前送件，先向 wen@epoch.org.tw 確認職稱、聘任證明與範本。公告另列第三個月期中、第四個月期末使用率須達 40%／55%，提醒後仍未改善可能取消後續算力；不得輸入敏感或未合法取得的資料，範圍先問主辦。使用平台提供的模型另有費用。

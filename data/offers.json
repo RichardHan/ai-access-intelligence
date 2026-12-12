@@ -65394,7 +65394,7 @@
     {
       "id": "deepnote-education-basic-unlimited",
       "title": "Deepnote Education：免費 Basic notebook 算力",
-      "summary": "合格 Education 工作區每名成員可免費用不限時數的 Basic notebook（最高 5 GB RAM、2 vCPU）；GPU 等進階機器須加付款方式。不要把 Education 或 GitHub 學生包當已證實的免費 Agent：教育 FAQ 排除 Deepnote AI；GitHub 稱 Team 卻未列 Agent，而 Deepnote 把該路徑列為 Education。若只要試 Agent，另看一般 Free 的每月 5 次，不套用到教育工作區。",
+      "summary": "合格 Education 工作區每名成員可免費用不限時數的 Basic notebook（最高 5 GB RAM、2 vCPU）；GPU 等進階機器須加付款方式。不要把 Education 或 GitHub 學生包當已證實的免費 Agent：教育 FAQ 排除 Deepnote AI；GitHub 稱 Team 卻未列 Agent，而 Deepnote 把該路徑列為 Education。舊 Deepnote AI 文件現指向 Agent，更不宜保證教育方案含 Agent；一般 Free 每月 5 次不能套用到教育工作區。使用 Agent 前先確認資料處理及工作區設定。",
       "categories": [
         "FREE",
         "QUALIFICATION"
@@ -65418,7 +65418,7 @@
       "valuation_scenario": null,
       "cancellation": "免費Basic無固定訂閱費；高規格另付費，取消條件依個案付款方案。",
       "usable_duration": "未公布固定免費期限；免費服務可被終止",
-      "access_risk": "Basic 計算時數不等於 Agent 或 AI credits。若作業必須用 Agent，先確認工作區方案、Settings & members → AI 能否啟用及實際配額，不引用一般 Team 的額度或逕行綁卡。教育資格須驗證，高規格機器另計。",
+      "access_risk": "Basic 計算時數不等於 Agent 或 AI credits。若作業必須用 Agent，先確認工作區方案、Settings & members → AI 能否啟用及實際配額，不引用一般 Team 的額度或逕行綁卡。教育資格須驗證，高規格機器另計。官方稱 AI 處理程式、文字及中繼資料；開啟 block outputs 存取可能送出資料列，敏感資料先確認權限與供應商處理條款。",
       "verified_at": "2026-12-01T15:10:14+08:00",
       "discovered_at": "2026-10-25T16:48:03+08:00",
       "announcement_at": null,
@@ -65529,6 +65529,18 @@
           "scope": "一般超額帳務與 Education 的概括措辭",
           "evidence": "稱 Education「almost all the same features of the Team plan」，未逐項承諾 Agent。一般帳務寫「usage beyond the quota is billed as pay-as-you-go」；未明示 Education／Pack 是否適用。",
           "accessed_at": "2026-12-01T15:10:14+08:00"
+        },
+        {
+          "url": "https://deepnote.com/docs/deepnote-ai",
+          "scope": "舊 Deepnote AI 文件與現行 Agent 的關係",
+          "evidence": "「This guide has moved to Deepnote Agent.」顯示舊 AI 文件指向現行 Agent；教育 FAQ 的排除與驗證頁全功能概括語仍未由帳戶實測裁決。",
+          "accessed_at": "2026-12-12T12:12:25+08:00"
+        },
+        {
+          "url": "https://deepnote.com/docs/ai-data-privacy",
+          "scope": "Deepnote AI 處理資料及輸出控制",
+          "evidence": "官方稱合作 LLM 供應商處理 notebook 程式、文字、變數中繼資料及 SQL schema；開啟 Provide access to block outputs 時輸出可能含逐列資料。官方稱不作模型訓練，處理可能在美國及全球進行。",
+          "accessed_at": "2026-12-12T12:12:25+08:00"
         }
       ],
       "record_type": "opportunity",
@@ -82401,7 +82413,7 @@
         "此預覽是否需要申請或白名單開通",
         "免費期間是否另有未公布的速率上限",
         "台灣帳戶的實際計費、發票與資料落地",
-        "日本東／韓國中部／東南亞的 Copilot harness 計費項目 ID、區域實價、閒置逾時與停計費時點"
+        "韓國中部／東南亞的 Copilot harness 區域實價、閒置計費與停計費時點；日本東零售價不保證個案帳單"
       ],
       "id": "microsoft-foundry-copilot-harness-free-runtime",
       "title": "Foundry Copilot harness：12/1 起沙箱計費，勿套用 Hosted Agents 牌價",
@@ -82411,7 +82423,7 @@
       ],
       "effort_basis": "分析者估計：需 Azure 訂閱、Foundry 專案、模型部署與 azd 或入口設定",
       "quota_details": "官方只寫 harness runtime 在 2026-12-01 前免費，未公布呼叫數或工作階段上限；同頁限制：skills 最多 50 個頂層引用、BYOM 與 Foundry Memory 不支援、strict 函式 schema 不支援、store:false 與 previous_response_id 不支援。",
-      "cost_note": "專屬公告列 2026-12-01 起沙箱運算 US$0.0994/vCPU-hour、記憶體 US$0.0118/GiB-hour，依地區及協議而異。Azure 一般價目仍稱 prompts／workflows 不另收執行費，公開沙箱費率只列在 Hosted agents；是否收費以 harness 專屬公告為準，不把 Hosted 區域價或停止計費條件當成 harness 規則。",
+      "cost_note": "Azure 價目現將 Copilot harness 與 Hosted agents 分列；一般 prompt agent 不另收執行費，使用 harness 則計算力與記憶體。零售 API 日本東 Harness 計量列 US$0.122262/vCPU-hour、US$0.014514/GiB-hour，價目起算 2026-12-01T00:00:00Z；實付依協議、地區與帳戶而異。模型、工具與連接服務另計；Hosted 的閒置計費規則不可直接套用。",
       "deadline_at": null,
       "next_review_at": "2026-12-01T09:00:00+08:00",
       "eligibility": {
@@ -82440,9 +82452,9 @@
         {
           "url": "https://prices.azure.com/api/retail/prices",
           "label": "Azure 零售價目表 API",
-          "scope": "Foundry Agents Hosted SKU 費率對照",
-          "evidence": "以 contains(productName, 'Foundry Agents') 查得 156 項，未見名稱含 Harness；亞洲三區條目為 Hosted vCPU Usage／Hosted Memory Usage，沒有官方資料對應至 harness。較早紀錄：East US 分別 US$0.0994／US$0.0118，日本東及韓國中部 US$0.10934／US$0.01298，東南亞 US$0.11928／US$0.01416，該批 Hosted 條目起算日為 2026-02-01 UTC 及 2026-11-01 UTC。",
-          "accessed_at": "2026-11-30T05:07:22+08:00"
+          "scope": "Copilot Harness 零售計量與 Hosted 區別",
+          "evidence": "2026-12-12 查 contains(meterName,'Harness')：Japan East 的 Copilot Harness vCPU Usage 為 US$0.122262／小時、Memory Usage 為 US$0.014514／GiB-hour，effectiveStartDate 為 2026-12-01T00:00:00Z；不保證個案實付。較早紀錄：2026-11-30 查 Foundry Agents 未見 Harness，當時亞洲三區列 Hosted 項目，不能互套。",
+          "accessed_at": "2026-12-12T12:12:25+08:00"
         },
         {
           "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/use-tools-skills-copilot-harness",
@@ -82454,9 +82466,9 @@
         {
           "url": "https://azure.microsoft.com/en-us/pricing/details/foundry-agent-service/",
           "label": "Azure Foundry Agent Service 定價",
-          "scope": "公開計價表中的 Hosted agents 類別",
-          "evidence": "「There is no additional charge for creating or running Foundry-native agents using prompts and workflows.」概覽未列 Copilot harness；表格的 vCPU 與記憶體只列外部框架容器的 Hosted agents。",
-          "accessed_at": "2026-11-30T05:06:56+08:00"
+          "scope": "一般 prompt、Copilot harness 與 Hosted agents 計費分列",
+          "evidence": "一般 Responses API prompt agent 不另收執行費，但「Prompt agents that use the Microsoft Copilot harness ... are billed for the underlying compute and memory consumed」。價表將 harness 與 Hosted 分列，模型及工具等另計。較早紀錄：11/30 公開表只列 Hosted 沙箱費率。",
+          "accessed_at": "2026-12-12T12:12:25+08:00"
         },
         {
           "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agents#pricing",
@@ -82465,11 +82477,11 @@
           "accessed_at": "2026-11-30T05:08:13+08:00"
         }
       ],
-      "summary": "Microsoft 公告 2026-12-01 起對 Foundry Copilot harness 的沙箱運算與記憶體收費，未列生效時區。原免費項目僅是 harness 執行環境，不含模型推論、另行計費的工具與連接服務。台灣團隊可先核日本東、韓國中部或東南亞的模型與專案資格；不要套用 Hosted Agents 區域牌價或閒置規則，先向 Azure 確認該區與訂用帳戶的實際計量。",
+      "summary": "Microsoft 公告 2026-12-01 起對 Foundry Copilot harness 的沙箱運算與記憶體收費；現行價目已與一般 prompt agent、Hosted agents 分列。零售 API 的日本東 Harness 計量為 US$0.122262/vCPU-hour、US$0.014514/GiB-hour，價目起算 12/1 00:00 UTC；模型、工具及連接服務另計。台灣團隊先核支援區、帳戶實價及閒置與停計費方式，勿套用 Hosted 規則。",
       "priority_score": 13.3,
       "priority_tier": "D",
       "priority_note": "官方來源·需符合條件·費用未知·台灣未標記·較費工/未知",
-      "verification_scope": "2026-11-30 台北時間局部複核：專屬公告與通用價目、零售目錄、支援部署區，以及 Hosted 與 harness 沙箱及閒置規則差別。未核實際出帳、地區費率、帳戶資格或停計費時點。",
+      "verification_scope": "2026-12-12 台北時間局部複核：專屬公告、現行通用價目及日本東 Harness 零售計量、支援部署區。未核實際出帳、韓國及東南亞費率、帳戶資格或停計費時點；Hosted 閒置規則不可互套。",
       "expires_at": null,
       "setup_cost_basis": "公告的免費項目為 Copilot harness 執行環境。模型推論、另行計費的工具與連接服務依各自費率。"
     },
@@ -113472,9 +113484,9 @@
     {
       "id": "thu-khvs-ai-exploration-camp-2026",
       "title": "東海大學 × 光華高工免費 AI 探險營：國中生與親子師生共學",
-      "summary": "國中 7–9 年級可報名東海大學主辦的 12/12 臺中光華高工免費探險營，學生完成可獲 3 小時研習時數。簡章日期欄及校方轉知寫 09:00–12:00，但同一簡章議程寫 08:10–08:30 報到；先確認到場時間，別按 09:00 才到。轉知寫 12/10 前報名，不保證包含當日；公開表單可見，但席次與實際收件未核。",
+      "summary": "2026/12/12 臺中光華高工 AI 探險營的公告活動時段已過；校方轉知列 09:00–12:00、12/10 前報名，協辦公告仍留報名連結，未見新梯次時間，不能當作仍可報名。本梯原限國中 7–9 年級、全程免費；後續梯次請向光華高工確認。",
       "record_type": "opportunity",
-      "status": "application_based",
+      "status": "expired",
       "verification": "Official",
       "legal_status": "not_verified",
       "taiwan": "Yes",
@@ -113495,8 +113507,8 @@
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "quota_classification": "UNKNOWN",
-      "priority_tier": "S",
-      "priority_score": 19.6,
+      "priority_tier": "D",
+      "priority_score": 16.9,
       "usage_type": "國中生免費實體 AI 創意實作與共學",
       "usable_duration": "2026/12/12；日期欄 09:00–12:00（台北），議程 08:10–08:30 報到。先向協辦校確認到場時間。",
       "deadline_at": null,
@@ -113504,7 +113516,7 @@
       "announcement_at": "2026-11-23",
       "discovered_at": "2026-11-29T13:07:25+08:00",
       "cost_note": "校方轉知全程免費。",
-      "access_risk": "不要把 09:00 當成報到時間；12/10 前是否含當日、停收鐘點亦未核。",
+      "access_risk": "公告活動時段已過；舊報名連結仍在不代表有新梯次或仍收件。原簡章的報到時間與日期欄有差異。",
       "eligibility": {
         "service_availability": "臺中市太平區光華高工實體活動。",
         "account_eligibility": "國中 7–9 年級，可用指定表單填寫個人或共學選項。",
@@ -113522,8 +113534,8 @@
         {
           "url": "https://fyjh.tc.edu.tw/p/406-1138-653555,r231.php",
           "scope": "主協辦、年級、費用、時段、報名與研習時數",
-          "evidence": "11/26 校方轉知東海大學主辦，限國中 7–9 年級，歡迎親子師生共學；全程免費，12/12 09:00–12:00，報名寫 12/10 前。",
-          "accessed_at": "2026-11-29T13:07:44+08:00",
+          "evidence": "2026-12-12 重讀：11/26 校方轉知仍列 12/12 09:00–12:00、12/10 前報名；該時段已過。東海大學主辦，限國中 7–9 年級，全程免費。",
+          "accessed_at": "2026-12-12T12:15:00+08:00",
           "announcement_at": "2026-11-26",
           "label": "臺中市立豐原國中活動轉知"
         },
@@ -113549,10 +113561,10 @@
         }
       ],
       "verified_at": "2026-12-05T15:11:08+08:00",
-      "review_cadence": "daily",
+      "review_cadence": "monthly_or_new_signal",
       "next_review_at": "2026-12-06T15:00:00+08:00",
-      "verification_scope": "2026-12-05 局部複核：協辦公告、附件、校方轉知與公開表單。核對年級、費用、活動日期及報到時間衝突；不證截止鐘點、座位或後端收件。",
-      "priority_note": "官方來源·申請審核制·免費·台灣Yes·時間未知·有資格門檻"
+      "verification_scope": "2026-12-12 局部複核校方轉知及協辦公告：原活動時段已過，舊公告仍留報名連結；未核新梯次或實際活動情形。",
+      "priority_note": "官方來源·優惠已到期·免費·台灣Yes·時間未知·有資格門檻"
     },
     {
       "id": "modelrunner-open-source-program",
