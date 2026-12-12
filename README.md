@@ -6,6 +6,8 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**AI for Pets 初賽與作品權利（2026-12-12 局部複核）：**[FAQ](https://contest.bhuntr.com/tw/AIforPets/faq)稱初賽不一定須完成可操作作品，但仍須交 PDF 提案與 3 分鐘內 Demo 影片；[模板](https://cdn.bountyhunter.co/file-presign/c3330c71-e4d8-4497-adca-d34a366b8cec.pptx)列正文 15 頁內。決賽首頁要求可操作原型與依通知交 GitHub，FAQ 卻列系統示意圖等展示方式，是否可替代先問 AIforPets@bhuntr.com。[注意事項](https://cdn.bountyhunter.co/file-presign/eb587015-f46f-48ee-bce1-d1f9619a7425.pdf)稱作品智財歸參賽者，但提案等內容可供主辦宣傳；得獎作品公告翌日起三個月主辦享優先洽談權，與第三方洽談前須先確認。報名須同意的授權文件全文及費用未核；2027/1/6 17:00 台北截止，須年滿 18 歲、具中華民國國籍，另有利害關係排除。
+
 **緯創第三屆算力：資格與使用義務（2026-12-12 局部複核）：**[公告](https://drive.google.com/uc?export=download&id=1q17gsL6QTFpoManip0ZDO9cb9VB_RKbv)列中央研究院及教授或研究員，[官網 FAQ](https://garageplus.asia/wistronpower)卻稱學研主持人須為教授；無法由文件判定非教授必可受理。12/13 23:59 台北時間前送件，先向 wen@epoch.org.tw 確認職稱、聘任證明與範本。公告另列第三個月期中、第四個月期末使用率須達 40%／55%，提醒後仍未改善可能取消後續算力；不得輸入敏感或未合法取得的資料，範圍先問主辦。使用平台提供的模型另有費用。
 
 **Squares 競賽的機構參賽與授權（2026-12-12 局部複核）：**[規則](https://www.kaggle.com/api/v1/competitions/squares-in-squares/pages?page_name=rules) C(1)(c) 稱在職務範圍內或代理他人參賽，須保證雇主或委託方知情並同意，包括可能領獎；非所有個人參賽者一律需雇主同意。B(5) 列得獎作品與產生程式須以 CC BY 4.0 或 Apache 2.0 授權，C(6)(b) 的一般提交措辭更廣，非得獎作品是否須開源先問主辦。首次里程碑為台北 2027/1/18 07:59，US$5,000 為隊伍獎金，非保證收益。
