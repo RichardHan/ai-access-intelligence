@@ -6,6 +6,10 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**Google 學研額度的帳單與效期（2026-12-13 局部複核）：**[研究帳單指引](https://services.google.com/fh/files/helpcenter/create_new_billing_account_edu_credits.pdf)要求付費帳戶及有效付款方式，額度用罄或到期後帳戶會計費；[研究支援](https://support.google.com/google-cloud-higher-ed/answer/10724373?hl=en)稱入帳前用量不追溯抵免。[方案資訊](https://support.google.com/google-cloud-higher-ed/answer/10723679?hl=en)寫核發日起 365 日，[研究條款](https://support.google.com/google-cloud-higher-ed/answer/11448439?hl=en)及申請表寫兌換日起 365 日，起算先確認。台灣合格博士生可申請每年最高 US$1,000，須審核；是否可抵 Claude 等第三方模型仍未知，教學額度排除條款不能直接套用研究額度。先問 gcpresearchcredits@google.com 指定 SKU 與效期。[僅通知預算](https://docs.cloud.google.com/billing/docs/how-to/budgets)不自動止付；[支出上限](https://docs.cloud.google.com/billing/docs/how-to/budgets-spend-caps)只涵蓋單專案單服務，生效有延遲，持續資源與在途請求仍可能收費。這是首次補記證據，非證實政策變更。
+
+**報名已關閉（2026-12-13）：**[八里 AI Agent 課](https://ezlearn.ntpc.gov.tw/courses/detail/22367)班頁顯示已關閉報名；候補問 02-2960-3456 分機 8763／8783。[DevFest Taipei](https://gdg.community.dev/events/details/google-gdg-taipei-presents-devfest-taipei-2026/cohost-gdg-taipei/) 的 RSVP 對話框顯示一般及早鳥票均已關閉，但[主辦首頁](https://devfest-taipei.gdg.tw/2026/)仍稱開放；現場候補先問 taipei@gdg.tw。兩者原記期限皆為 12/13 00:00 台北時間，未送件。
+
 **Civo GPU 停機與資料（2026-12-12 局部複核）：**[註冊優惠](https://dashboard.civo.com/signup)稱新戶 US$250 可抵 Civo 服務，但須加卡；台灣門號、卡片與 GPU 機型仍須確認。[帳務](https://www.civo.com/docs/account/billing)稱關機仍計費、資源不會因額度用盡自動停止，超額會嘗試扣卡；[刪除文件](https://www.civo.com/docs/compute/delete-an-instance)稱執行個體刪除立即且不可逆，先取回資料，再檢查其他儲存與費用。FAQ、註冊優惠與條款的加卡及效期不同，帳單抵扣也有衝突；先向 [Civo](https://www.civo.com/contact) 確認適用日期。這是補充安全操作證據，非證實政策變更。
 
 **Scaleway 預算與帳單門檻（2026-12-12 局部複核）：**[Serverless FAQ](https://www.scaleway.com/en/docs/generative-apis/faq.md)稱不能設達金額自動阻擋的帳務門檻；[速率文件](https://www.scaleway.com/en/docs/generative-apis/costs-and-limits/rate-limits.md)另列每位使用者每日或每月預算。兩者範圍及達限後如何處理未核，不能當全帳單止付保證；免費額度耗盡按量計費，使用前先確認台灣資格與實際設定。
