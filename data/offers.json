@@ -18100,8 +18100,8 @@
       },
       "cancellation": "Google 專頁說 5,000 credits 用完仍運行的資源按需收費；一般帳務文件列付費叢集關閉後仍可能有儲存等計費。部署前請確認停表及刪除程序。",
       "usable_duration": "促銷條款說最多 12 個月，可提前取消或撤回；起算點、尚餘名額及申請截止日未明。",
-      "access_risk": "請向 Couchbase Sales 書面確認當期核發、台灣資格、可抵 SKU、效期及超額計費。一般 Free 與 Enterprise 贈額不同；Free 閒置超過 72 小時會關閉，超過 30 天會刪除叢集及連結的 App Services；文件稱升級付費方案時既有 Free 叢集也會被刪除，先以 cbbackupmgr 備份並確認遷移流程。若仍想領限新客的套件，先問開通 Free 是否影響資格。",
-      "verification_scope": "2026-12-10 局部核對 Google 促銷專頁、促銷條款、申請表、Free 閒置刪除及升級備份；核發、台灣個案、促銷額度可抵項目與其他欄位未整筆核實，保留原核實時間。",
+      "access_risk": "先向 Couchbase Sales 書面確認開通 Free 是否影響限新客的促銷資格，以及當期核發、台灣、可抵 SKU 和超額費用。Free 閒置超過 72 小時關閉但保留資料與狀態，超過 30 天刪除叢集及連結的 App Services；升級付費 Support plan 也會刪除舊 Free 叢集。先用 cbbackupmgr 備份：還原前須建目標 bucket，索引定義還原後仍須建立索引；App Services 遷移及促銷個案流程先確認。",
+      "verification_scope": "2026-12-12 局部核對 Google 新創資格、促銷條款、Free 閒置與升級、cbbackupmgr 還原前置；當期核發、台灣個案、促銷額度可抵項目與其他欄位未整筆核實，保留原核實時間。",
       "eligibility": {
         "service_availability": "AWS 舊入口 301 至定價，未見原表單；Google Cloud Startup 具名頁仍有申請文案及表單標記，未驗收件或履約。",
         "account_eligibility": "限 Capella 新客、合格 AWS Activate Startup 或 Google Cloud Startup 參與者、商業用途並經 Couchbase 核准；Google 專頁另列至 Series A（含）、完整公司網站、成立於過去十年內。政府機關及關聯組織、員工及家屬等排除；另適用 Preview 條款。",
@@ -18114,7 +18114,7 @@
         "Google 表單是否仍收件並核發、AWS 是否另有當期具名入口",
         "台灣公司資格、實際額度和效期、開通 Free 是否失去新客資格",
         "Enterprise 贈額可抵 SKU（含 Model Service 與額外費用）及超額管理",
-        "Free 升級備份可用 cbbackupmgr；現有 Free 帳戶是否喪失促銷新客資格及個案遷移流程仍須確認",
+        "促銷所稱新客是否包含現有 Free 帳戶、贈額核發是否需升級及 App Services 遷移流程仍須向 Couchbase 書面確認",
         "法律與監管未核"
       ],
       "sources": [
@@ -18145,8 +18145,14 @@
         {
           "url": "https://docs.couchbase.com/cloud/get-started/create-account.html",
           "scope": "常態 Free 的閒置、升級與資料遷移",
-          "evidence": "「Only 1 free tier operational cluster is available per organization and it automatically turns off after 72 hours of inactivity.」超過 30 天未使用刪除 cluster 與連結的 App Services；文件另寫「When upgrading from a free tier plan to a paid Support plan, Couchbase deletes your existing free tier operational cluster」，並列 cbbackupmgr 備份遷移。非促銷核准證據。",
-          "accessed_at": "2026-12-10T00:11:41+08:00"
+          "evidence": "閒置超過 72 小時關閉時「preserves it’s data and state」（原文如此）；超過 30 天刪除叢集及連結的 App Services。升級付費 Support plan 時刪除舊 Free 叢集，不會自動遷移；可另建新的 Free 叢集。非促銷核准證據。",
+          "accessed_at": "2026-12-12T16:08:31+08:00"
+        },
+        {
+          "url": "https://docs.couchbase.com/cloud/clusters/cli-backup-restore.html",
+          "scope": "Free 叢集備份及還原至付費叢集的前置條件",
+          "evidence": "官方 Free 至付費範例使用 cbbackupmgr；「Make sure you have created the Couchbase buckets」且不能用 --auto-create-buckets；「Index definitions are restored but not built」。範例未核實 App Services 遷移。",
+          "accessed_at": "2026-12-12T16:08:31+08:00"
         },
         {
           "url": "https://info.couchbase.com/index.php/form/getForm?munchkinId=302-GJY-034&form=9920",
@@ -62482,7 +62488,7 @@
     {
       "id": "replit-startup-partner-credits-pro",
       "title": "Replit 新創最高 US$25K：額度效期與 Pro 條件待釐清",
-      "summary": "Select Partner 支持的新創經審核可獲最高 US$25,000 Replit 額度及免費 Pro。較廣 Partner Network 卡列新帳戶一年免費 Pro，US$100／月是這張 Pro 卡列出的點數，不應加到 Select 的 US$25,000 上。FAQ 說已有 Core／Pro 改給等值點數，而非再疊加免費試用。Select 卡明列六個月，FAQ 泛稱核准起十二個月；排部署預算前先向 Replit 確認實際金額與到期日。",
+      "summary": "Select Partner 支持的新創可申請最高 US$25,000 Replit 額度，須經審核；FAQ 列額度自核准起 12 個月。先前福利卡列 Select 六個月及另一方案每月 US$100，但原資產於 2026-12-12 回傳 HTML，舊卡內容無法重現；不能斷言優惠已改或兩種福利可疊加。已有 Core／Pro 的等值點數、個案金額、到期日及台灣資格先向 Replit 確認。",
       "categories": [
         "QUALIFICATION"
       ],
@@ -62504,7 +62510,7 @@
       "savings_usd": null,
       "valuation_scenario": null,
       "cancellation": "一般條款列可於帳戶頁取消。Pro §G.1 列訂閱期限依購買流程，新創贈送 Pro 的轉付費、續期及取消仍須查個案核准條件。Enterprise 另有專用續期條款。",
-      "usable_duration": "Select 卡寫六個月，FAQ 寫核准後十二個月，未公開何者適用；一般付費加值也有六個月規則，但不是新創贈額條款。Pro：Partner Network 卡列新帳戶一年，FAQ 說合作有效期間；以核准條件確認。",
+      "usable_duration": "FAQ 寫額度自核准起十二個月、Pro 至合作結束；先前 Select 卡列六個月及 Partner Network 卡列新帳戶一年，但舊卡資產現回傳 HTML，無法重現。實際效期以核准條件確認；一般付費加值效期不是新創贈額條款。",
       "access_risk": "按支持基金及個案審核，不按公開最高額度或較長效期排預算。額度限 Replit 內 compute、deployments、Agent 及 Pro 功能，不是外部 API 餘額。台灣公司資格與付款仍待確認。",
       "verified_at": "2026-12-01T04:08:08+08:00",
       "discovered_at": "2026-10-25T11:45:58+08:00",
@@ -62530,8 +62536,8 @@
         {
           "url": "https://replit.com/startups",
           "scope": "官方新創頁 FAQ：Select 審核、既有訂戶替代方式與贈額效期",
-          "evidence": "「If you have an existing Core or Pro subscription, you will get the equivalent credits instead of a free trial.」「Credits are valid for 12 months from the date of approval. Replit Pro subscriptions remain active as long as the partnership is in effect.」FAQ 未把 12 個月限定為另一類額度。｜較早紀錄：Select 卡列最高 US$25,000 及六個月有效，另一 Partner Network 卡列每月 US$100。",
-          "accessed_at": "2026-12-01T04:07:03+08:00"
+          "evidence": "「If you have an existing Core or Pro subscription, you will get the equivalent credits instead of a free trial.」「Credits are valid for 12 months from the date of approval. Replit Pro subscriptions remain active as long as the partnership is in effect.」FAQ 未把 12 個月限定為另一類額度；實際個案仍待核。",
+          "accessed_at": "2026-12-12T16:10:43+08:00"
         },
         {
           "url": "https://replit.com/terms-of-service",
@@ -62558,9 +62564,9 @@
         },
         {
           "url": "https://replit-startups.replit.app/api/static/assets/index-DyRKSDLm.js",
-          "scope": "官方新創頁載入的公開福利卡：兩路徑、Select 六個月及 Partner Network Pro 內含點數",
-          "evidence": "「Two tiers. Two offers.」「Your fund decides which offer applies.」Select 卡為「$25,000 in Replit credits」「6-month validity」；Partner Network 卡為「One year of Replit Pro on us for new accounts. Existing Replit users get the equivalent amount in credits.」，功能列「$100 monthly credits」。不是承諾兩路徑相加。個人信箱仍有 may not／cannot 兩種口徑。",
-          "accessed_at": "2026-12-01T04:08:08+08:00"
+          "scope": "舊公開福利卡及其來源現況",
+          "evidence": "2026-12-12 原 JS 資產以 read 及 curl 取得 HTML，舊福利卡未能重現；HTTP 200 不是舊內容仍有效的證據。較早紀錄：2026-12-01 曾讀到 Select 卡「$25,000 in Replit credits」「6-month validity」；另一 Partner Network 卡列一年 Pro 及每月 $100，並非承諾兩者可疊加。",
+          "accessed_at": "2026-12-12T16:10:43+08:00"
         },
         {
           "url": "https://docs.replit.com/billing/managing-spend",
@@ -62575,7 +62581,7 @@
       "priority_tier": null,
       "priority_note": "非機會紀錄（政策/待覆核），未評級",
       "status": "terms_conflict",
-      "verification_scope": "2026-12-01 台北時間局部複核。核對新創 FAQ、兩張公開福利卡、Pro 超額條款及一般用量控制；未核個案授予、轉付費、實際帳務及台灣資格。",
+      "verification_scope": "2026-12-12 局部核對新創 FAQ 與舊福利卡資產；舊卡無法重現，不證政策變更。Pro 超額條款及一般用量控制沿用較早證據；未核個案授予、轉付費、實際帳務及台灣資格，保留整筆核實時間。",
       "cost_note": "別把 Partner Network 卡內 US$100／月加到 Select 的 US$25,000 上。一般 Pro 條款列超額可向帳戶關聯付款方式自動請款；部署前由帳戶管理者確認 Usage 的額度及超額上限、贈送 Pro 到期是否續費；若曾啟用加值，也要檢查 Billing 的自動加值。新創贈送方案是否須綁卡仍待核。"
     },
     {
