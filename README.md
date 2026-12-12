@@ -6,6 +6,8 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**Vizard Free API 與 MCP（2026-12-12 局部複核）：**[定價比較表](https://vizard.ai/pricing)列 Free 含 Clipping API 與 MCP、API 每分鐘 1 次／每小時 10 次；[API 快速開始](https://docs.vizard.ai/docs/quickstart)卻寫僅付費用戶可用，文件標記 2025/4/12 更新，實際 Free 金鑰未測。[MCP 說明](https://help.vizard.ai/en/articles/18710722-how-to-use-vizard-mcp)另稱登入授權、不需 API key，但 Free 個案仍須確認。免費剪輯匯出帶浮水印；先向 support@vizard.ai 確認 API、點數扣抵、台灣帳戶及費用，再規劃自動化。不能以文件日期推定政策已變。
+
 **光華 AI 探險營期限（2026-12-12）：**[校方轉知](https://fyjh.tc.edu.tw/p/406-1138-653555,r231.php)列本梯 12/12 09:00–12:00，活動時段已過；[協辦舊公告](https://www.khvs.tc.edu.tw/8906/)仍留表單，不代表有新梯或仍收件。後續課程先問光華高工 04-2394-9009。
 
 **Deepnote 教育版與 Agent（2026-12-12 局部複核）：**[教育 FAQ](https://deepnote.com/docs/education-faqs)列每位教育工作區成員可免費使用不限時的 Basic 機器（最高 5 GB RAM、2 vCPU），但排除 Deepnote AI；[舊 AI 文件](https://deepnote.com/docs/deepnote-ai)現指向 Agent。[GitHub 學生包](https://education.github.com/pack)稱 Team，Deepnote [驗證頁](https://deepnote.com/docs/edu-verification)卻把該路徑稱 Education；不要保證含 Agent 或付費 Team 點數。一般 [Free](https://deepnote.com/pricing)列每月 5 次 Agent，不能直接套給教育工作區。台灣校域及兌換後權限未實測；先問 help@deepnote.com。[資料處理](https://deepnote.com/docs/ai-data-privacy)可能涉及程式與中繼資料，開啟輸出存取可包含逐列資料。
