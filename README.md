@@ -6,6 +6,12 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**Mercury 新註冊關閉（2026-12-12 局部複核）：**[平台註冊入口](https://platform.inceptionlabs.ai/auth/signup)顯示新註冊已關閉、既有帳戶仍可登入；[新手指南](https://docs.inceptionlabs.ai/get-started)仍列新戶免卡 1 億 tokens，不能據文件保證新戶可領。關閉日期與地區範圍未列。[停運公告](https://docs.inceptionlabs.ai/support/wind-down.md)稱直連 API 與儀表板供應至 12/28，之後資料無法存取，時刻及時區未列；既有用戶先備份並遷移，未用餘額與退款問 hello@inceptionlabs.ai。
+
+**Cloudflare AI Search 的模型與儲存帳單（2026-12-12 局部複核）：**[AI Search](https://developers.cloudflare.com/ai-search/platform/limits-pricing/) 月額不包含生成、改寫及外部模型費，也不包含自有 R2 bucket；代管 embedding／reranking 不另列 Workers AI 帳單。[Workers AI](https://developers.cloudflare.com/workers-ai/platform/pricing/)另有每日 10,000 免費 neurons，部分模型須付款方式，代管 embedding 是否共用此額度未明。[R2](https://developers.cloudflare.com/r2/pricing/) Standard 有獨立免費層；超額儲存[公告](https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/)由 US$0.015 調至 US$0.0185／GB-month，新按量訂閱自 2027/1/1、既有按量訂閱自 3/15 適用，合約依續約；不是 AI Search 索引儲存調價。Free 匯入／儲存超額及台灣帳戶付款先確認。
+
+**中正校園研究線索（2026-12-12）：**[圖書館](https://lib.ccu.edu.tw/p/426-1011-191.php?Lang=zh-tw)列師生可用館藏 AI 研究助理及 Web of Science Research Assistant；[校外連線](https://lib.ccu.edu.tw/p/426-1011-195.php?Lang=zh-tw)限具有效學籍或在職身分師生，部分資源不開放校外。實際訂期、個案權限及費用未登入核實，先問 libref@ccu.edu.tw；不是通用 API 額度。
+
 **Blaxel 免費沙箱的配額與資料（2026-12-12 局部複核）：**[產品頁](https://blaxel.ai/platform/batch-jobs)稱免卡起步、最高 US$200，[計費文章](https://blaxel.ai/blog/stop-paying-for-idle-how-we-built-per-second-metering-for-blaxel-sandboxes)另稱加付款方式或首購才加碼至起始總額 US$200；免卡實得與現行加碼條件未核。[配額文件](https://docs.blaxel.ai/Security/Quotas)稱促銷額度不升 tier；Tier 1 須近 30 天實付加值，非固定月費。[TTL 文件](https://docs.blaxel.ai/knowledge-base/configuration-and-operation/understanding-sandbox-ttl-and-expiration-policies)列 Tier 0 最長 7 天，Tier 1 最長 30 天，sandbox 到期會刪除；先備份並確認個案設定。[待機說明](https://docs.blaxel.ai/Sandboxes/Overview)稱快照及／或 volume 儲存仍計費。台灣資格、實際入帳與付款未測，先向官方確認；不是政策變更證據。
 
 **Anara 文獻 API 用量界線（2026-12-12 局部複核）：**[Resolve](https://docs.anara.com/api/resolve)每工作區每曆月前 5,000 次呼叫免費；[API 計費](https://docs.anara.com/api/billing)稱免費區間不須正餘額，Search 查詢另計、啟用自動加值會扣卡。[FAQ](https://anara.com/faqs)卻稱 API requests 使用一般 allowance，兩者如何併用未明；Free 工作區能否建正式金鑰及台灣付款也未核。[Search 文件](https://docs.anara.com/api/search)列工作區跨金鑰每分鐘 120 次；search/total 估算免費，但餘額不足支付對應搜尋時仍回 402。申請或加值前先問 Anara。

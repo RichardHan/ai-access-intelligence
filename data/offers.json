@@ -7493,7 +7493,7 @@
     {
       "id": "cloudflare-ai-search-monthly-included-november-billing",
       "title": "Cloudflare AI Search：Workers Free 也含月額，查詢超額可能暫停",
-      "summary": "Cloudflare 公告 AI Search 自 2026-12-01 開始計費。Workers Free、Paid 每帳戶（非每 namespace）每月均含 500 萬匯入 tokens（OCR 共用）、10 GB-month 儲存、1,000 次語意與 1,000 次全文查詢。超出查詢配額可回 HTTP 429，不能假設 Free 會自動付費續用；生成、查詢改寫、檔案摘要和外部模型依服務另計。台灣帳戶開通、付款方式及 Free 匯入／儲存超額處理未核。",
+      "summary": "Cloudflare 公告 AI Search 自 2026-12-01 開始計費。Workers Free、Paid 每帳戶每月均含 500 萬匯入 tokens、10 GB-month 儲存、1,000 次語意與 1,000 次全文查詢；生成、查詢改寫、檔案摘要及外部模型另按服務計量，自有 R2 bucket 也另計。Workers AI 一般免費額度每日 10,000 neurons，部分模型須付款方式；不能把它當 AI Search 的不限量模型權益。台灣付款、Free 匯入／儲存超額處理及代管模型額度關係未核。",
       "record_type": "opportunity",
       "status": "conditional",
       "verification": "Official",
@@ -7534,9 +7534,31 @@
       "unknowns": [
         "Workers Free 匯入或儲存超額會停用、要求升級還是計費；台灣帳戶開通、帳單及是否必須綁付款方式",
         "查詢月額重置的時刻和時區、個別帳戶的超額啟用情況",
-        "生成、外部模型實際價格與取消條件"
+        "生成、外部模型實際價格與取消條件",
+        "AI Search 代管 embedding／reranking 的額度是否與帳戶每日 10,000 neurons 共用；錯誤碼另列 managed allocation，不能直接等同"
       ],
       "sources": [
+        {
+          "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+          "label": "Workers AI 免費及付費用量",
+          "scope": "每日 neurons、方案超額及部分模型付款門檻",
+          "evidence": "Workers AI 一般免費額度每天 10,000 neurons，00:00 UTC 重置；超過免費額度需 Workers Paid，部分列出的模型另須付費方式或 Gateway 預付點數。AI Search 代管 embedding 是否共用此額度未核。",
+          "accessed_at": "2026-12-12T15:08:46+08:00"
+        },
+        {
+          "url": "https://developers.cloudflare.com/r2/pricing/",
+          "label": "自有 R2 bucket 定價",
+          "scope": "Standard 免費層及自有 bucket 另計",
+          "evidence": "Standard 免費層每月 10 GB-month、100 萬 Class A 與 1,000 萬 Class B 操作；Infrequent Access 不適用免費層。自有 bucket 與 AI Search 保留的索引副本分開計量。",
+          "accessed_at": "2026-12-12T15:08:46+08:00"
+        },
+        {
+          "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+          "label": "R2 Standard 2027 費率公告",
+          "scope": "自有 R2 Standard 的新舊按量及合約客戶調價",
+          "evidence": "2026-12-08 公告：Standard 儲存由 US$0.015 調至 US$0.0185／GB-month；2027-01-01 起新訂或重新訂閱按新價，原按量訂閱 2027-03-15 起適用，合約客戶至續約前維持合約價。不是 AI Search 儲存費率調整；未列生效時刻與時區。",
+          "accessed_at": "2026-12-12T15:09:02+08:00"
+        },
         {
           "url": "https://developers.cloudflare.com/ai-search/platform/limits-pricing/index.md",
           "label": "本次官方來源複核",
@@ -7590,9 +7612,9 @@
       "priority_score": 15.3,
       "priority_tier": "C",
       "priority_note": "官方來源·需符合條件·費用未知·台灣未標記·時間未知",
-      "access_risk": "先用小量純搜尋並按帳戶監測用量，為 429 預留停用或降級路徑。Workers 的請求／CPU 支出上限不管 AI Search 帳單；台灣帳戶在開大批匯入、儲存或啟用生成前應先確認帳務與超額設定。",
+      "access_risk": "先用小量純搜尋並按帳戶分別監測 AI Search、模型與自有儲存用量，為 429 預留停用或降級路徑。Workers 的請求／CPU 支出上限不管 AI Search、Workers AI 或 R2；Gateway 政策只涵蓋經該 gateway 的請求，並非全帳單上限。台灣帳戶在開大批匯入或啟用生成前先確認帳務與超額設定。",
       "usable_duration": "2026-11-02 公告確定計費由原定 2026-11-01 延至 2026-12-01；未列生效時刻或時區。月額重置切點未核。",
-      "cost_note": "AI Search 超額價目：匯入 US$0.75／百萬 tokens、影像處理加 US$0.50／百萬 tokens、儲存 US$2／GB-month、語意／向量／混合 US$0.75／千次、全文 US$0.10／千次。Workers Paid 超過 5,000 個實例後每個額外 US$0.10／月；代管 embedding／reranking 不另列 Workers AI 帳單，生成等則另計。"
+      "cost_note": "AI Search 超額價目：匯入 US$0.75／百萬 tokens、影像處理加 US$0.50／百萬 tokens、儲存 US$2／GB-month、語意／向量／混合 US$0.75／千次、全文 US$0.10／千次；Free 超額如何處理未核。Workers Paid 超過 5,000 個實例後每個額外 US$0.10／月。代管 embedding／reranking 不另列 Workers AI 帳單，生成等另計。自有 R2 Standard 超額儲存現為 US$0.015／GB-month；2027-01-01 起新訂或重訂按 US$0.0185，原按量訂閱 2027-03-15 起調價，合約客戶依續約；不適用於 AI Search 本身的儲存費率。"
     },
     {
       "id": "anythingllm-desktop-mit-local-no-account",
@@ -18420,10 +18442,10 @@
     },
     {
       "id": "inception-api-once-hundred-million-shared",
-      "title": "Inception Mercury API：新戶一次 1 億 tokens，服務只供應至 12/28",
-      "summary": "官方新手指南仍列新戶免付款資料、一次 1 億免費 tokens（模型共用，輸入與輸出均計）；但 Inception 直連 Mercury API 與儀表板公告只供應至 2026-12-28（未列時刻與時區），之後服務與已提交資料無法存取。既有使用者先備份請求紀錄、帳務及發票並遷移，不要等到最後一天。加付款資料不能延長服務。",
+      "title": "Inception Mercury API：新註冊關閉，既有用戶 12/28 前遷移",
+      "summary": "2026-12-12 平台註冊入口顯示新註冊已關閉、既有帳戶仍可登入；新手指南卻仍列新戶免付款資料、一次 1 億共用 tokens，不能據此保證新戶可領。直連 API 與儀表板公告只供應至 2026-12-28，未列時刻與時區；之後服務與已提交資料無法存取。既有用戶先備份請求紀錄、帳務及發票並遷移；未用餘額及退款先向官方確認。",
       "record_type": "opportunity",
-      "status": "limited_availability",
+      "status": "closed_to_new_subscriptions",
       "verification": "Official",
       "legal_status": "not_verified",
       "categories": [
@@ -18449,29 +18471,36 @@
       "discovered_at": "2026-10-30T16:08:30+08:00",
       "announcement_at": null,
       "expires_at": "2026-12-28",
-      "review_cadence": "daily",
-      "next_review_at": "2026-12-03T18:00:00+08:00",
-      "priority_score": 15.8,
-      "priority_tier": "C",
-      "priority_note": "官方來源·有限度開放·零設定費·台灣未標記·時間未知",
+      "review_cadence": "event",
+      "next_review_at": "2026-12-28T09:00:00+08:00",
+      "priority_score": 13.1,
+      "priority_tier": "D",
+      "priority_note": "官方來源·已停止新訂閱·零設定費·台灣未標記·時間未知",
       "cancellation": "文件說額度不足時須加付款資料才能繼續；終止公告未說明未用代幣、已付餘額或退款。加卡前先問結帳及停運處理。",
       "usable_duration": "一次性額度，未公布獨立效期；官方直連服務與儀表板只供應至 2026-12-28（公告未列時刻與時區）。",
       "access_risk": "Free 每分鐘 1,000 requests、100 萬 input tokens、10 萬 output tokens。停運後直連 API、儀表板與既有資料不可存取；不能用第三方模型頁推定原帳戶或餘額可轉移。一般條款限制第三方受益用途。",
       "eligibility": {
-        "service_availability": "官方文件仍列新戶額度，但已公告直連 API 與儀表板停運；未註冊、未驗新戶實發或第三方服務。",
-        "account_eligibility": "新帳戶；條款要求合法締約年齡或監護人同意，13歲以下不得註冊。",
+        "service_availability": "2026-12-12 註冊入口顯示新註冊已關閉、既有帳戶仍可登入；新手文件仍列新戶額度，衝突與關閉範圍未明。直連 API 與儀表板公告供應至 2026-12-28；未登入或驗第三方服務。",
+        "account_eligibility": "平台顯示新註冊關閉、既有帳戶仍可登入；條款要求合法締約年齡或監護人同意，13 歲以下不得註冊。",
         "billing_country": "免費額度免付款資料；後續付款與台灣帳單未核。",
         "identity_residency": "美國禁運地區及受限制對象受條款限制；台灣帳戶資格未明示。",
         "terms_restrictions": "條款限內部或個人用途並限制為第三方利益使用；提交資料可用於訓練，可在設定關閉模型改善。不得用虛假資料或規避限制。",
         "taiwan_note": "Unknown；未核台灣帳戶實際可用性或個案資格。"
       },
       "unknowns": [
-        "確切停運時刻與時區、停運前新戶實際發放與未用餘額處理",
+        "註冊關閉生效日及適用範圍、確切停運時刻與時區、未用免費及付費餘額處理",
         "台灣帳戶與付款資格",
         "第三方受益或商業生產用途條款適用、取消退款及適用法律"
       ],
       "verification_scope": "2026-12-02 台北時間局部複核：停運公告、新手指南、FAQ、速率表與一般條款，確認直連 API 與儀表板最後供應日期、資料存取、一次性共享額度與免付款資料；未登入、未呼叫 API、未核台灣個案、退款或其他通路。",
       "sources": [
+        {
+          "url": "https://platform.inceptionlabs.ai/auth/signup",
+          "label": "Inception 平台註冊入口",
+          "scope": "新註冊關閉與既有帳戶登入提示；未登入或註冊",
+          "evidence": "入口轉至 /auth/login?error=SignupClosed，顯示「New sign-ups for the Inception API are closed. Existing accounts can still sign in.」關閉生效日及地區範圍未列；新手指南仍列新戶額度。",
+          "accessed_at": "2026-12-12T15:10:09+08:00"
+        },
         {
           "url": "https://docs.inceptionlabs.ai/support/wind-down.md",
           "label": "Inception Mercury API 停運公告",
