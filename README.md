@@ -6,6 +6,8 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**Deepgram 回饋效期的條款優先規則（2026-12-12 局部複核）：**[活動條款](https://deepgram.com/promotions/2026-09/flux-tts-promo-terms-and-conditions)只將付費點數消耗於 Flux TTS 計入回饋，註冊贈額不計；§3.4 稱 bonus 不到期，§6.1 列衝突時促銷、資格及 bonus 機制以活動條款為準。[一般條款 §5.4](https://deepgram.com/terms)仍稱關帳或取消訂閱時點數失效，是否適用 bonus 未明；先向官方確認再關帳。台灣付款、實際扣點與自動加值未測；本次是補充條款證據，不是已證政策變更。
+
 **Couchbase 升級前先備份（2026-12-12 局部複核）：**[新創優惠](https://info.couchbase.com/google-cloud-startup-perks.html)限 Capella 新客，[條款](https://info.couchbase.com/rs/302-GJY-034/images/Couchbase%20Capella%20AWS%20Activate%20%26%20Google%20Cloud%20Startup%20Promotion%20Terms%20and%20Conditions.pdf?version=0)排除現有客戶，未定義免卡 Free 帳戶是否算現有客戶；先向 Couchbase 書面確認台灣資格及當期核發，再決定開戶順序。[升級文件](https://docs.couchbase.com/cloud/billing/upgrade-account.html)稱升級付費 Support plan 會刪除舊 Free 叢集；[備份文件](https://docs.couchbase.com/cloud/clusters/cli-backup-restore.html)要求先建目標 bucket，還原索引定義後仍須建立索引。促銷是否要求升級、App Services 遷移及費用先確認；不是已證政策變更。
 
 **Replit 新創效期（2026-12-12 局部複核）：**[FAQ](https://replit.com/startups)列贈額核准起 12 個月；先前列 Select 六個月的[福利卡資產](https://replit-startups.replit.app/api/static/assets/index-DyRKSDLm.js)現回傳 HTML，無法重現舊卡，不能據此認定政策已變或舊期限已廢止。台灣新創先確認核准信的額度、效期、需卡及期滿費用；舊卡不同方案的點數不可逕行相加。

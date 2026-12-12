@@ -32788,7 +32788,7 @@
     {
       "id": "deepgram-flux-tts-bonus",
       "title": "Deepgram Flux TTS：付費消耗後才有等額bonus",
-      "summary": "Flux TTS 回饋活動至 2026-12-31 23:59 Pacific：合格 PAYG／Growth 專案以付費點數使用 Flux TTS，按消耗 1:1 回饋同專案，最高 500 美元；註冊贈額及其他促銷點數支付的用量不計，且須維持有效付款方式。每千輸入字元 PAYG 0.0450 美元、Growth 0.0405 美元；Growth 年預付 4,000 美元起，超額另加 10% 每週結算。活動稱 bonus 不按時間到期，一般條款卻稱關帳或取消訂閱時點數失效，適用關係須確認。台灣付款及自動加值設定未實測。",
+      "summary": "Flux TTS 回饋活動至 2026-12-31 23:59 Pacific：合格 PAYG／Growth 專案以付費點數使用 Flux TTS，按消耗 1:1 回饋同專案，最高 500 美元；註冊贈額及其他促銷點數支付的用量不計，且須維持有效付款方式。每千輸入字元 PAYG 0.0450 美元、Growth 0.0405 美元；Growth 年預付 4,000 美元起，超額另加 10% 每週結算。活動稱 bonus 不到期，並列衝突時促銷、資格及 bonus 機制以活動條款為準；一般條款仍稱關帳或取消訂閱時點數失效，是否適用 bonus 須向官方確認。台灣付款及自動加值設定未實測。",
       "categories": [
         "QUALIFICATION",
         "HIGH-QUOTA"
@@ -32811,7 +32811,7 @@
       "savings_usd": null,
       "valuation_scenario": "僅本來需要付費TTS且能用完後續bonus才有實用價值；不把名目2倍當保證效益。",
       "cancellation": "促銷不要求auto-reload，可在Billing隨時關閉或調整。一般條款稱PAYG預設依餘額門檻自動續費；US$10觸發補US$100僅為條款例子，實際設定須查帳戶。須在觸發前關閉以避免再扣款；Growth須至少於年度期滿前一天取消。",
-      "usable_duration": "合格消費至 2026-12-31 23:59 Pacific；回饋通常在合格用量後一週內入帳，僅抵同專案後續 Deepgram API，不抵稅或第三方費用。活動稱 bonus 不按時間到期，關帳或取消訂閱的適用關係待確認。",
+      "usable_duration": "合格消費至 2026-12-31 23:59 Pacific；回饋通常在合格用量後一週內入帳，僅抵同專案後續 Deepgram API，不抵稅或第三方費用。活動稱 bonus 不到期，並列衝突時促銷、資格及 bonus 機制以活動條款為準；一般條款稱關帳或取消訂閱時點數失效，bonus 的個案適用待確認。",
       "access_risk": "須先付費消耗；Growth 預付每年 US$4,000 起，超額按 Growth 費率加 10% 每週扣款。一般條款稱 PAYG 預設依門檻自動加值，實際帳戶設定、台灣付款及扣款未實測。",
       "verified_at": "2026-11-23T10:15:00+08:00",
       "discovered_at": "2026-10-23T16:02:28+08:00",
@@ -32831,11 +32831,17 @@
       "unknowns": [
         "台灣帳戶及付款資格、適用法律與個案入帳未核。",
         "實際 auto-reload 啟用狀態、扣款金額及觸發門檻未實測。",
-        "活動 bonus 不按時間到期與一般條款關帳或取消訂閱時失效的適用關係未解；註冊贈額不過期與專案文件稱一年到期亦有差異。",
+        "活動條款 §6.1 有衝突優先規則，但關帳或取消訂閱時 bonus 是否保留仍未明；註冊贈額不過期與專案文件稱一年到期亦有差異。",
         "新創 grant 與付費消耗是否可併用須向官方確認。"
       ],
-      "verification_scope": "2026-12-09 局部重讀活動條款、定價、一般條款及專案文件：核對付費消耗、付款方式、方案費率及點數效期衝突；台灣付款、帳戶設定和個案未核，整筆核實時間保留。",
+      "verification_scope": "2026-12-12 局部重讀活動條款及一般條款，核對合格付費消耗、付款、自動加值與條款衝突優先規則；台灣付款、帳戶設定、關帳時 bonus 適用及其他欄位未全面核實，整筆核實時間保留。",
       "sources": [
+        {
+          "url": "https://deepgram.com/promotions/2026-09/flux-tts-promo-terms-and-conditions",
+          "scope": "2026-12-12 局部重讀回饋效期及條款衝突優先規則",
+          "evidence": "§3.4「Bonus Credits do not expire」；§6.1「If these Promotion Terms conflict with the Deepgram Terms, these Promotion Terms control only as to the Promotion, eligibility, and Bonus Credit mechanics; the Deepgram Terms control in all other respects.」一般條款 §5.4 稱關帳或取消訂閱時點數失效；兩者對個案 bonus 的適用須向官方確認。",
+          "accessed_at": "2026-12-12T17:08:27+08:00"
+        },
         {
           "url": "https://deepgram.com/promotions/2026-09/flux-tts-promo-terms-and-conditions",
           "scope": "2026-12-11 局部重讀合格消耗、入帳、抵用範圍、退刷及付款",
