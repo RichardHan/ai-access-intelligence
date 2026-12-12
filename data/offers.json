@@ -46873,7 +46873,7 @@
     {
       "id": "supermemory-monthly-free-balance",
       "title": "Supermemory Free：每月USD5使用額度",
-      "summary": "Free方案每月USD5使用額度（API/search/memory），1 seat與unlimited end users。每月訂閱額度重置，加購top-up不過期；額度用盡需有balance才可繼續。條款（2025-06-02）要求年滿18歲，取消或降級不退當期餘額，費用原則不退款。 進階PDF擷取限Scale／Enterprise。",
+      "summary": "Free 每月 US$5 可抵 Supermemory 記憶、搜尋及其他平台用量，混合使用共用餘額，不是外部模型 API 點數；記憶處理使用其自有模型。付費連接器及進階 PDF 不屬 Free。舊 v3／v4 API 官方列 2026/12/31 停用，時刻及時區未列，既有整合應先依遷移指南測試 v5。額度耗盡時計費請求可能回 402；台灣資格及付款資料要求未核。",
       "categories": [
         "FREE"
       ],
@@ -46928,6 +46928,18 @@
           "scope": "條款版本 2025-06-02、18 歲、不退款、取消／降級不退未用期間、制裁條款（2026-11-09 重讀）",
           "evidence": "「Effective June 2, 2025」；§3.3 須滿 18 歲；§8.1「All fees paid for the Services are non-refundable.」；§8.2 取消或降級不退未用期間；§13 聲明非位於受全面制裁國家。｜較早紀錄：2026-10-25查閱：條款生效日2025-06-02，18歲以上，原則不退款，帳戶關閉與服務終止規定。",
           "accessed_at": "2026-11-23T18:15:00+08:00"
+        },
+        {
+          "url": "https://supermemory.ai/docs/overview/billing",
+          "scope": "免費與付費功能、計量及額度耗盡處理",
+          "evidence": "2026-12-12 實讀：Free 含 5 USD／月，Memory、SuperRAG、search 與 operations 共扣餘額；Google Drive、Notion 等連接器列 Pro 起，S3／GitHub 列 Scale 起；「Blocking metered cloud calls can return 402」；coding-agent session 原始紀錄可能保存但不轉成記憶。",
+          "accessed_at": "2026-12-12T08:10:32+08:00"
+        },
+        {
+          "url": "https://supermemory.ai/docs/api-reference/overview",
+          "scope": "v3／v4 停用日期與遷移",
+          "evidence": "2026-12-12 實讀：「v3 and v4 are deprecated and will be shut down on December 31, 2026.」未列時刻或時區；SDK 5.x 使用 v5。",
+          "accessed_at": "2026-12-12T08:10:32+08:00"
         }
       ],
       "record_type": "opportunity",
@@ -46941,12 +46953,12 @@
       "priority_note": "官方來源·方案仍列示·免費·台灣未標記·≤15分鐘",
       "legal_status": "not_verified",
       "status": "active",
-      "verification_scope": "2026-11-23 18:15 (Asia/Taipei) 實讀 Supermemory 定價與條款頁（HTTP 200）。確認每月提供 USD$5 免費使用餘額之架構維持。未建立記憶庫。"
+      "verification_scope": "2026-12-12 局部核對定價、計費與遷移文件：Free 額度用途、付費連接器、402 與 v3／v4 停用；未登入測試台灣帳戶或整筆其他欄位，保留原 verified_at。"
     },
     {
       "id": "supermemory-startup-research-scale",
       "title": "Supermemory新創／研究：Scale免費3個月",
-      "summary": "官方定價頁列合格早期新創及學術研究團隊可申請 Scale 免費三個月，含每月 600 美元用量及專屬支援；Scale 牌價每月 399 美元，不是現金。定價頁申請連結開啟新創表單，要求公司名稱、募資、營收及創立時間等；學術團隊如何填寫或另行申請尚未確認。舊 changelog 的預填 email 是歷史流程，不能當成現行申請方式。舊文章正文列三個月，FAQ 卻列六個月及 1,000 美元，適用版本未明。訂閱額度每月重置，付費方案自動加值上限不是總帳單上限；台灣資格、付款方式、優惠起算及期滿是否收費，申請前先向官方確認。",
+      "summary": "合格早期新創及學術研究團隊可申請 Scale 免費三個月，牌價每月 US$399、含每月 US$600 平台用量，不是現金或第三方模型 API 點數；一般 Free 另含每月 US$5。記憶處理用 Supermemory 自有模型，外部模型供應商費用須另核。舊文章正文列三個月，FAQ 卻列六個月及 US$1,000，版本未明；學術團隊表單入口、台灣資格、兌換是否需付款方式及期滿是否收費先問官方。舊 v3／v4 API 官方列 2026/12/31 停用，時區未列。",
       "categories": [
         "FREE",
         "QUALIFICATION"
@@ -46973,7 +46985,7 @@
       "usable_duration": "核准3個月；起算與續訂條件待核",
       "access_risk": "定價頁連結的申請表偏向新創，學術團隊適用入口未核；期滿是否自動收費、超額處理及台灣付款未核。付費方案自動加值上限不是總帳單上限。",
       "verified_at": "2026-11-23T10:15:00+08:00",
-      "verification_scope": "2026-12-09 局部核對定價頁、實際渲染的申請表、舊文章及一般帳務條款：三個月方案、表單欄位、官方期限異文及付費風險；未送出申請、核台灣個案或整筆其他欄位，保留原整筆核實時間。",
+      "verification_scope": "2026-12-12 局部核對定價、計費、舊公告及 API 遷移文件：免費層與新創方案用途、期限衝突及舊 API 停用；未送出申請、核台灣個案或整筆其他欄位，保留原整筆核實時間。",
       "discovered_at": "2026-10-24T09:59:58+08:00",
       "announcement_at": null,
       "previous_limit": "2026-01-09 changelog：USD1,000新創使用credits（歷史，非現行疊加）",
@@ -47035,6 +47047,18 @@
           "scope": "定價頁目前方案、申請連結及自動加值上限",
           "evidence": "2026-12-09 實讀「The Scale plan free for three months for qualifying early-stage startups and academic research teams」；Scale 每月 399 美元含每月 600 美元用量，Apply 連結指向新創表單。FAQ 的自動加值購買上限「not a cap on your total invoice」。",
           "accessed_at": "2026-12-09T13:08:28+08:00"
+        },
+        {
+          "url": "https://supermemory.ai/docs/overview/billing",
+          "scope": "方案額度的計量用途",
+          "evidence": "2026-12-12 實讀：方案 USD credits 扣抵 Supermemory Memory、SuperRAG、search 與 operations；不是可直接抵外部模型供應商帳單的證據。",
+          "accessed_at": "2026-12-12T08:10:32+08:00"
+        },
+        {
+          "url": "https://supermemory.ai/docs/api-reference/overview",
+          "scope": "既有 API 使用者停用提醒",
+          "evidence": "2026-12-12 實讀：「v3 and v4 are deprecated and will be shut down on December 31, 2026.」時刻及時區未列。",
+          "accessed_at": "2026-12-12T08:10:32+08:00"
         }
       ],
       "record_type": "opportunity",
