@@ -27908,14 +27908,14 @@
       "valuation_scenario": null,
       "cancellation": "Free 不必新增 billing 或預付；主動升 Paid 一般需最低 US$5 預付，另可選 Postpay，並可能有計費延遲造成的超額。",
       "usable_duration": "RPD 於 Pacific 午夜重置；限額以 project 為單位（不是每把 API key 各配一份），數字依 project 與模型動態。",
-      "access_risk": "資格、推出階段及政策可能改變；透過Firebase AI Logic使用時，自2026-11-02起須強制啟用App Check，連結Cloud Billing後Gemini API用量皆按量計費。",
+      "access_risk": "Firebase AI Logic 本身免費；一般付費帳戶連結專案後，Gemini Developer API 用量按量計費。Google Cloud 免費試用帳戶另有官方說法衝突，先確認 AI Studio 的 Billing Tier；新核發的 US$300 試用額度不可抵 Gemini Developer API，較早核發者可能有例外。付費預算警示不止付，服務支出上限有延遲。自 2026-11-02 起須強制啟用 App Check。",
       "verified_at": "2026-11-23T10:15:00+08:00",
       "discovered_at": "2026-10-23T10:40:00+08:00",
       "announcement_at": null,
       "previous_limit": null,
       "review_cadence": "monthly",
       "next_review_at": "2026-12-01T07:10:25+08:00",
-      "verification_scope": "2026-11-23 10:09 實讀 Google AI Studio / Gemini API 定價與可用地區：Free tier 免綁卡可用，支援台灣，Gemini 2.5 Flash 已標註棄用並將於 2026-12-01 自動轉至 Gemini 3.5 Flash-Lite。",
+      "verification_scope": "2026-12-13 局部核對 Firebase AI Logic 的 Gemini Developer API 免費及付費帳務、Cloud Free Trial 的衝突、US$300 排除及服務支出上限；未登入核實帳戶、模型目錄或其他欄位，保留原整筆核實時間。",
       "priority": "watch",
       "eligibility": {
         "service_availability": "官方支援地區明確包含Taiwan；AI Studio與Gemini API均可直接存取。",
@@ -27929,7 +27929,8 @@
         "AI Studio個別專案之精確即時RPM/RPD/TPM數字（需於控制台查看）",
         "免費模型目錄輪替頻率",
         "免費層目錄除 3 個 Flash 外還含語音、TTS、Embedding 與 2.5 系列共 17 個段落，各模型 RPD 數字官方已不在靜態頁公布（導向 AI Studio 查看）",
-        "免費層不含任何 Pro 級模型：Gemini 3.1 Pro Preview 與 4 Argon 的 Free Tier 皆為「Not available」"
+        "免費層不含任何 Pro 級模型：Gemini 3.1 Pro Preview 與 4 Argon 的 Free Tier 皆為「Not available」",
+        "Cloud Free Trial 帳戶連結 Firebase 後，Firebase 定價說全部 Gemini Developer API 用量按量計費，Gemini 帳務表卻將 free trial 列入 Free；個案 Billing Tier 與實際行為未實測。"
       ],
       "sources": [
         {
@@ -27983,9 +27984,21 @@
         },
         {
           "url": "https://firebase.google.com/docs/ai-logic/pricing",
-          "scope": "本次局部複核：Firebase AI Logic接入Gemini Developer API的費用與App Check",
-          "evidence": "Firebase AI Logic本身免費；Spark下Gemini Developer API免費層不需付款方式及Cloud Billing，連結Cloud Billing後所有Gemini API用量按量計費；2026-11-02起須強制啟用App Check。Firebase其他產品及部分驗證供應商可能收費；此為同一Gemini API權益而非額外免費額度。",
-          "accessed_at": "2026-11-23T10:15:00+08:00"
+          "scope": "2026-12-13 局部核對 Gemini Developer API 免費與付費專案",
+          "evidence": "「Using Firebase AI Logic is free-of-charge」；free tier 不連結 Cloud Billing，連結後「all usage」按量計費。該頁同時稱 US$300 welcome credits 不可抵 Gemini Developer API；免費試用帳戶與 Gemini 帳務表的適用關係仍須確認。較早紀錄：2026-11-23 記 Firebase 其他產品及部分驗證供應商可能收費、2026-11-02 起須強制啟用 App Check。",
+          "accessed_at": "2026-12-13T02:12:10+08:00"
+        },
+        {
+          "url": "https://firebase.google.com/support/faq#pricing-free-trial",
+          "scope": "Cloud 免費試用帳戶與 Gemini Developer API 的排除",
+          "evidence": "Free Trial Cloud Billing 帳戶連結 Firebase 後為 Blaze；未明確升級 Paid 前不對超額用量收費。FAQ 另明列「$300 Free Trial credits cannot be used for the Gemini Developer API」。",
+          "accessed_at": "2026-12-13T02:12:10+08:00"
+        },
+        {
+          "url": "https://firebase.google.com/docs/projects/billing/spend-caps",
+          "scope": "付費專案服務支出上限與延遲",
+          "evidence": "一般預算警示不暫停服務；服務支出上限為 Preview，單一專案及單一服務達 100% 後暫停新用量，但「not hard caps」，執行可能延遲數分鐘，超額仍會計費。",
+          "accessed_at": "2026-12-13T02:12:10+08:00"
         }
       ],
       "record_type": "opportunity",
