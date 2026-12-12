@@ -6,6 +6,12 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**緯創第三屆算力：資格與使用義務（2026-12-12 局部複核）：**[公告](https://drive.google.com/uc?export=download&id=1q17gsL6QTFpoManip0ZDO9cb9VB_RKbv)列中央研究院及教授或研究員，[官網 FAQ](https://garageplus.asia/wistronpower)卻稱學研主持人須為教授；無法由文件判定非教授必可受理。12/13 23:59 台北時間前送件，先向 wen@epoch.org.tw 確認職稱、聘任證明與範本。公告另列第三個月期中、第四個月期末使用率須達 40%／55%，提醒後仍未改善可能取消後續算力；不得輸入敏感或未合法取得的資料，範圍先問主辦。使用平台提供的模型另有費用。
+
+**Squares 競賽的機構參賽與授權（2026-12-12 局部複核）：**[規則](https://www.kaggle.com/api/v1/competitions/squares-in-squares/pages?page_name=rules) C(1)(c) 稱在職務範圍內或代理他人參賽，須保證雇主或委託方知情並同意，包括可能領獎；非所有個人參賽者一律需雇主同意。B(5) 列得獎作品與產生程式須以 CC BY 4.0 或 Apache 2.0 授權，C(6)(b) 的一般提交措辭更廣，非得獎作品是否須開源先問主辦。首次里程碑為台北 2027/1/18 07:59，US$5,000 為隊伍獎金，非保證收益。
+
+**溝通輔具補助線索（2026-12-12）：**社家署[平板語音溝通軟體項次 99](https://newrepat.sfaa.gov.tw/home/repat-sup/detail/4bc1e2b48513d36301859e869d365449)列低收入、中低及一般戶最高 NT$10,000／7,500／5,000，須符合障別及評估，軟體須具至少 1,000 個溝通符號與掃描功能，並附三個月以上訓練計畫或紀錄；須自備平板。[辦法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050060)要求先核定再購買。具體 AI AAC 產品、租約及個案能否核銷未核；產品登錄不等於補助認證，先問戶籍地輔具中心。
+
 **Santa 競賽的授權與領獎（2026-12-12 局部複核）：**[規則](https://www.kaggle.com/api/v1/competitions/santa-2026/pages?page_name=rules)稱入賽與獲獎無須購買；得獎者須交付可重現程式與文件，並以 CC BY 4.0 或 Apache 2.0 授權作品。一般規則 C(6)(b) 的「your Submission」措辭更廣，非得獎作品是否也須授權未明；有保密或商用計畫者，提交前先問主辦。台灣未列排除地區不保證個案或領獎；平台標記須身分驗證，實際流程未測。Rudolph 獎起算日期仍有 11/17／11/18 的官方衝突，不是政策變更證據。
 
 **Read AI 免費與付費工作區（2026-12-12 局部複核）：**[官方工作區說明](https://support.read.ai/hc/en-us/articles/23794390997523-What-is-a-Workspace)稱 Free 使用者不能加入 Workspace；付費工作區的團隊自動分享不能直接套到 Free 帳戶。但[報告](https://support.read.ai/hc/en-us/articles/40479237381011-How-do-I-make-my-meeting-reports-private)預設分享給所有受邀者，只有擁有者可事先設私密；參加別人會議的實際設定與台灣個案仍須確認。
