@@ -11864,10 +11864,10 @@
       "announcement_at": null,
       "review_cadence": "monthly",
       "next_review_at": "2026-12-01T05:08:18+08:00",
-      "verification_scope": "2026-12-09 局部核對免費額度、超額報告回補、付費定價及條款；2026-12-11 局部核對報告預設分享及私密設定。未核台灣帳戶、企業使用者定義、補充條款或全部方案欄位，整筆核實時間保留舊值。2026-12-06 另核模型訓練說明。",
+      "verification_scope": "2026-12-12 局部核對 Free 額度、工作區資格及報告私密設定；2026-12-09 局部核對超額報告回補、付費定價及條款。未核台灣帳戶、企業使用者定義、補充條款或全部方案欄位，整筆核實時間保留舊值。2026-12-06 另核模型訓練說明。",
       "id": "read-ai-free-monthly-five-shared-meeting-reports",
       "title": "Read AI Free：每月5份共用會議報告、每場1小時",
-      "summary": "Free每月5份會議報告，自己擁有及他人分享的報告共扣額度；單場最多1小時、免卡，免費版不含錄音錄影播放。報告預設自動分享給所有受邀者，只有報告擁有者可設為私密，工作區團隊分享可能仍生效。官方稱未主動 opt-in 時會議內容不訓練 Read AI 模型，但仍用於帳戶個人化；先確認參與者同意與分享設定。",
+      "summary": "Free每月5份會議報告，自己擁有及他人分享的報告共扣額度；單場最多1小時、免卡，免費版不含錄音錄影播放。Free 使用者不能加入工作區，但報告預設自動分享給所有受邀者，只有報告擁有者可事先設為私密；付費工作區的團隊分享另可能仍生效。官方稱未主動 opt-in 時會議內容不訓練 Read AI 模型，但仍用於帳戶個人化；先確認參與者同意與分享設定。",
       "usage_type": "會議逐字稿及AI摘要",
       "cost_note": "Free 免卡；付費方案價格及稅額以結帳為準。一般條款稱定期訂閱自動續訂、服務不退款，提前取消亦不退已付訂閱費；台灣付款是否可行未核。",
       "access_risk": "一般條款 §5(b) 僅允許分享非機密且有權揭露的內容；§7(b) 授權個人非商用，或企業使用者內部商業用途。Free 工作會議是否適用企業使用者或補充條款未核，使用前向官方確認，並核對參與者同意及分享設定。",
@@ -11881,10 +11881,16 @@
       },
       "unknowns": [
         "台灣帳戶資格、中文品質及實際個人／工作區設定未核",
-        "Free 工作帳戶是否屬條款所稱企業使用者及有無適用補充條款；自動入會預設、工作區團隊分享的免費方案適用情況及退出後資料處理未核",
+        "Free 工作帳戶是否屬條款所稱企業使用者及有無適用補充條款；自動入會預設、參與付費工作區他人會議時的分享設定及退出後資料處理未核",
         "適用法律與監管"
       ],
       "sources": [
+        {
+          "url": "https://support.read.ai/hc/en-us/articles/23794390997523-What-is-a-Workspace",
+          "scope": "Free 與付費工作區資格",
+          "evidence": "「Users on the Free plan can't be part of a Workspace.」團隊報告自動分享為付費工作區功能；不代表其他人擁有的會議報告不會分享。",
+          "accessed_at": "2026-12-12T09:10:43+08:00"
+        },
         {
           "url": "https://support.read.ai/hc/en-us/articles/40479237381011-How-do-I-make-my-meeting-reports-private",
           "scope": "報告預設分享、擁有者私密設定及團隊分享例外",
@@ -103967,7 +103973,7 @@
       "cancellation": "自由參賽與隨時退出，遵守 Kaggle 社群與競賽規則條款。",
       "cost_note": "規則寫無須購買即可入賽或獲獎；外部工具及算力可能收費，未核個人免費 GPU／TPU 額度。",
       "usable_duration": "2026-11-18 開賽；入賽及組隊截止 2027-01-21 23:59 UTC；最終提交截止 2027-01-28 23:59 UTC。",
-      "access_risk": "每隊最多 5 人；禁止跨隊私下分享程式碼；平台 API 標示需要身分驗證，台灣證件與實際驗證流程未測。獲獎須符合資格、提交程式與文件，獎項頁另要求賽後 14 天內在論壇提供詳細解法。Rudolph 獎起算日規則寫 11/17、獎項頁寫 11/18，須向主辦確認。",
+      "access_risk": "每隊最多 5 人；禁止跨隊私下分享程式碼；平台 API 標示需要身分驗證，台灣帳戶實際流程未測。得獎者須提供可重現程式、文件及 CC BY 4.0 或 Apache 2.0 授權，獎項頁另要求賽後 14 天內在論壇提供詳細解法；一般規則 C(6)(b) 的授權措辭更廣，是否也適用未得獎作品須問主辦。Rudolph 獎起算日規則寫 11/17、獎項頁寫 11/18，須向主辦確認。",
       "verified_at": "2026-11-23T09:15:00+08:00",
       "discovered_at": "2026-11-23T09:15:00+08:00",
       "announcement_at": "2026-11-18",
@@ -103985,10 +103991,10 @@
         "taiwan_note": "Yes 僅指規則未將台灣列為排除地區，不保證個人資格、身分驗證、台灣領獎或稅務結果。"
       },
       "unknowns": [
-        "平台 API 標示需身分驗證，但台灣證件及實際流程、領獎文件、付款與稅務未核",
-        "Rudolph 獎起算日規則與獎項頁相差一日；個人 GPU／TPU 額度未核"
+        "平台 API 標示需身分驗證，台灣帳戶實際流程、領獎付款與稅務未核",
+        "一般規則 C(6)(b) 對非得獎提交的授權範圍及 Rudolph 獎起算日仍須主辦釐清；個人 GPU／TPU 額度未核"
       ],
-      "verification_scope": "2026-12-10 局部重讀平台 API 與獎項頁，核對身分驗證標記、得獎後說明義務與期限；未登入或核台灣個案，整筆核實時間保留原值。",
+      "verification_scope": "2026-12-12 局部核對平台 API、競賽規則的報名、得獎、授權與期限；未登入或核台灣個案，整筆核實時間保留原值。",
       "sources": [
         {
           "url": "https://www.kaggle.com/competitions/santa-2026",
@@ -104004,9 +104010,9 @@
         },
         {
           "url": "https://www.kaggle.com/api/v1/competitions/santa-2026/pages?page_name=rules",
-          "scope": "規則、期限、資格與獎項衝突及得獎後義務",
-          "evidence": "2026-12-10 Prizes 稱得獎者須「provide a detailed write-up on their solution in the competition forums within 14 days of the conclusion」；Rudolph 規則起算 11/17，Prizes 寫 11/18。較早紀錄：「TOTAL PRIZES AVAILABLE: $50,000」；Timeline 入賽及組隊 2027-01-21、最終提交 01-28，均 23:59 UTC。",
-          "accessed_at": "2026-12-10"
+          "scope": "規則、期限、資格、授權及獎項衝突",
+          "evidence": "2026-12-12 規則 B(5) 對 winner 要求「your winning Submission and the source code used to generate the Submission」以「CC BY 4.0 or Apache 2.0」授權；C(6)(b) 另稱「You hereby license your Submission and the source code used to generate the Submission」，非得獎者適用範圍未明。Prizes 要求得獎者賽後 14 天論壇詳解；Rudolph 規則起算 11/17，Prizes 寫 11/18。較早紀錄：「TOTAL PRIZES AVAILABLE: $50,000」；Timeline 入賽及組隊 2027-01-21、最終提交 01-28，均 23:59 UTC。",
+          "accessed_at": "2026-12-12T09:10:43+08:00"
         },
         {
           "url": "https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionName=santa-2026",

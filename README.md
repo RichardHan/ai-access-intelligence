@@ -6,6 +6,12 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**Santa 競賽的授權與領獎（2026-12-12 局部複核）：**[規則](https://www.kaggle.com/api/v1/competitions/santa-2026/pages?page_name=rules)稱入賽與獲獎無須購買；得獎者須交付可重現程式與文件，並以 CC BY 4.0 或 Apache 2.0 授權作品。一般規則 C(6)(b) 的「your Submission」措辭更廣，非得獎作品是否也須授權未明；有保密或商用計畫者，提交前先問主辦。台灣未列排除地區不保證個案或領獎；平台標記須身分驗證，實際流程未測。Rudolph 獎起算日期仍有 11/17／11/18 的官方衝突，不是政策變更證據。
+
+**Read AI 免費與付費工作區（2026-12-12 局部複核）：**[官方工作區說明](https://support.read.ai/hc/en-us/articles/23794390997523-What-is-a-Workspace)稱 Free 使用者不能加入 Workspace；付費工作區的團隊自動分享不能直接套到 Free 帳戶。但[報告](https://support.read.ai/hc/en-us/articles/40479237381011-How-do-I-make-my-meeting-reports-private)預設分享給所有受邀者，只有擁有者可事先設私密；參加別人會議的實際設定與台灣個案仍須確認。
+
+**Apple 個人聲音線索（2026-12-12）：**[iOS／iPadOS 27 語言表](https://www.apple.com/tw/ios/feature-availability/#accessibility-personal-voice)的個人聲音列美國英語、中國大陸國語、墨西哥西語，未列台灣國語；這是語言清單，不代表台灣帳號遭封鎖。[支援頁](https://support.apple.com/zh-tw/104993)要求相容裝置及支援語言，限本人聲音、個人非商業用途，可允許 AAC App 使用；台灣帳號、口音及實機操作未測。
+
 **Supermemory 額度與 API 遷移（2026-12-12 局部複核）：**[Free](https://supermemory.ai/pricing/) 每月 US$5 抵記憶與搜尋等平台用量；合格新創及學術團隊可申請 Scale 三個月，含每月 US$600 平台用量，非第三方模型 API 額度。Free 的 Google Drive、Notion 等連接器不包含；[計費文件](https://supermemory.ai/docs/overview/billing)稱額度耗盡時部分請求可能回 402。官方[舊版 API 文件](https://supermemory.ai/docs/api-reference/overview)列 v3／v4 於 2026/12/31 停用，未列時區或時刻；使用者先按[遷移指南](https://supermemory.ai/docs/migration/api-v5)測試 v5。台灣資格、是否須付款方式及 Scale 免費期滿的收費先問官方。
 
 **無障礙入口線索（2026-12-12）：**[新竹縣 AI 助聽器](https://longcare.hsinchu.gov.tw/News_Content.aspx?n=3673&s=281862)限設籍、聽損及經濟條件，申請至 2027/2/28 或額度用完；是否尚有名額、後續費用先問 03-5518101 分機 3225。這是輔具，不是 API 贈額。
@@ -50,7 +56,7 @@
 
 **Tripo 免費成品與商案（2026-12-11 局部複核）：**[條款](https://www.tripo3d.ai/terms)稱免費輸出預設公開，對使用者可處分的權利允許公眾免署名商用，已生效授權不因升級或刪除撤回；原始上傳素材與 Agent 對話不屬此公開安排。[定價](https://www.tripo3d.ai/pricing)及 [12/8 更新的教學](https://www.tripo3d.ai/blog/prompt-to-3d)卻稱免費模型非商用，教學已不再列先前的 CC BY 4.0。不要以免費方案承諾客戶保密或獨占；商用範圍、台灣帳戶及補充條款先向 support@tripo3d.ai 確認，付費方案也要確認實際隱私設定。
 
-**Read AI 報告分享（2026-12-11 局部複核）：**[官方說明](https://support.read.ai/hc/en-us/articles/40479237381011-How-do-I-make-my-meeting-reports-private)稱預設自動分享報告給所有受邀者；只有報告擁有者可事先設為私密，已啟用的工作區團隊分享仍可能生效。先確認會議同意、報告擁有者與工作區設定；這是分享權限，不等同模型訓練同意。
+**Read AI 報告分享（2026-12-11 局部複核）：**[官方說明](https://support.read.ai/hc/en-us/articles/40479237381011-How-do-I-make-my-meeting-reports-private)稱預設自動分享報告給所有受邀者；只有報告擁有者可事先設為私密，已啟用的付費工作區團隊分享仍可能生效；Free 使用者不能加入工作區。先確認會議同意、報告擁有者與工作區設定；這是分享權限，不等同模型訓練同意。
 
 **中山校園線索（2026-12-11）：**[圖資處](https://lis.nsysu.edu.tw/p/406-1001-375922,r1689.php?Lang=zh-tw)稱本校 M365 帳號可登入 Copilot 使用「灣plus」校務助理；[AI 資源頁](https://lis.nsysu.edu.tw/p/412-1001-27735.php?Lang=zh-tw)同時提醒部分資料庫 AI 須另付費，Adobe 每月 500 點限定參加學校統購的教職員。個案資格、額度與授權期限未登入核實，先問 soft@mail.nsysu.edu.tw；不是通用 API 額度。
 
