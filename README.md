@@ -6,6 +6,8 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**Google 新創額度不是第三方模型預算（2026-12-13 局部複核）：**[官方福利](https://cloud.google.com/startup/benefits)明列第三方模型不由計畫額度抵扣；[Claude 說明](https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/overview)稱 Anthropic 代管與 Google 代管的費用都出現在 Google Cloud 帳單。同張帳單不代表能用新創額度抵 Claude。AI 級另要求使用或計畫使用 Gemini 作主要產品 AI 服務基礎；[條款](https://cloud.google.com/terms/startup-program-tos)稱入帳前用量不追溯，僅通知預算不止付。台灣個案、自架開放權重模型的算力 SKU 與實際帳單先向 Google 確認。這是補記既有條件，非已證政策變更。
+
 **Notion 教育方案的不可逆選擇（2026-12-13 局部複核）：**[官方教育說明](https://www.notion.com/help/notion-for-education)稱每個學校信箱只能領一次、用於一個工作區；刪除該工作區也不能用同一信箱重領。已領教育方案的工作區升級付費後，即使降回 Free 也不能再領。年驗失敗降回 Free，既有檔案仍可檢視、編輯及下載；超過 512 MB 時暫不能上傳新檔。先選定工作區再領取，付費前確認後果。這是首次補記細節，非已證政策變更；台灣校域及 GitHub 學生額外 AI 回覆的數量仍須確認。
 
 **Together 研究補助的資格與首購（2026-12-13 局部複核）：**[研究頁](https://www.together.ai/research-credits-program-request)正文稱課外學生邀請制，FAQ 卻稱任何有研究構想者；[表單定義](https://forms-na2.hsforms.com/embed/v4/render-definition/ssr/244404318/8087511a-937d-415e-865e-e0065b51736d)的教育機構欄未標必填，但非學生、台灣帳戶及實際受理仍須確認。[帳務](https://docs.together.ai/docs/billing-credits)稱一般新組織首購 US$15，免費點數不抵此門檻；[客服](https://support.together.ai/articles/1862638756-changes-to-free-tier-and-billing-july-2025)另寫 US$5。研究補助是否豁免、由誰建金鑰及付費未核；先向 [Together 支援](https://portal.usepylon.com/together-ai/forms/support-request)確認，不要把贈額視為免付款保證。首次補記資格衝突，非證實政策變更。

@@ -29159,8 +29159,8 @@
     },
     {
       "id": "google-cloud-startups",
-      "title": "Google Cloud Startup：最高額不當實際價值",
-      "summary": "Google for Startups Cloud Program：Prototype／Start級最高US$2,000（成立2年內、有MVP與VC募資規劃）；Funded級（Scale、Scale AI）US$200K–350K，兩年結構。AI新創首年補助用量100%上限US$250K、次年20%上限US$100K；其他新創首年100%上限US$100K、次年20%上限US$100K。額度僅限第一方PayG產品，訂閱／預付／年約與第三方Marketplace、Model Garden另計。資格：Pre-Seed至Series A、成立3–5年（依級別）、需位於Google Cloud GA且有自助購買的地區；Google保留裁量，通常5–7天回覆。",
+      "title": "Google Cloud Startup：第三方模型不抵額度，留意同張帳單",
+      "summary": "Google for Startups Cloud Program：Start 最高 US$2,000、效期一年；Scale 一般最高 US$200,000，AI 級最高 US$350,000，均須審核。AI 級首年抵合格用量 100% 上限 US$250,000，次年抵 20% 上限 US$100,000；AI 級另要求使用或計畫使用 Gemini 作為主要產品 AI 服務基礎。計畫額度不抵 Model Garden 或 Marketplace 的第三方產品，包括 Claude；Anthropic 說明兩種 Google Cloud 代管方式均列在 Google Cloud 帳單，不能因同張帳單便以為可抵。入帳前用量不追溯，台灣個案及指定 SKU 先確認。",
       "categories": [
         "QUALIFICATION"
       ],
@@ -29183,7 +29183,7 @@
       "valuation_scenario": null,
       "cancellation": null,
       "usable_duration": "最高兩年（首年 100%、次年 20%）。",
-      "access_risk": "Google可依企業所在地拒絕申請；未覆蓋或超額服務費由企業負擔，額度耗盡時Google不必通知。",
+      "access_risk": "Google 可依企業所在地拒絕申請；額度只抵入帳後合格用量，未覆蓋或超額費用由企業負擔，耗盡時 Google 不必通知。僅通知預算不自動止付；自架第三方開放權重模型的個別算力 SKU 是否適用先確認。",
       "verified_at": "2026-11-23T19:15:00+08:00",
       "discovered_at": "2026-10-23T10:42:00+08:00",
       "announcement_at": null,
@@ -29193,19 +29193,44 @@
       "priority": "watch",
       "eligibility": {
         "service_availability": "已讀官方方案頁，非全球資格保證",
-        "account_eligibility": "Start 為成立 2 年內、有 MVP 與 VC 募資規劃的新創；Funded 級需 Pre-Seed 至 Series A、成立 3–5 年（依級別）且融資可驗證；IPO 過、被收購、教育機構、政府機關、非營利、dev shop／顧問／代理商與炒幣類不在受理範圍。",
+        "account_eligibility": "Start 為成立 24 個月內、有 MVP、商業模式及近期 VC 募資規劃的新創，且未領過試用以外的 Cloud 額度；Scale 須符合成立與融資條件，既有 Cloud 額度不得超過 US$5,000。AI 級另列使用或計畫使用 Gemini 作為主要產品 AI 服務基礎。IPO 過、被收購、教育機構、政府機關、非營利、dev shop／顧問／代理商與炒幣類不在受理範圍；個案由 Google 審核。",
         "billing_country": "未知",
         "identity_residency": "未知",
-        "terms_restrictions": "額度適用合格Google Cloud服務，第三方模型另計；次年僅補貼用量20%。額度不得轉讓、買賣或以多帳戶重複取得；Google可撤銷，未覆蓋費用由企業負擔。",
+        "terms_restrictions": "額度限 Google 自有的合格按量或用量計費產品；訂閱、預付、年約及第三方產品，包括 Model Garden 與 Marketplace，均不抵。Claude 的 Anthropic 代管及 Google 代管均列於 Google Cloud 帳單，但第三方模型費不由本計畫額度抵扣。Scale 次年僅補貼合格用量 20%；額度不得轉讓、買賣或以多帳戶重複取得，Google 可撤銷。",
         "taiwan_note": "Unknown：資格條文為「位於 Google Cloud GA 且可自助購買的地區」，台灣有 asia-east1（彰化）GA 區域可滿足字面，但官方未點名台灣，條款保留依主要營業地拒絕的裁量。"
       },
       "unknowns": [
         "台灣公司的個案核准（官方無國別清單；台灣有 asia-east1 GA 區域）",
         "個別核准額度與發放階段",
+        "自架第三方開放權重模型的個別算力 SKU 是否符合第一方抵用條件、實際帳單與其他優惠",
         "適用台灣法律與監管限制"
       ],
-      "verification_scope": "2026-11-23 19:15 (Asia/Taipei) 實讀 Google for Startups Cloud Program 頁面與條款（HTTP 200）。確認 Start 階層最高 US$2,000 與 Scale 階層點數框架維持。未登入 Google Cloud 帳戶。",
+      "verification_scope": "2026-12-13 局部重讀分級、AI 資格、第三方模型排除、Claude 雙供應模式、入帳前費用及預算警示；未登入或核實台灣個案、指定 SKU 及實際帳單，整筆 verified_at 保留較早時間。",
       "sources": [
+        {
+          "url": "https://cloud.google.com/startup/benefits",
+          "scope": "方案額度、資格與第三方排除",
+          "evidence": "2026-12-13 實讀：Start 最高 US$2,000 一年，Scale 次年 20%；註腳「Third-party models are billed directly and are not covered by the program credits」。第一方訂閱、預付與年約亦排除；此頁現可讀，較早來源稱其轉址只代表當時觀察。",
+          "accessed_at": "2026-12-13"
+        },
+        {
+          "url": "https://cloud.google.com/startup/ai",
+          "scope": "AI 級 Gemini 資格",
+          "evidence": "2026-12-13 實讀：「use or plan to use Gemini to deploy AI services as a foundation of their primary product or solution offering」；審核由 Google 裁量。",
+          "accessed_at": "2026-12-13"
+        },
+        {
+          "url": "https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/overview",
+          "scope": "Claude 兩種 Google Cloud 供應與帳單",
+          "evidence": "2026-12-13 實讀：Anthropic 代管列 Google Cloud Marketplace，Google 代管列 Agent Platform；「Charges for both offerings appear on your Google Cloud bill」。同張帳單不改變 Google 新創計畫的第三方排除。",
+          "accessed_at": "2026-12-13"
+        },
+        {
+          "url": "https://docs.cloud.google.com/billing/docs/how-to/budgets",
+          "scope": "僅通知預算的限制",
+          "evidence": "2026-12-13 實讀：「Setting an alerts-only budget doesn't automatically cap Google Cloud or Google Maps Platform usage or spending」。支出上限另有適用服務及限制。",
+          "accessed_at": "2026-12-13"
+        },
         {
           "url": "https://cloud.google.com/startup",
           "label": "官方計畫頁與FAQ",
@@ -29215,9 +29240,9 @@
         },
         {
           "url": "https://cloud.google.com/terms/startup-program-tos",
-          "scope": "地域裁量、超額與額度轉讓限制",
-          "evidence": "Google 可依公司主要營業地拒絕；未覆蓋或超額費用由公司負擔且不保證耗盡通知；額度不可轉讓買賣。",
-          "accessed_at": "2026-11-23T19:15:00+08:00"
+          "scope": "地域裁量、入帳時點、超額與額度轉讓限制",
+          "evidence": "2026-12-13 重讀 §2(a)：額度僅抵「usage fees accrued after the time Google issues such credit」；Google 可依公司主要營業地拒絕，未覆蓋或超額費用由公司負擔且不保證耗盡通知。額度不可轉讓買賣。",
+          "accessed_at": "2026-12-13"
         }
       ],
       "record_type": "opportunity",
