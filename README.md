@@ -6,6 +6,10 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**OpenAI 共享贈額與預付成本（2026-12-13 局部複核）：**[共享說明](https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai)稱單筆請求跨過每日上限時整筆按正常價收費；同節 750K＋500K 例只列 250K 差額，未交代請求切分，實際帳單仍待確認。台灣在 API 支援地區，但組織須在 Data Controls 看到資格提示，且共享輸入輸出須有適當權限、不可含敏感或機密資料。[預付文件](https://help.openai.com/en/articles/8264644-setting-up-and-managing-prepaid-api-billing)稱新帳戶首購最低 US$5，購買點數一般一年到期、原則不退款；日本 2026/11/13 後購點為 180 天，法律、合約或核准例外另計。每日贈額不是預付點數效期；自動加值預設開啟，停用或設加值上限不等於止付。這是補充已存條件，非已證政策變更。
+
+**開源維護者線索（2026-12-13）：**[OpenHands 公告](https://www.openhands.dev/blog/openhands-cloud-oss-credit-program-supporting-open-source-maintainers)與其[申請表](https://forms.gle/zRt9QdguqVu3D5Uj6)列 Cloud 點數 US$100–500、公開 repo 維護者及近期貢獻門檻；公告為 2025/8/21，表單可讀不保證現行受理。台灣資格、付款方式、效期與抵用範圍先問 open-source-credits@all-hands.dev；不是通用模型 API 額度，未送件。
+
 **Dify Sandbox 日期更正（2026-12-13 局部複核）：**[公告](https://dify.ai/blog/dify-cloud-plan-updates-december-2026)於 12/11 更新，付費工作區降回 Sandbox 適用每月 500 次 App Runs 的日期由原列 12/14 改為 12/17；教育減免工作區及 12/14–16 降級個案先問 Dify。新 Sandbox 12/17 起適用，既有 Sandbox 2027/1/1 00:00 UTC 起算；達限暫停新執行、自備金鑰也計次。12/17 起 Sandbox 的 API 與 Web App 共用 50 requests/min。教育訂閱[不自動續約](https://docs.dify.ai/en/cloud/use-dify/workspace/subscription-management)，次年折扣須以現行在學或任職身分重驗；台灣校域及實際帳單先確認。
 
 **Assistant Cloud 消費者服務的方案界線（2026-12-13 局部複核）：**[官方定價](https://www.assistant-ui.com/pricing)說公開方案是為 B2B 產品設計，B2C 價格須詢問 b2c-pricing@assistant.dev；未明文禁止 B2C 使用 Free，但不能保證每月 200 活躍用戶的免費方案適用。Free 達限時新用戶首則訊息回 402，當月已活躍者仍可使用；[標題文件](https://www.assistant-ui.com/docs/cloud/thread-titles.md)一方面列每月含 500 個 gateway 標題，另一方面列 gateway 單價，額度內是否另收費先確認。模型推論使用供應商金鑰另計；台灣資格及免卡未實測。開源 UI 程式庫可商用、自備後端，與託管 Cloud 方案不同。這是補充適用範圍，非已證政策變更。

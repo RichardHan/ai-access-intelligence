@@ -81379,7 +81379,7 @@
       ],
       "setup_cost_usd": null,
       "recurring_cost_usd": 0,
-      "cost_note": "一般新 API 預付帳戶首購最低 US$5，預設 US$10，自動加值預設開啟；贈額仍需正餘額。Build／Launch／Grow 一般按累計購買 US$5／100／500 升級；Grow 可依使用歷史等因素提前升級，層級不保證贈額。關閉自動加值或設定加值上限只限制買點數；預付餘額用完仍可能因處理延遲而成負值。組織／專案可啟用月度支出硬上限，API key 亦可單獨設定；執行有延遲；僅設通知不會停流量。零超額預算應按模型群組先保留輸入及輸出額度，不確定就停。",
+      "cost_note": "一般新 API 預付帳戶首購最低 US$5，預設 US$10，自動加值預設開啟；贈額仍需正餘額。購買的點數通常一年到期、不可展延，原則不退款，法律、合約及核准例外另計；日本 2026/11/13 後購點為 180 天，個案以帳單為準。Build／Launch／Grow 一般按累計購買 US$5／100／500 升級；Grow 可依使用歷史等因素提前升級，層級不保證贈額。關閉自動加值或設定加值上限只限制買點數；預付餘額用完仍可能因處理延遲而成負值。組織／專案可啟用月度支出硬上限，API key 亦可單獨設定；執行有延遲；僅設通知不會停流量。零超額預算應按模型群組先保留輸入及輸出額度，不確定就停。",
       "setup_cost_basis": "單筆活動的固定設定費未公布。一般新 API 預付系統的最低購買額為 US$5。",
       "effort_minutes_max": 15,
       "effort_basis": "分析者估計：組織擁有者先在 Data Controls 確認資格提示，再決定是否只對選定專案開啟共享",
@@ -81423,7 +81423,7 @@
       "announcement_at": null,
       "review_cadence": "daily",
       "next_review_at": "2026-12-01T18:11:27+08:00",
-      "verification_scope": "2026-12-10 台北時間局部複核：共享贈額兩個超額例子、正餘額、用量層級提前升級例外、預付自動加值與支出硬上限。台灣 API 支援已見官方清單；未核個別組織資格、硬上限與贈額超額的先後或實際帳單。",
+      "verification_scope": "2026-12-13 台北時間局部複核：共享贈額兩個超額例子、正餘額、預付購買點數效期與退款、自動加值、支出硬上限及 API 支援地區；未核個別組織資格、硬上限與贈額超額的先後或實際帳單。其他欄位沿用較早研究，verified_at 保留整筆核實時間。",
       "sources": [
         {
           "url": "https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai",
@@ -81439,9 +81439,9 @@
         },
         {
           "url": "https://help.openai.com/en/articles/8264644-setting-up-and-managing-prepaid-api-billing",
-          "scope": "新 API 帳戶預付最低額、自動加值與用完後的負餘額",
-          "evidence": "「A recharge limit is not an API usage limit.」與「Do not rely on the prepaid balance as an instantaneous spending cutoff.」餘額用完後處理延遲可留下負餘額。較早紀錄（2026-11-24T08:08:00+08:00）：新帳戶一般首購最低 US$5、預設 US$10，自動加值預設開啟；若有免費點數先扣免費餘額。",
-          "accessed_at": "2026-11-30T18:06:54+08:00"
+          "scope": "新 API 帳戶預付最低額、購買點數效期及退款、自動加值與負餘額",
+          "evidence": "2026-12-13 實讀：「Purchased credits expire after one year. Credits purchased in Japan after November 13, 2026 expire after 180 days.」「OpenAI cannot extend the expiration date of purchased credits or credit grants.」「Credits are non-refundable unless required by law or contract, or an approved exception applies.」購買點數效期不是每日免費 token 的效期。較早紀錄：「A recharge limit is not an API usage limit.」與「Do not rely on the prepaid balance as an instantaneous spending cutoff.」餘額用完後處理延遲可留下負餘額；新帳戶一般首購最低 US$5、預設 US$10，自動加值預設開啟；若有免費點數先扣免費餘額。",
+          "accessed_at": "2026-12-13T09:08:17+08:00"
         },
         {
           "url": "https://developers.openai.com/api/docs/guides/rate-limits",
