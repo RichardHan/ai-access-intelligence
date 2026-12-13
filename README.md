@@ -6,6 +6,8 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**Dify Sandbox 日期更正（2026-12-13 局部複核）：**[公告](https://dify.ai/blog/dify-cloud-plan-updates-december-2026)於 12/11 更新，付費工作區降回 Sandbox 適用每月 500 次 App Runs 的日期由原列 12/14 改為 12/17；教育減免工作區及 12/14–16 降級個案先問 Dify。新 Sandbox 12/17 起適用，既有 Sandbox 2027/1/1 00:00 UTC 起算；達限暫停新執行、自備金鑰也計次。12/17 起 Sandbox 的 API 與 Web App 共用 50 requests/min。教育訂閱[不自動續約](https://docs.dify.ai/en/cloud/use-dify/workspace/subscription-management)，次年折扣須以現行在學或任職身分重驗；台灣校域及實際帳單先確認。
+
 **Assistant Cloud 消費者服務的方案界線（2026-12-13 局部複核）：**[官方定價](https://www.assistant-ui.com/pricing)說公開方案是為 B2B 產品設計，B2C 價格須詢問 b2c-pricing@assistant.dev；未明文禁止 B2C 使用 Free，但不能保證每月 200 活躍用戶的免費方案適用。Free 達限時新用戶首則訊息回 402，當月已活躍者仍可使用；[標題文件](https://www.assistant-ui.com/docs/cloud/thread-titles.md)一方面列每月含 500 個 gateway 標題，另一方面列 gateway 單價，額度內是否另收費先確認。模型推論使用供應商金鑰另計；台灣資格及免卡未實測。開源 UI 程式庫可商用、自備後端，與託管 Cloud 方案不同。這是補充適用範圍，非已證政策變更。
 
 **農業 AI 輔導的登錄與補件（2026-12-13 局部複核）：**技服業者能否以「登錄申請中」先送件、之後補有效公文，仍不能確定。[修正版手冊](https://www.moa.gov.tw/redirect_files.php?id=62264)表單有「申請中」，文件表卻要求有效公文；輔導案補正須待通知，自翌日起 2 個工作日內、限一次，不保證可補登錄公文。[登錄新案公告](https://agtech.moa.gov.tw/news/news_more?id=f8e59e5a0516429b94a4c47da8ccd77d)列 115 年第二批 10/30 截止，逾期併下一批；例外未核。輔導案 12/15 17:00 前掛號、郵戳為憑，先向 02-2312-4007 或 hitech@moa.gov.tw 確認個案，不把另一登錄程序的補件期限套用。這是補充既有條件，非已證政策變更。
@@ -205,7 +207,7 @@
 
 **智慧農業套組與場域更正（2026-12-10 局部複核）：**[農業部修正版手冊](https://www.moa.gov.tw/redirect_files.php?id=62264)的技術套組型要求至少 3 項智慧農業技術，其中至少 2 項須為官網列表技術；申請書另列業者自行開發技術，舊卡把 3 項全寫成農業部技術過窄。手冊例子把同一農場跨鄉鎮的 3 區算成 1 場域，不能直接算滿套組型的 3 場域。公告列 12/15 17:00、掛號郵寄以郵戳為憑；新登錄者的送件證明及個案場域認定先問 02-2312-4007。修訂生效日未明。
 
-**Dify 教育方案期滿（2026-12-10 局部複核）：**[教育帳務文件](https://docs.dify.ai/en/cloud/use-dify/workspace/subscription-management)稱教育訂閱不自動續約、期滿回 Sandbox；[一般條款](https://dify.ai/legal/terms-of-service)另列訂閱自動續約及付費訂閱扣款，個案適用先向 Dify 確認。[11/30 公告](https://dify.ai/blog/dify-cloud-plan-updates-december-2026)稱 12/14 起付費工作區降回 Sandbox 時適用每工作區每月 500 次 App Runs，自備模型金鑰也計次；不是教育方案的 200 個內建模型點數。
+**Dify 教育方案期滿（2026-12-10 局部複核，日期已於 12/13 更正）：**[教育帳務文件](https://docs.dify.ai/en/cloud/use-dify/workspace/subscription-management)稱教育訂閱不自動續約、期滿回 Sandbox；[一般條款](https://dify.ai/legal/terms-of-service)另列訂閱自動續約及付費訂閱扣款，個案適用先向 Dify 確認。原記 12/14 起降級適用每月 500 次 App Runs，現行[公告](https://dify.ai/blog/dify-cloud-plan-updates-december-2026)已改列 12/17；自備模型金鑰也計次，與教育方案的 200 個內建模型點數不同。
 
 **非營利工具線索（2026-12-10）：**[Hootsuite](https://www.hootsuite.com/about/hootgiving)列合格非營利最高 60% 折扣，Essentials 年繳折算每月 US$27、未含稅；[方案表](https://www.hootsuite.com/plans)列 Essentials 至 Advanced 每月 100 AI credits。[台灣科技濃湯](https://www.techsouptaiwan.org/content/hootsuite-nonprofits)提供入口；一般試用期滿可能扣款，台灣個案、實付與超額先確認。
 

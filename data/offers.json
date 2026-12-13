@@ -38437,7 +38437,7 @@
       "valuation_scenario": null,
       "cancellation": "教育帳務文件稱教育訂閱不自動續訂或扣款，期滿回 Sandbox；一般服務條款另稱訂閱未取消會自動續約、付費訂閱授權扣款，教育優惠與一般條款的個案適用先向 Dify 確認。既有付費訂閱須先取消並等帳期結束後再申請。",
       "usable_duration": "完成教育折扣結帳後為一年，每次驗證限一個工作區。下一年折扣要重新驗證現行在學或任職資格，原信箱可用不能代替重驗。",
-      "access_risk": "結帳須確認 Yearly Professional 和折扣已套用，Monthly 收全額；既有付費訂閱須取消並等帳期結束。教育訂閱期滿回 Sandbox 時，2026-12-14 起降回的工作區受每月 500 次 App Runs 限制，自備金鑰也計次；先查 Settings > Billing 的續約狀態及模型供應商預算。",
+      "access_risk": "結帳須確認 Yearly Professional 和折扣已套用，Monthly 收全額；既有付費訂閱須取消並等帳期結束。官方 12/11 更新公告：2026-12-17 起付費工作區降回 Sandbox 時，每工作區每月限 500 次 App Runs，自備金鑰也計次，達限暫停新執行；教育減免工作區個案先向 Dify 確認。12/14–12/16 降級的適用時點未明；先查 Settings > Billing 和模型供應商預算。",
       "verified_at": "2026-11-30T16:09:41+08:00",
       "discovered_at": "2026-10-24T00:08:00+08:00",
       "announcement_at": null,
@@ -38463,9 +38463,9 @@
       "sources": [
         {
           "url": "https://dify.ai/blog/dify-cloud-plan-updates-december-2026",
-          "scope": "2026-11-30 公告：2026-12-14 起降回 Sandbox 的工作區適用 App Runs 限制",
-          "evidence": "「If a paid workspace moves back to Sandbox on or after December 14, 2026, the Sandbox limit applies when the downgrade takes effect.」「500 App Runs per workspace per calendar month」「the same monthly allowance applies when you use your own model provider API key」。",
-          "accessed_at": "2026-12-10T07:12:08+08:00"
+          "scope": "2026-11-30 公告，2026-12-11 更新：12/17 起付費工作區降回 Sandbox 時適用 App Runs 限制；教育減免及 12/14–12/16 降級個案待確認。",
+          "evidence": "現頁：「If a paid workspace moves back to Sandbox on or after December 17, 2026, the Sandbox limit applies when the downgrade takes effect.」「the same monthly allowance applies when you use your own model provider API key」；達 500 後新執行暫停至每月 1 日 00:00 UTC。較早紀錄（2026-12-10）：同句為「on or after December 14, 2026」。",
+          "accessed_at": "2026-12-13T08:08:25+08:00"
         },
         {
           "url": "https://dify.ai/legal/terms-of-service",
@@ -38524,7 +38524,7 @@
     {
       "id": "dify-sandbox-trial-credits",
       "title": "Dify Sandbox：200 訊息點數（非 5000 次免費推論）",
-      "summary": "Sandbox 免費：1 個 team workspace、1 名成員、5 apps、50 份知識文件／50MB。官方逐字「200 message credits ... Credits are consumed based on the model type」，付費方案才標「/month」，因此 Sandbox 的 200 點是一次性、按模型種類扣點、不按月重置。同一列表的「5,000 API Rate Limit/month」是 API 呼叫上限、不是額外模型贈額；trigger events 3,000。用盡可切自備模型 key，由外部供應商收費（Usage Priority 可 fallback）。",
+      "summary": "Sandbox 免費：內建模型 200 訊息點數共用、不按月重置，用盡可改用自備金鑰，由模型供應商計費。官方 12/11 更新公告：12/17 起新 Sandbox 工作區每月限 500 次 App Runs，既有 Sandbox 延至 2027/1/1 00:00 UTC；自備金鑰亦計次，達限後新執行暫停。12/17 起 API 與 Web App 共用每分鐘 50 次請求上限。舊定價表的每月 5,000 API 上限不是模型贈額，也不能取代新的 App Runs 限制。台灣帳戶及降級個案先確認。",
       "categories": [
         "FREE",
         "EASY-EFFORT"
@@ -38549,7 +38549,7 @@
       "valuation_scenario": null,
       "cancellation": null,
       "usable_duration": null,
-      "access_risk": "資格、容量及政策可能改變",
+      "access_risk": "2026-12-17 起新工作區的每月 500 次 App Runs 達限後暫停新執行，既有 Sandbox 從 2027-01-01 00:00 UTC 起算；付費工作區 12/17 起降級則在降級生效時適用。每分鐘 50 次請求的限制自 12/17 起適用。12/14–12/16 降級者如何歸類未明，先問 Dify。",
       "verified_at": "2026-11-16T19:15:00+08:00",
       "discovered_at": "2026-10-24T00:08:00+08:00",
       "announcement_at": null,
@@ -38567,9 +38567,16 @@
       },
       "unknowns": [
         "個人資格、台灣帳戶／付款／身份條件及實際節省",
-        "自備key fallback設定與外部模型實際成本"
+        "自備key fallback設定與外部模型實際成本",
+        "12/14–12/16 由付費方案降回 Sandbox 的工作區何時開始適用每月 500 次限制"
       ],
       "sources": [
+        {
+          "url": "https://dify.ai/blog/dify-cloud-plan-updates-december-2026",
+          "scope": "2026-11-30 公告，12/11 更新：新舊 Sandbox、降級、App Runs、RPM 與 Trigger Events",
+          "evidence": "「New Sandbox: Dec 17, 2026」「Existing Sandbox: Jan 1, 2027 (00:00 UTC)」；「If a paid workspace moves back to Sandbox on or after December 17, 2026, the Sandbox limit applies when the downgrade takes effect.」自備 key 也計次，達限新執行暫停；12/17 起 Sandbox 50 requests/min。舊 Sandbox 保留 3,000 個 Trigger Events，新 Sandbox 為 1,000 個，均為總額。",
+          "accessed_at": "2026-12-13T08:08:25+08:00"
+        },
         {
           "url": "https://www.dify.ai/pricing",
           "label": "官方來源",
