@@ -38820,8 +38820,8 @@
     },
     {
       "id": "together-research-invite-grants",
-      "title": "Together 研究補助｜學生邀請制與首購門檻",
-      "summary": "Together 課外學生研究補助採邀請制，未保證金額。一般新組織須先買至少 US$15 點數才能建立 API 金鑰，免費點數不抵首購；後續最低 US$5。獲邀者應先問贈額入自己的組織還是由研究專案提供存取、由誰付款，以及有無書面豁免。台灣資格與豁免均未確認。",
+      "title": "Together 研究補助｜學生資格衝突與首購門檻",
+      "summary": "Together 研究頁正文稱課外學生邀請制，FAQ 卻稱任何有研究構想者；非學生是否合格未明。一般新組織須先買至少 US$15 點數才能建立 API 金鑰，免費點數不抵首購；客服另寫 US$5。獲邀者應先問是否豁免、贈額入哪個組織及由誰付款；台灣資格與實際帳務未核。",
       "categories": [
         "QUALIFICATION"
       ],
@@ -38854,27 +38854,33 @@
       "priority": "watch",
       "eligibility": {
         "service_availability": "公開方案，具體地區條件未完整核實",
-        "account_eligibility": "課外學生研究採邀請制。公開表單入口不代表能送出或必獲補助。一般專案 admin 及 editor 可建立該專案的金鑰，未證實此補助透過專案邀請開通。",
+        "account_eligibility": "研究頁正文稱課外學生邀請制，FAQ 卻稱任何有研究構想者；表單的教育機構欄未標必填，非學生資格仍未明。可讀表單不保證受理或獲補助。一般專案 admin 及 editor 可建立金鑰，未證此補助透過專案邀請開通。",
         "billing_country": "一般新組織首購 US$15，後續 US$5，免費點數不抵首購；兩篇客服文章仍以 US$5 描述平台或金鑰門檻。台灣付款與研究補助豁免待核。",
         "identity_residency": "台灣學生個人邀請與帳戶資格未核",
         "terms_restrictions": "研究頁請受助者在成果中致謝。仍適用一般服務與第三方模型條款。",
         "taiwan_note": "Unknown：研究頁與帳務文件都沒有國家清單。不是可領，也不是禁止。"
       },
       "unknowns": [
-        "公開表單是人人可送，還是送出後仍只邀請部分人",
+        "非學生及無教育機構者是否合格、表單實際受理與邀請方式",
         "補助金入帳組織、適用產品、是否提供已開通的研究專案或書面首購豁免",
         "固定金額、期限與取消方式未公布",
         "台灣學生帳戶與付款",
         "詳細帳務文件與客服 FAQ 的首購口徑在不同帳戶是否一致"
       ],
-      "verification_scope": "2026-12-10 台北時間局部重讀研究頁、一般帳務、客服及組織與支出控制文件；研究案豁免、帳單歸屬、送件與台灣個案未核，保留原整筆核實時間。",
+      "verification_scope": "2026-12-13 台北時間局部核研究頁與表單、一般帳務、客服、付款及支出控制：正文學生資格與 FAQ 任何人並列，首購 US$15 與客服 US$5 並存；研究案豁免、帳單歸屬、送件與台灣個案未核，保留原整筆核實時間。",
       "sources": [
         {
           "url": "https://www.together.ai/research-credits-program-request",
           "scope": "研究贈額對象、規模與成果致謝",
-          "evidence": "研究贈額為課外學生研究邀請制，寫數百美元規模而無固定金額，並請受助者在成果致謝。",
-          "accessed_at": "2026-11-29T06:08:09+08:00",
+          "evidence": "2026-12-13 實讀：正文「invite-only」及「students conducting research projects outside of formal classes」；FAQ「Anyone with a research idea that could benefit from a few hundred dollars in support」，兩者如何適用非學生未明。受助者被請求在成果致謝；未列保證金額。",
+          "accessed_at": "2026-12-13T10:11:29+08:00",
           "label": "Together 研究計畫"
+        },
+        {
+          "url": "https://forms-na2.hsforms.com/embed/v4/render-definition/ssr/244404318/8087511a-937d-415e-865e-e0065b51736d",
+          "scope": "申請欄位與個案審核",
+          "evidence": "2026-12-13 實讀表單定義：Educational Institution 未標必填；要求研究構想、申請金額與 token 預算理由，稱 Together 會評估是否符合免費點數資格。未送件，非學生是否受理未核。",
+          "accessed_at": "2026-12-13T10:11:29+08:00"
         },
         {
           "url": "https://docs.together.ai/docs/billing-credits",
