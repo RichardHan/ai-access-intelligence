@@ -6,6 +6,8 @@
 
 資料集目前有 **1,327 筆**（1,106 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-07 03:14 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **1 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,326 筆**既有紀錄未完成本輪複核。CNCF 官方專案維護者可申請免費 Copilot Enterprise；預算上限及台灣個案須先確認。
 
+**Notion 教育方案的不可逆選擇（2026-12-13 局部複核）：**[官方教育說明](https://www.notion.com/help/notion-for-education)稱每個學校信箱只能領一次、用於一個工作區；刪除該工作區也不能用同一信箱重領。已領教育方案的工作區升級付費後，即使降回 Free 也不能再領。年驗失敗降回 Free，既有檔案仍可檢視、編輯及下載；超過 512 MB 時暫不能上傳新檔。先選定工作區再領取，付費前確認後果。這是首次補記細節，非已證政策變更；台灣校域及 GitHub 學生額外 AI 回覆的數量仍須確認。
+
 **Together 研究補助的資格與首購（2026-12-13 局部複核）：**[研究頁](https://www.together.ai/research-credits-program-request)正文稱課外學生邀請制，FAQ 卻稱任何有研究構想者；[表單定義](https://forms-na2.hsforms.com/embed/v4/render-definition/ssr/244404318/8087511a-937d-415e-865e-e0065b51736d)的教育機構欄未標必填，但非學生、台灣帳戶及實際受理仍須確認。[帳務](https://docs.together.ai/docs/billing-credits)稱一般新組織首購 US$15，免費點數不抵此門檻；[客服](https://support.together.ai/articles/1862638756-changes-to-free-tier-and-billing-july-2025)另寫 US$5。研究補助是否豁免、由誰建金鑰及付費未核；先向 [Together 支援](https://portal.usepylon.com/together-ai/forms/support-request)確認，不要把贈額視為免付款保證。首次補記資格衝突，非證實政策變更。
 
 **OpenAI 共享贈額與預付成本（2026-12-13 局部複核）：**[共享說明](https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai)稱單筆請求跨過每日上限時整筆按正常價收費；同節 750K＋500K 例只列 250K 差額，未交代請求切分，實際帳單仍待確認。台灣在 API 支援地區，但組織須在 Data Controls 看到資格提示，且共享輸入輸出須有適當權限、不可含敏感或機密資料。[預付文件](https://help.openai.com/en/articles/8264644-setting-up-and-managing-prepaid-api-billing)稱新帳戶首購最低 US$5，購買點數一般一年到期、原則不退款；日本 2026/11/13 後購點為 180 天，法律、合約或核准例外另計。每日贈額不是預付點數效期；自動加值預設開啟，停用或設加值上限不等於止付。這是補充已存條件，非已證政策變更。
