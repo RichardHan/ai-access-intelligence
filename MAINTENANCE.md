@@ -13006,3 +13006,8 @@ R=5 均有實質變更；全筆、僅維護日期、整筆追查失敗、新增�
 ## 2026-12-15 11:00–11:07 Asia/Taipei｜Groq Free 與三筆公開條款
 
 起始 N=1,334；R=4，A=3，attempted=0，U=1,330。新收 Cloudflare Clef 2 共用池、Openference 指定路由、Frank Free；Groq Free 公開規格更正，並核國科會延長、JCMIT 已過期限及工研院截止日期衝突，皆留政策歷史。均係公開官方文件，未驗台灣帳戶或實際用量。LightCanvas 官方直頁本次未讀通，暫不收，非已下架；Tencent 個別模型與共用口徑仍不一致。下一輪優先複核 `openference-deepseek-1017-free-through-january-2027` 的同一官方免費路由，以及 `groq-free` 文件是否另列生效時刻。
+
+
+## 2026-12-15 23:00 Asia/Taipei｜AI 福利晚批
+
+起始 N=1,337；R=3，A=3，attempted=0，U=1,334。新增 Telnyx Pretrial、Keenable 一般搜尋方案、Oya agent 試用；Archil 作品提交、農業部計畫與淡江工作坊原報名期限已過。台灣帳戶未實測。Keenable 一般方案和既有新創／學術方案分開。Voicegain US$50、Junie Lite 皆已收錄；未重複列。Archil 僅標提交截止，不推斷已領額消失或確認新帳戶可領。
