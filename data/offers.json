@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-14T23:07:05+08:00",
-  "scope": "2026-12-14 11:58–2026-12-14 23:07 Asia/Taipei：局部複核 1 筆，新增 6 筆，整筆追查失敗 0 筆，其餘 1,327 筆既有紀錄未完成本輪複核。未驗個人帳戶。",
+  "updated_at": "2026-12-15T11:07:33+08:00",
+  "scope": "2026-12-15 11:00–2026-12-15 11:07 Asia/Taipei：局部複核 4 筆，新增 3 筆，整筆追查失敗 0 筆，其餘 1,330 筆既有紀錄未完成本輪複核。未驗個人帳戶。",
   "offers": [
     {
       "id": "archil-holiday-hackathon-2026-build-credits",
@@ -30358,8 +30358,8 @@
     },
     {
       "id": "groq-free",
-      "title": "Groq Free：公開互動表有免費限額，實際按組織",
-      "summary": "官方 Rate Limits 互動頁有 Free 和 Developer 兩張表，導言卻只寫 Developer 基礎限額。Free 表 gpt-oss-120b 參考值為 30 RPM、1,000 RPD、8,000 TPM、200,000 TPD；Developer 同模型列 1,000 RPM、500,000 RPD、250,000 TPM。規劃容量前以登入後的組織 Limits 為準；超限回 429。升級 Developer 要主動提供付款方式，之後按量扣款。",
+      "title": "Groq Free：三款文字模型各 10 RPM、100 RPD，組織實際上限另核",
+      "summary": "官方 Free 表的 GPT-OSS 120B／20B、Qwen3.8-27B 各為 10 RPM、100 RPD、8,000 TPM、200,000 TPD。Whisper v3 與 Turbo 各 10 RPM、100 RPD，音訊另外按秒限制；Safeguard 20B 為 3 RPM。以帳戶內組織 Limits 為準，超限 429；Developer 付費層不套用本表。",
       "categories": [
         "FREE",
         "EASY-EFFORT"
@@ -30385,12 +30385,12 @@
       "cancellation": "不升級Developer維持Free；Developer自動開票扣付款方式，降級需付清未結帳單。",
       "usable_duration": "每模型組織級速率/日限；精確重置時區未證實。",
       "access_risk": "公開 Free 表不承諾每個組織有相同模型和配額。Developer 月支出上限由組織擁有者設定，官方列 10–15 分鐘偵測落差，不能視為即時止付。",
-      "verified_at": "2026-12-02T13:09:23+08:00",
+      "verified_at": "2026-12-15T11:07:33+08:00",
       "discovered_at": "2026-10-23T13:07:00+08:00",
       "announcement_at": null,
       "previous_limit": null,
       "review_cadence": "monthly",
-      "next_review_at": "2027-01-02T13:09:23+08:00",
+      "next_review_at": "2026-12-16T11:07:33+08:00",
       "priority": "watch",
       "eligibility": {
         "service_availability": "Free及Developer有官方billing FAQ確認；模型目錄含GPT-OSS-120B/20B、Qwen3.8-27B、Whisper及Orpheus，並非已確認所有Free帳戶全部開放。",
@@ -30433,6 +30433,12 @@
           "scope": "付費組織支出上限延遲",
           "evidence": "「Paid tier account with organization owner permissions」；「10-15 minute delay in spend tracking」，高流量時可能超出上限。",
           "accessed_at": "2026-12-02T13:09:23+08:00"
+        },
+        {
+          "url": "https://console.groq.com/docs/rate-limits",
+          "scope": "公開官方文件；未登入或呼叫",
+          "evidence": "官方 Free 表的 GPT-OSS 120B／20B、Qwen3.8-27B 各為 10 RPM、100 RPD、8,000 TPM、200,000 TPD。Whisper v3 與 Turbo 各 10 RPM、100 RPD，音訊另外按秒限制；Safeguard 20B 為 3 RPM。以帳戶內組織 Limits 為準，超限 429；Developer 付費層不套用本表。 Whisper 表列 1,800 音訊秒／小時、7,200 秒／日。",
+          "accessed_at": "2026-12-15T11:07:33+08:00"
         }
       ],
       "record_type": "opportunity",
@@ -30446,7 +30452,7 @@
       "priority_score": 19.4,
       "priority_tier": "A",
       "priority_note": "官方來源·需符合條件·免費·台灣未標記·≤15分鐘",
-      "verification_scope": "2026-12-02 台北時間局部複核：Chrome 切換兩張速率表，核對 gpt-oss-120b 與共用導言；另核付費升級與支出上限。未核帳戶配額、台灣資格或重讀全份協議。",
+      "verification_scope": "2026-12-15 本輪局部核 Free 速率明細與組織口徑；未登入、未重驗台灣資格、Developer 速率及其他條款。官方表未標生效時刻。",
       "legal_status": "not_verified"
     },
     {
@@ -104168,7 +104174,7 @@
     {
       "id": "nstc-science-vanguard-research-program-116",
       "title": "國科會116年度卓越領航：機構送件、每案年平均 NT$500萬–1,500萬元為原則",
-      "summary": "適合有自然科學或永續研究成果與中長期題目的合格團隊；AI 題目不會自動取得經費或算力。主持人先備英文 CM03，由機構完成線上彙整及函送；國科會徵期列至 2026-12-14，校內可能更早。每案年平均新台幣 500 萬至 1,500 萬元為原則，依審查結果及預算額度擇優補助，並以期中考評核定次年經費；不是固定四年總額。",
+      "summary": "國科會正式延長至 2026-12-21（未列截止時刻）；由機構提送，校內截止可能較早。 適合有自然科學或永續研究成果與中長期題目的合格團隊；AI 題目不會自動取得經費或算力。",
       "record_type": "opportunity",
       "status": "application_based",
       "verification": "Official",
@@ -104195,13 +104201,13 @@
       "cost_note": "申辦費用未另核。補助金額以新台幣計，無可保證的可用金額；公告列主持費月支最高新台幣 3 萬元，得依規定調整。",
       "usable_duration": "執行期自 2027-08-01 起至多 4 年；下一年度經費須經期中考評核定。",
       "access_risk": "先問研發處校內收件日與主持人資格，不要等到國科會公告所列日期才線上填表。需英文 CM03、學門 M15；年度新案以 10 件為原則。",
-      "verified_at": "2026-12-03T19:09:40+08:00",
+      "verified_at": "2026-12-15T11:07:33+08:00",
       "discovered_at": "2026-11-23T09:15:00+08:00",
       "announcement_at": "2026-09-10",
       "previous_limit": null,
       "review_cadence": "daily",
-      "next_review_at": "2026-12-04T14:00:00+08:00",
-      "deadline_at": "2026-12-14",
+      "next_review_at": "2026-12-16T11:07:33+08:00",
+      "deadline_at": "2026-12-21",
       "eligibility": {
         "service_availability": "主持人從學術研發服務網隨到隨審項目製作申請件；機構完成線上申請、彙整名冊核章和函送。國科會只公布日期，未列平台關閉時刻。",
         "account_eligibility": "機構須符合國科會補助專題研究計畫作業要點第 2 點；主持人須符合第 3 點，但不含同點第 2 款。單一整合型由總計畫主持人彙整提出。",
@@ -104214,7 +104220,7 @@
         "各機構內部期限及國科會線上收件實際關閉時刻；中山醫大只要求該校有意申請者於 12/09 前完成線上申請",
         "實際核定額、次年經費及雲端 GPU／推論 API 可否列支"
       ],
-      "verification_scope": "2026-12-03 局部核對 116 年度 RFP 及附件的資格條文引用、機構送件、經費及考評，並以中山醫大公告核對校內期限例；未確認全部個別身分或核銷項目。",
+      "verification_scope": "2026-12-15 局部複核：國科會綜合公告與徵求清單一致，未測系統收件及校內期限。",
       "sources": [
         {
           "url": "https://www.nstc.gov.tw/nat/ch/detail/b35e2ba7-8ec9-4ea0-8b4d-efdf8b64e03b",
@@ -104245,6 +104251,12 @@
           "scope": "中山醫學大學研發處：只適用該校的內部線上申請示例",
           "evidence": "該計畫專列「欲申請者請於115.12.09前完成線上申請作業」。這是校內提醒，不是國科會全國期限。",
           "accessed_at": "2026-12-03T19:09:40+08:00"
+        },
+        {
+          "url": "https://www.nstc.gov.tw/folksonomy/detail/e328b772-1e20-4168-90a1-8d083316b46e?l=ch",
+          "scope": "公開官方文件；未登入或呼叫",
+          "evidence": "12/04 已發函延長卓越領航計畫受理至 12/21；勿與召集人計畫 12/14 混淆。",
+          "accessed_at": "2026-12-15T11:07:33+08:00"
         }
       ],
       "priority_score": 16.8,
@@ -107129,9 +107141,9 @@
     {
       "id": "tw-jcmit-medical-ai-conference-2026",
       "title": "JCMIT 2026 醫療 AI Agent 研討會｜一般與會免費",
-      "summary": "12/19 臺北三軍總醫院內湖院區舉行，議程含醫療 AI Agent 與臨床生成式 AI。公開表單可選「一般與會者 Attendee」免費報名，不須走投稿或匯款流程；公告截止 12/14，未列時刻。表單必填職稱及服務單位，無任職單位者請先問主辦如何填寫。錄取論文另收 NT$1,500／篇。",
+      "summary": "公開公告的一般報名期限 2026-12-14 已過；未見延長，表單是否仍受理候補未核。大會 12/19，免費一般報名與錄取論文註冊費分開。",
       "record_type": "opportunity",
-      "status": "conditional",
+      "status": "expired",
       "verification": "Official",
       "legal_status": "not_verified",
       "categories": [
@@ -107153,11 +107165,11 @@
       "usable_benefit_usd": null,
       "savings_usd": null,
       "benefit_cost_ratio": null,
-      "verified_at": "2026-12-03T08:09:12+08:00",
+      "verified_at": "2026-12-15T11:07:33+08:00",
       "discovered_at": "2026-11-24T09:08:22+08:00",
       "announcement_at": null,
-      "review_cadence": "daily",
-      "next_review_at": "2026-12-04T08:09:00+08:00",
+      "review_cadence": "monthly_or_new_signal",
+      "next_review_at": "2026-12-16T11:07:33+08:00",
       "deadline_at": "2026-12-14",
       "eligibility": {
         "service_availability": "臺北內湖實體會議，公開議程列醫療 AI Agent 專題與座談。",
@@ -107173,7 +107185,7 @@
         "個別報名結果、無任職單位者填法、是否有候補或線上直播",
         "是否取得繼續教育積分，以各認證單位核定為準"
       ],
-      "verification_scope": "2026-12-03 台北時間局部複核：大會官網報名區、渲染後公告、目前報名短網址與匿名表單的身分、費用和必填欄。未送出；剩餘名額、截止時刻及個別受理未核。",
+      "verification_scope": "2026-12-15 局部複核：重讀研討會公告；未填寫、未提交表單。",
       "sources": [
         {
           "url": "https://jcmit2026.medinfo.org.tw/",
@@ -107195,14 +107207,20 @@
           "evidence": "與舊短網址解析至相同 Google Forms viewform ID。可見「一般與會者 Attendee」「一般與會者免交註冊費」及「提交」。匿名渲染確認職稱與服務單位均必填，投稿編號與發票地址非必填；表單說「申請繼續教育積分者，請填寫身分證字號」。未填資料或送出。",
           "accessed_at": "2026-12-03T08:09:12+08:00",
           "label": "JCMIT 官網目前的報名連結"
+        },
+        {
+          "url": "https://jcmit2026.medinfo.org.tw/",
+          "scope": "公開官方文件；未登入或呼叫",
+          "evidence": "公告一般報名截止 12/14；未見一般報名延長公告。",
+          "accessed_at": "2026-12-15T11:07:33+08:00"
         }
       ],
-      "priority_tier": "S",
-      "priority_score": 19.6,
+      "priority_tier": "D",
+      "priority_score": 16.9,
       "cost_note": "一般聽會免費。錄取論文每篇 NT$1,500，至少一位作者須註冊付費，繳費後不予取消及退款。作者付款依投稿專區時程及個別通知。",
       "usable_duration": "2026/12/19，08:45 報到，下半場議程至 16:40。",
       "access_risk": "可匿名開啟表單，須事前報名；可填不代表有席位或已受理。若無職稱或服務單位、或須安排交通，請先詢問大會聯絡窗口。",
-      "priority_note": "官方來源·需符合條件·免費·台灣Yes·時間未知",
+      "priority_note": "官方來源·優惠已到期·免費·台灣Yes·時間未知",
       "quota_note": "大會議程列護理師與專科護理師 4.6 分、醫療品質管理師 1.5 分、病歷資訊管理師 1 分、醫學資訊管理師／分析師 8 分。西醫師及公共衛生師仍在申請。實際積分依主管或認證單位核定。"
     },
     {
@@ -112622,7 +112640,7 @@
       "record_type": "opportunity",
       "verification": "Official",
       "legal_status": "not_verified",
-      "status": "conditional",
+      "status": "expired_unverified",
       "taiwan": "Yes",
       "regions": [
         "Taiwan",
@@ -112665,17 +112683,29 @@
           "scope": "計畫一般參訓資格及證書條件；本班適用待確認",
           "evidence": "FAQ 稱本國籍服務業從業人員、志於服務業的應屆畢業生或待業者、其他產業有意轉職者可免費參訓；須年滿 18 歲。證書列出席 80% 以上、前測、後測及考試 70 分，搭配數位課程須通過線上測驗。本班既有簡章對象較窄，個案適用須確認。",
           "accessed_at": "2026-12-10T12:14:07+08:00"
+        },
+        {
+          "url": "https://college.itri.org.tw/Lesson/LessonData/9054C118-1E42-47D1-A293-96C06BD55B9B",
+          "scope": "公開官方文件；未登入或呼叫",
+          "evidence": "課程代號 2326100087 課程頁仍標 12/15。",
+          "accessed_at": "2026-12-15T11:07:33+08:00"
+        },
+        {
+          "url": "https://vip.asia-learning.com/ITRIC/course/courseintro/106829/l/1",
+          "scope": "公開官方文件；未登入或呼叫",
+          "evidence": "同一課程實際報名入口仍列 12/14。",
+          "accessed_at": "2026-12-15T11:07:33+08:00"
         }
       ],
       "discovered_at": "2026-11-29T04:08:42+08:00",
-      "verified_at": "2026-12-01T17:12:58+08:00",
-      "priority_tier": "S",
-      "priority_score": 19.6,
-      "review_cadence": "daily",
-      "next_review_at": "2026-12-02T17:10:50+08:00",
-      "verification_scope": "2026-12-13 局部重讀課頁、報名頁、簡章及計畫 FAQ，核對資格、截止、學費、出席與取消；未送件、核剩餘名額、個案適用或所有費用，保留整筆核實時間。",
+      "verified_at": "2026-12-15T11:07:33+08:00",
+      "priority_tier": "D",
+      "priority_score": 16.9,
+      "review_cadence": "monthly_or_new_signal",
+      "next_review_at": "2026-12-16T11:07:33+08:00",
+      "verification_scope": "2026-12-15 局部複核：兩個官方入口仍互相矛盾，不把表單可顯示當作可送件。",
       "title": "工研院商業 AI 應用整合培訓 2326100087，遴選通過免費",
-      "summary": "工研院商業 AI 應用整合培訓 2326100087 於 12/21、12/22、12/28、12/29 上課。課頁列 12/15 截止，實體及線上報名頁均列 12/14，未列時刻；先按較早日期準備並問主辦。簡章預計招生 100 人、實體可到者優先；遴選通過者學費免費。計畫 FAQ 列有志服務業的待業者等可免費參訓，但本班簡章列較窄對象，個案先問主辦。無故缺席或臨時取消可能影響日後參加計畫免費課程的權益。",
+      "summary": "工研院課程頁寫 12/15，指定報名頁仍寫 12/14，後者的公告期限已過。實際補收未核，暫退出可申請清單；遴選通過免費。",
       "categories": [
         "FREE",
         "QUALIFICATION"
@@ -112700,7 +112730,7 @@
         "計畫 FAQ 的待業、轉職、國籍、年齡與考試條件是否適用本班",
         "個人交通、設備或課後服務費用"
       ],
-      "priority_note": "官方來源·需符合條件·免費·台灣Yes·時間未知·有資格門檻",
+      "priority_note": "官方來源·疑似過期・待確認·免費·台灣Yes·時間未知·有資格門檻",
       "usage_type": "遴選制商業 AI 培訓，實體或線上混成"
     },
     {
@@ -115549,37 +115579,211 @@
       "priority_tier": "A",
       "priority_note": "官方來源·需符合條件·免費·台灣未標記·時間未知",
       "usage_type": "High quota"
+    },
+    {
+      "id": "cloudflare-workers-ai-clef-2-shared-neurons",
+      "title": "Cloudflare Clef 2：分類模型可用 Workers AI 共用免費額度",
+      "summary": "固定選項分類／路由，支援文字、JSON 和圖像。公開價每百萬輸入 US$0.24（21,818 Neurons），圖片折算輸入。Workers AI 共用每日 10,000 Neurons，台灣 08:00 重置；不是專屬額度。",
+      "record_type": "opportunity",
+      "status": "conditional",
+      "verification": "Official",
+      "legal_status": "not_verified",
+      "categories": [
+        "FREE"
+      ],
+      "views": [
+        "free",
+        "developer"
+      ],
+      "setup_cost_usd": 0,
+      "recurring_cost_usd": 0,
+      "effort_minutes_max": null,
+      "taiwan": "Unknown",
+      "regions": [],
+      "quota_classification": "HIGH BUT LIMITED",
+      "usable_benefit_usd": null,
+      "benefit_cost_ratio": null,
+      "savings_usd": null,
+      "discovered_at": "2026-12-15T11:07:33+08:00",
+      "verified_at": "2026-12-15T11:07:33+08:00",
+      "announcement_at": "2026-12-11",
+      "review_cadence": "daily",
+      "next_review_at": "2026-12-16T11:07:33+08:00",
+      "access_risk": "Workers Free 超額會停止；Workers Paid 超共用池會計費。概算約 45.8 萬輸入 tokens／日只在整池供此模型使用時成立；台灣與是否綁卡未核。",
+      "eligibility": {
+        "service_availability": "公開文件可讀；未測實際呼叫或取得",
+        "account_eligibility": "依摘要列明的官方條件；沒有登入或申領",
+        "billing_country": "未驗台灣帳戶資格與付款條件",
+        "identity_residency": "未驗；不建議跨區規避",
+        "terms_restrictions": "僅依列明的免費範圍或付費條件；勿自動切換付費",
+        "taiwan_note": "Unknown：未驗證台灣帳戶"
+      },
+      "unknowns": [
+        "台灣帳戶與實際帳務未實測",
+        "個別帳戶與實際使用成效未核"
+      ],
+      "verification_scope": "2026-12-15 本輪重讀官方公開頁面；未登入、註冊、呼叫 API 或付款。",
+      "sources": [
+        {
+          "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+          "scope": "公開官方文件；未登入或呼叫",
+          "evidence": "日共用 10,000 Neurons，UTC 午夜重置；公開需付費資格名單未列 Clef 2；定價表列 21,818 Neurons／百萬輸入。",
+          "accessed_at": "2026-12-15T11:07:33+08:00"
+        },
+        {
+          "url": "https://developers.cloudflare.com/workers-ai/models/clef-2/",
+          "scope": "公開官方文件；未登入或呼叫",
+          "evidence": "官方列 @cf/cloudflare/clef-2 與輸入型態；不當作通用聊天模型。",
+          "accessed_at": "2026-12-15T11:07:33+08:00"
+        }
+      ],
+      "priority_score": 16.3,
+      "priority_tier": "C",
+      "priority_note": "官方來源·需符合條件·免費·台灣未標記·時間未知",
+      "usage_type": null
+    },
+    {
+      "id": "openference-deepseek-1017-free-through-january-2027",
+      "title": "Openference DeepSeek V4.1 Flash 1017：指定免費路由，需既有方案或至少 US$1",
+      "summary": "指定 DeepSeek-V4.1-Flash-1017-Free 至 2027-01-31 UTC 當日結束，台灣 2/1 08:00 前；僅串流，免費請求不扣額度。需訂閱或帳上至少 US$1，不是零門檻。",
+      "record_type": "opportunity",
+      "status": "conditional",
+      "verification": "Official",
+      "legal_status": "not_verified",
+      "categories": [
+        "QUALIFICATION"
+      ],
+      "views": [
+        "developer"
+      ],
+      "setup_cost_usd": 1,
+      "recurring_cost_usd": null,
+      "effort_minutes_max": null,
+      "taiwan": "Unknown",
+      "regions": [],
+      "quota_classification": "HIGH BUT LIMITED",
+      "usable_benefit_usd": null,
+      "benefit_cost_ratio": null,
+      "savings_usd": null,
+      "discovered_at": "2026-12-15T11:07:33+08:00",
+      "verified_at": "2026-12-15T11:07:33+08:00",
+      "announcement_at": null,
+      "review_cadence": "daily",
+      "next_review_at": "2026-12-16T11:07:33+08:00",
+      "access_risk": "限制回 429，到期停止供應這個免費 ID。客戶端若自設付費 fallback 可能收費；未測台灣或個別帳戶。",
+      "eligibility": {
+        "service_availability": "公開文件可讀；未測實際呼叫或取得",
+        "account_eligibility": "依摘要列明的官方條件；沒有登入或申領",
+        "billing_country": "未驗台灣帳戶資格與付款條件",
+        "identity_residency": "未驗；不建議跨區規避",
+        "terms_restrictions": "僅依列明的免費範圍或付費條件；勿自動切換付費",
+        "taiwan_note": "Unknown：未驗證台灣帳戶"
+      },
+      "unknowns": [
+        "台灣帳戶與實際帳務未實測",
+        "個別帳戶與實際使用成效未核"
+      ],
+      "verification_scope": "2026-12-15 本輪重讀官方公開頁面；未登入、註冊、呼叫 API 或付款。",
+      "sources": [
+        {
+          "url": "https://www.openference.com/free-ai-api",
+          "scope": "公開官方文件；未登入或呼叫",
+          "evidence": "官方列 exact ID、UTC 含最後一天、串流、帳上餘額條件、日量／速率／同時請求上限，以及到期撤下。",
+          "accessed_at": "2026-12-15T11:07:33+08:00"
+        }
+      ],
+      "expires_at": "2027-02-01T08:00:00+08:00",
+      "priority_score": 12.3,
+      "priority_tier": "D",
+      "priority_note": "官方來源·需符合條件·設定US$1·台灣未標記·時間未知·有資格門檻",
+      "usage_type": null
+    },
+    {
+      "id": "frank-ai-researcher-free-60-voice-minutes",
+      "title": "Frank AI Researcher Free：每月 60 分鐘訪談，免卡",
+      "summary": "每月 60 分鐘（600 credits），含 225 註冊 credits，不相加。包含 MCP、主題與情緒分析；使用者自備受訪者，不是通用語音 API 額度。",
+      "record_type": "opportunity",
+      "status": "conditional",
+      "verification": "Official",
+      "legal_status": "not_verified",
+      "categories": [
+        "FREE",
+        "EASY-EFFORT"
+      ],
+      "views": [
+        "free"
+      ],
+      "setup_cost_usd": 0,
+      "recurring_cost_usd": 0,
+      "effort_minutes_max": null,
+      "taiwan": "Unknown",
+      "regions": [],
+      "quota_classification": "HIGH BUT LIMITED",
+      "usable_benefit_usd": null,
+      "benefit_cost_ratio": null,
+      "savings_usd": null,
+      "discovered_at": "2026-12-15T11:07:33+08:00",
+      "verified_at": "2026-12-15T11:07:33+08:00",
+      "announcement_at": null,
+      "review_cadence": "daily",
+      "next_review_at": "2026-12-16T11:07:33+08:00",
+      "access_risk": "台灣帳戶、重置時區及繁中品質未核；先用合成材料，在錄音和取得受訪資料前確認同意。",
+      "eligibility": {
+        "service_availability": "公開文件可讀；未測實際呼叫或取得",
+        "account_eligibility": "依摘要列明的官方條件；沒有登入或申領",
+        "billing_country": "未驗台灣帳戶資格與付款條件",
+        "identity_residency": "未驗；不建議跨區規避",
+        "terms_restrictions": "僅依列明的免費範圍或付費條件；勿自動切換付費",
+        "taiwan_note": "Unknown：未驗證台灣帳戶"
+      },
+      "unknowns": [
+        "台灣帳戶與實際帳務未實測",
+        "個別帳戶與實際使用成效未核"
+      ],
+      "verification_scope": "2026-12-15 本輪重讀官方公開頁面；未登入、註冊、呼叫 API 或付款。",
+      "sources": [
+        {
+          "url": "https://www.hifrank.ai/pricing",
+          "scope": "公開官方文件；未登入或呼叫",
+          "evidence": "Free 免卡、每月 600 credits 含 225 註冊 credits；用完停止、無自動超額、Free 不可買額外分鐘。",
+          "accessed_at": "2026-12-15T11:07:33+08:00"
+        }
+      ],
+      "priority_score": 17.8,
+      "priority_tier": "B",
+      "priority_note": "官方來源·需符合條件·免費·台灣未標記·時間未知",
+      "usage_type": null
     }
   ],
-  "latest_research_at": "2026-12-14T23:07:05+08:00",
+  "latest_research_at": "2026-12-15T11:07:33+08:00",
   "last_research_run": {
-    "started_at": "2026-12-14T11:58:00+08:00",
-    "completed_at": "2026-12-14T23:07:05+08:00",
+    "started_at": "2026-12-15T11:00:00+08:00",
+    "completed_at": "2026-12-15T11:07:33+08:00",
     "reviewed_ids": [
-      "wda-photography-association-ai-brand-workflow-173101"
+      "groq-free",
+      "nstc-science-vanguard-research-program-116",
+      "tw-jcmit-medical-ai-conference-2026",
+      "tw-itri-predictive-operations-ai-2326100087"
     ],
     "new_ids": [
-      "pirouter-gpt-series-free-december-2026",
-      "openui-gateway-free-three-thousand-calls",
-      "perceptlayer-signup-100-service-credits",
-      "openrouter-recursive-flint-v11-free",
-      "packet-token-factory-free-preview-transitions",
-      "vaaya-free-llm-200k-daily"
+      "cloudflare-workers-ai-clef-2-shared-neurons",
+      "openference-deepseek-1017-free-through-january-2027",
+      "frank-ai-researcher-free-60-voice-minutes"
     ],
     "attempted_failed_ids": [],
-    "unreviewed_existing_count": 1327
+    "unreviewed_existing_count": 1330
   },
-  "generated_at": "2026-12-14T23:07:05+08:00",
+  "generated_at": "2026-12-15T11:07:33+08:00",
   "reviewed_ids": [
-    "wda-photography-association-ai-brand-workflow-173101"
+    "groq-free",
+    "nstc-science-vanguard-research-program-116",
+    "tw-jcmit-medical-ai-conference-2026",
+    "tw-itri-predictive-operations-ai-2326100087"
   ],
   "attempted_failed_ids": [],
   "new_ids": [
-    "pirouter-gpt-series-free-december-2026",
-    "openui-gateway-free-three-thousand-calls",
-    "perceptlayer-signup-100-service-credits",
-    "openrouter-recursive-flint-v11-free",
-    "packet-token-factory-free-preview-transitions",
-    "vaaya-free-llm-200k-daily"
+    "cloudflare-workers-ai-clef-2-shared-neurons",
+    "openference-deepseek-1017-free-through-january-2027",
+    "frank-ai-researcher-free-60-voice-minutes"
   ]
 }
