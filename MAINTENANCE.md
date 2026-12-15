@@ -13001,3 +13001,8 @@ R=5 均有實質變更；全筆、僅維護日期、整筆追查失敗、新增�
 **基準與口徑：**起始 main／HEAD／remote main `5e5b5bee42fbb547d8443d4375cb0e28cbb42d44`，無開放 PR，取得維護鎖，保留未追蹤使用者檔。腳本索引 N=1,327（機會 1,106／政策 50／線索 171）、歷史 3,412；全庫複核日到期 601、高風險 149、交集 144；風險為 daily、兩種不限量或兩類官方衝突狀態聯集，含歷史。queue 僅可行動 1,120、逾期 512、七日內截止 16。既有 ID 去重局部研究 5（含探索兩個既有 ID）、實質改卡 1、未改卡 4、僅日期 0；整筆 R=0、新增 A=0、U=N−R=1,327（含局部）、整筆失敗 attempted=0、歷史新增 0。README 首段及 last_research_run 沿用既有整筆批次。主模型 openai-codex/gpt-6.1-terra；三名 omp scout 唯讀完成，模型 litellm/deepseek-flash-gmi:medium；來源日期以主編實讀為準。
 
 **下輪優先：**① `wistron-compute-donation-third-cohort-2027h1`：非教授及收件未核；已查主辦及登入牆，12/13 23:59 後查 https://garageplus.asia/wistronpower 延期與問 wen@epoch.org.tw。② `google-cloud-startups`：缺台灣公司資格、自架模型算力 SKU 和個案帳單；已查福利、AI 及合約，向 https://cloud.google.com/contact 指明 SKU、帳戶及入帳日，方案或答覆更新時查。③ `moa-agri-ai-module-diffusion-116`：缺登錄中是否可後補公文，已查公告手冊，12/15 前問 02-2312-4007。④ `azure-nonprofit-annual-two-k`：缺台灣個案及第三方模型逐 SKU 抵用；研究員已查 FAQ，沿 https://www.microsoft.com/en-us/nonprofits/faq 及官方支援在條款或答覆更新時追。⑤ `aws-nonprofit-techsoup-budget-tiers`：缺 Bedrock 指定模型抵用與當年度收件；研究員已查 https://www.techsouptaiwan.org/node/7472，向科技濃湯及 AWS 核指定 SKU。有效限時每日追、穩定案月輪替、已結束案待新訊號；來源受阻依原因較早追。
+
+
+## 2026-12-15 11:00–11:07 Asia/Taipei｜Groq Free 與三筆公開條款
+
+起始 N=1,334；R=4，A=3，attempted=0，U=1,330。新收 Cloudflare Clef 2 共用池、Openference 指定路由、Frank Free；Groq Free 公開規格更正，並核國科會延長、JCMIT 已過期限及工研院截止日期衝突，皆留政策歷史。均係公開官方文件，未驗台灣帳戶或實際用量。LightCanvas 官方直頁本次未讀通，暫不收，非已下架；Tencent 個別模型與共用口徑仍不一致。下一輪優先複核 `openference-deepseek-1017-free-through-january-2027` 的同一官方免費路由，以及 `groq-free` 文件是否另列生效時刻。
