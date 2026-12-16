@@ -13018,3 +13018,10 @@ R=5 均有實質變更；全筆、僅維護日期、整筆追查失敗、新增�
 起始 N=1,340；R=3，A=2，attempted=0，U=1,337。新增標準 Arrow 2.5 SVG 預覽（12/18）及 Fireworks 指定兩款免費訓練（2027-01-07，不含推論部署）。Telos 價格衝突不收，Moondream／Packet 已有。台灣資格、實際額度與切換後價格仍待驗。下輪優先看 Arrow 到期及 Telos 價格差，未呼叫端點。
 
 本輪另核 QNX 及新竹公民科技工作坊原公告收件已過；Packet 活動僅可靠證實官方日期 12/16，修正先前推算的確切時間，不能保證任一時刻仍免費。
+
+
+## 2026-12-16 23:00 台灣發布批次｜R=5、A=1、U=1,337、attempted=0
+
+- 新增 PiRouter 第三方 GPT-6.3 Astra／6.2 Sol 動態免費路由；舊 6.2 活動不混列。
+- Packet 已結束；精確切點未以當前公告確證。Junie Lite 現為 Luna，常設文件與 12/31 行銷腳註有差異；Viktor、桃園課程原截止已過，桃園未核補報。
+- 下一輪追 `pirouter-gpt-6-3-astra-free-shared-pool` 的容量及 `jetbrains-junie-lite-free-model-tier` 的日期條款；未登入或發 API 請求。
