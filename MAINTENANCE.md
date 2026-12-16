@@ -13011,3 +13011,10 @@ R=5 均有實質變更；全筆、僅維護日期、整筆追查失敗、新增�
 ## 2026-12-15 23:00 Asia/Taipei｜AI 福利晚批
 
 起始 N=1,337；R=3，A=3，attempted=0，U=1,334。新增 Telnyx Pretrial、Keenable 一般搜尋方案、Oya agent 試用；Archil 作品提交、農業部計畫與淡江工作坊原報名期限已過。台灣帳戶未實測。Keenable 一般方案和既有新創／學術方案分開。Voicegain US$50、Junie Lite 皆已收錄；未重複列。Archil 僅標提交截止，不推斷已領額消失或確認新帳戶可領。
+
+
+## 2026-12-16 11:00 Asia/Taipei｜AI 福利上午批
+
+起始 N=1,340；R=3，A=2，attempted=0，U=1,337。新增標準 Arrow 2.5 SVG 預覽（12/18）及 Fireworks 指定兩款免費訓練（2027-01-07，不含推論部署）。Telos 價格衝突不收，Moondream／Packet 已有。台灣資格、實際額度與切換後價格仍待驗。下輪優先看 Arrow 到期及 Telos 價格差，未呼叫端點。
+
+本輪另核 QNX 及新竹公民科技工作坊原公告收件已過；Packet 活動僅可靠證實官方日期 12/16，修正先前推算的確切時間，不能保證任一時刻仍免費。
