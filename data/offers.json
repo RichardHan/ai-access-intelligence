@@ -1,8 +1,67 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-16T11:08:14+08:00",
-  "scope": "2026-12-16 11:00–2026-12-16 11:08 Asia/Taipei：局部複核 3 筆，新增 2 筆，整筆追查失敗 0 筆，其餘 1,337 筆既有紀錄未完成本批複核；台灣帳戶未實測。",
+  "updated_at": "2026-12-16T23:01:00+08:00",
+  "scope": "2026-12-16 23:00–2026-12-16 23:01 Asia/Taipei：局部複核 5 筆，新增 1 筆，整筆追查失敗 0 筆，其餘 1,337 筆既有紀錄未完成本批複核；台灣帳戶未實測。",
   "offers": [
+    {
+      "id": "pirouter-gpt-6-3-astra-free-shared-pool",
+      "title": "PiRouter：GPT-6.3 Astra 免費 API（另列 GPT-6.2 Sol 免費路由）",
+      "summary": "供應商活動頁列 gpt-6.3-astra:free（openai/gpt-6.3-astra-free）及 gpt-6.2-sol:free，共用動態免費供應。免卡、US$0 餘額可用，台灣 00:00 恢復，未公告固定上限或到期；不等於永遠、無限或官方 OpenAI API 額度。",
+      "record_type": "opportunity",
+      "status": "conditional",
+      "verification": "Official",
+      "legal_status": "not_verified",
+      "categories": [
+        "FREE",
+        "EASY-EFFORT"
+      ],
+      "views": [
+        "free",
+        "developer"
+      ],
+      "setup_cost_usd": 0,
+      "recurring_cost_usd": 0,
+      "effort_minutes_max": null,
+      "taiwan": "Unknown",
+      "regions": [],
+      "quota_classification": "HIGH BUT LIMITED",
+      "usable_benefit_usd": null,
+      "benefit_cost_ratio": null,
+      "savings_usd": null,
+      "discovered_at": "2026-12-16T23:01:00+08:00",
+      "verified_at": "2026-12-16T23:01:00+08:00",
+      "announcement_at": null,
+      "review_cadence": "daily",
+      "next_review_at": "2026-12-17T23:01:00+08:00",
+      "access_risk": "供應商稱額滿或暫停不靜默回退付費。不要配付費 fallback，也不送公司或敏感內容；未測上游、延遲、台灣註冊或實扣。",
+      "eligibility": {
+        "service_availability": "官方頁可讀；未測申領、容量或入帳",
+        "account_eligibility": "依官方條件；未登入測試",
+        "billing_country": "台灣帳戶付款與資格未驗",
+        "identity_residency": "未驗，不使用 VPN 規避限制",
+        "terms_restrictions": "費用與配額依指定服務和活動；不使用付費備援",
+        "taiwan_note": "Unknown：無台灣帳戶實測"
+      },
+      "unknowns": [
+        "台灣註冊與實際帳戶資格",
+        "免費池量、獨立 RPM 與上游路由",
+        "零留存及不轉扣為供應商宣稱，未獨立驗證"
+      ],
+      "verification_scope": "2026-12-16 台灣晚間批次查公開官方頁，只核產品條款；未登入、未呼叫 API、未驗台灣帳戶或帳單。",
+      "sources": [
+        {
+          "url": "https://pirouter.ai/zh/events/astra",
+          "scope": "供應商活動條款、免費模型 ID 與重置",
+          "evidence": "明列免卡零餘額、共享池在香港與台灣每日 00:00 重置、沒有靜默改扣款；付費折扣另列。",
+          "accessed_at": "2026-12-16T23:01:00+08:00"
+        }
+      ],
+      "expires_at": null,
+      "priority_score": 17.8,
+      "priority_tier": "B",
+      "priority_note": "官方來源·需符合條件·免費·台灣未標記·時間未知",
+      "usage_type": "Third-party free routing; dynamic shared pool"
+    },
     {
       "id": "vercel-quiverai-arrow-2-5-svg-preview-free-dec18",
       "title": "Vercel AI Gateway：Arrow 2.5 SVG 預覽指定路由免費",
@@ -79689,7 +79748,7 @@
     {
       "id": "jetbrains-junie-lite-free-model-tier",
       "title": "JetBrains Junie Lite：免費基準模型層，非試用、免綁卡，台灣列允許地區",
-      "summary": "官方文件（2026-11-06版）稱 Junie Lite 為 JetBrains 編碼代理 Junie 的免費基準模型層，非試用、不到期、不倒數；現由 Qwen 3.6 27B 供應，官方保留隨時換模型。任何 JetBrains 帳號（含免費帳號、AI Pro／AI Ultimate）首次請求即自動開通，免另註冊、免綁卡。官方不公布額度，只稱正常用量「近乎無上限」；模型自身容量見頂時請求直接停止、不降級備援。JetBrains AI 服務地區頁將台灣列入允許地區。額度無數字，不能視為無限。2026-11-16 重讀官方文件（頁尾 13 November 2026）：Junie Lite 不提供於 JetBrains AI Assistant，僅 JetBrains Air 與 Junie CLI；推論僅在 JetBrains 基礎設施，程式碼不用於訓練底層模型。",
+      "summary": "12/15 官方文件明示 Junie Lite 免費基準層現在使用 GPT-6 Luna（可能更換）。有效 JetBrains 帳號首次請求啟用，免另外註冊及綁卡；限 JetBrains Air IDE／Junie CLI 帳號登入，不含 API-key、Central CLI、AI Seats 或 AI Assistant。沒有公布額度；達模型容量時停止，不退到其他模型。",
       "record_type": "opportunity",
       "status": "active",
       "verification": "Official",
@@ -79716,9 +79775,9 @@
       "regions": [
         "Taiwan"
       ],
-      "usable_duration": "非試用、不到期；官方未公布額度與重置週期。",
+      "usable_duration": "文件寫常設、非試用；Junie 主頁優惠腳註寫至 12/31，兩者文字不一致，1/1 起可用性待複核。",
       "cost_note": "免費 JetBrains 帳號即可用，官方稱不需信用卡；AI Pro／AI Ultimate 為另購付費授權，Junie Lite 本身不列價格。",
-      "access_risk": "官方不公布額度，容量見頂後請求停止且無降級備援；底層模型可能更換，不應綁定模型名。是否另消耗 JetBrains AI Free 的3 credits／30天額度，文件未說明。",
+      "access_risk": "不要把 Junie Lite 視為可自由呼叫的 Luna API、保證固定模型或實際不限量；Air 的雲端執行另有授權要求。",
       "eligibility": {
         "service_availability": "台灣列入 JetBrains AI 服務地區允許清單；Junie Lite 文件本身未另列地區。",
         "account_eligibility": "任何 JetBrains 帳號（免費帳號、AI Pro／AI Ultimate）首次請求即自動開通，無須另行申請或審核。",
@@ -79728,27 +79787,32 @@
         "taiwan_note": "官方服務地區清單含 Taiwan，台灣使用者屬允許地區；仍需 JetBrains 帳號。"
       },
       "unknowns": [
-        "是否佔用 JetBrains AI Free 的3 credits／30天額度",
-        "實際容量上限與尖峰時段行為",
-        "服務地區頁僅列「JetBrains AI 服務」，對 Junie Lite 的逐字涵蓋關係未明寫",
-        "適用法律與監管未核"
+        "官方文件常設與首頁 12/31 優惠腳註適用範圍未釐清",
+        "實際容量上限、重置與台灣帳戶未實測",
+        "JetBrains 一般允許地區頁未逐項列 Junie Lite"
       ],
-      "verification_scope": "2026-11-16 13:16–13:24（Asia/Taipei）重讀 Junie Lite 官方文件（頁尾 13 November 2026）與 JetBrains AI 服務地區頁（皆 HTTP 200）：確認免費基準層、非試用、免綁卡、不公布額度；新增「不提供於 AI Assistant、僅 Air 與 CLI」與「推論只在 JetBrains 基礎設施」；台灣仍在允許地區。未登入、未發請求。",
-      "verified_at": "2026-11-16T13:23:58+08:00",
-      "next_review_at": "2026-12-16T13:23:58+08:00",
+      "verification_scope": "2026-12-16 台灣晚間批次查公開官方頁，只核產品條款；未登入、未呼叫 API、未驗台灣帳戶或帳單。",
+      "verified_at": "2026-12-16T23:01:00+08:00",
+      "next_review_at": "2026-12-17T23:01:00+08:00",
       "review_cadence": "monthly",
       "sources": [
         {
           "url": "https://junie.jetbrains.com/docs/junie-lite.html",
-          "scope": "免費層定義、帳號適用、額度政策、模型與資料處理",
-          "evidence": "2026-11-16 重讀（HTTP 200）：「Junie Lite is a free baseline model tier for Junie … It is not a trial, not a limited-time sample, and it does not expire or count down.」「It is available in JetBrains Air in your IDE and in Junie CLI. Junie Lite is not available inside JetBrains AI Assistant.」「Inference for Junie Lite runs exclusively on JetBrains infrastructure … your code is not used to train the underlying model.」；頁尾日期 13 November 2026。",
-          "accessed_at": "2026-11-16T13:16:19+08:00"
+          "scope": "官方帳號、模型與容量細則",
+          "evidence": "12/15 文件：目前為 GPT-6 Luna，可更換；免費常設，IDE Air 與帳號登入 CLI，達容量即停。",
+          "accessed_at": "2026-12-16T23:01:00+08:00"
         },
         {
           "url": "https://www.jetbrains.com/legal/docs/terms/jetbrains-ai/service-territory/",
           "scope": "JetBrains AI 服務允許地區與台灣",
           "evidence": "2026-11-08實讀：服務僅允許於所列地區使用，清單含 Taiwan（與 Sweden、Switzerland、Thailand 等並列）。",
           "accessed_at": "2026-11-16T13:23:58+08:00"
+        },
+        {
+          "url": "https://junie.jetbrains.com/",
+          "scope": "官方行銷頁活動腳註",
+          "evidence": "主頁免費描述旁仍寫優惠至 12/31；不據此宣稱文件定義已作廢。",
+          "accessed_at": "2026-12-16T23:01:00+08:00"
         }
       ],
       "priority_score": 24.5,
@@ -110967,10 +111031,10 @@
     },
     {
       "id": "viktor-build-with-viktor-challenge-2026",
-      "title": "Build with Viktor 評測競賽｜每位得主可選 US$5,000 或 US$7,500 點數",
-      "summary": "以 Viktor 與原用工具完成同一目標，公開比較並送件；帳號滿一年、送件須有 2,000 次自然瀏覽。台灣工作區不符參賽資格，即使表單有「Somewhere else」。免費參賽不等於 Viktor Code 不限量；一般 Starter 另有點數及驗卡條件。台北時間 12/16 15:59 截件；同日 19:00 起讀公開瀏覽數排名。",
+      "title": "Build with Viktor 評測競賽｜每位得主可選 US$5,000 或 US$7,500 點數（原公告已截止）",
+      "summary": "以 Viktor 與原用工具完成同一目標，公開比較並送件；帳號滿一年、送件須有 2,000 次自然瀏覽。台灣工作區不符參賽資格，即使表單有「Somewhere else」。免費參賽不等於 Viktor Code 不限量；一般 Starter 另有點數及驗卡條件。台北時間 12/16 15:59 截件；同日 19:00 起讀公開瀏覽數排名。 官方條款仍列台灣 12/16 15:59 截件，時間已過；頁面按鈕仍可見不等於可送。",
       "record_type": "opportunity",
-      "status": "conditional",
+      "status": "applications_closed",
       "verification": "Official",
       "legal_status": "not_verified",
       "categories": [
@@ -111005,14 +111069,14 @@
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "valuation_scenario": null,
-      "verified_at": "2026-12-02T11:13:40+08:00",
+      "verified_at": "2026-12-16T23:01:00+08:00",
       "discovered_at": "2026-11-25T10:11:01+08:00",
       "announcement_at": "2026-11-24",
       "deadline_at": "2026-12-16T15:59:00+08:00",
-      "review_cadence": "daily",
-      "next_review_at": "2026-12-03T09:00:00+08:00",
+      "review_cadence": "on_new_signal",
+      "next_review_at": null,
       "usable_duration": "11/24 公布開放，12/15 23:59 美國太平洋時間截止。12/16 12:00 阿姆斯特丹時間起讀取公開瀏覽數（台北 19:00）；預定 12/18 公布得主。",
-      "verification_scope": "2026-12-02 台北時間局部複核：參賽條款、公開表單、排名讀值時點和一般 Free／Starter 帳務；未送件、未核個別工作區、驗卡及獎項核發。",
+      "verification_scope": "2026-12-16 晚間重讀主辦原始條款的截止時間；未送件、未檢查個人資格或得獎。",
       "eligibility": {
         "service_availability": "參賽使用 Viktor 與自己目前使用的程式工具，公開在 X 或 YouTube 發布評測後以主辦表單送件。",
         "account_eligibility": "須年滿 18 歲或達當地較高成年年齡，送件時帳號至少滿一年，作品已取得 2,000 次自然瀏覽。",
@@ -111049,11 +111113,17 @@
           "scope": "一般 Starter 耗盡先暫停",
           "evidence": "「The amount depends on how the workspace signed up.」及「When starter credits run out, Viktor pauses until you choose a plan.」",
           "accessed_time_range": "2026-12-02T11:11:05+08:00/2026-12-02T11:13:40+08:00"
+        },
+        {
+          "url": "https://viktor.com/challenge",
+          "scope": "晚間限定查時程",
+          "evidence": "條款仍列 12/15 23:59 Pacific 為交件截止；按鈕仍顯示，實際未操作。",
+          "accessed_at": "2026-12-16T23:01:00+08:00"
         }
       ],
       "priority_tier": "D",
-      "priority_score": 8.6,
-      "priority_note": "官方來源·需符合條件·免費·台灣No·時間未知·區域限定·有資格門檻"
+      "priority_score": 5.9,
+      "priority_note": "官方來源·新申請已截止·免費·台灣No·時間未知·區域限定·有資格門檻"
     },
     {
       "id": "niea-genai-ml-soc-blue-team-workshop-2026-12-18",
@@ -113220,9 +113290,9 @@
     },
     {
       "id": "taoyuan-unemployed-ai-office-erp-2026",
-      "title": "桃園失業者職訓第三梯｜AI 文書應用與 ERP 實務班",
-      "summary": "桃園第三梯 AI 文書與 ERP 班在中壢，2026/12/24 至 2027/2/26、296 小時、招生 30 人。失業不等於免費：一般身分自付 NT$6,785；符合免繳身分、備證且審查通過才全額補助。台灣就業通班號 167401 列 12/16 19:00 截止；先洽開班單位 03-4255979 確認收件、證件與甄試。",
-      "status": "application_based",
+      "title": "桃園失業者職訓第三梯｜AI 文書應用與 ERP 實務班（原期限已過、未核續收）",
+      "summary": "桃園第三梯 AI 文書與 ERP 班在中壢，2026/12/24 至 2027/2/26、296 小時、招生 30 人。失業不等於免費：一般身分自付 NT$6,785；符合免繳身分、備證且審查通過才全額補助。台灣就業通班號 167401 列 12/16 19:00 截止；先洽開班單位 03-4255979 確認收件、證件與甄試。 12/16 19:00 原公告時刻已過，晚間未核能補報或延長，不視為開放。",
+      "status": "expired_unverified",
       "record_type": "opportunity",
       "verification": "Official",
       "legal_status": "not_verified",
@@ -113253,9 +113323,9 @@
       "announcement_at": "2026-11-24",
       "discovered_at": "2026-11-29T06:10:02+08:00",
       "deadline_at": "2026-12-16T19:00:00+08:00",
-      "review_cadence": "daily",
-      "next_review_at": "2026-12-03T18:00:00+08:00",
-      "verification_scope": "2026-12-02 台北時間局部複核：市府班級與開班表、通則的文件和收退費、職前訓練網同班索引與截止鐘點。班級詳情曾導到錯誤頁，未核線上送件、甄試安排、即時空位或個人資格。",
+      "review_cadence": "on_new_signal",
+      "next_review_at": null,
+      "verification_scope": "2026-12-16 保留原期，晚間只檢查是否有新延長或續收證據，未能確認；課程是否舉辦不因此否定。",
       "eligibility": {
         "service_availability": "桃園市政府就業職訓服務處辦理，社團法人台灣創造活動發展協會開班。",
         "account_eligibility": "市府 FAQ 列年滿 15 歲、具工作意願且工作技能不足的失／待業民眾。免繳者須符合指定身分，備齊該身分證明向訓練單位申請審查。",
@@ -113268,7 +113338,7 @@
         "實際收件、剩餘名額與個人免繳核定",
         "班號 167401 詳頁出錯；本班甄試時間、線上送件流程及個別身分證明待向開班單位確認"
       ],
-      "verified_at": "2026-12-02T18:08:28+08:00",
+      "verified_at": "2026-12-16T23:01:00+08:00",
       "sources": [
         {
           "url": "https://its.taiwanjobs.gov.tw/Course/JobType?q=010202",
@@ -113311,11 +113381,17 @@
           "scope": "2026/11/23 市府開班表及補助條件",
           "evidence": "本班一般學員自行負擔 NT$6,785。非特定身分學員負擔 20% 學費，特定身分經審查符合者政府全額補助。",
           "accessed_at": "2026-11-29T06:10:02+08:00"
+        },
+        {
+          "url": "https://jobmap.tycg.gov.tw/job-course-info.aspx?id=35076&openExternalBrowser=1",
+          "scope": "晚間追查原班次與延長線索",
+          "evidence": "原截止 12/16 19:00 已過；公開頁未能確認延長或補報，沒有嘗試報名。",
+          "accessed_at": "2026-12-16T23:01:00+08:00"
         }
       ],
-      "priority_score": 16.8,
-      "priority_tier": "S",
-      "priority_note": "官方來源·申請審核制·費用未知·台灣Yes·時間未知·有資格門檻"
+      "priority_score": 14.1,
+      "priority_tier": "D",
+      "priority_note": "官方來源·疑似過期・待確認·費用未知·台灣Yes·時間未知·有資格門檻"
     },
     {
       "id": "lccnet-december-ai-workshops-2026",
@@ -115547,8 +115623,8 @@
     },
     {
       "id": "pirouter-gpt-series-free-december-2026",
-      "title": "PiRouter：GPT-6.2 Astra／Sol 活動免卡，公告 12/16 23:59 台灣結束",
-      "summary": "官方活動頁與更新後文章均列兩款限定 :free 別名，200 RPM 每模型全站共享、每日 00:00 台灣重置、零餘額可使用。較早文件曾列不同截止與超額計費；不把本次公告當成活動後仍免費。",
+      "title": "PiRouter：歷史 GPT-6.2 Astra／Sol 共同免費活動，公告至 12/16 23:59 台灣",
+      "summary": "舊活動公告為兩個 6.2 別名與各模型全站共享 200 RPM，台灣 12/16 23:59 結束。12/16 更新的活動頁改列 6.3 Astra 和 6.2 Sol，Sol 的新動態共享池不繼承舊上限或 cutoff，6.2 Astra 未再於現行雙路由列出。",
       "record_type": "opportunity",
       "status": "conditional",
       "verification": "Official",
@@ -115572,11 +115648,11 @@
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "discovered_at": "2026-12-14T23:05:38+08:00",
-      "verified_at": "2026-12-14T23:05:38+08:00",
+      "verified_at": "2026-12-16T23:01:00+08:00",
       "announcement_at": null,
       "review_cadence": "daily",
-      "next_review_at": "2026-12-15T17:05:38+08:00",
-      "access_risk": "只用 gpt-6.2-astra:free 或 gpt-6.2-sol:free，零餘額；額滿或到期停止。勿設付費備援。",
+      "next_review_at": "2026-12-16T23:55:00+08:00",
+      "access_risk": "本筆保留先前活動歷史；Sol 後續共享供應依新版活動頁，不延伸為 6.2 Astra 仍免費，亦不主張實際退場時間已驗。",
       "eligibility": {
         "service_availability": "官方頁可讀；未測申領、容量或入帳",
         "account_eligibility": "依官方條件；未登入測試",
@@ -115589,7 +115665,7 @@
         "台灣帳戶資格及實際用量",
         "無個別帳戶結算實證"
       ],
-      "verification_scope": "2026-12-14 公開官方文件複核；各筆保留原查閱時間，未以帳號、API key 或付費路徑測試。",
+      "verification_scope": "2026-12-16 台灣晚間批次查公開官方頁，只核產品條款；未登入、未呼叫 API、未驗台灣帳戶或帳單。",
       "sources": [
         {
           "url": "https://pirouter.ai/events/astra",
@@ -115602,6 +115678,12 @@
           "scope": "更新版文章",
           "evidence": "12/14 更新與活動頁同列 12/16 23:59 HKT、200 RPM 及兩個模型；未操作任何帳戶。",
           "accessed_at": "2026-12-14T23:05:38+08:00"
+        },
+        {
+          "url": "https://pirouter.ai/zh/events/astra",
+          "scope": "新版官方活動，與 6.2 歷史條款分開",
+          "evidence": "現行頁列 6.3 Astra 和 6.2 Sol，不再列 6.2 Astra；沒有公告新池固定 200 RPM。",
+          "accessed_at": "2026-12-16T23:01:00+08:00"
         }
       ],
       "expires_at": "2026-12-16T23:59:59+08:00",
@@ -115783,10 +115865,10 @@
     },
     {
       "id": "packet-token-factory-free-preview-transitions",
-      "title": "Packet Token Factory：12/16 08:00 台灣起，API／Playground 開始扣錢包",
-      "summary": "官頁只列 12/16，未寫時間和時區；可能已切換計費，呼叫前先看帳務。 兩個入口在 2026-12-16 08:00 台灣（00:00 UTC）以前的用量不扣款；之後依 token 從共用可用錢包扣款。GPU pod 用量保護不罩這個 API。",
+      "title": "Packet Token Factory：12/16 免費期已結束，按 token 從錢包扣款",
+      "summary": "Packet 公開活動頁已確認免費期於 12/16 結束；API 與 Playground 現按每百萬 tokens 用量從 Packet 餘額扣款。先前文件索引列 00:00 UTC／台灣 08:00，但新版公告只給日期，精確切點未復驗。",
       "record_type": "opportunity",
-      "status": "conditional",
+      "status": "expired",
       "verification": "Official",
       "legal_status": "not_verified",
       "categories": [
@@ -115806,11 +115888,11 @@
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "discovered_at": "2026-12-14T16:02:00+08:00",
-      "verified_at": "2026-12-16T11:08:14+08:00",
+      "verified_at": "2026-12-16T23:01:00+08:00",
       "announcement_at": null,
-      "review_cadence": "daily",
-      "next_review_at": "2026-12-16T22:00:00+08:00",
-      "access_risk": "限免期間未核硬上限，亦不保證有容量。只依明確截止管理，避免讓 funded fallback 在期限後啟用。",
+      "review_cadence": "on_new_signal",
+      "next_review_at": null,
+      "access_risk": "從免費備援移除；公告為供應商計價政策，不是個別帳單。GPU Pod 的預算控制不能當成這個 API 的保護。",
       "eligibility": {
         "service_availability": "官方頁可讀；未測申領、容量或入帳",
         "account_eligibility": "依官方條件；未登入測試",
@@ -115823,7 +115905,7 @@
         "台灣帳戶資格及實際用量",
         "無個別帳戶結算實證"
       ],
-      "verification_scope": "2026-12-16 本輪核官方期限；未登入、申報、呼叫或付款。",
+      "verification_scope": "2026-12-16 台灣晚間批次查公開官方頁，只核產品條款；未登入、未呼叫 API、未驗台灣帳戶或帳單。",
       "sources": [
         {
           "url": "https://dash.packet.ai/docs/token-factory-billing",
@@ -115833,15 +115915,15 @@
         },
         {
           "url": "https://packet.ai/token-factory-free",
-          "scope": "公開主辦／供應商官方頁",
-          "evidence": "Packet 官方活動頁只寫至 12/16，未列時區及收費切點；頁面倒數不作可靠時刻。",
-          "accessed_at": "2026-12-16T11:08:14+08:00"
+          "scope": "Packet 最新公開活動公告",
+          "evidence": "免費期已於 12/16 結束，開始依用量從餘額扣款；未給精確時刻。",
+          "accessed_at": "2026-12-16T23:01:00+08:00"
         }
       ],
       "expires_at": "2026-12-16",
-      "priority_score": 14.6,
-      "priority_tier": "C",
-      "priority_note": "官方來源·需符合條件·零設定費·台灣未標記·時間未知",
+      "priority_score": 11.9,
+      "priority_tier": "D",
+      "priority_note": "官方來源·優惠已到期·零設定費·台灣未標記·時間未知",
       "usage_type": null
     },
     {
@@ -116077,31 +116159,33 @@
       "usage_type": null
     }
   ],
-  "latest_research_at": "2026-12-16T11:08:14+08:00",
+  "latest_research_at": "2026-12-16T23:01:00+08:00",
   "last_research_run": {
-    "started_at": "2026-12-16T11:00:00+08:00",
-    "completed_at": "2026-12-16T11:08:14+08:00",
+    "started_at": "2026-12-16T23:00:00+08:00",
+    "completed_at": "2026-12-16T23:01:00+08:00",
     "reviewed_ids": [
-      "qnx-global-hackathon-2026",
-      "tw-moda-civic-tech-vibe-coding-hsinchu-20270106",
-      "packet-token-factory-free-preview-transitions"
+      "packet-token-factory-free-preview-transitions",
+      "pirouter-gpt-series-free-december-2026",
+      "jetbrains-junie-lite-free-model-tier",
+      "viktor-build-with-viktor-challenge-2026",
+      "taoyuan-unemployed-ai-office-erp-2026"
     ],
     "new_ids": [
-      "vercel-quiverai-arrow-2-5-svg-preview-free-dec18",
-      "fireworks-inkling2-small-glm53-flash-free-serverless-training-2027-01-07"
+      "pirouter-gpt-6-3-astra-free-shared-pool"
     ],
     "attempted_failed_ids": [],
     "unreviewed_existing_count": 1337
   },
-  "generated_at": "2026-12-16T11:08:14+08:00",
+  "generated_at": "2026-12-16T23:01:00+08:00",
   "reviewed_ids": [
-    "qnx-global-hackathon-2026",
-    "tw-moda-civic-tech-vibe-coding-hsinchu-20270106",
-    "packet-token-factory-free-preview-transitions"
+    "packet-token-factory-free-preview-transitions",
+    "pirouter-gpt-series-free-december-2026",
+    "jetbrains-junie-lite-free-model-tier",
+    "viktor-build-with-viktor-challenge-2026",
+    "taoyuan-unemployed-ai-office-erp-2026"
   ],
   "attempted_failed_ids": [],
   "new_ids": [
-    "vercel-quiverai-arrow-2-5-svg-preview-free-dec18",
-    "fireworks-inkling2-small-glm53-flash-free-serverless-training-2027-01-07"
+    "pirouter-gpt-6-3-astra-free-shared-pool"
   ]
 }
