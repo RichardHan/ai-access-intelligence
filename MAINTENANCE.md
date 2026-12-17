@@ -13032,3 +13032,9 @@ R=5 均有實質變更；全筆、僅維護日期、整筆追查失敗、新增�
 起始 N=1,343；R=2、A=4、U=1,341、attempted=0。新增 Gemini Live Duplex 1 免費預覽、Raven 1 免費至 12/31、JEV 1.16 限時定價及 ScaleDown Toolcall 免費單一工具選擇。舊 PiRouter 6.2 共用活動已截止，與新動態池分開。台灣帳戶與實際扣款未測；下一輪先追 Vercel 優惠截止時區及 Duplex 1 專案限制。
 
 華梵班政府課程明細列 12/28（額滿為止），取代舊記 12/16；收件未實測。
+
+
+## 2026-12-17 23:00 Asia/Taipei｜AI 福利晚批
+
+起始 N=1,347；R=2、A=2、U=1,345、attempted=0。新增 OpenRouter Nemotron Decision 8B 免費決策路由及 SubQ 直連限免；不與 Vercel 收費路由混列。ScaleDown Toolcall 補記 Fast 100k；未登入、領取或呼叫。後續查 SubQ 截止、帳戶綁卡及台灣適用；不宣稱已實測。
+台北 Gemini Build Night 原活動時段已過，官方頁仍顯示額滿／候補；非贈額。

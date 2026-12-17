@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-17T11:02:42+08:00",
-  "scope": "2026-12-17 11:00–2026-12-17 11:02 Asia/Taipei：局部複核 2 筆，新增 4 筆，整筆追查失敗 0 筆，其餘 1,341 筆既有紀錄未完成本批複核；台灣帳戶未實測。",
+  "updated_at": "2026-12-17T23:02:53+08:00",
+  "scope": "2026-12-17 23:00–2026-12-17 23:02 Asia/Taipei：局部複核 2 筆，新增 2 筆，整筆追查失敗 0 筆，其餘 1,345 筆既有紀錄未完成本批複核；台灣帳戶未實測。",
   "offers": [
     {
       "id": "pirouter-gpt-6-3-astra-free-shared-pool",
@@ -106571,7 +106571,7 @@
     {
       "id": "ai-collective-taiwan-gemini-build-night-2026",
       "record_type": "opportunity",
-      "status": "application_based",
+      "status": "expired",
       "verification": "Official",
       "legal_status": "not_verified",
       "taiwan": "Yes",
@@ -106583,16 +106583,16 @@
       "effort_minutes_max": null,
       "announcement_at": null,
       "discovered_at": "2026-11-24T02:07:49+08:00",
-      "verified_at": "2026-12-03T10:07:47+08:00",
-      "review_cadence": "daily",
-      "next_review_at": "2026-12-04T10:00:00+08:00",
-      "verification_scope": "2026-12-03 台北時間局部複核。分別核對主辦報名／入場與 Google 一般 Gemini API 帳務；未核行前通知、個人額度與收件結果。",
+      "verified_at": "2026-12-17T23:02:53+08:00",
+      "review_cadence": "on_new_signal",
+      "next_review_at": null,
+      "verification_scope": "2026-12-17 公開主辦活動頁；原時段已過，未驗個別收件或活動贈額。",
       "sources": [
         {
           "url": "https://luma.com/aic-ta-12-17",
           "scope": "主辦票面、活動時段及實作安排",
-          "evidence": "「Approval Required」「Cost: Free」「Please bring: A charged laptop」；有「A live demo using Google AI Studio and the Gemini API」，未公布活動金鑰或贈額。較早紀錄（11/29）：免費、須審核，預計 40–50 人，12/17 18:30–22:00 台北時間。",
-          "accessed_at": "2026-12-03T10:07:14+08:00",
+          "evidence": "主辦列 12/17 18:30–22:00 台北，登記顯示額滿／候補；時段已過，未見活動額度。",
+          "accessed_at": "2026-12-17T23:02:53+08:00",
           "label": "The AI Collective 主辦活動及報名頁"
         },
         {
@@ -106602,8 +106602,8 @@
           "accessed_at": "2026-12-03T10:07:47+08:00"
         }
       ],
-      "priority_score": 20.8,
-      "priority_tier": "S",
+      "priority_score": 18.1,
+      "priority_tier": "D",
       "title": "台北 Gemini Build Night：12/17 免費實作活動，報名需審核",
       "summary": "The AI Collective Taiwan 於 12/17 18:30–22:00 在台北辦 Gemini 實作之夜，免費入場、須主辦審核並自備筆電，活動約 40–50 人。Google AI Studio／Gemini API 有示範與實作，但主辦未公布活動金鑰或贈額；用自己的專案前先查所選模型與帳務層級。",
       "categories": [
@@ -106622,7 +106622,7 @@
       "recurring_cost_usd": 0,
       "deadline_at": null,
       "usable_duration": "2026/12/17 18:30–22:00 台北時間。公開頁未列報名截止日。",
-      "access_risk": "Luma 顯示申請加入，須經主辦審核，實際收件及剩餘席次待查。確切場地地址依報名流程提供。",
+      "access_risk": "原活動時段 12/17 22:00 已過；活動頁仍顯示額滿／候補，未見延期。",
       "eligibility": {
         "service_availability": "台北現場活動，主辦透過 Luma 開放提出報名請求。",
         "account_eligibility": "歡迎各程度，無需 Gemini 經驗或既有團隊。報名由主辦審核。",
@@ -106635,7 +106635,7 @@
         "報名截止、剩餘席位及個別審核結果",
         "實作帳戶或點數安排"
       ],
-      "priority_note": "官方來源·申請審核制·免費·台灣Yes·時間未知·有資格門檻",
+      "priority_note": "官方來源·優惠已到期·免費·台灣Yes·時間未知·有資格門檻",
       "usage_type": "免費實體 AI 開發實作活動",
       "quota_details": "主辦預計約 40–50 人參加，明示空間有限。精確上限及剩餘席次未公布。",
       "expires_at": "2026-12-17T22:00:00+08:00"
@@ -116342,7 +116342,7 @@
     {
       "id": "openrouter-scaledown-toolcall-free",
       "title": "OpenRouter ScaleDown Toolcall：免費選一個工具",
-      "summary": "免費指定路由只回傳一筆符合 schema 的工具呼叫，不執行工具、不產生文字、不平行選工具。1M 是上下文。",
+      "summary": "標準版上下文 1M；Fast 版 100k，同一受限解碼模型。兩者只產生單筆工具呼叫，不執行工具；未實測延遲。",
       "record_type": "opportunity",
       "status": "conditional",
       "verification": "Official",
@@ -116364,10 +116364,10 @@
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "discovered_at": "2026-12-17T11:02:42+08:00",
-      "verified_at": "2026-12-17T11:02:42+08:00",
+      "verified_at": "2026-12-17T23:02:53+08:00",
       "announcement_at": "2026-12-01",
       "review_cadence": "daily",
-      "next_review_at": "2026-12-18T11:02:42+08:00",
+      "next_review_at": "2026-12-18T23:02:53+08:00",
       "access_risk": "按 OpenRouter 標準免費路由共用上限 20 次／分鐘、50 次／日；付費提高額度不屬免費門檻或建議，台灣及個別路由容量未實測。",
       "eligibility": {
         "service_availability": "公開文件可讀，未驗實際部署或用量",
@@ -116393,41 +116393,172 @@
           "scope": "官方公開頁；未登入或實際呼叫",
           "evidence": "官方列免費變體標準帳戶限速",
           "accessed_at": "2026-12-17T11:02:42+08:00"
+        },
+        {
+          "url": "https://openrouter.ai/scaledown/toolcall-fast:free",
+          "scope": "公開官方文件；未登入或呼叫",
+          "evidence": "Fast 路由為 $0、100k 上下文，非自動執行。",
+          "accessed_at": "2026-12-17T23:02:53+08:00"
         }
       ],
       "priority_score": 16.3,
       "priority_tier": "C",
       "priority_note": "官方來源·需符合條件·免費·台灣未標記·時間未知",
       "usage_type": null
+    },
+    {
+      "id": "openrouter-nemotron-3-5-decision-8b-free",
+      "title": "OpenRouter Nemotron 3.5 Decision 8B 免費路由",
+      "summary": "12/16 新增；只回傳結構化決策機率，不產文字，適合用合成資料比較分類。",
+      "record_type": "opportunity",
+      "status": "conditional",
+      "verification": "Official",
+      "legal_status": "not_verified",
+      "categories": [
+        "FREE"
+      ],
+      "views": [
+        "developer",
+        "free"
+      ],
+      "setup_cost_usd": 0,
+      "recurring_cost_usd": 0,
+      "effort_minutes_max": null,
+      "taiwan": "Unknown",
+      "regions": [],
+      "quota_classification": "HIGH BUT LIMITED",
+      "usable_benefit_usd": null,
+      "benefit_cost_ratio": null,
+      "savings_usd": null,
+      "discovered_at": "2026-12-17T23:02:53+08:00",
+      "verified_at": "2026-12-17T23:02:53+08:00",
+      "announcement_at": "2026-12-16",
+      "review_cadence": "daily",
+      "next_review_at": "2026-12-18T23:02:53+08:00",
+      "access_risk": "免費變體共用 20 次／分鐘、基本 50 次／日，另有供應商限制。NVIDIA 可能記錄使用，不上傳機密或個資。",
+      "eligibility": {
+        "service_availability": "公開文件可讀，未驗實際部署或用量",
+        "account_eligibility": "以供應商文件及帳戶顯示為準",
+        "billing_country": "台灣帳戶付款及資格未實測",
+        "identity_residency": "未核各方案帳戶資格；不跨區規避",
+        "terms_restrictions": "只用上述官方限免路由；勿設付費 fallback。",
+        "taiwan_note": "Unknown：未驗台灣帳戶"
+      },
+      "unknowns": [
+        "台灣帳戶及個別路由容量未測；未公布截止"
+      ],
+      "verification_scope": "2026-12-17 公開官方文件；未登入、申領、呼叫或付款。",
+      "sources": [
+        {
+          "url": "https://openrouter.ai/nvidia/nemotron-3.5-decision-8b:free",
+          "scope": "公開官方文件；未登入或呼叫",
+          "evidence": "NVIDIA 單一供應商、文字輸入、結構化決策；資料記錄與限制。",
+          "accessed_at": "2026-12-17T23:02:53+08:00"
+        },
+        {
+          "url": "https://openrouter.ai/pricing",
+          "scope": "公開官方文件；未登入或呼叫",
+          "evidence": "免費方案共用上限，非無限。",
+          "accessed_at": "2026-12-17T23:02:53+08:00"
+        }
+      ],
+      "priority_score": 16.3,
+      "priority_tier": "C",
+      "priority_note": "官方來源·需符合條件·免費·台灣未標記·時間未知",
+      "usage_type": null
+    },
+    {
+      "id": "subq-direct-savant-snap-holiday-december-2026",
+      "title": "SubQ 直連 Savant／Snap 假期限免",
+      "summary": "Savant 1.4 預覽 4M 上下文；Snap 1.3 為 384k 決策 API。官網未公布限免截止日；不包含其他平台代轉。",
+      "record_type": "opportunity",
+      "status": "conditional",
+      "verification": "Official",
+      "legal_status": "not_verified",
+      "categories": [
+        "FREE"
+      ],
+      "views": [
+        "developer",
+        "free"
+      ],
+      "setup_cost_usd": 0,
+      "recurring_cost_usd": null,
+      "effort_minutes_max": null,
+      "taiwan": "Unknown",
+      "regions": [],
+      "quota_classification": "HIGH BUT LIMITED",
+      "usable_benefit_usd": null,
+      "benefit_cost_ratio": null,
+      "savings_usd": null,
+      "discovered_at": "2026-12-17T23:02:53+08:00",
+      "verified_at": "2026-12-17T23:02:53+08:00",
+      "announcement_at": null,
+      "review_cadence": "daily",
+      "next_review_at": "2026-12-18T23:02:53+08:00",
+      "access_risk": "直連依組織各項限制；預設 Savant 250 RPM、Snap 1,200 RPM，各有獨立池，並受 TPM／併發限制。Savant 原牌價每百萬 input/cached/output US$0.10／0.01／0.50。",
+      "eligibility": {
+        "service_availability": "公開文件可讀，未驗實際部署或用量",
+        "account_eligibility": "以供應商文件及帳戶顯示為準",
+        "billing_country": "台灣帳戶付款及資格未實測",
+        "identity_residency": "未核各方案帳戶資格；不跨區規避",
+        "terms_restrictions": "只用上述官方限免路由；勿設付費 fallback。",
+        "taiwan_note": "Unknown：未驗台灣帳戶"
+      },
+      "unknowns": [
+        "台灣帳戶、個別路由容量及實扣未測；未公布截止",
+        "SubQ 是否需綁卡未核"
+      ],
+      "verification_scope": "2026-12-17 公開官方文件；未登入、申領、呼叫或付款。",
+      "sources": [
+        {
+          "url": "https://subq.ai/pricing",
+          "scope": "公開官方文件；未登入或呼叫",
+          "evidence": "假期限免公告未列截止，與 Vercel 路由價格分開。",
+          "accessed_at": "2026-12-17T23:02:53+08:00"
+        },
+        {
+          "url": "https://docs.subq.ai/using-the-api/models/",
+          "scope": "公開官方文件；未登入或呼叫",
+          "evidence": "直連模型 ID、上下文及費率。",
+          "accessed_at": "2026-12-17T23:02:53+08:00"
+        },
+        {
+          "url": "https://docs.subq.ai/using-the-api/rate-limits",
+          "scope": "公開官方文件；未登入或呼叫",
+          "evidence": "組織級預設 RPM、TPM、併發及獨立池。",
+          "accessed_at": "2026-12-17T23:02:53+08:00"
+        }
+      ],
+      "priority_score": 15.8,
+      "priority_tier": "C",
+      "priority_note": "官方來源·需符合條件·零設定費·台灣未標記·時間未知",
+      "usage_type": null
     }
   ],
-  "latest_research_at": "2026-12-17T11:02:42+08:00",
+  "latest_research_at": "2026-12-17T23:02:53+08:00",
   "last_research_run": {
-    "started_at": "2026-12-17T11:00:00+08:00",
-    "completed_at": "2026-12-17T11:02:42+08:00",
+    "started_at": "2026-12-17T23:00:00+08:00",
+    "completed_at": "2026-12-17T23:02:53+08:00",
     "reviewed_ids": [
-      "pirouter-gpt-series-free-december-2026",
-      "hfu-banqiao-youth-genai-agent-2026-01"
+      "openrouter-scaledown-toolcall-free",
+      "ai-collective-taiwan-gemini-build-night-2026"
     ],
     "new_ids": [
-      "google-gemini-live-duplex-1-preview-free",
-      "vercel-raven-1-free-december-2026",
-      "vercel-typesafe-jev-116-intro-december-2026",
-      "openrouter-scaledown-toolcall-free"
+      "openrouter-nemotron-3-5-decision-8b-free",
+      "subq-direct-savant-snap-holiday-december-2026"
     ],
     "attempted_failed_ids": [],
-    "unreviewed_existing_count": 1341
+    "unreviewed_existing_count": 1345
   },
-  "generated_at": "2026-12-17T11:02:42+08:00",
+  "generated_at": "2026-12-17T23:02:53+08:00",
   "reviewed_ids": [
-    "pirouter-gpt-series-free-december-2026",
-    "hfu-banqiao-youth-genai-agent-2026-01"
+    "openrouter-scaledown-toolcall-free",
+    "ai-collective-taiwan-gemini-build-night-2026"
   ],
   "attempted_failed_ids": [],
   "new_ids": [
-    "google-gemini-live-duplex-1-preview-free",
-    "vercel-raven-1-free-december-2026",
-    "vercel-typesafe-jev-116-intro-december-2026",
-    "openrouter-scaledown-toolcall-free"
+    "openrouter-nemotron-3-5-decision-8b-free",
+    "subq-direct-savant-snap-holiday-december-2026"
   ]
 }
