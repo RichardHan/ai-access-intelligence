@@ -13025,3 +13025,10 @@ R=5 均有實質變更；全筆、僅維護日期、整筆追查失敗、新增�
 - 新增 PiRouter 第三方 GPT-6.3 Astra／6.2 Sol 動態免費路由；舊 6.2 活動不混列。
 - Packet 已結束；精確切點未以當前公告確證。Junie Lite 現為 Luna，常設文件與 12/31 行銷腳註有差異；Viktor、桃園課程原截止已過，桃園未核補報。
 - 下一輪追 `pirouter-gpt-6-3-astra-free-shared-pool` 的容量及 `jetbrains-junie-lite-free-model-tier` 的日期條款；未登入或發 API 請求。
+
+
+## 2026-12-17 11:00–11:02 Asia/Taipei｜AI 福利早批
+
+起始 N=1,343；R=2、A=4、U=1,341、attempted=0。新增 Gemini Live Duplex 1 免費預覽、Raven 1 免費至 12/31、JEV 1.16 限時定價及 ScaleDown Toolcall 免費單一工具選擇。舊 PiRouter 6.2 共用活動已截止，與新動態池分開。台灣帳戶與實際扣款未測；下一輪先追 Vercel 優惠截止時區及 Duplex 1 專案限制。
+
+華梵班政府課程明細列 12/28（額滿為止），取代舊記 12/16；收件未實測。
