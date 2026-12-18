@@ -13043,3 +13043,8 @@ R=5 均有實質變更；全筆、僅維護日期、整筆追查失敗、新增�
 ## 2026-12-18 11:00 Asia/Taipei｜AI 福利早批
 
 起始 N=1,349；R=1、A=4、U=1,348、attempted=0。Kilo Solar Mini 4.5 限免、SUHUL 新工作區、Ultralytics 註冊額度、Anything 既有用戶移轉優惠。OpenCode DeepSeek 1214 免費識別碼未變。台灣帳戶及實扣未測；沒有嘗試兌領。
+
+
+## 2026-12-18 23:00 Asia/Taipei｜AI 福利晚批
+
+起始 N=1,353；R=3、A=3、U=1,350、attempted=0。新增 OpenRouter Guardian／Raven 指定決策路由、Claude Quick Write 桌面 Beta；更正 Inferbase 代管試用、Railway Free 月額及 You.com 新戶分段／基本 MCP。不把既有 v0、ScaleDown 再收；Quiver 無續期證據，不宣稱延長。台灣帳戶、API 實請求及扣款均未實測。
