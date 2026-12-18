@@ -13038,3 +13038,8 @@ R=5 均有實質變更；全筆、僅維護日期、整筆追查失敗、新增�
 
 起始 N=1,347；R=2、A=2、U=1,345、attempted=0。新增 OpenRouter Nemotron Decision 8B 免費決策路由及 SubQ 直連限免；不與 Vercel 收費路由混列。ScaleDown Toolcall 補記 Fast 100k；未登入、領取或呼叫。後續查 SubQ 截止、帳戶綁卡及台灣適用；不宣稱已實測。
 台北 Gemini Build Night 原活動時段已過，官方頁仍顯示額滿／候補；非贈額。
+
+
+## 2026-12-18 11:00 Asia/Taipei｜AI 福利早批
+
+起始 N=1,349；R=1、A=4、U=1,348、attempted=0。Kilo Solar Mini 4.5 限免、SUHUL 新工作區、Ultralytics 註冊額度、Anything 既有用戶移轉優惠。OpenCode DeepSeek 1214 免費識別碼未變。台灣帳戶及實扣未測；沒有嘗試兌領。
