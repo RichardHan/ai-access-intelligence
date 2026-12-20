@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-20T10:58:38+08:00",
-  "scope": "2026-12-20 00:00–2026-12-20 10:58 Asia/Taipei：新增 3 筆，局部複核 0 筆，整筆追查失敗 0 筆；其餘 1,361 筆既有紀錄未完成本輪複核。台灣帳戶未實測。",
+  "updated_at": "2026-12-20T23:06:13+08:00",
+  "scope": "本輪 2026-12-20 12:00–2026-12-20 23:06 Asia/Taipei 局部複核 2 筆，新增 0 筆，整筆追查失敗 0 筆，其餘 1,362 筆未完成本輪複核。修正 Liquid AI 試用資格並補充 Requesty 備援的資料限制。",
   "offers": [
     {
       "id": "openrouter-prime-intellect-4-free",
@@ -72170,7 +72170,7 @@
     {
       "id": "requesty-free-models-two-hundred-daily",
       "title": "Requesty Free：免卡每日200次指定免費模型API",
-      "summary": "免費帳戶免卡、無試用倒數，每日最多200次請求，僅限標記免費的模型；模型名單可變。部分Training Permitted Models允許上游訓練；免費帳戶使用該類模型亦授權Requesty訓練與改善路由。自助帳戶預設記錄輸入輸出最多30日；EU端點不保證上游推論留歐。",
+      "summary": "免費帳戶免卡、無試用倒數，每日最多200次請求，僅限標記免費的模型；模型名單可變。部分Training Permitted Models允許上游訓練；免費帳戶使用該類模型亦授權Requesty訓練與改善路由。自助帳戶預設記錄輸入輸出最多30日；EU端點不保證上游推論留歐。 備援可能把輸入交給不同上游；所有可能路徑都要逐一核對，不能只看最終回應或主要模型。",
       "categories": [
         "FREE"
       ],
@@ -72193,28 +72193,29 @@
       "valuation_scenario": null,
       "cancellation": "免費層不需付款方式；升級至預付付費模型須自行管理餘額，未使用點數終止時不退款。",
       "usable_duration": "無試用到期日，每日額度；重置時區未公布",
-      "access_risk": "模型名單、限額及上游條款可變；Training Permitted Model不宜提交個資或機密。",
-      "verified_at": "2026-11-23T12:08:00+08:00",
+      "access_risk": "模型名單、限額及上游條款可變。只用公開或合成測例；EU 端點、Requesty 零留存或付費均不排除標記模型上游留存／訓練。",
+      "verified_at": "2026-12-20T23:05:00+08:00",
       "discovered_at": "2026-10-26T14:50:00+08:00",
       "announcement_at": null,
       "previous_limit": null,
       "review_cadence": "monthly",
-      "next_review_at": "2026-12-07T12:08:00+08:00",
+      "next_review_at": "2027-01-19T23:05:00+08:00",
       "priority": "watch",
       "eligibility": {
         "service_availability": "指定免費模型的OpenAI相容API；非全目錄600+模型免費。",
         "account_eligibility": "至少18歲、一人或一法人一帳戶；可能要求email、電話或身分驗證。",
         "billing_country": "免費層免付款方式；台灣付費帳單及升級條件未核。",
         "identity_residency": "台灣註冊及各上游模型國別限制未核。",
-        "terms_restrictions": "禁止多帳號重複領取及以VPN/proxy規避模型供應商地域限制。標記Training Permitted Models的免費請求可供供應商及Requesty訓練；一般自助方案預設最多30日內容記錄。",
+        "terms_restrictions": "禁止多帳號重複領取及以VPN/proxy規避模型供應商地域限制。標記Training Permitted Models的免費請求可供供應商及Requesty訓練；一般自助方案預設最多30日內容記錄。 付費方案移除 Requesty 自家訓練授權，不影響標記模型的上游處理；免費組織能否強制模型白名單未核。",
         "taiwan_note": "Unknown；免卡及EU路由不證明台灣帳戶或每個上游模型均合格。"
       },
       "unknowns": [
         "台灣帳戶與逐模型准入",
         "每日重置時區及可用免費模型資料政策",
-        "額外帳戶驗證要求"
+        "額外帳戶驗證要求",
+        "免費組織白名單對備援路徑的可用性及強制範圍"
       ],
-      "verification_scope": "2026-11-23 12:08 實讀 Requesty 免費模型頁面（https://www.requesty.ai/free-models），確認 Free Tier 每日 200 requests 免費 AI 模型呼叫持續提供。",
+      "verification_scope": "2026-12-20 局部複核官方定價、條款及備援說明；未登入、實測或付費。",
       "sources": [
         {
           "url": "https://www.requesty.ai/free-models",
@@ -72234,6 +72235,24 @@
           "evidence": "18歲以上，一人或法人一帳戶；不得以VPN或proxy規避上游地域限制。指定Training Permitted Models可能用於訓練；自助方案預設記錄內容最多30日。",
           "accessed_time_range": "2026-11-02T13:06:39+08:00–2026-11-02T13:07:48+08:00",
           "accessed_at": "2026-11-23T12:08:00+08:00"
+        },
+        {
+          "url": "https://www.requesty.ai/pricing",
+          "scope": "指定免費模型的每日額度與成本",
+          "evidence": "Free 每日 200 次、免卡，含 routing/cache/fallback；按量方案另外收模型成本 5%。",
+          "accessed_at": "2026-12-20T23:05:00+08:00"
+        },
+        {
+          "url": "https://www.requesty.ai/terms",
+          "scope": "§§5.9、6.2(a) 與模型資料例外",
+          "evidence": "使用有標記的模型時，上游可留存及訓練；Free 另授權 Requesty 改進路由、選模及評估，付費移除 Requesty 端例外，不改變上游處理。",
+          "accessed_at": "2026-12-20T23:05:00+08:00"
+        },
+        {
+          "url": "https://docs.requesty.ai/features/fallback-policies",
+          "scope": "備援行為",
+          "evidence": "最終成功可能不反映前面的失敗嘗試；敏感資料須逐一核所有可能接收輸入的上游。",
+          "accessed_at": "2026-12-20T23:05:00+08:00"
         }
       ],
       "record_type": "opportunity",
@@ -88143,7 +88162,7 @@
       "priority_note": "官方來源·方案仍列示·免費·台灣未標記·≤15分鐘",
       "effort_minutes_min": null,
       "id": "liquid-ai-new-org-two-dollar-credit",
-      "title": "Liquid AI：每個新組織 US$2 API 額度；年營收未滿 US$10M 可免費商用開源權重",
+      "title": "Liquid AI：個人工作區一次 US$2，364 天免卡 API 試用",
       "status": "active",
       "taiwan": "Unknown",
       "quota_classification": "HIGH BUT LIMITED",
@@ -88161,24 +88180,23 @@
         "GLOBAL"
       ],
       "discovered_at": "2026-11-10T02:13:00+08:00",
-      "verified_at": "2026-11-10T02:20:00+08:00",
+      "verified_at": "2026-12-20T23:05:00+08:00",
       "review_cadence": "monthly",
-      "next_review_at": "2026-12-10T02:20:00+08:00",
-      "usable_duration": "API：每個新組織一次 US$2 免費額度（Liquid Console 直營通道），效期官方未寫。權重：年營收未滿 US$10M 可免費含商用，研究／教育／非營利不限營收免費。",
-      "summary": "Liquid AI 官方定價頁在 API 區塊寫「$2 in free credit for every new organization」，並註明適用 Liquid Console 直營通道；同一頁列各模型每百萬 token 價格（例：LFM3-1.7B 輸入 US$0.08／輸出 US$0.20、LFM2.5-24B-A2B 輸入 US$0.05／輸出 US$0.70）。另有一段權重授權：年營收未滿 US$10M 可免費含商用，研究、教育與非營利不限營收免費；超過門檻需付費 Enterprise 授權。US$2 是小額試用金，不是每月額度；台灣可否註冊官方未列清單。",
+      "next_review_at": "2027-01-19T23:05:00+08:00",
+      "usable_duration": "個人工作區一次 US$2，364 天；不按月補、額外組織不另送。",
+      "summary": "官方帳務文件列個人工作區一次 US$2、364 天、免卡，額外建立的組織沒有另一筆。額度用完或過期而未綁卡、未另取得點數時暫停請求。這是直營 API 試用，不是月送點數，也不是開放權重授權；既有權重授權資訊見定價來源。台灣資格未實測。",
       "cost_note": null,
-      "verification_scope": "2026-11-10 02:20 重讀 liquid.ai/pricing：「$2 in free credit for every new organization」「Liquid Console Direct from Liquid. Every new organization gets $2 in free credit.」、LFM Open License 的 US$10M 營收門檻與研究／教育／非營利免費，及各模型 API 單價。未註冊、未付款。",
+      "verification_scope": "2026-12-20 核官方 Liquid API 帳務文件；早期定價宣傳的組織字樣與詳細帳務規則有差，以詳細帳務條文為準。未註冊或付款。",
       "eligibility": {
         "service_availability": "官方定價頁在線可讀；API 由 Liquid Console 直營，同一模型亦經 OpenRouter／Vercel AI Gateway 提供（各自結帳）。",
-        "account_eligibility": "建立 Liquid Console 組織即可取得 US$2（官方未列年齡、學籍或企業條件）；Enterprise 授權適用年營收 >US$10M。",
-        "billing_country": "官方未列可註冊國家；US$2 額度用盡後按 token 計費，台灣付款與稅費未核。",
+        "account_eligibility": "官方帳務文件：初始個人工作區才有試用，額外組織無試用。",
+        "billing_country": "試用期免卡；無卡且用完或過期則暫停，綁卡後按用量。台灣付款與稅費未核。",
         "identity_residency": "官方未公布地區白名單；不推定台灣個案合格。",
         "terms_restrictions": "權重免費商用僅限年營收未滿 US$10M，超過須付費授權；模型採 LFM Open License、無 copyleft；API 平台各自處理付款與發票。",
         "taiwan_note": "Unknown：官方未列地區清單，也未排除台灣；US$2 額度與權重授權是兩件事，台灣企業的營收門檻認定未核。"
       },
       "unknowns": [
         "台灣是否在 Liquid Console 可註冊地區（官方未列清單）",
-        "US$2 額度的有效期限（定價頁未寫）",
         "免費額度是否可用於全部模型（含 LFM3-Omni／Audio 的多模態計價）",
         "「annual revenue」認定方式與台灣公司的證明要求"
       ],
@@ -88188,10 +88206,16 @@
           "scope": "新組織 US$2 額度、適用通道、模型單價與權重授權門檻（2026-11-10 02:20 重讀）",
           "evidence": "「$2 in free credit for every new organization」；「Liquid Console Direct from Liquid. Every new organization gets $2 in free credit.」；「Free under $10M in annual revenue … Use Liquid's open weight models in production at no cost.」；「Research, education, and non-profit use: always free, with no revenue limit」。",
           "accessed_at": "2026-11-10T02:20:00+08:00"
+        },
+        {
+          "url": "https://docs.liquid.ai/api/guides/billing",
+          "scope": "直接 API 的試用有效期、對象及用罄行為",
+          "evidence": "只限個人工作區，一次 US$2，364 天；不綁卡可先用；額外組織不給試用，額度耗盡或過期即暫停直到有卡或新點數。",
+          "accessed_at": "2026-12-20T23:05:00+08:00"
         }
       ],
-      "cancellation": null,
-      "access_risk": null,
+      "cancellation": "未綁卡且沒有額度時暫停 API；綁卡後超額用量可能收費。",
+      "access_risk": "不是無上限或可提領現金；工作區內金鑰共用餘額，台灣資格未實測。",
       "usage_type": null,
       "quota_details": null,
       "setup_cost_basis": null,
@@ -117457,25 +117481,23 @@
       "priority_note": "官方來源·需符合條件·費用未知·台灣未標記·時間未知·有資格門檻"
     }
   ],
-  "latest_research_at": "2026-12-20T10:58:38+08:00",
+  "latest_research_at": "2026-12-20T23:06:13+08:00",
   "last_research_run": {
-    "started_at": "2026-12-20T00:00:00+08:00",
-    "completed_at": "2026-12-20T10:58:38+08:00",
-    "reviewed_ids": [],
-    "new_ids": [
-      "openrouter-prime-intellect-4-free",
-      "unklip-api-email-25-credits-30days",
-      "sakana-code-inaugural-10-usd-20270131"
+    "started_at": "2026-12-20T12:00:00+08:00",
+    "completed_at": "2026-12-20T23:06:13+08:00",
+    "reviewed_ids": [
+      "liquid-ai-new-org-two-dollar-credit",
+      "requesty-free-models-two-hundred-daily"
     ],
+    "new_ids": [],
     "attempted_failed_ids": [],
-    "unreviewed_existing_count": 1361
+    "unreviewed_existing_count": 1362
   },
-  "generated_at": "2026-12-20T10:58:38+08:00",
-  "reviewed_ids": [],
+  "generated_at": "2026-12-20T23:06:13+08:00",
+  "reviewed_ids": [
+    "liquid-ai-new-org-two-dollar-credit",
+    "requesty-free-models-two-hundred-daily"
+  ],
   "attempted_failed_ids": [],
-  "new_ids": [
-    "openrouter-prime-intellect-4-free",
-    "unklip-api-email-25-credits-30days",
-    "sakana-code-inaugural-10-usd-20270131"
-  ]
+  "new_ids": []
 }
