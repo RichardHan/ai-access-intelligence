@@ -13048,3 +13048,8 @@ R=5 均有實質變更；全筆、僅維護日期、整筆追查失敗、新增�
 ## 2026-12-18 23:00 Asia/Taipei｜AI 福利晚批
 
 起始 N=1,353；R=3、A=3、U=1,350、attempted=0。新增 OpenRouter Guardian／Raven 指定決策路由、Claude Quick Write 桌面 Beta；更正 Inferbase 代管試用、Railway Free 月額及 You.com 新戶分段／基本 MCP。不把既有 v0、ScaleDown 再收；Quiver 無續期證據，不宣稱延長。台灣帳戶、API 實請求及扣款均未實測。
+
+
+## 2026-12-21 10:59 Asia/Taipei｜AI 福利早批
+
+起始 N=1,364；R=1、A=2、U=1,363、attempted=0。新增 [Vercel Fish Audio 兩款限免](https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free)、[Superlinked Serverless 新戶免卡 US$20](https://superlinked.com/about)。CodeRouter 更正文檔釐清指定路由與一般試用、預付超量另計。Superlinked 團隊加碼金額官方說法不一；台灣、領取與帳務未測。下一輪追 `vercel-fish-audio-s3-transcribe-2-launch-dec2026` 的截止時區與 Gateway 資格、`superlinked-sie-serverless-new-account-twenty-credit` 的試用效期。
