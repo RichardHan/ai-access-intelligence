@@ -4,7 +4,7 @@
 
 線上網站：[AI Access Intelligence · AI 超值福利研究](https://richardhan.github.io/ai-access-intelligence/)
 
-資料集目前有 **1,366 筆**（1,145 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-21 10:59 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **1 筆**既有紀錄，新增機會 **2 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,363 筆**既有紀錄未完成本輪複核。新增 Vercel Fish Audio 限免及 Superlinked 免卡試用，釐清 CodeRouter 的一般試用和預付超量。台灣帳戶未實測。
+資料集目前有 **1,369 筆**（1,148 項機會、50 項政策、171 筆觀察線索），更新時間 **2026-12-21 22:57 Asia/Taipei**（含歷史與重複紀錄）。本輪成功局部複核 **0 筆**既有紀錄，新增機會 **3 筆**、政策 **0 筆**、觀察線索 **0 筆**。整筆追查失敗 **0 筆**。其餘 **1,366 筆**既有紀錄未完成本輪複核。新增 Hive 平台點數、Vikasit Nova 每日免費額度及 Heyweb 限量靜態站。台灣帳戶、領取和扣款均未實測。
 
 **Google 新創額度不是第三方模型預算（2026-12-13 局部複核）：**[官方福利](https://cloud.google.com/startup/benefits)明列第三方模型不由計畫額度抵扣；[Claude 說明](https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/overview)稱 Anthropic 代管與 Google 代管的費用都出現在 Google Cloud 帳單。同張帳單不代表能用新創額度抵 Claude。AI 級另要求使用或計畫使用 Gemini 作主要產品 AI 服務基礎；[條款](https://cloud.google.com/terms/startup-program-tos)稱入帳前用量不追溯，僅通知預算不止付。台灣個案、自架開放權重模型的算力 SKU 與實際帳單先向 Google 確認。這是補記既有條件，非已證政策變更。
 
