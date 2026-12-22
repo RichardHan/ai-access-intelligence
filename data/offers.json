@@ -1,8 +1,139 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-21T22:57:45+08:00",
-  "scope": "本輪 2026-12-21 12:00–2026-12-21 22:57 Asia/Taipei，局部複核 0 筆，新增 3 筆，整筆追查失敗 0 筆，其餘 1,366 筆既有未完整複核。新增 Hive、Vikasit Nova 與 Heyweb；台灣帳戶未實測。",
+  "updated_at": "2026-12-22T11:04:00+08:00",
+  "scope": "本輪 2026-12-22 00:00–2026-12-22 11:04 Asia/Taipei，局部複核 3 筆，新增 2 筆，整筆追查失敗 0 筆，其餘 1,366 筆既有未完整複核；台灣帳戶未實測。",
   "offers": [
+    {
+      "id": "claude-holiday-2026-half-usage-banked-reset",
+      "title": "Claude 假期額度：合資格訂戶半速扣用量，既有訂戶另有手動重置",
+      "summary": "合資格 Claude 方案在台灣 12/22 03:00 至 1/4 08:00 用量半速扣；符合較早訂閱條件者另有一次手動 Reset，台灣 12/25 15:59 到期。非免費訂閱。",
+      "record_type": "opportunity",
+      "status": "conditional",
+      "verification": "Official",
+      "legal_status": "not_verified",
+      "categories": [
+        "HIGH-QUOTA",
+        "QUALIFICATION"
+      ],
+      "views": [
+        "developer",
+        "quota"
+      ],
+      "setup_cost_usd": null,
+      "recurring_cost_usd": null,
+      "effort_minutes_max": null,
+      "taiwan": "Unknown",
+      "regions": [],
+      "quota_classification": "HIGH BUT LIMITED",
+      "usable_benefit_usd": null,
+      "benefit_cost_ratio": null,
+      "savings_usd": null,
+      "discovered_at": "2026-12-22T11:04:00+08:00",
+      "verified_at": "2026-12-22T11:04:00+08:00",
+      "announcement_at": null,
+      "review_cadence": "daily",
+      "next_review_at": "2026-12-23T11:04:00+08:00",
+      "access_risk": "要有合資格付費方案而非免費訂閱；實際發放、台灣個別資格請看 Settings → Usage。",
+      "eligibility": {
+        "service_availability": "已核公開官方說明，未登入",
+        "account_eligibility": "Pro、Max、Ultra、Team 或適用按席 Enterprise；個人帳號／組織在 12/22 02:00 台灣前建立，手動 reset 另要求訂閱或席位在此之前生效。",
+        "billing_country": "台灣帳戶資格未實測",
+        "identity_residency": "不得跨區規避；未驗個別帳戶",
+        "terms_restrictions": "僅訂閱用量及 Claude Code；不含 API、用量點數及第三方雲。Pro 的 Fable 仍扣點數。手動重置不改通常重置時點。",
+        "taiwan_note": "Unknown：未核台灣個別帳戶資格。"
+      },
+      "unknowns": [
+        "要有合資格付費方案而非免費訂閱；實際發放、台灣個別資格請看 Settings → Usage。"
+      ],
+      "verification_scope": "台灣時間 2026-12-22 局部查官方文件，未登入、領取、呼叫或付款。",
+      "sources": [
+        {
+          "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
+          "scope": "公開官方資料；未登入或測試",
+          "evidence": "帳戶／組織建立時間、指定方案、台灣換算、手動重置、到期與排除項。",
+          "accessed_at": "2026-12-22T11:04:00+08:00"
+        },
+        {
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "scope": "公開官方資料；未登入或測試",
+          "evidence": "官方發布回顧：最高兩倍有效用量及舊用戶的一次重置。",
+          "accessed_at": "2026-12-22T11:04:00+08:00"
+        }
+      ],
+      "expires_at": "2027-01-04T08:00:00+08:00",
+      "usage_type": "付費方案的五小時／每週用量；重置不是可現金化點數。",
+      "priority_score": 13.8,
+      "priority_tier": "D",
+      "priority_note": "官方來源·需符合條件·費用未知·台灣未標記·時間未知·有資格門檻"
+    },
+    {
+      "id": "gradium-full-duplex-dec-2026-zero-credits",
+      "title": "Gradium Full-Duplex TTS：2–3 位合成講者，年底前不扣點",
+      "summary": "官方指南列到 12/31 Full-Duplex 暫免 credits；Free 每段最長 3 分鐘、1 並行。可用合成對話試交疊及多聲軌，不是會議轉錄。",
+      "record_type": "opportunity",
+      "status": "conditional",
+      "verification": "Official",
+      "legal_status": "not_verified",
+      "categories": [
+        "FREE"
+      ],
+      "views": [
+        "free",
+        "developer"
+      ],
+      "setup_cost_usd": 0,
+      "recurring_cost_usd": null,
+      "effort_minutes_max": null,
+      "taiwan": "Unknown",
+      "regions": [],
+      "quota_classification": "HIGH BUT LIMITED",
+      "usable_benefit_usd": null,
+      "benefit_cost_ratio": null,
+      "savings_usd": null,
+      "discovered_at": "2026-12-22T11:04:00+08:00",
+      "verified_at": "2026-12-22T11:04:00+08:00",
+      "announcement_at": null,
+      "review_cadence": "daily",
+      "next_review_at": "2026-12-23T11:04:00+08:00",
+      "access_risk": "截止時區未公開、台灣未實測；優惠結束後按語音點數計，不將一般付費方案視為免卡。",
+      "eligibility": {
+        "service_availability": "已核公開官方說明，未登入",
+        "account_eligibility": "Free 可免卡，帳戶適用資格依官方條款；其他方案另有不同限制。",
+        "billing_country": "台灣帳戶資格未實測",
+        "identity_residency": "不得跨區規避；未驗個別帳戶",
+        "terms_restrictions": "Free 維持內部非商用限制；不用真實錄音或未授權聲音。常態免費月額與本次活動分開。",
+        "taiwan_note": "Unknown：未核台灣個別帳戶資格。"
+      },
+      "unknowns": [
+        "截止時區未公開、台灣未實測；優惠結束後按語音點數計，不將一般付費方案視為免卡。"
+      ],
+      "verification_scope": "台灣時間 2026-12-22 局部查官方文件，未登入、領取、呼叫或付款。",
+      "sources": [
+        {
+          "url": "https://docs.gradium.ai/guides/full-duplex-tts",
+          "scope": "公開官方資料；未登入或測試",
+          "evidence": "活動計價、各方案最長時長／並行，支援兩或三位合成講者。",
+          "accessed_at": "2026-12-22T11:04:00+08:00"
+        },
+        {
+          "url": "https://gradium.ai/full-duplex-tts",
+          "scope": "公開官方資料；未登入或測試",
+          "evidence": "官方產品頁：聲音可以交疊並取得各講者聲軌。",
+          "accessed_at": "2026-12-22T11:04:00+08:00"
+        },
+        {
+          "url": "https://gradium.ai/terms-of-service",
+          "scope": "公開官方資料；未登入或測試",
+          "evidence": "Free 受非商用內部使用、專業主體等既有條件。",
+          "accessed_at": "2026-12-22T11:04:00+08:00"
+        }
+      ],
+      "expires_at": null,
+      "usage_type": "單次語音合成：Free 每段 3 分鐘，1 並行。",
+      "priority_score": 15.8,
+      "priority_tier": "C",
+      "priority_note": "官方來源·需符合條件·零設定費·台灣未標記·時間未知"
+    },
     {
       "id": "vikasit-nova-2m-daily-free",
       "title": "Vikasit Nova：免卡每日 200 萬 tokens",
@@ -105561,7 +105692,7 @@
       "title": "國科會116年度卓越領航：機構送件、每案年平均 NT$500萬–1,500萬元為原則",
       "summary": "國科會正式延長至 2026-12-21（未列截止時刻）；由機構提送，校內截止可能較早。 適合有自然科學或永續研究成果與中長期題目的合格團隊；AI 題目不會自動取得經費或算力。",
       "record_type": "opportunity",
-      "status": "application_based",
+      "status": "closed",
       "verification": "Official",
       "legal_status": "not_verified",
       "categories": [
@@ -105586,12 +105717,12 @@
       "cost_note": "申辦費用未另核。補助金額以新台幣計，無可保證的可用金額；公告列主持費月支最高新台幣 3 萬元，得依規定調整。",
       "usable_duration": "執行期自 2027-08-01 起至多 4 年；下一年度經費須經期中考評核定。",
       "access_risk": "先問研發處校內收件日與主持人資格，不要等到國科會公告所列日期才線上填表。需英文 CM03、學門 M15；年度新案以 10 件為原則。",
-      "verified_at": "2026-12-15T11:07:33+08:00",
+      "verified_at": "2026-12-22T11:04:00+08:00",
       "discovered_at": "2026-11-23T09:15:00+08:00",
       "announcement_at": "2026-09-10",
       "previous_limit": null,
-      "review_cadence": "daily",
-      "next_review_at": "2026-12-16T11:07:33+08:00",
+      "review_cadence": "on_new_signal",
+      "next_review_at": null,
       "deadline_at": "2026-12-21",
       "eligibility": {
         "service_availability": "主持人從學術研發服務網隨到隨審項目製作申請件；機構完成線上申請、彙整名冊核章和函送。國科會只公布日期，未列平台關閉時刻。",
@@ -105605,8 +105736,14 @@
         "各機構內部期限及國科會線上收件實際關閉時刻；中山醫大只要求該校有意申請者於 12/09 前完成線上申請",
         "實際核定額、次年經費及雲端 GPU／推論 API 可否列支"
       ],
-      "verification_scope": "2026-12-15 局部複核：國科會綜合公告與徵求清單一致，未測系統收件及校內期限。",
+      "verification_scope": "2026-12-22 局部查官方公告，只核報名／受理期限已過，未登入。",
       "sources": [
+        {
+          "url": "https://www.nstc.gov.tw/folksonomy/rfpDetail/9afcfb96-efee-404e-8163-eb59423e45c9?l=ch",
+          "scope": "公開官方資料；未登入或測試",
+          "evidence": "官網列受理至 2026-12-21，未見再延；本次只更新可行動狀態。",
+          "accessed_at": "2026-12-22T11:04:00+08:00"
+        },
         {
           "url": "https://www.nstc.gov.tw/nat/ch/detail/b35e2ba7-8ec9-4ea0-8b4d-efdf8b64e03b",
           "scope": "計畫徵求公告、申請期程、補助金額原則與計畫主持人資格",
@@ -105644,9 +105781,9 @@
           "accessed_at": "2026-12-15T11:07:33+08:00"
         }
       ],
-      "priority_score": 16.8,
-      "priority_tier": "S",
-      "priority_note": "官方來源·申請審核制·費用未知·台灣Yes·較費工/未知·有資格門檻"
+      "priority_score": 14.1,
+      "priority_tier": "D",
+      "priority_note": "官方來源·已關閉·費用未知·台灣Yes·較費工/未知·有資格門檻"
     },
     {
       "id": "kaggle-santa-2026-elf-calculator-competition",
@@ -110739,7 +110876,7 @@
       "title": "清大 AI Agent 與 Vibe Coding 全端實作｜免學費、保證金 NT$3,000",
       "summary": "清大職涯發展組 2027/3/8–5/17 校本部實體課，共 10 堂、30 小時。限符合條件的清大在校生 30 名，初學者可報名。公告列 2026/12/7 00:00 起至 12/21 23:59。學費免收，一般錄取人員須繳 NT$3,000 保證金，符合出席與成果等條件退還。",
       "record_type": "opportunity",
-      "status": "application_based",
+      "status": "closed",
       "verification": "Official",
       "legal_status": "not_verified",
       "taiwan": "Yes",
@@ -110749,16 +110886,22 @@
       "announcement_at": null,
       "expires_at": null,
       "discovered_at": "2026-11-24T19:09:48+08:00",
-      "verified_at": "2026-11-24T19:09:48+08:00",
+      "verified_at": "2026-12-22T11:04:00+08:00",
       "benefit_cost_ratio": null,
       "usable_benefit_usd": null,
       "savings_usd": null,
       "effort_minutes_max": null,
       "quota_classification": "HIGH BUT LIMITED",
       "limited_confirmed": true,
-      "priority_tier": "S",
-      "priority_score": 18.8,
+      "priority_tier": "D",
+      "priority_score": 16.1,
       "sources": [
+        {
+          "url": "https://ccd.nthu.edu.tw/event/1318",
+          "scope": "公開官方資料；未登入或測試",
+          "evidence": "官網列受理至 2026-12-21，未見再延；本次只更新可行動狀態。",
+          "accessed_at": "2026-12-22T11:04:00+08:00"
+        },
         {
           "url": "https://ccd.nthu.edu.tw/event/1318",
           "label": "清大職涯發展組課程公告",
@@ -110792,8 +110935,8 @@
       "access_risk": "查閱時尚未到公告開放日，活動頁按鈕顯示報名截止，報名入口導向登入。退還保證金須完成兩次成果報告、指定作業、600 字心得與問卷，缺席不得達三次，遲到與早退列計。",
       "cancellation": "首堂課 5 天前提出取消可退還保證金。課前 4 天至首堂當天取消可退還，並有一年不得報名該組數位能力課程限制。",
       "deadline_at": "2026-12-21T23:59:00+08:00",
-      "next_review_at": "2026-12-07T09:00:00+08:00",
-      "review_cadence": "event",
+      "next_review_at": null,
+      "review_cadence": "on_new_signal",
       "eligibility": {
         "service_availability": "清大校本部中文實體課，教室另行通知。",
         "account_eligibility": "限具正式學籍的清大在校生，課程期間仍須在校，排除交換生及在職專班。無寫程式背景亦可報名。",
@@ -110807,8 +110950,8 @@
         "實作工具需自備帳號、付費或 API 額度的規則",
         "個別繳款與退還日期"
       ],
-      "verification_scope": "2026-11-24 台北時間實讀主辦公告、公開報名入口。僅核對預定時程、校籍、名額、保證金與登入要求。",
-      "priority_note": "官方來源·申請審核制·費用未知·台灣Yes·時間未知·有資格門檻"
+      "verification_scope": "2026-12-22 局部查官方公告，只核報名／受理期限已過，未登入。",
+      "priority_note": "官方來源·已關閉·費用未知·台灣Yes·時間未知·有資格門檻"
     },
     {
       "id": "gai-code-with-ai-reading-group-22-2026",
@@ -117486,20 +117629,19 @@
     },
     {
       "id": "subq-direct-savant-snap-holiday-december-2026",
-      "title": "SubQ 直連 Savant／Snap 假期限免",
-      "summary": "Savant 1.4 預覽 4M 上下文；Snap 1.3 為 384k 決策 API。官網未公布限免截止日；不包含其他平台代轉。",
+      "title": "SubQ 直連 Savant／Snap 假期五折：不是限免",
+      "summary": "官方直連價目為按量五折至台灣 12/28 16:00。每百萬 tokens：Savant input/cached/output US$0.05／0.005／0.25；Snap 文字／圖片 input US$0.02／0.04、output US$0。與轉接平台方案分開。",
       "record_type": "opportunity",
       "status": "conditional",
       "verification": "Official",
       "legal_status": "not_verified",
       "categories": [
-        "FREE"
+        "LOW-COST"
       ],
       "views": [
-        "developer",
-        "free"
+        "developer"
       ],
-      "setup_cost_usd": 0,
+      "setup_cost_usd": null,
       "recurring_cost_usd": null,
       "effort_minutes_max": null,
       "taiwan": "Unknown",
@@ -117509,25 +117651,30 @@
       "benefit_cost_ratio": null,
       "savings_usd": null,
       "discovered_at": "2026-12-17T23:02:53+08:00",
-      "verified_at": "2026-12-17T23:02:53+08:00",
+      "verified_at": "2026-12-22T11:04:00+08:00",
       "announcement_at": null,
       "review_cadence": "daily",
-      "next_review_at": "2026-12-18T23:02:53+08:00",
-      "access_risk": "直連依組織各項限制；預設 Savant 250 RPM、Snap 1,200 RPM，各有獨立池，並受 TPM／併發限制。Savant 原牌價每百萬 input/cached/output US$0.10／0.01／0.50。",
+      "next_review_at": "2026-12-23T11:04:00+08:00",
+      "access_risk": "官方新價目取代先前限免說明。預設 Savant 250 RPM、Snap 1,200 RPM，另有 TPM／併發限制；台灣卡、實扣及期滿價格未測。",
       "eligibility": {
         "service_availability": "公開文件可讀，未驗實際部署或用量",
         "account_eligibility": "以供應商文件及帳戶顯示為準",
         "billing_country": "台灣帳戶付款及資格未實測",
         "identity_residency": "未核各方案帳戶資格；不跨區規避",
-        "terms_restrictions": "只用上述官方限免路由；勿設付費 fallback。",
+        "terms_restrictions": "活動僅 SubQ 直連；不把轉接平台價格或資格當成相同。設明確預算，留意期滿費率。",
         "taiwan_note": "Unknown：未驗台灣帳戶"
       },
       "unknowns": [
-        "台灣帳戶、個別路由容量及實扣未測；未公布截止",
-        "SubQ 是否需綁卡未核"
+        "台灣帳戶、綁卡、個別路由容量與實扣未測"
       ],
-      "verification_scope": "2026-12-17 公開官方文件；未登入、申領、呼叫或付款。",
+      "verification_scope": "2026-12-22 實讀直連定價；未登入、呼叫、領取或付款。",
       "sources": [
+        {
+          "url": "https://subq.ai/pricing",
+          "scope": "公開官方資料；未登入或測試",
+          "evidence": "直連假日五折；機器截止值 2026-12-28T08:00Z，台灣 12/28 16:00；Snap 僅 output 為零。",
+          "accessed_at": "2026-12-22T11:04:00+08:00"
+        },
         {
           "url": "https://subq.ai/pricing",
           "scope": "公開官方文件；未登入或呼叫",
@@ -117547,10 +117694,11 @@
           "accessed_at": "2026-12-17T23:02:53+08:00"
         }
       ],
-      "priority_score": 15.8,
-      "priority_tier": "C",
-      "priority_note": "官方來源·需符合條件·零設定費·台灣未標記·時間未知",
-      "usage_type": null
+      "priority_score": 13.8,
+      "priority_tier": "D",
+      "priority_note": "官方來源·需符合條件·費用未知·台灣未標記·時間未知",
+      "usage_type": "直連按量計費；非免費。",
+      "expires_at": "2026-12-28T16:00:00+08:00"
     },
     {
       "id": "kilo-solar-mini-4-5-free-december-2026",
@@ -117783,25 +117931,31 @@
       "priority_note": "官方來源·需符合條件·費用未知·台灣未標記·時間未知·有資格門檻"
     }
   ],
-  "latest_research_at": "2026-12-21T22:57:45+08:00",
+  "latest_research_at": "2026-12-22T11:04:00+08:00",
   "last_research_run": {
-    "started_at": "2026-12-21T12:00:00+08:00",
-    "completed_at": "2026-12-21T22:57:45+08:00",
-    "reviewed_ids": [],
+    "started_at": "2026-12-22T00:00:00+08:00",
+    "completed_at": "2026-12-22T11:04:00+08:00",
+    "reviewed_ids": [
+      "subq-direct-savant-snap-holiday-december-2026",
+      "nstc-science-vanguard-research-program-116",
+      "nthu-ai-agent-vibe-coding-fullstack-2027"
+    ],
     "new_ids": [
-      "vikasit-nova-2m-daily-free",
-      "hive-friendly-ai-twenty-credit-five-weekly-goals",
-      "heyweb-first-1000-custom-domain-12-months"
+      "claude-holiday-2026-half-usage-banked-reset",
+      "gradium-full-duplex-dec-2026-zero-credits"
     ],
     "attempted_failed_ids": [],
     "unreviewed_existing_count": 1366
   },
-  "generated_at": "2026-12-21T22:57:45+08:00",
-  "reviewed_ids": [],
+  "generated_at": "2026-12-22T11:04:00+08:00",
+  "reviewed_ids": [
+    "subq-direct-savant-snap-holiday-december-2026",
+    "nstc-science-vanguard-research-program-116",
+    "nthu-ai-agent-vibe-coding-fullstack-2027"
+  ],
   "attempted_failed_ids": [],
   "new_ids": [
-    "vikasit-nova-2m-daily-free",
-    "hive-friendly-ai-twenty-credit-five-weekly-goals",
-    "heyweb-first-1000-custom-domain-12-months"
+    "claude-holiday-2026-half-usage-banked-reset",
+    "gradium-full-duplex-dec-2026-zero-credits"
   ]
 }
